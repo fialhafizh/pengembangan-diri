@@ -1,0 +1,76 @@
+"""Validasi hasil ekspor data untuk versi web (GitHub Pages)."""
+import filecmp
+import json
+import os
+import subprocess
+import sys
+
+import pytest
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+EXPORT = os.path.join(HERE, "export_all.py")
+VALID_KINDS = {"text", "image", "study"}
+
+
+@pytest.fixture(scope="module")
+def out(tmp_path_factory):
+    d = tmp_path_factory.mktemp("data")
+    subprocess.run([sys.executable, EXPORT, str(d)], check=True)
+    return d
+
+
+def _question_files(out):
+    for sub in ("bank", "cpns"):
+        for name in sorted(os.listdir(out / sub)):
+            if name.endswith(".json") and name != "materi.json":
+                yield sub + "/" + name, json.loads((out / sub / name).read_text(encoding="utf-8"))["questions"]
+
+
+def test_every_question_valid(out):
+    ids = set()
+    for name, qs in _question_files(out):
+        for q in qs:
+            assert q["kind"] in VALID_KINDS, (name, q["id"])
+            assert 0 <= q["answer"] < len(q["options"]), (name, q["id"])
+            assert len(set(q["options"])) == len(q["options"]), (name, q["id"])
+            assert q["id"] not in ids, (name, q["id"])
+            ids.add(q["id"])
+            an = q["explanation"].get("analisis")
+            if an is not None:
+                assert len(an) == len(q["options"]), (name, q["id"])
+            if q["kind"] == "study":
+                assert q["study"]["content"] and q["study"]["seconds"] > 0
+
+
+def test_counts(out):
+    n = {name: len(qs) for name, qs in _question_files(out)}
+    assert n["bank/gk.json"] >= 600
+    assert n["bank/math.json"] >= 900
+    assert n["bank/memori.json"] == 600
+    assert n["bank/figural.json"] == 450
+    assert n["cpns/twk.json"] >= 1235  # 1245 dikurangi duplikat lintas sumber
+    assert n["cpns/tiu.json"] >= 971 + 1200
+    manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
+    assert manifest["counts"]["bank/gk.json"] == n["bank/gk.json"]
+
+
+def test_images_exist(out):
+    for name, qs in _question_files(out):
+        for q in qs:
+            for p in [q.get("promptImage"), q.get("optionsImage"), *(q.get("optionImages") or [])]:
+                if p:
+                    assert (out / p).is_file(), (name, q["id"], p)
+
+
+def test_materi_and_personality(out):
+    cards = json.loads((out / "cpns/materi.json").read_text(encoding="utf-8"))["cards"]
+    assert len(cards) >= 20 and all(c["section"] in ("TWK", "TIU") for c in cards)
+    assert (out / "personality/disc.json").is_file() and (out / "personality/mbti.json").is_file()
+
+
+def test_deterministic(tmp_path):
+    a, b = tmp_path / "a", tmp_path / "b"
+    for d in (a, b):
+        subprocess.run([sys.executable, EXPORT, str(d), "--only", "math"], check=True)
+    assert filecmp.cmp(a / "bank/math.json", b / "bank/math.json", shallow=False)

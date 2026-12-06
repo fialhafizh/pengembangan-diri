@@ -1,0 +1,15 @@
+{
+ "counts": {
+  "bank/gk.json": 681,
+  "bank/ipa.json": 102,
+  "bank/verbal.json": 143,
+  "bank/math.json": 929,
+  "bank/sejarah_pkn.json": 398,
+  "bank/memori.json": 600,
+  "bank/figural.json": 450,
+  "cpns/twk.json": 1241,
+  "cpns/tiu.json": 2166
+ },
+ "generatedAt": "2026-12-06",
+ "version": "2026-12-06"
+}

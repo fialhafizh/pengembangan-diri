@@ -1,1 +1,144 @@
+/*
+ * Arah visual: "Lembar Jawab".
+ * Motif utama: bulatan LJK yang dihitamkan pensil 2B, dicetak tinta merah
+ * muda di atas kertas formulir. Hanya bulatan opsi & kolom nomor yang
+ * mencolok; sisanya tenang. Garis tinta = struktur, bukan hiasan.
+ * Huruf: Plus Jakarta Sans (Tokotype, Jakarta) untuk semua teks.
+ */
 @import "tailwindcss";
+@import "@fontsource-variable/plus-jakarta-sans";
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  --paper: #f6f7fb;
+  --surface: #ffffff;
+  --surface-2: #eef0f7;
+  --graphite: #23262f;
+  --graphite-2: #4b5060;
+  --muted: #747a8c;
+  --line: #dde0ea;
+  --ink: #d6336c;
+  --ink-soft: #fbe3ec;
+  --blue: #1e3a8a;
+  --blue-soft: #e3e9fb;
+  --good: #13875a;
+  --good-soft: #def4ea;
+  --bad: #c2410c;
+  --bad-soft: #fde9df;
+  --doubt: #e0a100;
+  --doubt-soft: #fdf3d3;
+  --shadow: 0 1px 2px rgb(20 24 40 / 0.06), 0 6px 20px rgb(20 24 40 / 0.06);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --paper: #0f1530;
+  --surface: #172042;
+  --surface-2: #1e2850;
+  --graphite: #e7e9f3;
+  --graphite-2: #c3c8db;
+  --muted: #8f97b5;
+  --line: #2b3663;
+  --ink: #ff6b95;
+  --ink-soft: #3a2245;
+  --blue: #7ea2ff;
+  --blue-soft: #22305f;
+  --good: #3ccf8e;
+  --good-soft: #163d39;
+  --bad: #ff8a5c;
+  --bad-soft: #43262a;
+  --doubt: #ffc93d;
+  --doubt-soft: #40371f;
+  --shadow: 0 1px 2px rgb(0 0 0 / 0.3), 0 8px 24px rgb(0 0 0 / 0.25);
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans Variable", system-ui, sans-serif;
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-graphite: var(--graphite);
+  --color-graphite-2: var(--graphite-2);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-blue: var(--blue);
+  --color-blue-soft: var(--blue-soft);
+  --color-good: var(--good);
+  --color-good-soft: var(--good-soft);
+  --color-bad: var(--bad);
+  --color-bad-soft: var(--bad-soft);
+  --color-doubt: var(--doubt);
+  --color-doubt-soft: var(--doubt-soft);
+  --shadow-paper: var(--shadow);
+}
+
+html {
+  background: var(--paper);
+  color: var(--graphite);
+  font-family: var(--font-sans);
+  -webkit-tap-highlight-color: transparent;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  min-height: 100dvh;
+}
+
+:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+/* Bulatan LJK: terisi arsiran pensil saat dipilih. */
+.bubble {
+  position: relative;
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 999px;
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  font-weight: 700;
+  font-size: 0.95rem;
+  overflow: hidden;
+  transition: color 0.2s, border-color 0.2s;
+}
+.bubble::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background:
+    repeating-linear-gradient(-35deg, rgb(0 0 0 / 0.18) 0 2px, transparent 2px 4px),
+    var(--bubble-fill, var(--graphite));
+  transform: scale(0);
+  transition: transform 0.28s cubic-bezier(0.3, 1.4, 0.5, 1);
+}
+.bubble > span {
+  position: relative;
+  z-index: 1;
+}
+.bubble[data-filled="true"] {
+  color: var(--surface);
+  border-color: var(--bubble-fill, var(--graphite));
+}
+.bubble[data-filled="true"]::after {
+  transform: scale(1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

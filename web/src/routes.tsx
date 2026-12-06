@@ -6,6 +6,8 @@ import { QuizPage } from "./features/quiz/QuizPage";
 import { CpnsHome } from "./features/cpns/CpnsHome";
 import { TopicPicker } from "./features/cpns/TopicPicker";
 import { ExamPlayer } from "./features/cpns/ExamPlayer";
+import { Result } from "./features/cpns/Result";
+import { Materi } from "./features/cpns/Materi";
 
 export function AppRoutes() {
   return (
@@ -17,7 +19,9 @@ export function AppRoutes() {
         <Route path="cpns" element={<CpnsHome />} />
         <Route path="cpns/topik" element={<TopicPicker />} />
         <Route path="cpns/ujian" element={<ExamPlayer />} />
-        <Route path="cpns/*" element={<ComingSoon title="Latihan CPNS" />} />
+        <Route path="cpns/hasil" element={<Result />} />
+        <Route path="cpns/materi" element={<Materi />} />
+        <Route path="cpns/*" element={<ComingSoon title="Halaman tidak ditemukan" />} />
         <Route path="kepribadian" element={<ComingSoon title="Tes kepribadian" />} />
         <Route path="disc" element={<ComingSoon title="Tes DISC" />} />
         <Route path="mbti" element={<ComingSoon title="Tes MBTI" />} />

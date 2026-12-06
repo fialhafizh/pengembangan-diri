@@ -1,0 +1,113 @@
+import { useMemo, useState } from "react";
+import { Navigate } from "react-router-dom";
+import type { MateriCard } from "../../types";
+import { examStore } from "../../lib/buildCpns";
+import { useData } from "../../lib/data";
+import { gradeSkd, isCorrect, matchMateri, type SectionScore } from "../../lib/grade";
+import { subLabel } from "../../lib/labels";
+import { ButtonLink } from "../../ui/Button";
+import { Card } from "../../ui/Card";
+import { cx } from "../../ui/cx";
+import { Pembahasan } from "./Pembahasan";
+
+type Filter = "semua" | "salah" | "ragu" | "benar";
+const FILTERS: [Filter, string][] = [["semua", "Semua"], ["salah", "Salah/kosong"], ["ragu", "Ragu"], ["benar", "Benar"]];
+
+function ScoreCard({ label, sc }: { label: string; sc: SectionScore }) {
+  const pct = (sc.skor / sc.maks) * 100;
+  const mark = (sc.ambang / sc.maks) * 100;
+  return (
+    <Card className={cx("border-l-4 p-5 sm:p-6", sc.lulus ? "border-l-good" : "border-l-bad")}>
+      <div className="flex items-start justify-between gap-3">
+        <div>
+          <p className="text-lg font-extrabold">{label}</p>
+          <p className="text-sm text-graphite-2">{sc.benar} benar dari {sc.total} soal</p>
+        </div>
+        <span className={cx("shrink-0 whitespace-nowrap rounded-full px-3 py-1 text-sm font-bold", sc.lulus ? "bg-good-soft text-good" : "bg-bad-soft text-bad")}>
+          {sc.lulus ? "Memenuhi ambang" : "Di bawah ambang"}
+        </span>
+      </div>
+      <p className="mt-3 text-5xl font-extrabold tabular-nums">{sc.skor}<span className="text-xl font-semibold text-muted">/{sc.maks}</span></p>
+      <div className="relative mt-4 h-3 rounded-full bg-surface-2" role="img" aria-label={`Skor ${sc.skor}, ambang ${sc.ambang}`}>
+        <div className={cx("h-full rounded-full", sc.lulus ? "bg-good" : "bg-bad")} style={{ width: `${pct}%` }} />
+        <div className="absolute -top-1 h-5 w-0.5 bg-graphite" style={{ left: `${mark}%` }} />
+      </div>
+      <p className="mt-2 text-sm text-graphite-2">Ambang batas {sc.ambang}</p>
+    </Card>
+  );
+}
+
+/** Hasil simulasi: skor per bagian, peta kekuatan, dan pembahasan semua soal. */
+export function Result() {
+  const s = useMemo(() => examStore.load(), []);
+  const { data } = useData<{ cards: MateriCard[] }>("cpns/materi.json");
+  const [filter, setFilter] = useState<Filter>("semua");
+  if (!s || !s.finished) return <Navigate to="/cpns" replace />;
+
+  const r = gradeSkd(s.questions, s.answers);
+  const cards = data?.cards ?? [];
+  const items = s.questions.map((q, i) => ({ q, i, ok: isCorrect(q, s.answers[i]) }));
+  const counts: Record<Filter, number> = {
+    semua: items.length,
+    salah: items.filter((x) => !x.ok).length,
+    ragu: items.filter((x) => s.ragu[x.i]).length,
+    benar: items.filter((x) => x.ok).length,
+  };
+  const shown = items.filter((x) => filter === "semua" || (filter === "salah" ? !x.ok : filter === "ragu" ? s.ragu[x.i] : x.ok));
+
+  return (
+    <div className="mx-auto max-w-4xl space-y-6">
+      <header>
+        <p className="text-sm font-semibold text-graphite-2">Hasil latihan</p>
+        <h1 className="text-3xl font-extrabold tracking-tight">{s.title}</h1>
+      </header>
+
+      <div className="grid gap-3 md:grid-cols-2">
+        {r.TWK.total > 0 && <ScoreCard label="TWK" sc={r.TWK} />}
+        {r.TIU.total > 0 && <ScoreCard label="TIU" sc={r.TIU} />}
+      </div>
+
+      <Card className="p-5 sm:p-6">
+        <h2 className="text-lg font-bold">Peta kekuatan per topik</h2>
+        <p className="mt-1 text-sm text-graphite-2">Mulai belajar dari yang paling atas.</p>
+        <div className="mt-4 space-y-3">
+          {r.perSub.map((p) => (
+            <div key={p.section + p.subcategory} className="grid grid-cols-[minmax(0,8.5rem)_1fr_auto] items-center gap-3 sm:grid-cols-[14rem_1fr_auto]">
+              <span className="truncate text-sm text-graphite-2"><b className="text-graphite">{p.section}</b> {subLabel(p.subcategory)}</span>
+              <span className="h-2.5 overflow-hidden rounded-full bg-surface-2">
+                <span className="block h-full rounded-full" style={{ width: `${p.percent}%`, background: p.percent >= 70 ? "var(--good)" : p.percent >= 50 ? "var(--doubt)" : "var(--bad)" }} />
+              </span>
+              <span className="w-11 text-right text-sm font-semibold tabular-nums">{p.correct}/{p.total}</span>
+            </div>
+          ))}
+        </div>
+      </Card>
+
+      <section aria-labelledby="pembahasan">
+        <div className="mb-3 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
+          <h2 id="pembahasan" className="text-xl font-bold">Pembahasan</h2>
+          <div className="-mx-4 flex gap-1.5 overflow-x-auto px-4 pb-1 sm:mx-0 sm:px-0" role="group" aria-label="Saring pembahasan">
+            {FILTERS.map(([f, label]) => (
+              <button key={f} type="button" aria-pressed={filter === f} onClick={() => setFilter(f)}
+                className={cx("shrink-0 rounded-full border px-3.5 py-1.5 text-sm font-semibold",
+                  filter === f ? "border-graphite bg-graphite text-paper" : "border-line bg-surface text-graphite-2 hover:bg-surface-2")}>
+                {label} ({counts[f]})
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="space-y-3">
+          {shown.map(({ q, i }) => (
+            <Pembahasan key={`${filter}-${i}`} q={q} no={i + 1} answer={s.answers[i]} ragu={s.ragu[i]} cards={matchMateri(q, cards)} />
+          ))}
+          {!shown.length && <p className="rounded-xl border border-dashed border-line p-6 text-center text-graphite-2">Tidak ada soal di kelompok ini.</p>}
+        </div>
+      </section>
+
+      <div className="grid gap-2 sm:grid-cols-2">
+        <ButtonLink to="/cpns" size="lg">Latihan lagi</ButtonLink>
+        <ButtonLink to="/cpns/materi" size="lg" variant="secondary">Baca ringkasan materi</ButtonLink>
+      </div>
+    </div>
+  );
+}

@@ -50,7 +50,7 @@ def test_counts(out):
     assert n["bank/memori.json"] == 600
     assert n["bank/figural.json"] == 450
     assert n["cpns/twk.json"] >= 1235  # 1245 dikurangi duplikat lintas sumber
-    assert n["cpns/tiu.json"] >= 971 + 1200
+    assert n["cpns/tiu.json"] >= 960 + 1200  # statis dikurangi duplikat + generator
     manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["counts"]["bank/gk.json"] == n["bank/gk.json"]
 

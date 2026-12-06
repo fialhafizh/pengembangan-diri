@@ -1,17 +1,20 @@
-"""Entry point tunggal untuk deployment: menjalankan dashboard web (via
-waitress, bind ke $PORT) di thread terpisah, dan bot Telegram (polling)
-di thread utama. Keduanya berbagi satu file SQLite yang sama karena
-berjalan dalam satu proses/container, menghindari masalah data terpisah
-jika dashboard & bot di-deploy sebagai service Railway yang berbeda.
+"""Entry point tunggal untuk deployment.
+
+- Website (waitress) selalu jalan, bind ke $PORT.
+- Bot Telegram (polling) hanya jalan bila TELEGRAM_BOT_TOKEN diisi.
+  Di hosting gratis (Render) token sengaja tidak diisi sehingga yang
+  jalan hanya website latihan.
 """
 import os
 import threading
 
+from dotenv import load_dotenv
 from waitress import serve
 
-from bot.main import main as run_bot
 from dashboard.app import app as flask_app
 from db import database as db
+
+load_dotenv()
 
 
 def _run_dashboard():
@@ -21,9 +24,14 @@ def _run_dashboard():
 
 def main():
     db.init_db()
-    dashboard_thread = threading.Thread(target=_run_dashboard, daemon=True)
-    dashboard_thread.start()
-    run_bot()
+    if os.environ.get("TELEGRAM_BOT_TOKEN"):
+        from bot.main import main as run_bot
+
+        threading.Thread(target=_run_dashboard, daemon=True).start()
+        run_bot()
+    else:
+        print("TELEGRAM_BOT_TOKEN kosong: hanya website yang dijalankan.")
+        _run_dashboard()
 
 
 if __name__ == "__main__":

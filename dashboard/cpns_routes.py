@@ -42,8 +42,6 @@ def _remaining(st):
 
 @cpns_bp.route("/")
 def home():
-    if not session.get("db_user_id"):
-        return render_template("play_name.html")
     stats = bank.bank_stats()
     topics = {s: [(sub, bank.sub_label(sub), n) for sub, n in sorted(stats[s]["per_sub"].items(), key=lambda x: -x[1])]
               for s in ("TWK", "TIU")}

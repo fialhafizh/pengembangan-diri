@@ -2,7 +2,7 @@
 {% block content %}
 <div class="hero" style="margin-top:8px">
   <div>
-    <h2>Halo, {{ display_name }}! 👋</h2>
+    <h2>Halo! 👋 Selamat berlatih</h2>
     <p>Pilih kategori untuk langsung mulai. Setiap sesi berisi 30 soal dengan tingkat kesulitan campuran, jadi kamu tidak perlu mengatur apa-apa lagi.</p>
   </div>
 </div>
@@ -30,9 +30,6 @@
   {% endfor %}
 </div>
 
-<form method="post" action="/play/logout" style="margin-top:20px">
-  <button class="btn btn-secondary" type="submit">Ganti nama</button>
-</form>
 
 <div class="card cat-personality" style="margin-top:28px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
   <div>

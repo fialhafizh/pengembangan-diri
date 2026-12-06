@@ -1,5 +1,5 @@
 /** Simpan & lanjutkan sesi yang sedang berjalan (bertahan saat refresh). */
-type Key = "quiz" | "cpns";
+type Key = "quiz" | "cpns" | "disc" | "mbti";
 const k = (key: Key) => `pd.session.${key}`;
 
 export const sessionStore = {

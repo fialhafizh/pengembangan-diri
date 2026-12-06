@@ -8,6 +8,9 @@ import { TopicPicker } from "./features/cpns/TopicPicker";
 import { ExamPlayer } from "./features/cpns/ExamPlayer";
 import { Result } from "./features/cpns/Result";
 import { Materi } from "./features/cpns/Materi";
+import { PersonalityHub } from "./features/personality/PersonalityHub";
+import { DiscPage } from "./features/personality/DiscPage";
+import { MbtiPage } from "./features/personality/MbtiPage";
 
 export function AppRoutes() {
   return (
@@ -22,9 +25,9 @@ export function AppRoutes() {
         <Route path="cpns/hasil" element={<Result />} />
         <Route path="cpns/materi" element={<Materi />} />
         <Route path="cpns/*" element={<ComingSoon title="Halaman tidak ditemukan" />} />
-        <Route path="kepribadian" element={<ComingSoon title="Tes kepribadian" />} />
-        <Route path="disc" element={<ComingSoon title="Tes DISC" />} />
-        <Route path="mbti" element={<ComingSoon title="Tes MBTI" />} />
+        <Route path="kepribadian" element={<PersonalityHub />} />
+        <Route path="disc" element={<DiscPage />} />
+        <Route path="mbti" element={<MbtiPage />} />
         <Route path="*" element={<ComingSoon title="Halaman tidak ditemukan" />} />
       </Route>
     </Routes>

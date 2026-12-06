@@ -1,33 +1,41 @@
+import { lazy, Suspense, type ComponentType, type ReactNode } from "react";
 import { Route, Routes } from "react-router-dom";
 import { AppShell } from "./layout/AppShell";
 import { Home } from "./features/home/Home";
 import { ComingSoon } from "./features/common/ComingSoon";
-import { QuizPage } from "./features/quiz/QuizPage";
-import { CpnsHome } from "./features/cpns/CpnsHome";
-import { TopicPicker } from "./features/cpns/TopicPicker";
-import { ExamPlayer } from "./features/cpns/ExamPlayer";
-import { Result } from "./features/cpns/Result";
-import { Materi } from "./features/cpns/Materi";
-import { PersonalityHub } from "./features/personality/PersonalityHub";
-import { DiscPage } from "./features/personality/DiscPage";
-import { MbtiPage } from "./features/personality/MbtiPage";
+import { Loading } from "./ui/States";
+
+// Halaman selain beranda dimuat saat dibuka, supaya tampilan pertama cepat di HP.
+const named = <K extends string>(load: () => Promise<Record<K, ComponentType<never>>>, name: K) =>
+  lazy(() => load().then((m) => ({ default: m[name] as ComponentType })));
+
+const QuizPage = lazy(() => import("./features/quiz/QuizPage").then((m) => ({ default: m.QuizPage })));
+const CpnsHome = named(() => import("./features/cpns/CpnsHome"), "CpnsHome");
+const TopicPicker = named(() => import("./features/cpns/TopicPicker"), "TopicPicker");
+const ExamPlayer = named(() => import("./features/cpns/ExamPlayer"), "ExamPlayer");
+const Result = named(() => import("./features/cpns/Result"), "Result");
+const Materi = named(() => import("./features/cpns/Materi"), "Materi");
+const PersonalityHub = named(() => import("./features/personality/PersonalityHub"), "PersonalityHub");
+const DiscPage = named(() => import("./features/personality/DiscPage"), "DiscPage");
+const MbtiPage = named(() => import("./features/personality/MbtiPage"), "MbtiPage");
+
+const page = (el: ReactNode) => <Suspense fallback={<Loading />}>{el}</Suspense>;
 
 export function AppRoutes() {
   return (
     <Routes>
       <Route element={<AppShell />}>
         <Route index element={<Home />} />
-        <Route path="latihan/:kategori" element={<QuizPage mode="category" />} />
-        <Route path="iq" element={<QuizPage mode="iq" />} />
-        <Route path="cpns" element={<CpnsHome />} />
-        <Route path="cpns/topik" element={<TopicPicker />} />
-        <Route path="cpns/ujian" element={<ExamPlayer />} />
-        <Route path="cpns/hasil" element={<Result />} />
-        <Route path="cpns/materi" element={<Materi />} />
-        <Route path="cpns/*" element={<ComingSoon title="Halaman tidak ditemukan" />} />
-        <Route path="kepribadian" element={<PersonalityHub />} />
-        <Route path="disc" element={<DiscPage />} />
-        <Route path="mbti" element={<MbtiPage />} />
+        <Route path="latihan/:kategori" element={page(<QuizPage mode="category" />)} />
+        <Route path="iq" element={page(<QuizPage mode="iq" />)} />
+        <Route path="cpns" element={page(<CpnsHome />)} />
+        <Route path="cpns/topik" element={page(<TopicPicker />)} />
+        <Route path="cpns/ujian" element={page(<ExamPlayer />)} />
+        <Route path="cpns/hasil" element={page(<Result />)} />
+        <Route path="cpns/materi" element={page(<Materi />)} />
+        <Route path="kepribadian" element={page(<PersonalityHub />)} />
+        <Route path="disc" element={page(<DiscPage />)} />
+        <Route path="mbti" element={page(<MbtiPage />)} />
         <Route path="*" element={<ComingSoon title="Halaman tidak ditemukan" />} />
       </Route>
     </Routes>

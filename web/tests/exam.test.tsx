@@ -27,7 +27,7 @@ afterEach(cleanup);
 test("tenggat lewat saat dibuka: ujian selesai, ke hasil, jawaban tetap terhitung", async () => {
   store({ deadline: Date.now() - 1000, answers: [0, 1, null, null, null] });
   render(<App />);
-  await waitFor(() => expect(window.location.hash).toBe("#/cpns/hasil"));
+  await waitFor(() => expect(window.location.hash).toBe("#/cpns/hasil"), { timeout: 5000 });
   expect(stored().finished).toBe(true);
   expect(stored().answers).toEqual([0, 1, null, null, null]);
 });
@@ -68,7 +68,7 @@ test("konfirmasi selesai menampilkan jumlah dijawab, kosong, ragu", async () => 
   expect(dlg).toHaveTextContent("Kosong3");
   expect(dlg).toHaveTextContent("Ragu-ragu1");
   fireEvent.click(screen.getByRole("button", { name: /Ya, selesaikan/ }));
-  await waitFor(() => expect(window.location.hash).toBe("#/cpns/hasil"));
+  await waitFor(() => expect(window.location.hash).toBe("#/cpns/hasil"), { timeout: 5000 });
 });
 
 test("pilih opsi lalu langsung Ragu-ragu: keduanya tersimpan", async () => {

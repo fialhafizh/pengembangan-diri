@@ -9,3 +9,4 @@ venv/
 _figural_preview/
 web/node_modules/
 web/dist/
+web/tsconfig.tsbuildinfo

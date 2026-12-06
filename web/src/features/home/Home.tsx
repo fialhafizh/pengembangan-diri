@@ -25,10 +25,11 @@ export function Home() {
             Latihan tes potensi dan CPNS, langsung dari browser.
           </h1>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-graphite-2 sm:text-lg">
-            {total ? `${fmt(total)} soal dengan pembahasan. ` : ""}
             Gratis, tanpa daftar. Soal yang sudah pernah kamu kerjakan dicatat di perangkat ini, jadi latihan berikutnya selalu memunculkan soal baru lebih dulu.
           </p>
-          <div className="mt-6 flex flex-wrap gap-3">
+          {/* tinggi tetap supaya angka yang dimuat belakangan tidak menggeser tata letak */}
+          <p className="mt-3 h-6 font-semibold text-ink" aria-live="polite">{total ? `${fmt(total)} soal, semuanya dengan pembahasan` : ""}</p>
+          <div className="mt-4 flex flex-wrap gap-3">
             <ButtonLink to="/cpns" size="lg">Mulai simulasi SKD</ButtonLink>
             <a href="#bidang" onClick={(e) => { e.preventDefault(); document.getElementById("bidang")?.scrollIntoView({ behavior: "smooth" }); }}
               className="inline-flex min-h-13 items-center rounded-xl border border-line bg-surface px-6 font-semibold hover:bg-surface-2">

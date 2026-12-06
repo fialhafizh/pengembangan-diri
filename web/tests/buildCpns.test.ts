@@ -1,0 +1,73 @@
+import { mulberry32 } from "../src/lib/rng";
+import { seen, _resetSeenCache } from "../src/lib/seen";
+import { buildSection, buildTopic, startExam, TIU_BLUEPRINT, TWK_BLUEPRINT } from "../src/lib/buildCpns";
+import type { Question } from "../src/types";
+import { makeBank } from "./helpers";
+
+beforeEach(() => { localStorage.clear(); _resetSeenCache(); });
+
+function bankFor(blueprint: Record<string, number>, section: string, per = 40, skip: string[] = []): Question[] {
+  return Object.keys(blueprint).filter((s) => !skip.includes(s)).flatMap((sub) =>
+    makeBank(per, section, { subcategory: sub, source: "imported" }).map((q, i) => ({ ...q, id: `${section}:${sub}-${i}`, prompt: `${sub} soal ${i}` })));
+}
+const count = (qs: Question[]) => qs.reduce<Record<string, number>>((a, q) => ((a[q.subcategory] = (a[q.subcategory] ?? 0) + 1), a), {});
+
+test("blueprint sesuai ketentuan", () => {
+  expect(TWK_BLUEPRINT).toEqual({ sejarah: 9, pilar_negara: 7, integritas: 4, nasionalisme: 4, bela_negara: 3, bahasa_negara: 3 });
+  expect(TIU_BLUEPRINT).toEqual({ analogi: 5, silogisme: 5, analitis: 5, deret: 6, numerik: 7, perbandingan_kuantitatif: 2, figural: 5 });
+});
+
+test("TWK: 30 soal persis sesuai blueprint", () => {
+  const qs = buildSection("TWK", bankFor(TWK_BLUEPRINT, "twk"), [], mulberry32(1));
+  expect(qs).toHaveLength(30);
+  expect(count(qs)).toEqual(TWK_BLUEPRINT);
+});
+
+test("TIU: 35 soal termasuk 5 figural dari bank figural", () => {
+  const fig = makeBank(30, "figural", { subcategory: "ganjil_beda" });
+  const qs = buildSection("TIU", bankFor(TIU_BLUEPRINT, "tiu", 40, ["figural"]), fig, mulberry32(2));
+  expect(qs).toHaveLength(35);
+  expect(count(qs)).toEqual(TIU_BLUEPRINT);
+  expect(qs.filter((q) => q.subcategory === "figural").every((q) => q.id.startsWith("figural-"))).toBe(true);
+});
+
+test("tidak ada teks soal kembar dalam satu paket", () => {
+  const bank = bankFor(TWK_BLUEPRINT, "twk").map((q, i) => ({ ...q, prompt: `teks ${i % 25}` }));
+  const qs = buildSection("TWK", bank, [], mulberry32(3));
+  expect(new Set(qs.map((q) => q.prompt)).size).toBe(qs.length);
+});
+
+test("sejarah: minimal 3 dari 9 soal authored selama stok belum habis", () => {
+  const bank = bankFor(TWK_BLUEPRINT, "twk", 60);
+  bank.filter((q) => q.subcategory === "sejarah").slice(0, 5).forEach((q) => (q.source = "authored"));
+  for (let s = 1; s <= 10; s++) {
+    const qs = buildSection("TWK", bank, [], mulberry32(s)).filter((q) => q.subcategory === "sejarah");
+    expect(qs.filter((q) => q.source === "authored").length).toBeGreaterThanOrEqual(3);
+  }
+});
+
+test("paket tetap penuh walau semua soal sudah pernah muncul", () => {
+  const bank = bankFor(TWK_BLUEPRINT, "twk", 10);
+  seen.add(bank.map((q) => q.id));
+  expect(buildSection("TWK", bank, [], mulberry32(4))).toHaveLength(30);
+});
+
+test("buildTopic: 15 soal dari satu subtopik", () => {
+  const qs = buildTopic("TWK", "integritas", bankFor(TWK_BLUEPRINT, "twk"), 15, mulberry32(5));
+  expect(qs).toHaveLength(15);
+  expect(qs.every((q) => q.subcategory === "integritas")).toBe(true);
+});
+
+test("startExam: durasi per mode", () => {
+  const banks = { twk: bankFor(TWK_BLUEPRINT, "twk"), tiu: bankFor(TIU_BLUEPRINT, "tiu", 40, ["figural"]), figural: makeBank(30, "figural") };
+  const now = 1_000_000;
+  const skd = startExam("skd", banks, { now });
+  expect(skd.questions).toHaveLength(65);
+  expect(skd.deadline).toBe(now + 60 * 60_000);
+  expect(startExam("twk", banks, { now }).deadline).toBe(now + 30 * 60_000);
+  expect(startExam("tiu", banks, { now }).deadline).toBe(now + 35 * 60_000);
+  const topik = startExam("topik", banks, { now, section: "TWK", subcategory: "sejarah" });
+  expect(topik.deadline).toBeNull();
+  expect(topik.questions).toHaveLength(15);
+  expect(skd.answers.every((a) => a === null) && skd.ragu.length === 65 && !skd.finished).toBe(true);
+});

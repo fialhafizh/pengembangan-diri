@@ -1,0 +1,117 @@
+import type { Question } from "../types";
+import { prepare } from "./buildQuiz";
+import { shuffle, type Rand } from "./rng";
+import { seen } from "./seen";
+import { sessionStore } from "./sessionStore";
+
+export type Section = "TWK" | "TIU";
+export type ExamMode = "skd" | "twk" | "tiu" | "topik";
+
+export const TWK_BLUEPRINT = { sejarah: 9, pilar_negara: 7, integritas: 4, nasionalisme: 4, bela_negara: 3, bahasa_negara: 3 };
+export const TIU_BLUEPRINT = { analogi: 5, silogisme: 5, analitis: 5, deret: 6, numerik: 7, perbandingan_kuantitatif: 2, figural: 5 };
+export const DURATION_MIN: Record<Exclude<ExamMode, "topik">, number> = { skd: 60, twk: 30, tiu: 35 };
+/** Porsi soal susunan sendiri (authored) yang didahulukan per subtopik. */
+const AUTHORED_SHARE = 0.4;
+
+export interface ExamSession {
+  mode: ExamMode;
+  title: string;
+  questions: Question[];
+  answers: (number | null)[];
+  ragu: boolean[];
+  revealed: boolean[];
+  startedAt: number;
+  deadline: number | null;
+  current: number;
+  finished: boolean;
+}
+
+export interface CpnsBanks { twk: Question[]; tiu: Question[]; figural: Question[] }
+
+const norm = (s: string) => s.replace(/\s+/g, " ").trim().toLowerCase();
+
+/** Ambil sampai n soal dari daftar kandidat berurutan tanpa id/teks kembar. */
+function takeUnique(cands: Question[], n: number, ids: Set<string>, prompts: Set<string>): Question[] {
+  const out: Question[] = [];
+  for (const q of cands) {
+    if (out.length >= n) break;
+    const p = norm(q.prompt) + (q.promptImage ?? "") + (q.optionsImage ?? "");
+    if (ids.has(q.id) || prompts.has(p)) continue;
+    ids.add(q.id);
+    prompts.add(p);
+    out.push(q);
+  }
+  return out;
+}
+
+/** n soal dari satu subtopik: authored-baru dulu (±40%), lalu baru, lalu lama. */
+function pickSub(pool: Question[], n: number, rand: Rand, ids: Set<string>, prompts: Set<string>): Question[] {
+  const fresh = shuffle(pool.filter((q) => !seen.has(q.id)), rand);
+  const old = shuffle(pool.filter((q) => seen.has(q.id)), rand);
+  const authoredFresh = fresh.filter((q) => q.source === "authored");
+  const got = takeUnique(authoredFresh, Math.ceil(n * AUTHORED_SHARE), ids, prompts);
+  got.push(...takeUnique([...fresh, ...old], n - got.length, ids, prompts));
+  return got;
+}
+
+export function buildSection(section: Section, bank: Question[], figural: Question[], rand: Rand = Math.random): Question[] {
+  const bp: Record<string, number> = section === "TWK" ? TWK_BLUEPRINT : TIU_BLUEPRINT;
+  const ids = new Set<string>();
+  const prompts = new Set<string>();
+  const out: Question[] = [];
+  for (const [sub, n] of Object.entries(bp)) {
+    if (section === "TIU" && sub === "figural") {
+      const figs = pickSub(figural, n, rand, ids, prompts).map((q) => ({ ...q, category: "tiu", subcategory: "figural" }));
+      out.push(...figs);
+    } else {
+      out.push(...pickSub(bank.filter((q) => q.subcategory === sub), n, rand, ids, prompts));
+    }
+  }
+  // urutan seperti CAT: dikelompokkan per subtopik sesuai blueprint
+  return out.map((q) => prepare(q, rand));
+}
+
+export function buildTopic(section: Section, subcategory: string, bank: Question[], count = 15, rand: Rand = Math.random): Question[] {
+  void section;
+  return pickSub(bank.filter((q) => q.subcategory === subcategory), count, rand, new Set(), new Set()).map((q) => prepare(q, rand));
+}
+
+export function topicPool(section: Section, subcategory: string, banks: CpnsBanks): Question[] {
+  if (section === "TIU" && subcategory === "figural") return banks.figural.map((q) => ({ ...q, category: "tiu", subcategory: "figural" }));
+  return section === "TWK" ? banks.twk : banks.tiu;
+}
+
+const TITLES: Record<Exclude<ExamMode, "topik">, string> = { skd: "Simulasi SKD (TWK + TIU)", twk: "Simulasi TWK", tiu: "Simulasi TIU" };
+
+export function startExam(
+  mode: ExamMode,
+  banks: CpnsBanks,
+  opts: { section?: Section; subcategory?: string; title?: string; rand?: Rand; now?: number } = {},
+): ExamSession {
+  const rand = opts.rand ?? Math.random;
+  const now = opts.now ?? Date.now();
+  let questions: Question[];
+  if (mode === "topik") {
+    const section = opts.section ?? "TWK";
+    const sub = opts.subcategory ?? "sejarah";
+    questions = buildTopic(section, sub, topicPool(section, sub, banks), 15, rand);
+  } else {
+    questions = [
+      ...(mode !== "tiu" ? buildSection("TWK", banks.twk, [], rand) : []),
+      ...(mode !== "twk" ? buildSection("TIU", banks.tiu, banks.figural, rand) : []),
+    ];
+  }
+  const blank = <T,>(v: T) => questions.map(() => v);
+  return {
+    mode, title: opts.title ?? (mode === "topik" ? "Latihan per topik" : TITLES[mode]), questions,
+    answers: blank<number | null>(null), ragu: blank(false), revealed: blank(false),
+    startedAt: now, deadline: mode === "topik" ? null : now + DURATION_MIN[mode] * 60_000,
+    current: 0, finished: false,
+  };
+}
+
+export const examStore = {
+  load: () => sessionStore.load<ExamSession>("cpns"),
+  save: (s: ExamSession) => sessionStore.save("cpns", s),
+  clear: () => sessionStore.clear("cpns"),
+};

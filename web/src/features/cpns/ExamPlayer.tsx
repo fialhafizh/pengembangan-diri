@@ -51,6 +51,10 @@ export function ExamPlayer() {
     return () => document.removeEventListener("visibilitychange", check);
   }, [s?.deadline, s?.finished, finish]);
 
+  // Soal baru: kembali ke atas (di HP opsi panjang membuat halaman tergulir).
+  const current = s?.current;
+  useEffect(() => { if (current != null) window.scrollTo({ top: 0 }); }, [current]);
+
   const go = (i: number) => mutate((c) => ({ ...c, current: Math.max(0, Math.min(c.questions.length - 1, i)) }));
 
   const choose = (i: number) => mutate((c) => {

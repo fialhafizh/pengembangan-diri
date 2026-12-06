@@ -14,11 +14,16 @@ TIU_GENERATED = 1200
 TKP_TAIL = re.compile(
     r"\s*(?:\d+\.\s*)?(?:[A-D]\.\s+)?(?:Pembobotan Skor|Kunci Jawaban\s*&\s*Pembahasan TKP|Jawaban\s*&\s*Pemetaan Skor"
     r"|Urutan Skor\s*\(5|Tes Karakteristik Pribadi|Rasionalisasi Indikator TKP).*$", re.S)
+# Judul bagian kunci jawaban berikutnya ("B. Kunci Jawaban & Pembahasan TIU ...",
+# "C. Kunci") yang terbawa ke ujung pembahasan. Wajib berawalan huruf bagian,
+# supaya kata "kunci" biasa di tengah pembahasan tidak ikut terpotong.
+KEY_TAIL = re.compile(
+    r"\s*(?:[A-D]\.\s+Kunci(?:\s+Jawaban)?\b|Kunci Jawaban\s*(?:&\s*Pembahasan\s*)?(?:TWK|TIU|TKP)\b).*$", re.S)
 FOOTER = re.compile(r"\s*\d*\s*Arsip Latihan Soal CPNS.*$", re.S)
 
 
 def _clean(text):
-    return FOOTER.sub("", TKP_TAIL.sub("", text or "")).strip()
+    return FOOTER.sub("", KEY_TAIL.sub("", TKP_TAIL.sub("", text or ""))).strip()
 
 
 def _convert(item, qid):

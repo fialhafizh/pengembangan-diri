@@ -100,3 +100,10 @@ def test_flag_explanations_do_not_name_letters(out):
     qs = json.loads((out / "bank/gk.json").read_text(encoding="utf-8"))["questions"]
     flags = [q for q in qs if q["subcategory"] == "tebak_bendera"]
     assert flags and not any(q.get("fixedOrder") for q in flags)
+
+
+def test_no_answer_key_headings_in_explanations(out):
+    for name, qs in _question_files(out):
+        for q in qs:
+            inti = q["explanation"].get("inti", "")
+            assert "Kunci Jawaban" not in inti and not inti.rstrip().endswith("Kunci"), (name, q["id"])

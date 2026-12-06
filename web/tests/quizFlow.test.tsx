@@ -63,3 +63,15 @@ test("soal hafalan menampilkan materi dulu lalu pindah ke pertanyaan", async () 
   expect(await screen.findByTestId("prompt", {}, { timeout: 3000 })).toBeInTheDocument();
   expect(screen.queryByText("7 - 3 - 9")).not.toBeInTheDocument();
 });
+
+test("soal berikutnya pada kuis menggulir ke atas", async () => {
+  const spy = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+  render(<App />);
+  fireEvent.click(await screen.findByRole("button", { name: /Mulai latihan/ }));
+  await answerCurrent(true);
+  spy.mockClear();
+  fireEvent.click(await screen.findByRole("button", { name: /Soal berikutnya/ }));
+  await screen.findByText(/Soal 2 dari 3/);
+  expect(spy).toHaveBeenCalled();
+  spy.mockRestore();
+});

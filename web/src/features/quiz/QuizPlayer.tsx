@@ -42,6 +42,9 @@ export function QuizPlayer({ s, onChange, exitTo }: Props) {
     onChange({ ...s, index: i, ...phaseStart(s.questions[i]) });
   };
 
+  // Soal baru: kembali ke atas supaya teks soal langsung terlihat di HP.
+  useEffect(() => { window.scrollTo({ top: 0 }); }, [s.index]);
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (s.phase === "answer") {

@@ -81,3 +81,16 @@ test("pilih opsi lalu langsung Ragu-ragu: keduanya tersimpan", async () => {
   expect(stored().answers[0]).toBe(2);
   expect(stored().ragu[0]).toBe(true);
 });
+
+test("pindah soal menggulir halaman kembali ke atas", async () => {
+  const spy = vi.spyOn(window, "scrollTo").mockImplementation(() => {});
+  store({});
+  render(<App />);
+  const next = await screen.findByRole("button", { name: /Simpan & lanjut/ });
+  await new Promise((r) => setTimeout(r, 50));
+  spy.mockClear();
+  fireEvent.click(next);
+  await screen.findByText(/Soal 2 dari 5/);
+  expect(spy).toHaveBeenCalled();
+  spy.mockRestore();
+});

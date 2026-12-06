@@ -4,6 +4,7 @@ import { AppShell } from "./layout/AppShell";
 import { Home } from "./features/home/Home";
 import { ComingSoon } from "./features/common/ComingSoon";
 import { Loading } from "./ui/States";
+import { PageBoundary } from "./ui/PageBoundary";
 
 // Halaman selain beranda dimuat saat dibuka, supaya tampilan pertama cepat di HP.
 const named = <K extends string>(load: () => Promise<Record<K, ComponentType<never>>>, name: K) =>
@@ -19,7 +20,7 @@ const PersonalityHub = named(() => import("./features/personality/PersonalityHub
 const DiscPage = named(() => import("./features/personality/DiscPage"), "DiscPage");
 const MbtiPage = named(() => import("./features/personality/MbtiPage"), "MbtiPage");
 
-const page = (el: ReactNode) => <Suspense fallback={<Loading />}>{el}</Suspense>;
+const page = (el: ReactNode) => <PageBoundary><Suspense fallback={<Loading />}>{el}</Suspense></PageBoundary>;
 
 export function AppRoutes() {
   return (

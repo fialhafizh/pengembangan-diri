@@ -6,6 +6,7 @@ pembahasan berupa objek {inti, langkah?, analisis?, kunciIngat?, materi?}.
 import json
 import os
 import random
+import re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 EXPORT_SEED = 20261206
@@ -34,6 +35,9 @@ def explanation_of(raw):
     return {"inti": raw.get("explanation", "") or ""}
 
 
+LETTER_REF = re.compile(r"\b(opsi|pilihan)\s*\(?[A-E]\)?\b", re.I)
+
+
 def make_question(*, id, kind, category, subcategory, difficulty, prompt, options, answer,
                   explanation, source, **extra):
     if difficulty not in DIFFICULTIES:
@@ -44,6 +48,10 @@ def make_question(*, id, kind, category, subcategory, difficulty, prompt, option
         "answer": answer, "explanation": explanation, "source": source,
     }
     q.update({k: v for k, v in extra.items() if v not in (None, [], {})})
+    # Pembahasan yang menyebut huruf opsi ("Opsi C ...") hanya benar bila
+    # urutan opsi tidak diacak di web.
+    if not q.get("optionsImage") and LETTER_REF.search(json.dumps(explanation, ensure_ascii=False)):
+        q["fixedOrder"] = True
     return q
 
 

@@ -60,7 +60,7 @@ def _flag_questions(out_dir):
             difficulty=DIFFICULTIES[(n + 1) % 3], prompt=f"Manakah bendera negara {c['name']}?",
             options=["A", "B", "C", "D"], answer=group.index(c), source="generated",
             optionImages=[f"img/flags/{x['iso2'].lower()}.png" for x in group],
-            explanation={"inti": f"Bendera {c['name']} adalah opsi {'ABCD'[group.index(c)]}."},
+            explanation={"inti": f"Pilihan yang benar adalah bendera {c['name']} ({c['continent']})."},
         ))
     return qs
 

@@ -22,7 +22,7 @@ function Logo() {
 /** Kerangka: bilah atas (semua layar), menu di bilah atas (laptop) atau bilah bawah (HP). */
 export function AppShell() {
   const { pathname } = useLocation();
-  const inExam = pathname.startsWith("/cpns/ujian") || pathname.startsWith("/latihan/") || pathname.startsWith("/iq/main");
+  const inExam = pathname.startsWith("/cpns/ujian") || pathname.startsWith("/latihan/") || pathname === "/iq";
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
   return (
     <div className="min-h-dvh">

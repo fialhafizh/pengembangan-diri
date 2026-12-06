@@ -20,6 +20,8 @@ export interface Question {
   answer: number;
   promptImage?: string;
   optionsImage?: string;
+  /** Pembahasan menyebut huruf opsi: urutan opsi tidak boleh diacak. */
+  fixedOrder?: boolean;
   optionImages?: string[];
   study?: { content: string; seconds: number };
   explanation: Explanation;

@@ -73,3 +73,10 @@ test("seen membatasi riwayat ke 20.000 id terbaru", () => {
   expect(seen.has("id0")).toBe(false);
   expect(seen.has("id20004")).toBe(true);
 });
+
+test("prepare tidak mengacak soal fixedOrder (pembahasan menyebut huruf opsi)", () => {
+  const [q] = makeBank(1, "twk", { fixedOrder: true });
+  const p = prepare(q, mulberry32(7));
+  expect(p.options).toEqual(q.options);
+  expect(p.answer).toBe(0);
+});

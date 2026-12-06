@@ -32,7 +32,8 @@ export function OptionButton({ index, text, image, imageAlt, state, onSelect, di
       aria-label={`Opsi ${letter}${text ? `: ${text}` : ""}${STATE_LABEL[state]}`}
       aria-pressed={state === "chosen"}
       className={cx(
-        "group flex w-full min-h-14 items-center gap-3 rounded-2xl border bg-surface px-3.5 py-3 text-left",
+        "group flex w-full min-w-0 min-h-14 gap-3 rounded-2xl border bg-surface px-3.5 py-3 text-left",
+        image ? "flex-col items-center" : "items-center",
         "transition-colors duration-150 disabled:cursor-default",
         state === "idle" && "border-line hover:border-ink/60 hover:bg-surface-2",
         state === "chosen" && "border-graphite bg-surface-2",
@@ -50,7 +51,7 @@ export function OptionButton({ index, text, image, imageAlt, state, onSelect, di
         <span>{letter}</span>
       </span>
       {image ? (
-        <img src={image} alt={imageAlt ?? `Gambar opsi ${letter}`} className="h-14 w-auto rounded-md border border-line bg-white sm:h-16" />
+        <img src={image} alt={imageAlt ?? `Gambar opsi ${letter}`} className="h-16 w-full max-w-40 rounded-md border border-line bg-white object-contain sm:h-20" />
       ) : (
         <span className="text-[0.98rem] leading-snug text-graphite sm:text-base">{text}</span>
       )}

@@ -74,3 +74,29 @@ def test_deterministic(tmp_path):
     for d in (a, b):
         subprocess.run([sys.executable, EXPORT, str(d), "--only", "math"], check=True)
     assert filecmp.cmp(a / "bank/math.json", b / "bank/math.json", shallow=False)
+
+
+LETTER_REF = r"\b(opsi|pilihan)\s*\(?[A-E]\)?\b"
+
+
+def test_letter_references_keep_fixed_order(out):
+    import re
+    for name, qs in _question_files(out):
+        for q in qs:
+            if q.get("optionsImage"):
+                continue
+            if re.search(LETTER_REF, json.dumps(q["explanation"], ensure_ascii=False), re.I):
+                assert q.get("fixedOrder") is True, (name, q["id"])
+
+
+def test_no_tkp_leftovers(out):
+    for name, qs in _question_files(out):
+        for q in qs:
+            s = json.dumps(q, ensure_ascii=False)
+            assert "[TKP]" not in s and "Tes Karakteristik Pribadi" not in s and "Rasionalisasi Indikator TKP" not in s, (name, q["id"])
+
+
+def test_flag_explanations_do_not_name_letters(out):
+    qs = json.loads((out / "bank/gk.json").read_text(encoding="utf-8"))["questions"]
+    flags = [q for q in qs if q["subcategory"] == "tebak_bendera"]
+    assert flags and not any(q.get("fixedOrder") for q in flags)

@@ -8,7 +8,7 @@ const LEVELS: Difficulty[] = ["mudah", "sedang", "sulit"];
  * bendera ikut teracak; kunci disesuaikan. Opsi figural (satu gambar berlabel
  * A–D) tidak diacak. */
 export function prepare(q: Question, rand: Rand = Math.random): Question {
-  if (q.optionsImage) return q;
+  if (q.optionsImage || q.fixedOrder) return q;
   const order = shuffle(q.options.map((_, i) => i), rand);
   const out: Question = { ...q, answer: order.indexOf(q.answer), explanation: { ...q.explanation } };
   if (q.optionImages) {

@@ -7,3 +7,5 @@ venv/
 *.log
 *.zip
 _figural_preview/
+web/node_modules/
+web/dist/

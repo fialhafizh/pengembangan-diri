@@ -1,0 +1,248 @@
+{
+  "section": "TWK",
+  "note": "Pilar negara: butir pengamalan Pancasila, UUD NRI 1945, lembaga negara, amandemen, NKRI.",
+  "questions": [
+    {
+      "id": "twk-p-001", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["butir_pancasila"],
+      "question": "Sebagai warga negara dan warga masyarakat, setiap manusia Indonesia mempunyai kedudukan, hak, dan kewajiban yang sama. Butir pengamalan ini termasuk dalam sila...",
+      "options": ["Kedua", "Ketiga", "Keempat", "Kelima", "Pertama"],
+      "answer": "Keempat",
+      "pembahasan": {
+        "inti": "Butir pertama Sila 4 menekankan kesetaraan kedudukan, hak, dan kewajiban SEBAGAI WARGA NEGARA dan WARGA MASYARAKAT. Ini dasar bagi demokrasi dan musyawarah.",
+        "analisis": ["Pengecoh utama. Sila 2 memuat 'persamaan derajat, persamaan hak dan kewajiban ASASI setiap manusia' (konteks kemanusiaan universal, tanpa membedakan suku, agama, dsb.).", "Sila 3 menekankan persatuan dan cinta tanah air.", "", "Sila 5 memuat 'keseimbangan antara hak dan kewajiban', bukan kesamaan kedudukan.", "Sila 1 menyangkut kehidupan beragama."],
+        "kunci_ingat": "'Sebagai WARGA NEGARA … sama' = Sila 4 · 'Persamaan derajat/hak ASASI manusia' = Sila 2 · 'KESEIMBANGAN hak & kewajiban' = Sila 5."
+      }
+    },
+    {
+      "id": "twk-p-002", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["butir_pancasila"],
+      "question": "Seorang pegawai menolak membeli mobil mewah meski mampu, dan memilih menyumbangkan sebagian penghasilannya untuk beasiswa anak tetangga agar kelak dapat mandiri. Sikap tersebut paling mencerminkan pengamalan sila...",
+      "options": ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+      "answer": "Kelima",
+      "pembahasan": {
+        "inti": "Dua butir Sila 5 terlihat di sini: 'tidak menggunakan hak milik untuk hal-hal yang bersifat pemborosan dan gaya hidup mewah' serta 'suka memberi pertolongan kepada orang lain agar dapat berdiri sendiri'.",
+        "analisis": ["Tidak ada unsur ketuhanan atau kerukunan beragama yang menonjol.", "Pengecoh: 'gemar melakukan kegiatan kemanusiaan' memang Sila 2, tetapi gabungan hidup sederhana dan menolong agar mandiri adalah butir khas Sila 5.", "Tidak menyangkut persatuan bangsa.", "Tidak menyangkut musyawarah.", ""],
+        "kunci_ingat": "Hemat/tidak mewah + menolong agar MANDIRI = Sila 5."
+      }
+    },
+    {
+      "id": "twk-p-003", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["butir_pancasila"],
+      "question": "Butir 'mengembangkan sikap tenggang rasa dan tepa selira' merupakan pengamalan sila...",
+      "options": ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+      "answer": "Kedua",
+      "pembahasan": {
+        "inti": "Tenggang rasa dan tepa selira (menempatkan diri pada posisi orang lain) adalah butir Sila 2, sejalan dengan 'saling mencintai sesama manusia' dan 'tidak semena-mena terhadap orang lain'.",
+        "analisis": ["Toleransi di Sila 1 khusus menyangkut kehidupan beragama.", "", "Banyak orang mengira ini sila persatuan karena terkesan 'rukun'. Itu keliru.", "Sila 4 menyangkut musyawarah.", "Sila 5 menyangkut gotong royong, keadilan, dan hak milik."],
+        "kunci_ingat": "Tenggang rasa / tepa selira = Sila 2."
+      }
+    },
+    {
+      "id": "twk-p-004", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["butir_pancasila"],
+      "question": "Perhatikan butir-butir berikut!\n1) Mengakui persamaan derajat tanpa membedakan suku dan agama\n2) Rela berkorban untuk kepentingan bangsa dan negara\n3) Ikut memelihara ketertiban dunia berdasarkan kemerdekaan, perdamaian abadi, dan keadilan sosial\n4) Mengembangkan sikap hormat-menghormati dan bekerja sama dengan bangsa lain\n5) Bangga sebagai bangsa Indonesia dan bertanah air Indonesia\nButir yang merupakan pengamalan sila ketiga adalah...",
+      "options": ["1, 2, dan 3", "2, 3, dan 5", "2, 4, dan 5", "1, 3, dan 4", "3, 4, dan 5"],
+      "answer": "2, 3, dan 5",
+      "pembahasan": {
+        "inti": "Butir Sila 3 meliputi rela berkorban untuk bangsa (2), memelihara ketertiban dunia (3), dan bangga berkebangsaan Indonesia (5). Butir 1 dan 4 termasuk Sila 2.",
+        "analisis": ["Butir 1 termasuk Sila 2.", "", "Butir 4 (kerja sama dengan BANGSA LAIN) termasuk Sila 2.", "Butir 1 dan 4 termasuk Sila 2.", "Butir 4 termasuk Sila 2."],
+        "kunci_ingat": "Ketertiban DUNIA = Sila 3 · Kerja sama dengan BANGSA LAIN = Sila 2."
+      }
+    },
+    {
+      "id": "twk-p-005", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["butir_pancasila"],
+      "question": "Dalam rapat RT, usulan Pak Andi kalah suara. Esoknya ia tetap ikut kerja bakti sesuai keputusan rapat dengan sungguh-sungguh. Sikap Pak Andi mencerminkan butir sila keempat, yaitu...",
+      "options": ["Mengutamakan musyawarah dalam mengambil keputusan untuk kepentingan bersama", "Dengan iktikad baik dan rasa tanggung jawab menerima dan melaksanakan hasil keputusan musyawarah", "Memberikan kepercayaan kepada wakil-wakil yang dipercayai untuk melaksanakan permusyawaratan", "Tidak boleh memaksakan kehendak kepada orang lain", "Suka bekerja keras dan menghargai hasil karya orang lain"],
+      "answer": "Dengan iktikad baik dan rasa tanggung jawab menerima dan melaksanakan hasil keputusan musyawarah",
+      "pembahasan": {
+        "inti": "Pak Andi menerima dan MELAKSANAKAN keputusan meskipun usulnya kalah. Butir yang paling spesifik adalah 'dengan iktikad baik dan rasa tanggung jawab menerima dan melaksanakan hasil keputusan musyawarah'.",
+        "analisis": ["Butir ini menyangkut proses sebelum keputusan diambil, bukan sikap sesudahnya.", "", "Tidak ada unsur perwakilan dalam kasus ini.", "Relevan, tetapi kurang spesifik dibanding melaksanakan hasil keputusan.", "Itu butir Sila 5; kerja bakti di sini hanya konteks."],
+        "kunci_ingat": "Pilih butir yang PALING spesifik dengan perilaku inti di soal."
+      }
+    },
+    {
+      "id": "twk-p-006", "subcategory": "pilar_negara", "difficulty": "sedang", "materi": ["pancasila_rumusan"],
+      "question": "Lambang pohon beringin pada perisai Garuda Pancasila melambangkan sila...",
+      "options": ["Pertama", "Kedua", "Ketiga", "Keempat", "Kelima"],
+      "answer": "Ketiga",
+      "pembahasan": {
+        "inti": "Bintang = Sila 1; rantai = Sila 2; pohon beringin = Sila 3 (akar tunggang dan sulur yang menyatu melambangkan persatuan dalam keberagaman); kepala banteng = Sila 4; padi dan kapas = Sila 5.",
+        "analisis": ["Sila 1 dilambangkan bintang.", "Sila 2 dilambangkan rantai.", "", "Sila 4 dilambangkan kepala banteng.", "Sila 5 dilambangkan padi dan kapas."],
+        "kunci_ingat": "Bin-Ran-Bring-Ban-Pa: Bintang, Rantai, Beringin, Banteng, Padi-Kapas."
+      }
+    },
+    {
+      "id": "twk-p-007", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["pancasila_rumusan"],
+      "question": "Pancasila disebut sebagai ideologi terbuka. Makna yang paling tepat dari pernyataan tersebut adalah...",
+      "options": ["Nilai-nilai dasar Pancasila dapat diganti sesuai kesepakatan generasi baru", "Nilai dasar Pancasila tetap, tetapi penjabarannya dapat dikembangkan secara kreatif sesuai perkembangan zaman", "Pancasila dapat dipadukan dengan ideologi apa pun, termasuk yang bertentangan dengannya", "Setiap warga negara bebas menafsirkan Pancasila tanpa batas", "Pancasila hanya berlaku sebagai pedoman moral, bukan dasar hukum"],
+      "answer": "Nilai dasar Pancasila tetap, tetapi penjabarannya dapat dikembangkan secara kreatif sesuai perkembangan zaman",
+      "pembahasan": {
+        "inti": "Pancasila memiliki tiga tingkatan nilai: nilai dasar (tetap, tidak berubah), nilai instrumental (kebijakan, UU, yang dapat disesuaikan), dan nilai praksis (pelaksanaan nyata). Keterbukaan berlaku pada nilai instrumental dan praksis, bukan pada nilai dasar.",
+        "analisis": ["Nilai dasar tidak boleh diganti.", "", "Keterbukaan tidak berarti menerima ideologi yang bertentangan (misalnya komunisme atau liberalisme ekstrem).", "Tafsir tetap harus sesuai nilai dasar dan konstitusi.", "Pancasila adalah sumber segala sumber hukum negara."],
+        "kunci_ingat": "Terbuka = nilai instrumental & praksis lentur; nilai dasar TETAP."
+      }
+    },
+    {
+      "id": "twk-p-008", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["lembaga_negara"],
+      "question": "Rancangan undang-undang yang telah disetujui bersama DPR dan Presiden, tetapi tidak disahkan Presiden dalam waktu 30 hari sejak disetujui, maka...",
+      "options": ["RUU tersebut batal demi hukum", "RUU tersebut dikembalikan kepada DPR untuk dibahas ulang", "RUU tersebut sah menjadi undang-undang dan wajib diundangkan", "RUU tersebut diajukan ke Mahkamah Konstitusi untuk diuji", "Presiden wajib menerbitkan Perppu sebagai penggantinya"],
+      "answer": "RUU tersebut sah menjadi undang-undang dan wajib diundangkan",
+      "pembahasan": {
+        "inti": "Pasal 20 ayat (5) UUD NRI 1945 (amandemen II): dalam hal RUU yang telah disetujui bersama tidak disahkan Presiden dalam 30 hari, RUU tersebut sah menjadi UU dan wajib diundangkan. Ketentuan ini mencegah 'veto saku' presiden.",
+        "analisis": ["Tidak batal.", "Tidak dikembalikan; persetujuan bersama sudah tercapai.", "", "MK hanya menguji UU yang sudah berlaku dan atas permohonan pihak.", "Perppu dibuat dalam kegentingan memaksa, bukan untuk kasus ini."],
+        "kunci_ingat": "30 hari tidak disahkan → tetap SAH (Pasal 20 ayat 5)."
+      }
+    },
+    {
+      "id": "twk-p-009", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["lembaga_negara"],
+      "question": "Presiden memberikan grasi dan rehabilitasi dengan memperhatikan pertimbangan..., sedangkan amnesti dan abolisi dengan memperhatikan pertimbangan...",
+      "options": ["DPR; Mahkamah Agung", "Mahkamah Agung; DPR", "Mahkamah Konstitusi; DPR", "Mahkamah Agung; Mahkamah Konstitusi", "DPR; MPR"],
+      "answer": "Mahkamah Agung; DPR",
+      "pembahasan": {
+        "inti": "Pasal 14 UUD NRI 1945: (1) grasi dan rehabilitasi dengan pertimbangan MA; (2) amnesti dan abolisi dengan pertimbangan DPR. Grasi dan rehabilitasi bersifat individual-yudisial, sedangkan amnesti dan abolisi bersifat politis atau massal.",
+        "analisis": ["Terbalik.", "", "MK tidak berperan dalam hal ini.", "MK tidak berperan.", "MPR tidak berperan."],
+        "kunci_ingat": "GR-MA (Grasi Rehabilitasi → MA) · AA-DPR (Amnesti Abolisi → DPR)."
+      }
+    },
+    {
+      "id": "twk-p-010", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["lembaga_negara"],
+      "question": "Perhatikan kewenangan berikut!\n1) Menguji peraturan perundang-undangan di bawah UU terhadap UU\n2) Memutus pembubaran partai politik\n3) Mengusulkan pengangkatan hakim agung\n4) Memutus perselisihan tentang hasil pemilihan umum\n5) Mengadili pada tingkat kasasi\nKewenangan Mahkamah Konstitusi ditunjukkan oleh nomor...",
+      "options": ["1 dan 2", "2 dan 3", "2 dan 4", "3 dan 5", "1 dan 5"],
+      "answer": "2 dan 4",
+      "pembahasan": {
+        "inti": "Pasal 24C ayat (1): MK menguji UU terhadap UUD, memutus sengketa kewenangan lembaga negara, memutus pembubaran parpol, dan memutus perselisihan hasil pemilu. Nomor 1 dan 5 adalah kewenangan MA; nomor 3 adalah kewenangan KY.",
+        "analisis": ["Nomor 1 kewenangan MA.", "Nomor 3 kewenangan KY.", "", "Nomor 3 kewenangan KY, nomor 5 kewenangan MA.", "Keduanya kewenangan MA."],
+        "kunci_ingat": "MK: UU vs UUD, sengketa lembaga, bubar parpol, hasil pemilu (+ pendapat DPR soal pemakzulan)."
+      }
+    },
+    {
+      "id": "twk-p-011", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["amandemen_uud"],
+      "question": "Menurut Pasal 37 UUD NRI 1945, putusan untuk mengubah pasal-pasal UUD dilakukan dengan persetujuan sekurang-kurangnya...",
+      "options": ["Dua pertiga dari anggota MPR yang hadir", "Lima puluh persen ditambah satu anggota dari seluruh anggota MPR", "Tiga perempat dari seluruh anggota MPR", "Sepertiga dari jumlah anggota MPR", "Lima puluh persen ditambah satu dari anggota MPR yang hadir"],
+      "answer": "Lima puluh persen ditambah satu anggota dari seluruh anggota MPR",
+      "pembahasan": {
+        "inti": "Pasal 37: ayat (1) usul diajukan sekurang-kurangnya 1/3 jumlah anggota MPR; ayat (3) sidang dihadiri sekurang-kurangnya 2/3 anggota; ayat (4) putusan disetujui sekurang-kurangnya 50% + 1 dari SELURUH anggota MPR; ayat (5) bentuk NKRI tidak dapat diubah.",
+        "analisis": ["Dua pertiga adalah syarat KEHADIRAN, bukan persetujuan.", "", "Tiga perempat adalah syarat kehadiran sidang MPR untuk pemberhentian presiden.", "Sepertiga adalah syarat PENGUSULAN.", "Pengecoh halus: yang benar dari SELURUH anggota, bukan yang hadir."],
+        "kunci_ingat": "Usul 1/3 · hadir 2/3 · setuju 50%+1 SELURUH anggota."
+      }
+    },
+    {
+      "id": "twk-p-012", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["amandemen_uud"],
+      "question": "Perubahan ketatanegaraan berikut yang dihasilkan oleh amandemen ketiga UUD 1945 (2001) adalah...",
+      "options": ["Pembatasan masa jabatan presiden menjadi dua periode", "Penambahan Bab XA tentang Hak Asasi Manusia", "Pembentukan Mahkamah Konstitusi dan Dewan Perwakilan Daerah", "Penghapusan Dewan Pertimbangan Agung", "Penetapan anggaran pendidikan minimal 20%"],
+      "answer": "Pembentukan Mahkamah Konstitusi dan Dewan Perwakilan Daerah",
+      "pembahasan": {
+        "inti": "Amandemen III (9 November 2001) melahirkan MK, KY, dan DPD, mengatur pemilihan presiden secara langsung serta mekanisme pemakzulan, dan menegaskan MPR bukan lagi lembaga tertinggi.",
+        "analisis": ["Itu amandemen I (1999).", "Itu amandemen II (2000).", "", "Itu amandemen IV (2002).", "Itu amandemen IV (2002)."],
+        "kunci_ingat": "I = batas jabatan · II = HAM · III = MK, KY, DPD, pilpres langsung · IV = DPA dihapus, pendidikan 20%."
+      }
+    },
+    {
+      "id": "twk-p-013", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["ham_pasal_kunci"],
+      "question": "Hak berikut yang TIDAK termasuk hak yang tidak dapat dikurangi dalam keadaan apa pun (non-derogable rights) menurut Pasal 28I ayat (1) UUD NRI 1945 adalah...",
+      "options": ["Hak untuk hidup", "Hak untuk tidak disiksa", "Hak untuk tidak dituntut atas dasar hukum yang berlaku surut", "Hak untuk berserikat dan berkumpul", "Hak beragama"],
+      "answer": "Hak untuk berserikat dan berkumpul",
+      "pembahasan": {
+        "inti": "Pasal 28I ayat (1) menyebut tujuh hak: hidup, tidak disiksa, kemerdekaan pikiran dan hati nurani, beragama, tidak diperbudak, diakui sebagai pribadi di hadapan hukum, dan tidak dituntut atas dasar hukum yang berlaku surut. Hak berserikat (Pasal 28E ayat 3) dapat dibatasi dengan UU sesuai Pasal 28J ayat (2).",
+        "analisis": ["Termasuk non-derogable.", "Termasuk non-derogable.", "Termasuk non-derogable.", "", "Termasuk non-derogable."],
+        "kunci_ingat": "Non-derogable: Hidup, Siksa, Pikiran-Nurani, Agama, Budak, Pribadi-Hukum, Surut."
+      }
+    },
+    {
+      "id": "twk-p-014", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["ham_pasal_kunci", "lembaga_negara"],
+      "question": "Pasangan calon presiden dan wakil presiden dinyatakan terpilih pada putaran pertama apabila memperoleh...",
+      "options": ["Suara terbanyak tanpa syarat persebaran", "Lebih dari 50% suara sah nasional dengan sedikitnya 20% suara di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi", "Lebih dari 50% suara di seluruh provinsi", "Minimal 30% suara nasional dan menang di sepertiga provinsi", "Dua pertiga suara sah nasional"],
+      "answer": "Lebih dari 50% suara sah nasional dengan sedikitnya 20% suara di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi",
+      "pembahasan": {
+        "inti": "Pasal 6A ayat (3): pasangan terpilih jika meraih lebih dari 50% suara dalam pemilu dengan sedikitnya 20% suara di setiap provinsi yang tersebar di lebih dari setengah jumlah provinsi. Jika tidak terpenuhi, dua pasangan teratas maju ke putaran kedua dan pemenangnya ditentukan oleh suara terbanyak (Pasal 6A ayat 4).",
+        "analisis": ["Suara terbanyak tanpa syarat persebaran hanya berlaku di putaran kedua.", "", "Tidak harus menang di seluruh provinsi.", "Rumusan karangan.", "Rumusan karangan."],
+        "kunci_ingat": ">50% + 20% di >½ provinsi."
+      }
+    },
+    {
+      "id": "twk-p-015", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["lembaga_negara"],
+      "question": "Dalam proses pemberhentian Presiden menurut UUD NRI 1945, keputusan MPR diambil dalam rapat paripurna yang dihadiri sekurang-kurangnya ... anggota dan disetujui sekurang-kurangnya ... anggota yang hadir.",
+      "options": ["2/3; 1/2", "3/4; 2/3", "2/3; 2/3", "1/2; 2/3", "3/4; 3/4"],
+      "answer": "3/4; 2/3",
+      "pembahasan": {
+        "inti": "Pasal 7B ayat (7): keputusan MPR atas usul pemberhentian Presiden/Wapres diambil dalam rapat paripurna yang dihadiri sekurang-kurangnya 3/4 jumlah anggota dan disetujui sekurang-kurangnya 2/3 anggota yang hadir. Sebelumnya, DPR mengusulkan dengan dukungan 2/3 anggota hadir dalam rapat yang dihadiri 2/3 anggota, dan MK memutus paling lama 90 hari.",
+        "analisis": ["Rumusan karangan.", "", "Itu syarat di tingkat DPR (2/3 hadir, 2/3 setuju).", "Rumusan karangan.", "Rumusan karangan."],
+        "kunci_ingat": "DPR: 2/3–2/3 · MK: 90 hari · MPR: 3/4 hadir, 2/3 setuju."
+      }
+    },
+    {
+      "id": "twk-p-016", "subcategory": "pilar_negara", "difficulty": "sedang", "materi": ["lembaga_negara"],
+      "question": "Hakim konstitusi berjumlah sembilan orang yang diajukan masing-masing tiga orang oleh...",
+      "options": ["MPR, DPR, dan DPD", "Mahkamah Agung, DPR, dan Presiden", "Komisi Yudisial, DPR, dan Presiden", "Mahkamah Agung, Komisi Yudisial, dan DPR", "Presiden, DPD, dan Mahkamah Agung"],
+      "answer": "Mahkamah Agung, DPR, dan Presiden",
+      "pembahasan": {
+        "inti": "Pasal 24C ayat (3): MK mempunyai sembilan hakim konstitusi yang ditetapkan Presiden; masing-masing tiga orang diajukan MA, tiga oleh DPR, dan tiga oleh Presiden. Komposisi ini mencerminkan unsur yudikatif, legislatif, dan eksekutif.",
+        "analisis": ["DPD dan MPR tidak mengajukan hakim konstitusi.", "", "KY mengusulkan calon hakim AGUNG, bukan hakim konstitusi.", "KY tidak berperan.", "DPD tidak berperan."],
+        "kunci_ingat": "MK: 3 MA + 3 DPR + 3 Presiden."
+      }
+    },
+    {
+      "id": "twk-p-017", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["lembaga_negara"],
+      "question": "Kewenangan Dewan Perwakilan Daerah (DPD) dalam pembentukan undang-undang yang tepat adalah...",
+      "options": ["Memberikan persetujuan akhir atas setiap RUU bersama DPR dan Presiden", "Dapat mengajukan dan ikut membahas RUU yang berkaitan dengan otonomi daerah serta hubungan pusat dan daerah", "Memiliki hak veto atas RUU APBN", "Mengesahkan peraturan daerah provinsi", "Menguji undang-undang yang bertentangan dengan kepentingan daerah"],
+      "answer": "Dapat mengajukan dan ikut membahas RUU yang berkaitan dengan otonomi daerah serta hubungan pusat dan daerah",
+      "pembahasan": {
+        "inti": "Pasal 22D: DPD dapat mengajukan dan ikut membahas RUU terkait otonomi daerah, hubungan pusat dan daerah, pembentukan, pemekaran, dan penggabungan daerah, pengelolaan SDA, serta perimbangan keuangan pusat dan daerah. DPD juga memberi pertimbangan atas RUU APBN, pajak, pendidikan, dan agama. Persetujuan akhir tetap di tangan DPR dan Presiden.",
+        "analisis": ["DPD tidak ikut memberikan persetujuan akhir.", "", "DPD hanya memberi pertimbangan atas RUU APBN, tanpa veto.", "Perda ditetapkan kepala daerah bersama DPRD.", "Pengujian UU adalah kewenangan MK."],
+        "kunci_ingat": "DPD: mengajukan + ikut membahas (bidang daerah), tanpa memutus."
+      }
+    },
+    {
+      "id": "twk-p-018", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["ham_pasal_kunci"],
+      "question": "Dalam keadaan kegentingan yang memaksa, Presiden berhak menetapkan Perppu. Ketentuan yang tepat mengenai Perppu adalah...",
+      "options": ["Perppu berlaku selamanya tanpa perlu persetujuan lembaga lain", "Perppu harus mendapat persetujuan DPR dalam persidangan berikutnya; jika tidak disetujui, Perppu harus dicabut", "Perppu harus disahkan MPR dalam sidang tahunan", "Perppu kedudukannya di bawah Peraturan Pemerintah", "Perppu hanya dapat diuji oleh Mahkamah Agung"],
+      "answer": "Perppu harus mendapat persetujuan DPR dalam persidangan berikutnya; jika tidak disetujui, Perppu harus dicabut",
+      "pembahasan": {
+        "inti": "Pasal 22: (1) dalam hal ikhwal kegentingan yang memaksa, Presiden berhak menetapkan Perppu; (2) Perppu harus mendapat persetujuan DPR dalam persidangan yang berikut; (3) jika tidak disetujui, Perppu harus dicabut. Dalam hierarki (UU 12/2011), Perppu setara dengan UU.",
+        "analisis": ["Perppu bersifat sementara sampai ada keputusan DPR.", "", "MPR tidak berperan.", "Perppu setara UU, di atas PP.", "Karena setara UU, Perppu diuji oleh MK (sesuai praktik putusan MK)."],
+        "kunci_ingat": "Perppu = setara UU, wajib disetujui DPR di sidang berikut."
+      }
+    },
+    {
+      "id": "twk-p-019", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["ham_pasal_kunci", "pancasila_rumusan"],
+      "question": "Urutan hierarki peraturan perundang-undangan menurut UU No. 12 Tahun 2011 yang benar adalah...",
+      "options": ["UUD 1945 – UU/Perppu – Tap MPR – PP – Perpres – Perda", "UUD 1945 – Tap MPR – UU/Perppu – PP – Perpres – Perda Provinsi – Perda Kabupaten/Kota", "Pancasila – UUD 1945 – UU – Tap MPR – PP – Perda", "UUD 1945 – Tap MPR – PP – UU – Perpres – Perda", "UUD 1945 – Tap MPR – UU – Perpres – PP – Perda"],
+      "answer": "UUD 1945 – Tap MPR – UU/Perppu – PP – Perpres – Perda Provinsi – Perda Kabupaten/Kota",
+      "pembahasan": {
+        "inti": "Pasal 7 ayat (1) UU 12/2011 menetapkan urutan UUD NRI 1945; Ketetapan MPR; UU/Perppu; PP; Perpres; Perda Provinsi; Perda Kabupaten/Kota. Pancasila adalah sumber segala sumber hukum negara (Pasal 2), bukan bagian dari hierarki.",
+        "analisis": ["Tap MPR berada di atas UU.", "", "Pancasila bukan jenjang dalam hierarki.", "PP berada di bawah UU.", "PP berada di atas Perpres."],
+        "kunci_ingat": "U-T-U-P-P-P: UUD, Tap, UU/Perppu, PP, Perpres, Perda."
+      }
+    },
+    {
+      "id": "twk-p-020", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["bhinneka_simbol"],
+      "question": "Semboyan Bhinneka Tunggal Ika diambil dari kitab ... karya ...",
+      "options": ["Negarakertagama; Mpu Prapanca", "Sutasoma; Mpu Tantular", "Arjunawiwaha; Mpu Kanwa", "Pararaton; anonim", "Bharatayudha; Mpu Sedah dan Mpu Panuluh"],
+      "answer": "Sutasoma; Mpu Tantular",
+      "pembahasan": {
+        "inti": "Kakawin Sutasoma karya Mpu Tantular (Majapahit, abad ke-14) memuat frasa 'Bhinneka tunggal ika tan hana dharma mangrwa', yang aslinya menggambarkan kerukunan Hindu (Siwa) dan Buddha.",
+        "analisis": ["Negarakertagama karya Mpu Prapanca memuat sejarah Majapahit.", "", "Arjunawiwaha karya Mpu Kanwa (era Airlangga).", "Pararaton adalah kitab raja-raja (Singasari–Majapahit).", "Bharatayudha karya Mpu Sedah dan Mpu Panuluh (Kediri)."],
+        "kunci_ingat": "Tantular → Sutasoma → Bhinneka. Prapanca → Negarakertagama."
+      }
+    },
+    {
+      "id": "twk-p-021", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["nkri_wawasan_nusantara"],
+      "question": "Konsep Astagatra dalam ketahanan nasional terdiri atas Trigatra dan Pancagatra. Unsur yang termasuk Trigatra adalah...",
+      "options": ["Ideologi, politik, dan ekonomi", "Geografi, kekayaan alam, dan kependudukan", "Sosial budaya, pertahanan, dan keamanan", "Geografi, ideologi, dan demografi", "Kekayaan alam, ekonomi, dan politik"],
+      "answer": "Geografi, kekayaan alam, dan kependudukan",
+      "pembahasan": {
+        "inti": "Trigatra (aspek alamiah/statis): geografi, kekayaan alam (SDA), dan kependudukan. Pancagatra (aspek sosial/dinamis): ideologi, politik, ekonomi, sosial budaya, serta pertahanan dan keamanan.",
+        "analisis": ["Itu unsur Pancagatra.", "", "Itu unsur Pancagatra.", "Ideologi termasuk Pancagatra.", "Ekonomi dan politik termasuk Pancagatra."],
+        "kunci_ingat": "Tri = alamiah (Geo, SDA, Penduduk) · Panca = IPOLEKSOSBUDHANKAM."
+      }
+    },
+    {
+      "id": "twk-p-022", "subcategory": "pilar_negara", "difficulty": "sulit", "materi": ["ham_pasal_kunci", "nkri_wawasan_nusantara"],
+      "question": "Ketentuan dalam UUD NRI 1945 yang menegaskan pengakuan negara terhadap kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya terdapat dalam...",
+      "options": ["Pasal 18B ayat (2)", "Pasal 28I ayat (1)", "Pasal 32 ayat (1)", "Pasal 33 ayat (3)", "Pasal 36A"],
+      "answer": "Pasal 18B ayat (2)",
+      "pembahasan": {
+        "inti": "Pasal 18B ayat (2): negara mengakui dan menghormati kesatuan-kesatuan masyarakat hukum adat beserta hak-hak tradisionalnya sepanjang masih hidup, sesuai perkembangan masyarakat dan prinsip NKRI, yang diatur dalam UU. Ayat (1) mengatur satuan pemerintahan daerah yang bersifat khusus atau istimewa.",
+        "analisis": ["", "Pasal 28I ayat (1) mengatur non-derogable rights; ayat (3)-nya baru menyebut identitas budaya dan hak masyarakat tradisional.", "Pasal 32 ayat (1) mengatur kebudayaan nasional.", "Pasal 33 ayat (3) mengatur bumi, air, dan kekayaan alam yang dikuasai negara.", "Pasal 36A mengatur lambang negara."],
+        "kunci_ingat": "18B(1) daerah khusus/istimewa · 18B(2) masyarakat hukum adat."
+      }
+    }
+  ]
+}

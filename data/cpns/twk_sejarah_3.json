@@ -1,0 +1,248 @@
+{
+  "section": "TWK",
+  "note": "Demokrasi Liberal, Pemilu 1955, Dekrit 1959, Demokrasi Terpimpin, Irian, pemberontakan.",
+  "questions": [
+    {
+      "id": "twk-s3-001", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pemilu_1955", "demokrasi_liberal"],
+      "question": "Pemilu pertama di Indonesia tahun 1955 dipersiapkan oleh kabinet ... tetapi dilaksanakan pada masa kabinet ...",
+      "options": ["Natsir; Sukiman", "Wilopo; Ali Sastroamidjojo I", "Ali Sastroamidjojo I; Burhanuddin Harahap", "Burhanuddin Harahap; Ali Sastroamidjojo II", "Sukiman; Wilopo"],
+      "answer": "Ali Sastroamidjojo I; Burhanuddin Harahap",
+      "pembahasan": {
+        "inti": "Kabinet Ali I (1953–1955) menyiapkan pemilu, termasuk membentuk panitia pemilu. Kabinet itu jatuh pada Juli 1955, sehingga pemungutan suara 29 September 1955 (DPR) dan 15 Desember 1955 (Konstituante) dilaksanakan Kabinet Burhanuddin Harahap (Masyumi).",
+        "analisis": ["Dasar hukumnya (UU 7/1953) disahkan pada masa Wilopo, tetapi pelaksananya bukan Sukiman.", "Wilopo menyusun UU pemilu, tetapi Ali I tidak melaksanakan pemungutan suara.", "", "Urutannya terbalik.", "Bukan pasangan yang tepat."],
+        "kunci_ingat": "Siapkan = Ali I · Laksanakan = Burhanuddin Harahap."
+      }
+    },
+    {
+      "id": "twk-s3-002", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pemilu_1955"],
+      "question": "Pernyataan yang paling tepat tentang hasil Pemilu 1955 untuk anggota DPR adalah...",
+      "options": ["Masyumi meraih suara terbanyak dan kursi terbanyak", "PNI meraih suara terbanyak, tetapi jumlah kursinya sama dengan Masyumi", "PKI menempati posisi kedua setelah PNI", "NU meraih kursi terbanyak karena kuat di Jawa Timur", "Golkar menjadi pemenang dengan dukungan ABRI"],
+      "answer": "PNI meraih suara terbanyak, tetapi jumlah kursinya sama dengan Masyumi",
+      "pembahasan": {
+        "inti": "Hasil DPR 1955: PNI ±22,3% (57 kursi), Masyumi ±20,9% (57 kursi), NU ±18,4% (45 kursi), PKI ±16,4% (39 kursi). PNI unggul suara, tetapi kursinya sama dengan Masyumi.",
+        "analisis": ["Masyumi di posisi kedua dalam perolehan suara.", "", "PKI di posisi keempat.", "NU di posisi ketiga.", "Golkar baru ikut pemilu pada 1971."],
+        "kunci_ingat": "Urutan 1955: PNI – Masyumi – NU – PKI (57-57-45-39)."
+      }
+    },
+    {
+      "id": "twk-s3-003", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["pemilu_1955"],
+      "question": "Pemilu 1955 diselenggarakan dalam dua tahap, yaitu untuk memilih...",
+      "options": ["Presiden dan Wakil Presiden", "Anggota DPR dan anggota Konstituante", "Anggota DPR dan anggota DPD", "Anggota MPR dan anggota DPA", "Anggota DPRD dan kepala daerah"],
+      "answer": "Anggota DPR dan anggota Konstituante",
+      "pembahasan": {
+        "inti": "Tahap I (29 September 1955) memilih anggota DPR; tahap II (15 Desember 1955) memilih anggota Konstituante yang bertugas menyusun UUD baru menggantikan UUDS 1950.",
+        "analisis": ["Presiden baru dipilih langsung pada 2004.", "", "DPD baru ada setelah amandemen ketiga (dipilih pertama 2004).", "MPR/DPA tidak dipilih pada 1955.", "Pilkada langsung baru dimulai 2005."],
+        "kunci_ingat": "1955 = DPR (September) + Konstituante (Desember)."
+      }
+    },
+    {
+      "id": "twk-s3-004", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_liberal"],
+      "question": "Kabinet Sukiman (1951–1952) jatuh terutama karena...",
+      "options": ["Gagal mengatasi pemberontakan DI/TII", "Menandatangani perjanjian bantuan Mutual Security Act dari Amerika Serikat yang dianggap melanggar politik bebas aktif", "Terjadi Peristiwa 17 Oktober 1952", "Kasus Tanjung Morawa di Sumatra Timur", "Gagal menyelenggarakan Konferensi Asia Afrika"],
+      "answer": "Menandatangani perjanjian bantuan Mutual Security Act dari Amerika Serikat yang dianggap melanggar politik bebas aktif",
+      "pembahasan": {
+        "inti": "Menlu Achmad Subardjo menandatangani perjanjian bantuan ekonomi dan militer MSA dari AS. Perjanjian ini dinilai memihak Blok Barat, bertentangan dengan politik luar negeri bebas aktif, sehingga mendapat mosi tidak percaya.",
+        "analisis": ["DI/TII bukan penyebab langsung jatuhnya kabinet ini.", "", "Peristiwa 17 Oktober 1952 terjadi pada masa Kabinet Wilopo.", "Tanjung Morawa (1953) menjatuhkan Kabinet Wilopo.", "KAA berlangsung pada masa Ali I (1955)."],
+        "kunci_ingat": "Sukiman = MSA · Wilopo = 17 Oktober 1952 & Tanjung Morawa."
+      }
+    },
+    {
+      "id": "twk-s3-005", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["demokrasi_liberal"],
+      "question": "Konferensi Asia Afrika 1955 di Bandung berhasil diselenggarakan pada masa kabinet...",
+      "options": ["Natsir", "Wilopo", "Ali Sastroamidjojo I", "Burhanuddin Harahap", "Djuanda"],
+      "answer": "Ali Sastroamidjojo I",
+      "pembahasan": {
+        "inti": "KAA (18–24 April 1955) diikuti 29 negara dan menghasilkan Dasasila Bandung. Konferensi ini menjadi prestasi diplomatik Kabinet Ali Sastroamidjojo I dan cikal bakal Gerakan Non-Blok.",
+        "analisis": ["Natsir: 1950–1951.", "Wilopo: 1952–1953.", "", "Burhanuddin: pelaksana Pemilu 1955 (Agustus 1955–Maret 1956).", "Djuanda: 1957–1959."],
+        "kunci_ingat": "Ali I = KAA + persiapan pemilu."
+      }
+    },
+    {
+      "id": "twk-s3-006", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_liberal"],
+      "question": "Program ekonomi yang bertujuan menumbuhkan pengusaha pribumi dengan memberikan kredit dan lisensi impor, dicetuskan Soemitro Djojohadikusumo pada masa Kabinet Natsir, dikenal sebagai...",
+      "options": ["Sistem Ali-Baba", "Gunting Syafruddin", "Gerakan Benteng", "Rencana Kasimo", "Nasionalisasi De Javasche Bank"],
+      "answer": "Gerakan Benteng",
+      "pembahasan": {
+        "inti": "Program Benteng (1950) memberi kredit dan lisensi impor kepada pengusaha pribumi agar mampu bersaing. Program ini gagal karena banyak penerima tidak produktif dan lisensinya diperjualbelikan.",
+        "analisis": ["Sistem Ali-Baba (Kabinet Ali I, Mr. Iskaq) memasangkan pengusaha pribumi (Ali) dengan pengusaha Tionghoa (Baba).", "Gunting Syafruddin (Maret 1950) adalah pemotongan nilai uang.", "", "Rencana Kasimo adalah program swasembada pangan (1948–1950).", "Nasionalisasi DJB (menjadi BI, 1953) adalah kebijakan moneter."],
+        "kunci_ingat": "Benteng = Soemitro (Natsir) · Ali-Baba = Iskaq (Ali I)."
+      }
+    },
+    {
+      "id": "twk-s3-007", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_liberal", "nkri_wawasan_nusantara"],
+      "question": "Deklarasi Djuanda 13 Desember 1957 memiliki arti penting bagi kedaulatan Indonesia, yaitu...",
+      "options": ["Menetapkan batas laut teritorial 3 mil dari garis pantai setiap pulau", "Menyatakan laut di sekitar dan di antara pulau-pulau Indonesia sebagai bagian wilayah NKRI", "Menetapkan Zona Ekonomi Eksklusif sejauh 200 mil", "Menyatakan Irian Barat sebagai provinsi Indonesia", "Membatalkan seluruh hasil KMB secara sepihak"],
+      "answer": "Menyatakan laut di sekitar dan di antara pulau-pulau Indonesia sebagai bagian wilayah NKRI",
+      "pembahasan": {
+        "inti": "Deklarasi Djuanda menggantikan aturan kolonial TZMKO 1939 (laut teritorial 3 mil per pulau) dan menegaskan konsep negara kepulauan. Laut menjadi pemersatu, bukan pemisah. Prinsip ini diakui dunia lewat UNCLOS 1982.",
+        "analisis": ["Itu aturan kolonial yang justru diganti; deklarasi menetapkan 12 mil diukur dari garis pangkal lurus.", "", "ZEE 200 mil diumumkan pemerintah tahun 1980 dan diatur UNCLOS 1982.", "Irian Barat menjadi provinsi lewat proses lain.", "Pembatalan KMB dilakukan lewat UU No. 13/1956, bukan Deklarasi Djuanda."],
+        "kunci_ingat": "Djuanda 1957 = negara kepulauan · UNCLOS 1982 = pengakuan internasional."
+      }
+    },
+    {
+      "id": "twk-s3-008", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_terpimpin", "pemilu_1955"],
+      "question": "Faktor utama yang melatarbelakangi Dekrit Presiden 5 Juli 1959 adalah...",
+      "options": ["Gagalnya Konstituante menetapkan UUD baru karena perdebatan berlarut tentang dasar negara", "Terjadinya Gerakan 30 September yang mengancam Pancasila", "Desakan Tritura dari kalangan mahasiswa", "Kekalahan Indonesia dalam konfrontasi dengan Malaysia", "Mundurnya Moh. Hatta dari jabatan Wakil Presiden"],
+      "answer": "Gagalnya Konstituante menetapkan UUD baru karena perdebatan berlarut tentang dasar negara",
+      "pembahasan": {
+        "inti": "Konstituante (hasil Pemilu 1955) terbelah antara kubu Pancasila dan kubu Islam, sehingga tidak tercapai 2/3 suara untuk usul kembali ke UUD 1945. Banyak anggota kemudian tidak lagi menghadiri sidang, dan situasi politik memanas. Presiden lalu mengeluarkan Dekrit 5 Juli 1959.",
+        "analisis": ["", "G30S terjadi pada 1965.", "Tritura muncul pada 1966.", "Konfrontasi Malaysia dimulai 1963–1964.", "Hatta mundur pada 1956; peristiwa ini memperparah krisis, tetapi bukan sebab utama dekrit."],
+        "kunci_ingat": "Dekrit 1959 ← Konstituante macet."
+      }
+    },
+    {
+      "id": "twk-s3-009", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_terpimpin"],
+      "question": "Berikut ini yang BUKAN merupakan isi Dekrit Presiden 5 Juli 1959 adalah...",
+      "options": ["Pembubaran Konstituante", "Berlakunya kembali UUD 1945", "Tidak berlakunya UUDS 1950", "Pembentukan MPRS dan DPAS", "Pembubaran DPR hasil Pemilu 1955"],
+      "answer": "Pembubaran DPR hasil Pemilu 1955",
+      "pembahasan": {
+        "inti": "Dekrit memuat tiga hal: membubarkan Konstituante; memberlakukan kembali UUD 1945 dan menyatakan UUDS 1950 tidak berlaku; serta membentuk MPRS dan DPAS. DPR hasil pemilu baru dibubarkan pada Maret 1960 karena menolak RAPBN, lalu diganti DPR-GR.",
+        "analisis": ["Termasuk isi dekrit.", "Termasuk isi dekrit.", "Termasuk isi dekrit.", "Termasuk isi dekrit.", ""],
+        "kunci_ingat": "Dekrit membubarkan KONSTITUANTE, bukan DPR."
+      }
+    },
+    {
+      "id": "twk-s3-010", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_terpimpin"],
+      "question": "Tindakan pada masa Demokrasi Terpimpin berikut yang menyimpang dari UUD 1945 adalah...",
+      "options": ["Pengangkatan Soekarno sebagai presiden seumur hidup melalui Tap MPRS No. III/MPRS/1963", "Pemberlakuan kembali UUD 1945 melalui Dekrit Presiden", "Pembentukan Komando Mandala untuk membebaskan Irian Barat", "Penyelenggaraan Pemilu 1955 secara langsung", "Pembentukan zaken kabinet di bawah Djuanda"],
+      "answer": "Pengangkatan Soekarno sebagai presiden seumur hidup melalui Tap MPRS No. III/MPRS/1963",
+      "pembahasan": {
+        "inti": "Pasal 7 UUD 1945 (sebelum amandemen) menetapkan masa jabatan presiden lima tahun dan sesudahnya dapat dipilih kembali. Pengangkatan presiden seumur hidup jelas menyimpang. Penyimpangan lain: pembubaran DPR hasil pemilu, pimpinan lembaga negara dijadikan menteri, dan Nasakom.",
+        "analisis": ["", "Dekrit justru memberlakukan kembali UUD 1945, bukan menyimpanginya.", "Komando Mandala adalah operasi pembebasan wilayah, bukan penyimpangan konstitusi.", "Pemilu 1955 terjadi di era Demokrasi Liberal.", "Kabinet Djuanda berada di era Demokrasi Liberal."],
+        "kunci_ingat": "Penyimpangan terpimpin: presiden seumur hidup, DPR dibubarkan, Nasakom, pimpinan lembaga jadi menteri."
+      }
+    },
+    {
+      "id": "twk-s3-011", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["demokrasi_terpimpin"],
+      "question": "Kepanjangan USDEK dalam Manifesto Politik masa Demokrasi Terpimpin adalah...",
+      "options": ["UUD 1945, Sosialisme Indonesia, Demokrasi Terpimpin, Ekonomi Terpimpin, Kepribadian Indonesia", "UUD 1945, Sosialisme, Demokrasi Liberal, Ekonomi Kerakyatan, Kesatuan Indonesia", "Undang-Undang Darurat, Sosialisme, Demokrasi, Ekonomi, Kemerdekaan", "UUD Sementara, Sosial Demokrat, Ekonomi Benteng, Kebudayaan Indonesia", "UUD 1945, Sila-Sila Pancasila, Dekrit, Ekonomi Terpimpin, Kemanusiaan"],
+      "answer": "UUD 1945, Sosialisme Indonesia, Demokrasi Terpimpin, Ekonomi Terpimpin, Kepribadian Indonesia",
+      "pembahasan": {
+        "inti": "Manipol berasal dari pidato 17 Agustus 1959 ('Penemuan Kembali Revolusi Kita'). Isinya diringkas sebagai USDEK, lalu ditetapkan sebagai GBHN melalui Tap MPRS No. I/MPRS/1960.",
+        "analisis": ["", "Demokrasi Liberal justru ditinggalkan.", "Tidak ada unsur UU Darurat.", "UUDS sudah tidak berlaku sejak Dekrit.", "Rumusan karangan."],
+        "kunci_ingat": "U-S-D-E-K: UUD45, Sosialisme Ind., Demokrasi Terpimpin, Ekonomi Terpimpin, Kepribadian Ind."
+      }
+    },
+    {
+      "id": "twk-s3-012", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_terpimpin"],
+      "question": "Indonesia menyatakan keluar dari keanggotaan PBB pada Januari 1965. Penyebab langsungnya adalah...",
+      "options": ["PBB menolak membantu pembebasan Irian Barat", "Malaysia diterima sebagai anggota tidak tetap Dewan Keamanan PBB", "PBB menjatuhkan sanksi ekonomi atas nasionalisasi perusahaan Belanda", "Indonesia ingin bergabung dengan Pakta Warsawa", "PBB mengakui PRRI sebagai pemerintah sah"],
+      "answer": "Malaysia diterima sebagai anggota tidak tetap Dewan Keamanan PBB",
+      "pembahasan": {
+        "inti": "Di tengah konfrontasi (Dwikora), Indonesia menganggap Malaysia proyek neokolonialisme. Ketika Malaysia terpilih menjadi anggota tidak tetap DK PBB, Soekarno menyatakan Indonesia keluar dari PBB (diumumkan 7 Januari 1965). Indonesia kembali menjadi anggota pada 28 September 1966.",
+        "analisis": ["PBB justru memfasilitasi Perjanjian New York (1962).", "", "Tidak ada sanksi seperti itu.", "Indonesia tetap tidak memasuki pakta militer mana pun.", "PBB tidak pernah mengakui PRRI."],
+        "kunci_ingat": "Keluar PBB 1965 (Malaysia di DK) · Kembali 28 September 1966 (Orde Baru)."
+      }
+    },
+    {
+      "id": "twk-s3-013", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["irian_dwikora"],
+      "question": "Berdasarkan Perjanjian New York 1962, Belanda menyerahkan Irian Barat kepada ... sebelum diserahkan kepada Indonesia pada 1 Mei 1963.",
+      "options": ["UNCI", "UNTEA", "Komisi Tiga Negara", "Pemerintah Australia", "Komando Mandala"],
+      "answer": "UNTEA",
+      "pembahasan": {
+        "inti": "Perjanjian New York (15 Agustus 1962, mediator Ellsworth Bunker) menetapkan Belanda menyerahkan Irian Barat kepada UNTEA (United Nations Temporary Executive Authority) mulai 1 Oktober 1962. Indonesia menerima pemerintahan pada 1 Mei 1963, dengan Pepera dilaksanakan tahun 1969.",
+        "analisis": ["UNCI berperan pada 1949.", "", "KTN berperan pada 1947–1948.", "Australia tidak menerima penyerahan.", "Komando Mandala adalah komando militer RI."],
+        "kunci_ingat": "Belanda → UNTEA (1 Oktober 1962) → Indonesia (1 Mei 1963) → Pepera (1969)."
+      }
+    },
+    {
+      "id": "twk-s3-014", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["irian_dwikora"],
+      "question": "Isi Tri Komando Rakyat (Trikora) yang dikumandangkan di Yogyakarta pada 19 Desember 1961 adalah...",
+      "options": ["Perhebat ketahanan revolusi, bantu perjuangan rakyat Malaya, Singapura, Sabah, Sarawak, dan Brunei", "Gagalkan pembentukan negara boneka Papua, kibarkan Sang Merah Putih di Irian Barat, bersiap untuk mobilisasi umum", "Bubarkan PKI, rombak kabinet, turunkan harga", "Bubarkan Konstituante, kembali ke UUD 1945, bentuk MPRS", "Pertahankan kemerdekaan, tolak kembalinya Belanda, dukung pemerintah"],
+      "answer": "Gagalkan pembentukan negara boneka Papua, kibarkan Sang Merah Putih di Irian Barat, bersiap untuk mobilisasi umum",
+      "pembahasan": {
+        "inti": "Trikora dikumandangkan di Alun-Alun Utara Yogyakarta, tanggal yang sama dengan Agresi Militer II (19 Desember), sebagai simbol perlawanan. Pelaksanaannya oleh Komando Mandala di bawah Mayjen Soeharto.",
+        "analisis": ["Itu isi Dwikora (1964).", "", "Itu Tritura (1966).", "Itu isi Dekrit 5 Juli 1959.", "Rumusan karangan."],
+        "kunci_ingat": "Trikora = Irian · Dwikora = Malaysia · Tritura = PKI/kabinet/harga."
+      }
+    },
+    {
+      "id": "twk-s3-015", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pemberontakan_daerah"],
+      "question": "Persamaan latar belakang pemberontakan PRRI dan Permesta adalah...",
+      "options": ["Keinginan mendirikan negara berdasarkan agama tertentu", "Ketidakpuasan daerah terhadap pemerintah pusat terkait ketimpangan pembangunan dan alokasi keuangan", "Penolakan terhadap hasil KMB yang membentuk RIS", "Upaya mempertahankan negara federal bentukan Belanda", "Keinginan menegakkan ideologi komunis di Indonesia"],
+      "answer": "Ketidakpuasan daerah terhadap pemerintah pusat terkait ketimpangan pembangunan dan alokasi keuangan",
+      "pembahasan": {
+        "inti": "PRRI (Sumatra Barat, 15 Februari 1958) dan Permesta (Sulawesi, 2 Maret 1957) berawal dari dewan-dewan daerah (Dewan Banteng, Dewan Gajah, dll.). Mereka kecewa terhadap sentralisasi, ketimpangan pembangunan pusat–daerah, dan menguatnya pengaruh PKI di pusat.",
+        "analisis": ["Itu latar DI/TII.", "", "Penolakan atas RIS bukan latar PRRI dan Permesta.", "Itu latar APRA, Andi Aziz, dan RMS.", "Justru mereka antikomunis."],
+        "kunci_ingat": "PRRI/Permesta = kekecewaan daerah · DI/TII = negara agama · RMS/APRA = pro-federal."
+      }
+    },
+    {
+      "id": "twk-s3-016", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pemberontakan_daerah"],
+      "question": "Pemberontakan DI/TII di Aceh yang dipimpin Daud Beureueh berhasil diakhiri terutama melalui...",
+      "options": ["Operasi Pagar Betis", "Operasi Trikora", "Musyawarah Kerukunan Rakyat Aceh", "Perjanjian Helsinki", "Pengiriman pasukan UNCI"],
+      "answer": "Musyawarah Kerukunan Rakyat Aceh",
+      "pembahasan": {
+        "inti": "DI/TII Aceh (1953) diselesaikan dengan pendekatan persuasif. Aceh diberi status Daerah Istimewa (1959), lalu Musyawarah Kerukunan Rakyat Aceh (Desember 1962) membuat Daud Beureueh kembali ke pangkuan RI.",
+        "analisis": ["Pagar Betis adalah operasi penumpasan DI/TII Kartosoewirjo di Jawa Barat.", "Trikora terkait Irian Barat.", "", "Perjanjian Helsinki (2005) mengakhiri konflik GAM, bukan DI/TII.", "UNCI tidak terkait."],
+        "kunci_ingat": "DI/TII Aceh = musyawarah · DI/TII Jabar = Pagar Betis · GAM = Helsinki 2005."
+      }
+    },
+    {
+      "id": "twk-s3-017", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pemberontakan_daerah", "agresi_2"],
+      "question": "Mr. Sjafruddin Prawiranegara tercatat memimpin dua pemerintahan yang sangat berbeda maknanya bagi RI, yaitu...",
+      "options": ["PDRI pada 1948 dan PRRI pada 1958", "Kabinet RIS pada 1949 dan Kabinet Djuanda pada 1957", "Negara Pasundan pada 1948 dan Permesta pada 1957", "PDRI pada 1948 dan DI/TII pada 1949", "Kabinet Natsir pada 1950 dan PRRI pada 1958"],
+      "answer": "PDRI pada 1948 dan PRRI pada 1958",
+      "pembahasan": {
+        "inti": "Pada 1948 Sjafruddin menyelamatkan eksistensi RI lewat PDRI. Pada 1958 ia menjadi Perdana Menteri PRRI yang menentang pemerintah pusat. Konteks tahunlah yang menentukan maknanya.",
+        "analisis": ["", "Sjafruddin bukan PM RIS (PM-nya Hatta) maupun PM era Djuanda.", "Tidak terkait.", "DI/TII dipimpin Kartosoewirjo.", "PM Kabinet Natsir adalah Mohammad Natsir."],
+        "kunci_ingat": "Sjafruddin: PDRI (penyelamat) → PRRI (penentang)."
+      }
+    },
+    {
+      "id": "twk-s3-018", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_liberal"],
+      "question": "Ciri yang paling menonjol dari sistem pemerintahan Indonesia pada periode 1950–1959 adalah...",
+      "options": ["Presiden memegang kekuasaan eksekutif penuh dan bertanggung jawab kepada MPR", "Kabinet bertanggung jawab kepada parlemen sehingga sering jatuh karena mosi tidak percaya", "Hanya terdapat tiga partai politik peserta pemilu", "Pemerintahan dijalankan oleh dwitunggal militer-sipil", "Kekuasaan terpusat pada presiden melalui Manipol-USDEK"],
+      "answer": "Kabinet bertanggung jawab kepada parlemen sehingga sering jatuh karena mosi tidak percaya",
+      "pembahasan": {
+        "inti": "Di bawah UUDS 1950 berlaku sistem parlementer: presiden hanya kepala negara, sedangkan kabinet (PM) bertanggung jawab kepada DPR. Sistem multipartai tanpa mayoritas membuat tujuh kabinet silih berganti dalam ±9 tahun.",
+        "analisis": ["Itu sistem presidensial (UUD 1945).", "", "Tiga partai adalah ciri Orde Baru (sejak 1977).", "Dwifungsi ABRI adalah ciri Orde Baru.", "Manipol-USDEK adalah ciri Demokrasi Terpimpin."],
+        "kunci_ingat": "1950–1959 = parlementer + multipartai + kabinet jatuh-bangun."
+      }
+    },
+    {
+      "id": "twk-s3-019", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_terpimpin"],
+      "question": "Konsep NASAKOM yang dicetuskan Presiden Soekarno bertujuan...",
+      "options": ["Menggabungkan kekuatan nasionalis, agama, dan komunis sebagai poros politik nasional", "Mengurangi pengaruh militer dalam politik", "Membentuk partai tunggal berideologi Pancasila", "Menyatukan seluruh kerajaan di Nusantara", "Mempersatukan negara-negara Asia Afrika"],
+      "answer": "Menggabungkan kekuatan nasionalis, agama, dan komunis sebagai poros politik nasional",
+      "pembahasan": {
+        "inti": "NASAKOM (Nasionalis, Agama, Komunis) adalah upaya Soekarno menyeimbangkan tiga kekuatan politik utama. Dalam praktiknya konsep ini memberi ruang besar bagi PKI dan memperuncing ketegangan dengan AD serta kelompok agama.",
+        "analisis": ["", "Militer (AD) justru menjadi kekuatan penyeimbang PKI.", "Tidak ada partai tunggal.", "Tidak terkait.", "Itu semangat KAA dan Gerakan Non-Blok."],
+        "kunci_ingat": "NASAKOM = Nasionalis–Agama–Komunis."
+      }
+    },
+    {
+      "id": "twk-s3-020", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["demokrasi_liberal"],
+      "question": "Kabinet Djuanda (1957–1959) disebut zaken kabinet karena...",
+      "options": ["Dipimpin oleh tokoh militer", "Anggotanya dipilih berdasarkan keahlian, bukan perwakilan partai", "Hanya berisi menteri dari satu partai pemenang pemilu", "Dibentuk berdasarkan Dekrit Presiden", "Bertanggung jawab langsung kepada MPRS"],
+      "answer": "Anggotanya dipilih berdasarkan keahlian, bukan perwakilan partai",
+      "pembahasan": {
+        "inti": "Zaken kabinet (kabinet karya/ahli) beranggotakan para ahli di bidangnya. Program Pancakarya-nya antara lain membentuk Dewan Nasional dan normalisasi keadaan. Pencapaian terbesarnya: Deklarasi Djuanda.",
+        "analisis": ["Ir. Djuanda adalah tokoh sipil nonpartai.", "", "Bukan kabinet satu partai.", "Kabinet Djuanda dibentuk 1957, sebelum Dekrit 1959.", "MPRS baru dibentuk setelah Dekrit."],
+        "kunci_ingat": "Zaken = ahli."
+      }
+    },
+    {
+      "id": "twk-s3-021", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_terpimpin"],
+      "question": "Pada tahun 1960 Presiden Soekarno membubarkan DPR hasil Pemilu 1955. Alasan langsung pembubaran tersebut adalah...",
+      "options": ["DPR menolak Rancangan Anggaran Pendapatan dan Belanja Negara (RAPBN) yang diajukan pemerintah", "DPR mengajukan mosi tidak percaya terhadap Kabinet Djuanda", "DPR menolak Dekrit Presiden 5 Juli 1959", "DPR mendukung pemberontakan PRRI", "Masa jabatan DPR telah habis"],
+      "answer": "DPR menolak Rancangan Anggaran Pendapatan dan Belanja Negara (RAPBN) yang diajukan pemerintah",
+      "pembahasan": {
+        "inti": "DPR hasil pemilu menolak RAPBN 1960. Melalui Penpres No. 3/1960, Presiden membubarkan DPR dan membentuk DPR-GR (Gotong Royong) yang anggotanya ditunjuk presiden.",
+        "analisis": ["", "Kabinet Djuanda sudah berakhir 1959.", "DPR justru menerima Dekrit.", "Bukan alasan resmi.", "Masa jabatannya belum habis."],
+        "kunci_ingat": "Tolak RAPBN → DPR dibubarkan → DPR-GR (1960)."
+      }
+    },
+    {
+      "id": "twk-s3-022", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["demokrasi_terpimpin"],
+      "question": "Kebijakan ekonomi pada masa Demokrasi Terpimpin tahun 1965 yang mengubah nilai uang Rp1.000 menjadi Rp1 disebut...",
+      "options": ["Gunting Syafruddin", "Sanering/devaluasi uang rupiah", "Deklarasi Ekonomi (Dekon)", "Sistem Ekonomi Benteng", "Kebijakan uang ketat Sumitro"],
+      "answer": "Sanering/devaluasi uang rupiah",
+      "pembahasan": {
+        "inti": "Hiperinflasi pada pertengahan 1960-an (ratusan persen) mendorong pemerintah mengeluarkan uang rupiah baru pada Desember 1965, dengan Rp1 baru setara Rp1.000 lama. Kebijakan ini gagal menekan inflasi dan memicu keresahan yang ikut melahirkan Tritura.",
+        "analisis": ["Gunting Syafruddin (1950) adalah pemotongan fisik uang kertas menjadi setengah nilai.", "", "Dekon (1963) adalah strategi ekonomi terpimpin, bukan penggantian nilai uang.", "Program Benteng dijalankan pada 1950-an awal.", "Tidak ada kebijakan dengan nama itu."],
+        "kunci_ingat": "1950 Gunting Syafruddin · 1959 & 1965 sanering."
+      }
+    }
+  ]
+}

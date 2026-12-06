@@ -1,0 +1,1433 @@
+{
+  "category": "ipa_dasar",
+  "questions": [
+    {
+      "id": "ipa-latinhewan-001",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah (Latin) manusia?",
+      "options": [
+        "Homo sapiens",
+        "Homo erectus",
+        "Pan troglodytes",
+        "Homo habilis"
+      ],
+      "answer": "Homo sapiens",
+      "explanation": "Homo sapiens adalah nama spesies manusia modern."
+    },
+    {
+      "id": "ipa-latinhewan-002",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah kucing rumah?",
+      "options": [
+        "Felis catus",
+        "Canis familiaris",
+        "Panthera leo",
+        "Felis leo"
+      ],
+      "answer": "Felis catus",
+      "explanation": "Felis catus adalah nama ilmiah kucing peliharaan/domestik."
+    },
+    {
+      "id": "ipa-latinhewan-003",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah anjing?",
+      "options": [
+        "Canis lupus familiaris",
+        "Felis catus",
+        "Canis aureus",
+        "Vulpes vulpes"
+      ],
+      "answer": "Canis lupus familiaris",
+      "explanation": "Canis lupus familiaris adalah nama ilmiah anjing domestik, subspesies dari serigala abu-abu (Canis lupus)."
+    },
+    {
+      "id": "ipa-latinhewan-004",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah harimau?",
+      "options": [
+        "Panthera tigris",
+        "Panthera leo",
+        "Panthera pardus",
+        "Panthera onca"
+      ],
+      "answer": "Panthera tigris",
+      "explanation": "Panthera tigris adalah nama ilmiah harimau."
+    },
+    {
+      "id": "ipa-latinhewan-005",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah singa?",
+      "options": [
+        "Panthera leo",
+        "Panthera tigris",
+        "Acinonyx jubatus",
+        "Panthera uncia"
+      ],
+      "answer": "Panthera leo",
+      "explanation": "Panthera leo adalah nama ilmiah singa."
+    },
+    {
+      "id": "ipa-latinhewan-006",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah komodo?",
+      "options": [
+        "Varanus komodoensis",
+        "Varanus salvator",
+        "Crocodylus porosus",
+        "Python reticulatus"
+      ],
+      "answer": "Varanus komodoensis",
+      "explanation": "Varanus komodoensis adalah nama ilmiah komodo, kadal terbesar di dunia yang hanya hidup di Indonesia."
+    },
+    {
+      "id": "ipa-latinhewan-007",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah gajah Asia?",
+      "options": [
+        "Elephas maximus",
+        "Loxodonta africana",
+        "Loxodonta cyclotis",
+        "Elephas indicus"
+      ],
+      "answer": "Elephas maximus",
+      "explanation": "Elephas maximus adalah nama ilmiah gajah Asia, berbeda genus dengan gajah Afrika (Loxodonta)."
+    },
+    {
+      "id": "ipa-latinhewan-008",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah gajah Afrika (sabana)?",
+      "options": [
+        "Loxodonta africana",
+        "Elephas maximus",
+        "Loxodonta cyclotis",
+        "Mammuthus primigenius"
+      ],
+      "answer": "Loxodonta africana",
+      "explanation": "Loxodonta africana adalah gajah semak/sabana Afrika, spesies gajah darat terbesar."
+    },
+    {
+      "id": "ipa-latinhewan-009",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah orangutan Kalimantan?",
+      "options": [
+        "Pongo pygmaeus",
+        "Pongo abelii",
+        "Pan paniscus",
+        "Gorilla gorilla"
+      ],
+      "answer": "Pongo pygmaeus",
+      "explanation": "Pongo pygmaeus adalah orangutan Kalimantan (Borneo), berbeda spesies dari orangutan Sumatera (Pongo abelii)."
+    },
+    {
+      "id": "ipa-latinhewan-010",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah badak Jawa?",
+      "options": [
+        "Rhinoceros sondaicus",
+        "Rhinoceros unicornis",
+        "Dicerorhinus sumatrensis",
+        "Diceros bicornis"
+      ],
+      "answer": "Rhinoceros sondaicus",
+      "explanation": "Rhinoceros sondaicus adalah badak bercula satu Jawa, salah satu mamalia paling langka di dunia."
+    },
+    {
+      "id": "ipa-latinhewan-011",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah ayam kampung/ayam ras?",
+      "options": [
+        "Gallus gallus domesticus",
+        "Gallus varius",
+        "Meleagris gallopavo",
+        "Numida meleagris"
+      ],
+      "answer": "Gallus gallus domesticus",
+      "explanation": "Gallus gallus domesticus adalah nama ilmiah ayam ternak/domestik."
+    },
+    {
+      "id": "ipa-latinhewan-012",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah kerbau?",
+      "options": [
+        "Bubalus bubalis",
+        "Bos taurus",
+        "Bos indicus",
+        "Syncerus caffer"
+      ],
+      "answer": "Bubalus bubalis",
+      "explanation": "Bubalus bubalis adalah nama ilmiah kerbau air/kerbau domestik."
+    },
+    {
+      "id": "ipa-latinhewan-013",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah sapi?",
+      "options": [
+        "Bos taurus",
+        "Bubalus bubalis",
+        "Ovis aries",
+        "Capra hircus"
+      ],
+      "answer": "Bos taurus",
+      "explanation": "Bos taurus adalah nama ilmiah sapi domestik pada umumnya."
+    },
+    {
+      "id": "ipa-latinhewan-014",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah lebah madu?",
+      "options": [
+        "Apis mellifera",
+        "Apis cerana",
+        "Bombus terrestris",
+        "Vespa affinis"
+      ],
+      "answer": "Apis mellifera",
+      "explanation": "Apis mellifera adalah spesies lebah madu Eropa yang paling banyak dibudidayakan di dunia."
+    },
+    {
+      "id": "ipa-latinhewan-015",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah panda raksasa?",
+      "options": [
+        "Ailuropoda melanoleuca",
+        "Ursus arctos",
+        "Ursus maritimus",
+        "Ailurus fulgens"
+      ],
+      "answer": "Ailuropoda melanoleuca",
+      "explanation": "Ailuropoda melanoleuca adalah nama ilmiah panda raksasa dari Tiongkok."
+    },
+    {
+      "id": "ipa-latinhewan-016",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah beruang kutub?",
+      "options": [
+        "Ursus maritimus",
+        "Ursus arctos",
+        "Ailuropoda melanoleuca",
+        "Ursus americanus"
+      ],
+      "answer": "Ursus maritimus",
+      "explanation": "Ursus maritimus adalah nama ilmiah beruang kutub."
+    },
+    {
+      "id": "ipa-latinhewan-017",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah paus biru, hewan terbesar di dunia?",
+      "options": [
+        "Balaenoptera musculus",
+        "Physeter macrocephalus",
+        "Megaptera novaeangliae",
+        "Balaenoptera physalus"
+      ],
+      "answer": "Balaenoptera musculus",
+      "explanation": "Balaenoptera musculus adalah nama ilmiah paus biru, hewan terbesar yang pernah hidup di Bumi."
+    },
+    {
+      "id": "ipa-latinhewan-018",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah merpati?",
+      "options": [
+        "Columba livia",
+        "Streptopelia chinensis",
+        "Geopelia striata",
+        "Ducula bicolor"
+      ],
+      "answer": "Columba livia",
+      "explanation": "Columba livia adalah nama ilmiah merpati batu yang umum dijumpai di perkotaan."
+    },
+    {
+      "id": "ipa-latinhewan-019",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah king cobra, ular berbisa terpanjang di dunia?",
+      "options": [
+        "Ophiophagus hannah",
+        "Naja sputatrix",
+        "Bungarus fasciatus",
+        "Python reticulatus"
+      ],
+      "answer": "Ophiophagus hannah",
+      "explanation": "Ophiophagus hannah adalah nama ilmiah king cobra, satu-satunya anggota genus Ophiophagus."
+    },
+    {
+      "id": "ipa-latinhewan-020",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah kambing domestik?",
+      "options": [
+        "Capra aegagrus hircus",
+        "Ovis aries",
+        "Bos taurus",
+        "Capra ibex"
+      ],
+      "answer": "Capra aegagrus hircus",
+      "explanation": "Capra aegagrus hircus adalah nama ilmiah kambing yang telah didomestikasi."
+    },
+    {
+      "id": "ipa-latintumbuhan-001",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah padi?",
+      "options": [
+        "Oryza sativa",
+        "Zea mays",
+        "Triticum aestivum",
+        "Sorghum bicolor"
+      ],
+      "answer": "Oryza sativa",
+      "explanation": "Oryza sativa adalah nama ilmiah padi, sumber beras utama di Asia."
+    },
+    {
+      "id": "ipa-latintumbuhan-002",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah jagung?",
+      "options": [
+        "Zea mays",
+        "Oryza sativa",
+        "Saccharum officinarum",
+        "Sorghum bicolor"
+      ],
+      "answer": "Zea mays",
+      "explanation": "Zea mays adalah nama ilmiah jagung."
+    },
+    {
+      "id": "ipa-latintumbuhan-003",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah kelapa?",
+      "options": [
+        "Cocos nucifera",
+        "Areca catechu",
+        "Elaeis guineensis",
+        "Borassus flabellifer"
+      ],
+      "answer": "Cocos nucifera",
+      "explanation": "Cocos nucifera adalah nama ilmiah pohon kelapa."
+    },
+    {
+      "id": "ipa-latintumbuhan-004",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah bunga bangkai raksasa (bunga terbesar di dunia)?",
+      "options": [
+        "Rafflesia arnoldii",
+        "Amorphophallus titanum",
+        "Victoria amazonica",
+        "Nepenthes rajah"
+      ],
+      "answer": "Rafflesia arnoldii",
+      "explanation": "Rafflesia arnoldii memiliki bunga tunggal terbesar di dunia, ditemukan di hutan Sumatera."
+    },
+    {
+      "id": "ipa-latintumbuhan-005",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah bunga bangkai jangkung (yang berbau busuk dan tinggi menjulang)?",
+      "options": [
+        "Amorphophallus titanum",
+        "Rafflesia arnoldii",
+        "Rafflesia patma",
+        "Amorphophallus paeoniifolius"
+      ],
+      "answer": "Amorphophallus titanum",
+      "explanation": "Amorphophallus titanum, ditemukan di Sumatera, memiliki struktur bunga majemuk tertinggi di dunia."
+    },
+    {
+      "id": "ipa-latintumbuhan-006",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah pohon jati?",
+      "options": [
+        "Tectona grandis",
+        "Swietenia macrophylla",
+        "Shorea robusta",
+        "Dipterocarpus alatus"
+      ],
+      "answer": "Tectona grandis",
+      "explanation": "Tectona grandis adalah nama ilmiah pohon jati, dikenal karena kualitas kayunya."
+    },
+    {
+      "id": "ipa-latintumbuhan-007",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah pisang?",
+      "options": [
+        "Musa paradisiaca",
+        "Ananas comosus",
+        "Carica papaya",
+        "Mangifera indica"
+      ],
+      "answer": "Musa paradisiaca",
+      "explanation": "Musa paradisiaca adalah salah satu nama ilmiah umum untuk pisang budidaya."
+    },
+    {
+      "id": "ipa-latintumbuhan-008",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah mangga?",
+      "options": [
+        "Mangifera indica",
+        "Musa paradisiaca",
+        "Anacardium occidentale",
+        "Nephelium lappaceum"
+      ],
+      "answer": "Mangifera indica",
+      "explanation": "Mangifera indica adalah nama ilmiah pohon mangga."
+    },
+    {
+      "id": "ipa-latintumbuhan-009",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah bunga matahari?",
+      "options": [
+        "Helianthus annuus",
+        "Rosa chinensis",
+        "Hibiscus rosa-sinensis",
+        "Tagetes erecta"
+      ],
+      "answer": "Helianthus annuus",
+      "explanation": "Helianthus annuus adalah nama ilmiah bunga matahari."
+    },
+    {
+      "id": "ipa-latintumbuhan-010",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah pohon beringin?",
+      "options": [
+        "Ficus benjamina",
+        "Ficus elastica",
+        "Ficus religiosa",
+        "Ficus benghalensis"
+      ],
+      "answer": "Ficus benjamina",
+      "explanation": "Ficus benjamina adalah nama ilmiah pohon beringin yang sering dijadikan lambang negara Indonesia (simbol sila ketiga Pancasila)."
+    },
+    {
+      "id": "ipa-rumuskimia-001",
+      "subcategory": "rumus_kimia",
+      "difficulty": "mudah",
+      "question": "Apa rumus kimia garam dapur?",
+      "options": [
+        "NaCl",
+        "KCl",
+        "CaCl2",
+        "NaOH"
+      ],
+      "answer": "NaCl",
+      "explanation": "Garam dapur adalah natrium klorida dengan rumus NaCl."
+    },
+    {
+      "id": "ipa-rumuskimia-002",
+      "subcategory": "rumus_kimia",
+      "difficulty": "mudah",
+      "question": "Apa rumus kimia air?",
+      "options": [
+        "H2O",
+        "H2O2",
+        "CO2",
+        "HO2"
+      ],
+      "answer": "H2O",
+      "explanation": "Air terdiri dari 2 atom hidrogen dan 1 atom oksigen, rumus H2O."
+    },
+    {
+      "id": "ipa-rumuskimia-003",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia gula pasir (sukrosa)?",
+      "options": [
+        "C12H22O11",
+        "C6H12O6",
+        "C2H5OH",
+        "CH3COOH"
+      ],
+      "answer": "C12H22O11",
+      "explanation": "Gula pasir adalah sukrosa dengan rumus C12H22O11."
+    },
+    {
+      "id": "ipa-rumuskimia-004",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia cuka (asam asetat)?",
+      "options": [
+        "CH3COOH",
+        "C12H22O11",
+        "HNO3",
+        "H2CO3"
+      ],
+      "answer": "CH3COOH",
+      "explanation": "Cuka mengandung asam asetat dengan rumus CH3COOH."
+    },
+    {
+      "id": "ipa-rumuskimia-005",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia karbon dioksida?",
+      "options": [
+        "CO2",
+        "CO",
+        "C2O",
+        "CO3"
+      ],
+      "answer": "CO2",
+      "explanation": "Karbon dioksida, gas hasil pernapasan, memiliki rumus CO2."
+    },
+    {
+      "id": "ipa-rumuskimia-006",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia soda kue (baking soda)?",
+      "options": [
+        "NaHCO3",
+        "Na2CO3",
+        "NaOH",
+        "NaCl"
+      ],
+      "answer": "NaHCO3",
+      "explanation": "Soda kue adalah natrium bikarbonat dengan rumus NaHCO3."
+    },
+    {
+      "id": "ipa-rumuskimia-007",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sulit",
+      "question": "Apa rumus kimia amonia?",
+      "options": [
+        "NH3",
+        "N2O",
+        "HNO3",
+        "NO2"
+      ],
+      "answer": "NH3",
+      "explanation": "Amonia adalah senyawa nitrogen dan hidrogen dengan rumus NH3."
+    },
+    {
+      "id": "ipa-rumuskimia-008",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sulit",
+      "question": "Apa rumus kimia asam sulfat?",
+      "options": [
+        "H2SO4",
+        "H2SO3",
+        "HSO4",
+        "H2S"
+      ],
+      "answer": "H2SO4",
+      "explanation": "Asam sulfat adalah asam kuat industri dengan rumus H2SO4."
+    },
+    {
+      "id": "ipa-rumuskimia-009",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia asam klorida?",
+      "options": [
+        "HCl",
+        "HClO",
+        "HClO3",
+        "HClO4"
+      ],
+      "answer": "HCl",
+      "explanation": "Asam klorida (juga dikenal sebagai asam lambung) memiliki rumus HCl."
+    },
+    {
+      "id": "ipa-rumuskimia-010",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia batu kapur (kalsium karbonat)?",
+      "options": [
+        "CaCO3",
+        "CaO",
+        "Ca(OH)2",
+        "CaSO4"
+      ],
+      "answer": "CaCO3",
+      "explanation": "Batu kapur/marmer terdiri dari kalsium karbonat, rumus CaCO3."
+    },
+    {
+      "id": "ipa-rumuskimia-011",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sulit",
+      "question": "Apa rumus kimia alkohol dalam minuman (etanol)?",
+      "options": [
+        "C2H5OH",
+        "CH3OH",
+        "C3H7OH",
+        "C2H4"
+      ],
+      "answer": "C2H5OH",
+      "explanation": "Etanol, alkohol yang umum, memiliki rumus C2H5OH."
+    },
+    {
+      "id": "ipa-rumuskimia-012",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia gas metana?",
+      "options": [
+        "CH4",
+        "C2H6",
+        "C2H2",
+        "C3H8"
+      ],
+      "answer": "CH4",
+      "explanation": "Metana, komponen utama gas alam, memiliki rumus CH4."
+    },
+    {
+      "id": "ipa-rumuskimia-013",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sedang",
+      "question": "Apa rumus kimia glukosa?",
+      "options": [
+        "C6H12O6",
+        "C12H22O11",
+        "C2H5OH",
+        "CH2O"
+      ],
+      "answer": "C6H12O6",
+      "explanation": "Glukosa adalah gula sederhana (monosakarida) dengan rumus C6H12O6."
+    },
+    {
+      "id": "ipa-rumuskimia-014",
+      "subcategory": "rumus_kimia",
+      "difficulty": "sulit",
+      "question": "Apa rumus kimia soda api (natrium hidroksida)?",
+      "options": [
+        "NaOH",
+        "NaHCO3",
+        "Na2CO3",
+        "NaCl"
+      ],
+      "answer": "NaOH",
+      "explanation": "Soda api/kaustik soda adalah natrium hidroksida, rumus NaOH."
+    },
+    {
+      "id": "ipa-nomoratom-001",
+      "subcategory": "nomor_atom",
+      "difficulty": "mudah",
+      "question": "Berapa nomor atom Hidrogen (H)?",
+      "options": [
+        "1",
+        "2",
+        "6",
+        "8"
+      ],
+      "answer": "1",
+      "explanation": "Hidrogen adalah unsur dengan nomor atom 1, unsur paling ringan dan pertama dalam tabel periodik."
+    },
+    {
+      "id": "ipa-nomoratom-002",
+      "subcategory": "nomor_atom",
+      "difficulty": "mudah",
+      "question": "Berapa nomor atom Oksigen (O)?",
+      "options": [
+        "6",
+        "7",
+        "8",
+        "16"
+      ],
+      "answer": "8",
+      "explanation": "Oksigen memiliki nomor atom 8."
+    },
+    {
+      "id": "ipa-nomoratom-003",
+      "subcategory": "nomor_atom",
+      "difficulty": "sedang",
+      "question": "Berapa nomor atom Karbon (C)?",
+      "options": [
+        "6",
+        "8",
+        "12",
+        "14"
+      ],
+      "answer": "6",
+      "explanation": "Karbon, unsur dasar senyawa organik, memiliki nomor atom 6."
+    },
+    {
+      "id": "ipa-nomoratom-004",
+      "subcategory": "nomor_atom",
+      "difficulty": "sedang",
+      "question": "Berapa nomor atom Natrium (Na)?",
+      "options": [
+        "11",
+        "12",
+        "19",
+        "20"
+      ],
+      "answer": "11",
+      "explanation": "Natrium memiliki nomor atom 11."
+    },
+    {
+      "id": "ipa-nomoratom-005",
+      "subcategory": "nomor_atom",
+      "difficulty": "sedang",
+      "question": "Berapa nomor atom Besi (Fe)?",
+      "options": [
+        "26",
+        "29",
+        "30",
+        "24"
+      ],
+      "answer": "26",
+      "explanation": "Besi (Ferrum) memiliki nomor atom 26."
+    },
+    {
+      "id": "ipa-nomoratom-006",
+      "subcategory": "nomor_atom",
+      "difficulty": "sulit",
+      "question": "Berapa nomor atom Emas (Au)?",
+      "options": [
+        "79",
+        "47",
+        "82",
+        "80"
+      ],
+      "answer": "79",
+      "explanation": "Emas (Aurum) memiliki nomor atom 79."
+    },
+    {
+      "id": "ipa-nomoratom-007",
+      "subcategory": "nomor_atom",
+      "difficulty": "sulit",
+      "question": "Berapa nomor atom Perak (Ag)?",
+      "options": [
+        "47",
+        "79",
+        "29",
+        "78"
+      ],
+      "answer": "47",
+      "explanation": "Perak (Argentum) memiliki nomor atom 47."
+    },
+    {
+      "id": "ipa-nomoratom-008",
+      "subcategory": "nomor_atom",
+      "difficulty": "sedang",
+      "question": "Berapa nomor atom Kalsium (Ca)?",
+      "options": [
+        "20",
+        "12",
+        "19",
+        "40"
+      ],
+      "answer": "20",
+      "explanation": "Kalsium memiliki nomor atom 20."
+    },
+    {
+      "id": "ipa-nomoratom-009",
+      "subcategory": "nomor_atom",
+      "difficulty": "sulit",
+      "question": "Berapa nomor atom Merkuri/Raksa (Hg)?",
+      "options": [
+        "80",
+        "82",
+        "79",
+        "78"
+      ],
+      "answer": "80",
+      "explanation": "Merkuri (Hydrargyrum) memiliki nomor atom 80."
+    },
+    {
+      "id": "ipa-nomoratom-010",
+      "subcategory": "nomor_atom",
+      "difficulty": "sulit",
+      "question": "Berapa nomor atom Timbal (Pb)?",
+      "options": [
+        "82",
+        "80",
+        "79",
+        "50"
+      ],
+      "answer": "82",
+      "explanation": "Timbal (Plumbum) memiliki nomor atom 82."
+    },
+    {
+      "id": "ipa-nomoratom-011",
+      "subcategory": "nomor_atom",
+      "difficulty": "sedang",
+      "question": "Berapa nomor atom Nitrogen (N)?",
+      "options": [
+        "7",
+        "8",
+        "6",
+        "14"
+      ],
+      "answer": "7",
+      "explanation": "Nitrogen memiliki nomor atom 7, unsur utama penyusun atmosfer Bumi (78%)."
+    },
+    {
+      "id": "ipa-nomoratom-012",
+      "subcategory": "nomor_atom",
+      "difficulty": "sulit",
+      "question": "Berapa nomor atom Uranium (U), unsur radioaktif untuk bahan bakar nuklir?",
+      "options": [
+        "92",
+        "94",
+        "88",
+        "90"
+      ],
+      "answer": "92",
+      "explanation": "Uranium memiliki nomor atom 92, salah satu unsur alami terberat."
+    },
+    {
+      "id": "ipa-nomoratom-013",
+      "subcategory": "nomor_atom",
+      "difficulty": "sedang",
+      "question": "Apa simbol kimia untuk unsur Tembaga?",
+      "options": [
+        "Cu",
+        "Tb",
+        "Te",
+        "Sn"
+      ],
+      "answer": "Cu",
+      "explanation": "Simbol Cu berasal dari nama Latin Cuprum untuk tembaga (nomor atom 29)."
+    },
+    {
+      "id": "ipa-nomoratom-014",
+      "subcategory": "nomor_atom",
+      "difficulty": "sedang",
+      "question": "Apa simbol kimia untuk unsur Timah?",
+      "options": [
+        "Sn",
+        "Ti",
+        "Ta",
+        "Tm"
+      ],
+      "answer": "Sn",
+      "explanation": "Simbol Sn berasal dari nama Latin Stannum untuk timah (nomor atom 50)."
+    },
+    {
+      "id": "ipa-nomoratom-015",
+      "subcategory": "nomor_atom",
+      "difficulty": "mudah",
+      "question": "Berapa jumlah unsur golongan gas mulia yang paling ringan?",
+      "options": [
+        "Helium",
+        "Neon",
+        "Argon",
+        "Hidrogen"
+      ],
+      "answer": "Helium",
+      "explanation": "Helium (nomor atom 2) adalah gas mulia paling ringan, sering digunakan untuk balon udara."
+    },
+    {
+      "id": "ipa-biologiumum-001",
+      "subcategory": "biologi_umum",
+      "difficulty": "mudah",
+      "question": "Organ apa yang berfungsi memompa darah ke seluruh tubuh?",
+      "options": [
+        "Jantung",
+        "Paru-paru",
+        "Hati",
+        "Ginjal"
+      ],
+      "answer": "Jantung",
+      "explanation": "Jantung adalah organ pemompa darah utama dalam sistem peredaran darah."
+    },
+    {
+      "id": "ipa-biologiumum-002",
+      "subcategory": "biologi_umum",
+      "difficulty": "sedang",
+      "question": "Proses fotosintesis pada tumbuhan menghasilkan gas apa?",
+      "options": [
+        "Oksigen",
+        "Karbon dioksida",
+        "Nitrogen",
+        "Hidrogen"
+      ],
+      "answer": "Oksigen",
+      "explanation": "Fotosintesis mengubah CO2 dan air menjadi glukosa dan oksigen dengan bantuan cahaya matahari."
+    },
+    {
+      "id": "ipa-biologiumum-003",
+      "subcategory": "biologi_umum",
+      "difficulty": "sedang",
+      "question": "Berapa jumlah kromosom normal pada sel manusia?",
+      "options": [
+        "46",
+        "44",
+        "48",
+        "23"
+      ],
+      "answer": "46",
+      "explanation": "Sel tubuh manusia normal memiliki 46 kromosom (23 pasang), sedangkan sel gamet memiliki 23."
+    },
+    {
+      "id": "ipa-biologiumum-004",
+      "subcategory": "biologi_umum",
+      "difficulty": "sedang",
+      "question": "Apa nama proses pembelahan sel untuk menghasilkan sel gamet (sperma/ovum)?",
+      "options": [
+        "Meiosis",
+        "Mitosis",
+        "Fertilisasi",
+        "Fotosintesis"
+      ],
+      "answer": "Meiosis",
+      "explanation": "Meiosis menghasilkan sel gamet dengan jumlah kromosom setengah dari sel induk."
+    },
+    {
+      "id": "ipa-biologiumum-005",
+      "subcategory": "biologi_umum",
+      "difficulty": "mudah",
+      "question": "Bagian tumbuhan manakah yang berfungsi menyerap air dan mineral dari tanah?",
+      "options": [
+        "Akar",
+        "Batang",
+        "Daun",
+        "Bunga"
+      ],
+      "answer": "Akar",
+      "explanation": "Akar berfungsi menyerap air dan unsur hara dari dalam tanah."
+    },
+    {
+      "id": "ipa-biologiumum-006",
+      "subcategory": "biologi_umum",
+      "difficulty": "sulit",
+      "question": "Apa nama enzim dalam air liur yang memecah karbohidrat/pati?",
+      "options": [
+        "Amilase",
+        "Pepsin",
+        "Lipase",
+        "Tripsin"
+      ],
+      "answer": "Amilase",
+      "explanation": "Enzim amilase dalam air liur (ptialin) memecah pati menjadi gula sederhana."
+    },
+    {
+      "id": "ipa-biologiumum-007",
+      "subcategory": "biologi_umum",
+      "difficulty": "sedang",
+      "question": "Golongan darah apa yang disebut donor universal?",
+      "options": [
+        "O",
+        "A",
+        "B",
+        "AB"
+      ],
+      "answer": "O",
+      "explanation": "Golongan darah O (khususnya O negatif) disebut donor universal karena tidak memiliki antigen A maupun B."
+    },
+    {
+      "id": "ipa-biologiumum-008",
+      "subcategory": "biologi_umum",
+      "difficulty": "sedang",
+      "question": "Golongan darah apa yang disebut resipien universal?",
+      "options": [
+        "AB",
+        "O",
+        "A",
+        "B"
+      ],
+      "answer": "AB",
+      "explanation": "Golongan darah AB disebut resipien universal karena dapat menerima darah dari semua golongan."
+    },
+    {
+      "id": "ipa-latinhewan-021",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah kuda?",
+      "options": [
+        "Equus caballus",
+        "Equus asinus",
+        "Equus zebra",
+        "Equus quagga"
+      ],
+      "answer": "Equus caballus",
+      "explanation": "Equus caballus adalah nama ilmiah kuda domestik."
+    },
+    {
+      "id": "ipa-latinhewan-022",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah kelinci Eropa (yang umum dijadikan hewan peliharaan)?",
+      "options": [
+        "Oryctolagus cuniculus",
+        "Lepus europaeus",
+        "Sylvilagus floridanus",
+        "Oryctolagus lepus"
+      ],
+      "answer": "Oryctolagus cuniculus",
+      "explanation": "Oryctolagus cuniculus adalah nama ilmiah kelinci Eropa, nenek moyang sebagian besar kelinci peliharaan."
+    },
+    {
+      "id": "ipa-latinhewan-023",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah tikus rumah (tikus atap/tikus hitam)?",
+      "options": [
+        "Rattus rattus",
+        "Rattus norvegicus",
+        "Mus musculus",
+        "Rattus tiomanicus"
+      ],
+      "answer": "Rattus rattus",
+      "explanation": "Rattus rattus adalah nama ilmiah tikus rumah/tikus atap, berbeda dari Rattus norvegicus (tikus got) atau Mus musculus (mencit)."
+    },
+    {
+      "id": "ipa-latinhewan-024",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah buaya muara, buaya terbesar dan salah satu reptil terbesar di dunia?",
+      "options": [
+        "Crocodylus porosus",
+        "Crocodylus siamensis",
+        "Alligator mississippiensis",
+        "Gavialis gangeticus"
+      ],
+      "answer": "Crocodylus porosus",
+      "explanation": "Crocodylus porosus (buaya muara/saltwater crocodile) adalah spesies buaya terbesar di dunia, tersebar di Indonesia."
+    },
+    {
+      "id": "ipa-latinhewan-025",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah burung cendrawasih besar (Greater Bird-of-Paradise), ikon fauna Papua?",
+      "options": [
+        "Paradisaea apoda",
+        "Paradisaea rubra",
+        "Cicinnurus regius",
+        "Lophorina superba"
+      ],
+      "answer": "Paradisaea apoda",
+      "explanation": "Paradisaea apoda adalah nama ilmiah cendrawasih besar, salah satu spesies cendrawasih paling ikonik dari Papua."
+    },
+    {
+      "id": "ipa-latinhewan-026",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah kanguru merah, spesies marsupial terbesar di dunia?",
+      "options": [
+        "Macropus rufus",
+        "Macropus giganteus",
+        "Phascolarctos cinereus",
+        "Wallabia bicolor"
+      ],
+      "answer": "Macropus rufus",
+      "explanation": "Macropus rufus adalah nama ilmiah kanguru merah, marsupial terbesar yang masih hidup."
+    },
+    {
+      "id": "ipa-latinhewan-027",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah koala?",
+      "options": [
+        "Phascolarctos cinereus",
+        "Macropus rufus",
+        "Vombatus ursinus",
+        "Petaurus breviceps"
+      ],
+      "answer": "Phascolarctos cinereus",
+      "explanation": "Phascolarctos cinereus adalah nama ilmiah koala, marsupial asli Australia."
+    },
+    {
+      "id": "ipa-latinhewan-028",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah jerapah?",
+      "options": [
+        "Giraffa camelopardalis",
+        "Okapia johnstoni",
+        "Camelus dromedarius",
+        "Giraffa reticulata"
+      ],
+      "answer": "Giraffa camelopardalis",
+      "explanation": "Giraffa camelopardalis adalah nama ilmiah jerapah, hewan darat tertinggi di dunia."
+    },
+    {
+      "id": "ipa-latinhewan-029",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah zebra dataran (plains zebra)?",
+      "options": [
+        "Equus quagga",
+        "Equus caballus",
+        "Equus asinus",
+        "Equus grevyi"
+      ],
+      "answer": "Equus quagga",
+      "explanation": "Equus quagga adalah nama ilmiah zebra dataran (plains zebra), spesies zebra paling umum."
+    },
+    {
+      "id": "ipa-latinhewan-030",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah serigala abu-abu?",
+      "options": [
+        "Canis lupus",
+        "Canis latrans",
+        "Vulpes vulpes",
+        "Canis aureus"
+      ],
+      "answer": "Canis lupus",
+      "explanation": "Canis lupus adalah nama ilmiah serigala abu-abu, nenek moyang anjing domestik (Canis lupus familiaris)."
+    },
+    {
+      "id": "ipa-latinhewan-031",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah rubah merah?",
+      "options": [
+        "Vulpes vulpes",
+        "Canis lupus",
+        "Vulpes zerda",
+        "Nyctereutes procyonoides"
+      ],
+      "answer": "Vulpes vulpes",
+      "explanation": "Vulpes vulpes adalah nama ilmiah rubah merah, spesies rubah dengan sebaran geografis terluas di dunia."
+    },
+    {
+      "id": "ipa-latinhewan-032",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah elang Jawa, burung yang menjadi ikon lambang Garuda Indonesia?",
+      "options": [
+        "Nisaetus bartelsi",
+        "Haliastur indus",
+        "Spilornis cheela",
+        "Nisaetus cirrhatus"
+      ],
+      "answer": "Nisaetus bartelsi",
+      "explanation": "Nisaetus bartelsi (elang Jawa/Javan hawk-eagle) adalah burung endemik Jawa yang dijadikan inspirasi lambang Garuda Indonesia."
+    },
+    {
+      "id": "ipa-latinhewan-033",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah penyu hijau?",
+      "options": [
+        "Chelonia mydas",
+        "Eretmochelys imbricata",
+        "Dermochelys coriacea",
+        "Caretta caretta"
+      ],
+      "answer": "Chelonia mydas",
+      "explanation": "Chelonia mydas adalah nama ilmiah penyu hijau, salah satu spesies penyu laut terbesar."
+    },
+    {
+      "id": "ipa-latinhewan-034",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah hiu putih besar (great white shark)?",
+      "options": [
+        "Carcharodon carcharias",
+        "Galeocerdo cuvier",
+        "Sphyrna mokarran",
+        "Rhincodon typus"
+      ],
+      "answer": "Carcharodon carcharias",
+      "explanation": "Carcharodon carcharias adalah nama ilmiah hiu putih besar."
+    },
+    {
+      "id": "ipa-latinhewan-035",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah kupu-kupu monarch, terkenal karena migrasi jarak jauhnya?",
+      "options": [
+        "Danaus plexippus",
+        "Papilio machaon",
+        "Danaus chrysippus",
+        "Morpho peleides"
+      ],
+      "answer": "Danaus plexippus",
+      "explanation": "Danaus plexippus adalah nama ilmiah kupu-kupu monarch, terkenal karena migrasi tahunan jarak jauh di Amerika Utara."
+    },
+    {
+      "id": "ipa-latinhewan-036",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah semut rangrang (weaver ant), semut penghasil kroto?",
+      "options": [
+        "Oecophylla smaragdina",
+        "Lasius niger",
+        "Solenopsis invicta",
+        "Camponotus japonicus"
+      ],
+      "answer": "Oecophylla smaragdina",
+      "explanation": "Oecophylla smaragdina adalah nama ilmiah semut rangrang, dikenal luas di Indonesia sebagai penghasil kroto."
+    },
+    {
+      "id": "ipa-latinhewan-037",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah landak Jawa (Sunda porcupine)?",
+      "options": [
+        "Hystrix javanica",
+        "Hystrix brachyura",
+        "Atherurus macrourus",
+        "Trichys fasciculata"
+      ],
+      "answer": "Hystrix javanica",
+      "explanation": "Hystrix javanica adalah nama ilmiah landak Jawa, salah satu spesies landak asli Indonesia."
+    },
+    {
+      "id": "ipa-latinhewan-038",
+      "subcategory": "nama_latin_hewan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah trenggiling sunda (Sunda pangolin), mamalia bersisik yang kini terancam punah?",
+      "options": [
+        "Manis javanica",
+        "Manis pentadactyla",
+        "Smutsia gigantea",
+        "Manis crassicaudata"
+      ],
+      "answer": "Manis javanica",
+      "explanation": "Manis javanica adalah nama ilmiah trenggiling sunda, mamalia bersisik asli Asia Tenggara yang berstatus kritis terancam punah."
+    },
+    {
+      "id": "ipa-latintumbuhan-011",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama genus ilmiah untuk tanaman kantong semar, tumbuhan karnivora khas Indonesia?",
+      "options": [
+        "Nepenthes",
+        "Drosera",
+        "Dionaea",
+        "Sarracenia"
+      ],
+      "answer": "Nepenthes",
+      "explanation": "Nepenthes adalah genus tumbuhan kantong semar, banyak spesiesnya endemik di Indonesia (Kalimantan & Sumatra)."
+    },
+    {
+      "id": "ipa-latintumbuhan-012",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah tanaman teh?",
+      "options": [
+        "Camellia sinensis",
+        "Camellia japonica",
+        "Thea assamica",
+        "Ilex paraguariensis"
+      ],
+      "answer": "Camellia sinensis",
+      "explanation": "Camellia sinensis adalah nama ilmiah tanaman teh."
+    },
+    {
+      "id": "ipa-latintumbuhan-013",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah kopi arabika?",
+      "options": [
+        "Coffea arabica",
+        "Coffea canephora",
+        "Coffea liberica",
+        "Theobroma cacao"
+      ],
+      "answer": "Coffea arabica",
+      "explanation": "Coffea arabica adalah nama ilmiah kopi arabika, salah satu spesies kopi paling banyak dibudidayakan."
+    },
+    {
+      "id": "ipa-latintumbuhan-014",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah kakao/coklat?",
+      "options": [
+        "Theobroma cacao",
+        "Coffea arabica",
+        "Theobroma bicolor",
+        "Herrania balaensis"
+      ],
+      "answer": "Theobroma cacao",
+      "explanation": "Theobroma cacao adalah nama ilmiah pohon kakao, sumber biji coklat."
+    },
+    {
+      "id": "ipa-latintumbuhan-015",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah pohon karet, penghasil getah lateks?",
+      "options": [
+        "Hevea brasiliensis",
+        "Ficus elastica",
+        "Manihot glaziovii",
+        "Castilla elastica"
+      ],
+      "answer": "Hevea brasiliensis",
+      "explanation": "Hevea brasiliensis adalah nama ilmiah pohon karet penghasil lateks utama dunia, meski aslinya dari Brasil kini banyak dibudidayakan di Asia Tenggara."
+    },
+    {
+      "id": "ipa-latintumbuhan-016",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah kelapa sawit?",
+      "options": [
+        "Elaeis guineensis",
+        "Cocos nucifera",
+        "Elaeis oleifera",
+        "Areca catechu"
+      ],
+      "answer": "Elaeis guineensis",
+      "explanation": "Elaeis guineensis adalah nama ilmiah kelapa sawit, sumber minyak sawit."
+    },
+    {
+      "id": "ipa-latintumbuhan-017",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah tebu?",
+      "options": [
+        "Saccharum officinarum",
+        "Sorghum bicolor",
+        "Zea mays",
+        "Saccharum spontaneum"
+      ],
+      "answer": "Saccharum officinarum",
+      "explanation": "Saccharum officinarum adalah nama ilmiah tebu, sumber utama gula pasir."
+    },
+    {
+      "id": "ipa-latintumbuhan-018",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sulit",
+      "question": "Apa nama ilmiah bambu betung, salah satu jenis bambu raksasa di Indonesia?",
+      "options": [
+        "Dendrocalamus asper",
+        "Bambusa vulgaris",
+        "Gigantochloa apus",
+        "Phyllostachys edulis"
+      ],
+      "answer": "Dendrocalamus asper",
+      "explanation": "Dendrocalamus asper (bambu betung) adalah salah satu jenis bambu berukuran besar yang umum di Indonesia."
+    },
+    {
+      "id": "ipa-latintumbuhan-019",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah cengkeh?",
+      "options": [
+        "Syzygium aromaticum",
+        "Myristica fragrans",
+        "Cinnamomum verum",
+        "Piper nigrum"
+      ],
+      "answer": "Syzygium aromaticum",
+      "explanation": "Syzygium aromaticum adalah nama ilmiah cengkeh, rempah asli Kepulauan Maluku."
+    },
+    {
+      "id": "ipa-latintumbuhan-020",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah pala, rempah asli Kepulauan Banda yang dulu sangat berharga di perdagangan dunia?",
+      "options": [
+        "Myristica fragrans",
+        "Syzygium aromaticum",
+        "Piper nigrum",
+        "Elettaria cardamomum"
+      ],
+      "answer": "Myristica fragrans",
+      "explanation": "Myristica fragrans adalah nama ilmiah pala, rempah asli Kepulauan Banda, Maluku."
+    },
+    {
+      "id": "ipa-latintumbuhan-021",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah durian?",
+      "options": [
+        "Durio zibethinus",
+        "Artocarpus heterophyllus",
+        "Nephelium lappaceum",
+        "Garcinia mangostana"
+      ],
+      "answer": "Durio zibethinus",
+      "explanation": "Durio zibethinus adalah nama ilmiah durian, buah tropis yang dijuluki 'raja buah'."
+    },
+    {
+      "id": "ipa-latintumbuhan-022",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah salak?",
+      "options": [
+        "Salacca zalacca",
+        "Nephelium lappaceum",
+        "Durio zibethinus",
+        "Garcinia mangostana"
+      ],
+      "answer": "Salacca zalacca",
+      "explanation": "Salacca zalacca adalah nama ilmiah salak, buah asli Indonesia dengan kulit bersisik."
+    },
+    {
+      "id": "ipa-latintumbuhan-023",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah anggrek bulan (Phalaenopsis), salah satu bunga nasional Indonesia?",
+      "options": [
+        "Phalaenopsis amabilis",
+        "Vanda tricolor",
+        "Dendrobium bigibbum",
+        "Cattleya labiata"
+      ],
+      "answer": "Phalaenopsis amabilis",
+      "explanation": "Phalaenopsis amabilis (anggrek bulan) adalah salah satu dari tiga bunga nasional Indonesia, dijuluki 'puspa pesona'."
+    },
+    {
+      "id": "ipa-latintumbuhan-024",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah melati putih, bunga yang dijuluki 'puspa bangsa' di Indonesia?",
+      "options": [
+        "Jasminum sambac",
+        "Jasminum officinale",
+        "Michelia champaca",
+        "Plumeria rubra"
+      ],
+      "answer": "Jasminum sambac",
+      "explanation": "Jasminum sambac (melati putih) adalah bunga yang dijuluki 'puspa bangsa', salah satu bunga nasional Indonesia."
+    },
+    {
+      "id": "ipa-latintumbuhan-025",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "sedang",
+      "question": "Apa nama ilmiah eceng gondok, tumbuhan air yang mudah menutupi permukaan perairan?",
+      "options": [
+        "Eichhornia crassipes",
+        "Pistia stratiotes",
+        "Salvinia molesta",
+        "Hydrilla verticillata"
+      ],
+      "answer": "Eichhornia crassipes",
+      "explanation": "Eichhornia crassipes adalah nama ilmiah eceng gondok, tumbuhan air yang bisa tumbuh sangat cepat hingga dianggap gulma invasif."
+    },
+    {
+      "id": "ipa-latintumbuhan-026",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah singkong/ubi kayu?",
+      "options": [
+        "Manihot esculenta",
+        "Ipomoea batatas",
+        "Colocasia esculenta",
+        "Dioscorea alata"
+      ],
+      "answer": "Manihot esculenta",
+      "explanation": "Manihot esculenta adalah nama ilmiah singkong/ubi kayu."
+    },
+    {
+      "id": "ipa-latintumbuhan-027",
+      "subcategory": "nama_latin_tumbuhan",
+      "difficulty": "mudah",
+      "question": "Apa nama ilmiah kedelai?",
+      "options": [
+        "Glycine max",
+        "Vigna radiata",
+        "Arachis hypogaea",
+        "Phaseolus vulgaris"
+      ],
+      "answer": "Glycine max",
+      "explanation": "Glycine max adalah nama ilmiah kedelai, sumber utama tempe dan tahu."
+    }
+  ]
+}

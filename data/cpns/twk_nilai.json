@@ -1,0 +1,138 @@
+{
+  "section": "TWK",
+  "note": "Integritas, bela negara, nasionalisme, bahasa negara.",
+  "questions": [
+    {
+      "id": "twk-n-001", "subcategory": "integritas", "difficulty": "sulit", "materi": ["integritas_antikorupsi"],
+      "question": "Menurut UU Tipikor, penerima gratifikasi yang berhubungan dengan jabatan dapat terbebas dari ancaman pidana suap apabila melaporkannya kepada KPK paling lambat...",
+      "options": ["7 hari kerja sejak gratifikasi diterima", "14 hari kerja sejak gratifikasi diterima", "30 hari kerja sejak gratifikasi diterima", "30 hari kalender sejak gratifikasi diterima", "60 hari kerja sejak gratifikasi diterima"],
+      "answer": "30 hari kerja sejak gratifikasi diterima",
+      "pembahasan": {
+        "inti": "Pasal 12C UU No. 20/2001: ketentuan Pasal 12B (gratifikasi dianggap suap) tidak berlaku bila penerima melaporkannya kepada KPK paling lambat 30 hari KERJA sejak tanggal diterima. Dalam praktik, instansi sering mewajibkan laporan melalui UPG lebih cepat, tetapi batas undang-undangnya tetap 30 hari kerja.",
+        "analisis": ["Tujuh hari kerja adalah batas laporan dari UPG instansi ke KPK di sebagian aturan internal, bukan batas undang-undang.", "Bukan ketentuan UU.", "", "Jebakan: yang dipakai hari KERJA, bukan kalender.", "Bukan ketentuan UU."],
+        "kunci_ingat": "Gratifikasi → lapor KPK ≤ 30 hari KERJA (Pasal 12C)."
+      }
+    },
+    {
+      "id": "twk-n-002", "subcategory": "integritas", "difficulty": "sulit", "materi": ["integritas_antikorupsi"],
+      "question": "Seorang auditor menemukan atasannya memalsukan laporan perjalanan dinas. Meski diancam tidak akan mendapat promosi, ia tetap menuliskan temuan itu apa adanya dalam laporan audit. Nilai integritas yang PALING menonjol adalah...",
+      "options": ["Kerja keras", "Berani", "Sederhana", "Peduli", "Mandiri"],
+      "answer": "Berani",
+      "pembahasan": {
+        "inti": "Inti kasus ini adalah menghadapi tekanan dan risiko pribadi (promosi terancam) demi kebenaran, yaitu nilai BERANI. Kejujuran juga terlihat, tetapi kejujuran tidak tersedia sebagai opsi, dan unsur yang paling khas di sini adalah keberanian menghadapi ancaman.",
+        "analisis": ["Kerja keras berarti tekun dan pantang menyerah dalam tugas; tidak menonjol di sini.", "", "Sederhana berarti tidak bergaya hidup mewah.", "Peduli berarti empati terhadap sesama atau lingkungan.", "Mandiri berarti tidak bergantung pada orang lain; tidak relevan dengan ancaman atasan."],
+        "kunci_ingat": "Ada ANCAMAN/RISIKO tetapi tetap bertindak benar = BERANI."
+      }
+    },
+    {
+      "id": "twk-n-003", "subcategory": "integritas", "difficulty": "sulit", "materi": ["integritas_antikorupsi"],
+      "question": "Seorang kepala seksi pengadaan diminta kepala dinas untuk 'membantu' perusahaan milik adik iparnya dalam tender. Tindakan yang PALING tepat sesuai prinsip integritas adalah...",
+      "options": ["Membantu secara diam-diam asalkan harga penawaran tetap wajar", "Menolak dengan sopan, menyatakan adanya konflik kepentingan, dan menjalankan tender sesuai prosedur serta melaporkannya melalui saluran pengaduan resmi bila tekanan berlanjut", "Mengundurkan diri dari jabatan agar tidak terlibat", "Menyebarkan rekaman percakapan ke media sosial agar publik tahu", "Membatalkan seluruh tender agar tidak ada yang diuntungkan"],
+      "answer": "Menolak dengan sopan, menyatakan adanya konflik kepentingan, dan menjalankan tender sesuai prosedur serta melaporkannya melalui saluran pengaduan resmi bila tekanan berlanjut",
+      "pembahasan": {
+        "inti": "Pola jawaban integritas terbaik: menolak dengan santun, tetap menjalankan prosedur yang adil, dan menggunakan saluran resmi (WBS/APIP/pengawas) bila perlu. Benturan kepentingan dalam pengadaan termasuk salah satu kelompok tindak pidana korupsi.",
+        "analisis": ["Membantu diam-diam tetap merupakan benturan kepentingan, sekalipun harga wajar.", "", "Mengundurkan diri adalah sikap menghindar dan tidak menyelesaikan masalah.", "Memviralkan sebelum jalur resmi melanggar etika dan bisa melanggar hukum.", "Membatalkan tender tanpa dasar merugikan negara dan pihak lain."],
+        "kunci_ingat": "Tolak + prosedur + saluran resmi. Hindari opsi ekstrem (kabur, viral, batal total)."
+      }
+    },
+    {
+      "id": "twk-n-004", "subcategory": "integritas", "difficulty": "sedang", "materi": ["integritas_antikorupsi"],
+      "question": "Akronim nilai dasar ASN 'BerAKHLAK' terdiri atas...",
+      "options": ["Berintegritas, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif", "Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif", "Berorientasi pelayanan, Amanah, Kreatif, Humanis, Loyal, Aktif, Kooperatif", "Bertanggung jawab, Adil, Komitmen, Harmonis, Lugas, Andal, Kompeten", "Berorientasi hasil, Akuntabel, Kompeten, Humanis, Loyal, Adaptif, Komunikatif"],
+      "answer": "Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif",
+      "pembahasan": {
+        "inti": "BerAKHLAK diluncurkan pada 2021 (SE MenPANRB No. 20/2021) dan kemudian ditegaskan dalam UU No. 20/2023 tentang ASN: Berorientasi pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif.",
+        "analisis": ["Huruf 'Ber' adalah Berorientasi pelayanan, bukan Berintegritas.", "", "Amanah, Kreatif, dan Humanis bukan bagian akronim.", "Rumusan karangan.", "Berorientasi HASIL dan Komunikatif keliru."],
+        "kunci_ingat": "Ber-A-K-H-L-A-K: pelayanan, Akuntabel, Kompeten, Harmonis, Loyal, Adaptif, Kolaboratif."
+      }
+    },
+    {
+      "id": "twk-n-005", "subcategory": "bela_negara", "difficulty": "sulit", "materi": ["bela_negara"],
+      "question": "Berikut ini yang BUKAN termasuk lima nilai dasar bela negara menurut UU No. 23 Tahun 2019 adalah...",
+      "options": ["Cinta tanah air", "Sadar berbangsa dan bernegara", "Setia pada Pancasila sebagai ideologi negara", "Rela berkorban untuk bangsa dan negara", "Wajib mengikuti pendidikan militer"],
+      "answer": "Wajib mengikuti pendidikan militer",
+      "pembahasan": {
+        "inti": "Lima nilai dasar bela negara: cinta tanah air; sadar berbangsa dan bernegara; setia pada Pancasila sebagai ideologi negara; rela berkorban untuk bangsa dan negara; serta kemampuan awal bela negara. Pendidikan militer tidak diwajibkan; Komponen Cadangan bersifat sukarela.",
+        "analisis": ["Termasuk nilai dasar.", "Termasuk nilai dasar.", "Termasuk nilai dasar.", "Termasuk nilai dasar.", ""],
+        "kunci_ingat": "Nilai ke-5 = 'kemampuan awal bela negara', bukan wajib militer."
+      }
+    },
+    {
+      "id": "twk-n-006", "subcategory": "bela_negara", "difficulty": "sulit", "materi": ["bela_negara"],
+      "question": "Seorang ASN menerima pesan berantai berisi klaim provokatif tentang suatu kelompok etnis menjelang pemilu. Wujud bela negara yang paling tepat adalah...",
+      "options": ["Meneruskan pesan ke grup kantor agar rekan kerja waspada", "Memverifikasi kebenarannya melalui sumber resmi, tidak menyebarkan, dan melaporkan konten provokatif lewat kanal aduan resmi", "Membalas pesan dengan konten tandingan yang sama provokatifnya", "Menghapus pesan tanpa melakukan apa pun karena bukan urusan ASN", "Menyerahkan sepenuhnya kepada aparat keamanan tanpa ikut menjaga ruang digital"],
+      "answer": "Memverifikasi kebenarannya melalui sumber resmi, tidak menyebarkan, dan melaporkan konten provokatif lewat kanal aduan resmi",
+      "pembahasan": {
+        "inti": "Disinformasi bernuansa SARA adalah ancaman nonmiliter terhadap persatuan. Bela negara di ranah digital berarti literasi informasi (cek fakta), tidak ikut menyebarkan, dan melaporkan secara proporsional, sekaligus menjaga netralitas ASN menjelang pemilu.",
+        "analisis": ["Meneruskan berarti ikut menyebarkan hoaks.", "", "Konten tandingan yang provokatif memperkeruh suasana.", "Bersikap pasif tidak mencerminkan kepedulian bela negara.", "Bela negara adalah hak dan kewajiban setiap warga, bukan hanya aparat."],
+        "kunci_ingat": "Hoaks: Saring – Jangan sebar – Lapor."
+      }
+    },
+    {
+      "id": "twk-n-007", "subcategory": "nasionalisme", "difficulty": "sulit", "materi": ["nasionalisme"],
+      "question": "Sikap yang menganggap bangsa sendiri paling unggul sambil merendahkan bangsa lain disebut...",
+      "options": ["Patriotisme", "Chauvinisme", "Kosmopolitanisme", "Primordialisme", "Etnosentrisme"],
+      "answer": "Chauvinisme",
+      "pembahasan": {
+        "inti": "Chauvinisme adalah nasionalisme berlebihan yang mengagungkan bangsa sendiri dan merendahkan bangsa lain. Nasionalisme Indonesia menolaknya karena sejalan dengan Sila 2 (hormat kepada bangsa lain).",
+        "analisis": ["Patriotisme adalah rela berkorban demi bangsa, tanpa merendahkan bangsa lain.", "", "Kosmopolitanisme memandang diri sebagai warga dunia.", "Primordialisme adalah keterikatan berlebihan pada ikatan asal (suku, daerah, agama) di DALAM bangsa.", "Etnosentrisme menilai budaya lain dengan ukuran budaya kelompok sendiri (konteks suku/budaya, bukan bangsa-negara)."],
+        "kunci_ingat": "Merendahkan BANGSA lain = chauvinisme; menilai BUDAYA lain dengan ukuran sendiri = etnosentrisme."
+      }
+    },
+    {
+      "id": "twk-n-008", "subcategory": "bahasa_negara", "difficulty": "sulit", "materi": ["bahasa_negara"],
+      "question": "Kalimat berikut yang paling efektif adalah...",
+      "options": ["Bagi para peserta yang terlambat diwajibkan untuk melapor ke panitia.", "Para hadirin sekalian dimohon untuk berdiri.", "Peserta yang terlambat wajib melapor kepada panitia.", "Meskipun hujan deras, tetapi peserta tetap hadir tepat waktu.", "Waktu dan tempat kami persilakan kepada Bapak Gubernur."],
+      "answer": "Peserta yang terlambat wajib melapor kepada panitia.",
+      "pembahasan": {
+        "inti": "Kalimat efektif memiliki subjek yang jelas, hemat, logis, dan memakai konjungsi yang tepat. Opsi C memiliki subjek (peserta yang terlambat), predikat (wajib melapor), dan keterangan yang jelas tanpa kata mubazir.",
+        "analisis": ["Kalimat tidak bersubjek karena diawali preposisi 'bagi'; 'para … diwajibkan untuk' juga boros.", "Pleonasme: 'para' dan 'sekalian' sama-sama bermakna jamak.", "", "Konjungsi ganda 'meskipun … tetapi' membuat kalimat rancu.", "Tidak logis: yang dipersilakan adalah orangnya, bukan waktu dan tempat."],
+        "kunci_ingat": "Cek: preposisi di awal (subjek hilang), pleonasme, konjungsi ganda, kelogisan."
+      }
+    },
+    {
+      "id": "twk-n-009", "subcategory": "bahasa_negara", "difficulty": "sulit", "materi": ["bahasa_negara"],
+      "question": "Kelompok kata berikut yang SELURUHNYA baku menurut KBBI adalah...",
+      "options": ["Analisa, resiko, praktek, apotik", "Analisis, risiko, praktik, apotek", "Analisis, resiko, praktik, apotik", "Analisa, risiko, praktek, apotek", "Analisis, risiko, praktek, apotek"],
+      "answer": "Analisis, risiko, praktik, apotek",
+      "pembahasan": {
+        "inti": "Bentuk baku: analisis (bukan analisa), risiko (bukan resiko), praktik (bukan praktek), dan apotek (bukan apotik).",
+        "analisis": ["Keempatnya tidak baku.", "", "'Resiko' dan 'apotik' tidak baku.", "'Analisa' dan 'praktek' tidak baku.", "Pengecoh: hanya 'praktek' yang tidak baku."],
+        "kunci_ingat": "Analisis · risiko · praktik · apotek · kualitas · jadwal · hierarki · silakan."
+      }
+    },
+    {
+      "id": "twk-n-010", "subcategory": "bahasa_negara", "difficulty": "sulit", "materi": ["bahasa_negara"],
+      "question": "Penulisan huruf kapital yang tepat terdapat pada kalimat...",
+      "options": ["Ia diangkat menjadi Gubernur pada tahun lalu.", "Pertemuan itu dihadiri Gubernur Jawa Barat.", "Kami berlibur ke Pulau terindah di timur Indonesia.", "Setiap Presiden wajib menjalankan UUD.", "Ayah saya bekerja sebagai Dokter Spesialis."],
+      "answer": "Pertemuan itu dihadiri Gubernur Jawa Barat.",
+      "pembahasan": {
+        "inti": "Huruf kapital dipakai pada nama jabatan yang diikuti nama orang, nama instansi, atau nama tempat yang menunjuk jabatan tertentu (misalnya Gubernur Jawa Barat). Jabatan yang tidak merujuk pada orang atau tempat tertentu ditulis dengan huruf kecil.",
+        "analisis": ["'Gubernur' di sini tidak merujuk jabatan tertentu, jadi harus 'gubernur'.", "", "'Pulau' tidak diikuti nama diri, jadi harus 'pulau'.", "'Setiap presiden' bersifat umum, jadi huruf kecil.", "'Dokter spesialis' adalah nama profesi umum, jadi huruf kecil."],
+        "kunci_ingat": "Kapital jika jabatan + nama/instansi/tempat tertentu."
+      }
+    },
+    {
+      "id": "twk-n-011", "subcategory": "nasionalisme", "difficulty": "sulit", "materi": ["nasionalisme", "ham_pasal_kunci"],
+      "question": "Sebuah BUMN menghadapi pilihan antara mengimpor komponen yang 15% lebih murah atau membeli produk lokal ber-TKDN tinggi yang memenuhi standar mutu. Sikap yang paling mencerminkan nasionalisme ekonomi sesuai Pasal 33 UUD 1945 adalah...",
+      "options": ["Mengimpor seluruh komponen karena efisiensi adalah prioritas utama", "Mengutamakan produk lokal ber-TKDN sesuai ketentuan preferensi harga pengadaan, sambil mendorong peningkatan efisiensi produsen lokal", "Melarang seluruh impor tanpa mempertimbangkan kualitas", "Menunda pembelian hingga harga produk lokal sama dengan impor", "Menyerahkan keputusan kepada vendor asing agar netral"],
+      "answer": "Mengutamakan produk lokal ber-TKDN sesuai ketentuan preferensi harga pengadaan, sambil mendorong peningkatan efisiensi produsen lokal",
+      "pembahasan": {
+        "inti": "Nasionalisme ekonomi yang konstitusional bersifat rasional: produk dalam negeri yang memenuhi standar diutamakan (P3DN, preferensi harga TKDN) tanpa mengorbankan mutu dan kepastian hukum. Produsen lokal juga perlu didorong menjadi lebih efisien.",
+        "analisis": ["Efisiensi semata mengabaikan kemandirian ekonomi.", "", "Proteksi buta tanpa mempertimbangkan mutu adalah sikap ekstrem.", "Menunda merugikan layanan dan tidak menyelesaikan masalah.", "Menyerahkan keputusan ke vendor asing adalah konflik kepentingan."],
+        "kunci_ingat": "Nasionalisme ekonomi = utamakan produk lokal yang layak, bukan antiasing."
+      }
+    },
+    {
+      "id": "twk-n-012", "subcategory": "bela_negara", "difficulty": "sedang", "materi": ["bela_negara", "ham_pasal_kunci"],
+      "question": "Sistem pertahanan negara Indonesia yang melibatkan seluruh warga negara, wilayah, dan sumber daya nasional, sebagaimana diatur Pasal 30 ayat (2) UUD 1945, disebut...",
+      "options": ["Wawasan Nusantara", "Sishankamrata", "Ketahanan Nasional", "Dwifungsi ABRI", "Komponen Cadangan"],
+      "answer": "Sishankamrata",
+      "pembahasan": {
+        "inti": "Pasal 30 ayat (2): usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta (Sishankamrata) oleh TNI dan Polri sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung.",
+        "analisis": ["Wawasan Nusantara adalah cara pandang (geopolitik).", "", "Ketahanan Nasional adalah kondisi dinamis (geostrategi).", "Dwifungsi ABRI adalah doktrin Orde Baru yang sudah dihapus.", "Komponen Cadangan adalah salah satu unsur pertahanan (UU 23/2019), bukan nama sistemnya."],
+        "kunci_ingat": "Pasal 30 (2) = Sishankamrata."
+      }
+    }
+  ]
+}

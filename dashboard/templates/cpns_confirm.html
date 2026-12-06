@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% block title %}Konfirmasi selesai · {{ st.title }}{% endblock %}
+{% block content %}
+{% include "_cpns_style.html" %}
+<div class="cpns-wrap">
+  <div class="card" style="text-align:center">
+    <div style="font-size:2.4rem">📝</div>
+    <h2 style="margin:6px 0">Akhiri {{ st.title }}?</h2>
+    <p class="muted">Setelah diakhiri, jawaban tidak bisa diubah lagi. Skor dan pembahasan lengkap langsung ditampilkan.</p>
+    <div class="score-grid" style="margin:16px 0; text-align:left">
+      <div class="score-card"><div class="muted">Dijawab</div><div class="big" style="color:var(--good)">{{ st.answers|length - kosong }}</div></div>
+      <div class="score-card"><div class="muted">Kosong</div><div class="big" style="color:var(--bad)">{{ kosong }}</div></div>
+      <div class="score-card"><div class="muted">Ditandai ragu-ragu</div><div class="big" style="color:var(--warn)">{{ ragu }}</div></div>
+      {% if remaining is not none %}
+      <div class="score-card"><div class="muted">Sisa waktu</div><div class="big">{{ remaining // 60 }}:{{ '%02d' % (remaining % 60) }}</div></div>
+      {% endif %}
+    </div>
+    {% if kosong %}<p style="color:var(--bad); font-weight:600">Masih ada {{ kosong }} soal kosong. Pada SKD tidak ada pengurangan nilai, jadi sebaiknya semua soal diisi.</p>{% endif %}
+    <div class="cpns-actions" style="justify-content:center">
+      <a class="btn btn-secondary" href="{{ url_for('cpns.soal', i=st.get('current', 0)) }}">← Kembali periksa</a>
+      <form method="post" action="{{ url_for('cpns.selesai') }}" style="margin:0">
+        <button class="btn" type="submit">Ya, akhiri & lihat hasil</button>
+      </form>
+    </div>
+  </div>
+</div>
+{% endblock %}

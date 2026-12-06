@@ -1,0 +1,204 @@
+{
+  "section": "TWK",
+  "note": "1965–sekarang: G30S, transisi, Orde Baru, Reformasi, pemilu & presiden.",
+  "questions": [
+    {
+      "id": "twk-s4-001", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["g30s_transisi"],
+      "question": "Isi Tritura yang disuarakan KAMI dan kesatuan aksi lainnya pada 10 Januari 1966 adalah...",
+      "options": ["Bubarkan PKI, bubarkan MPRS, turunkan Soekarno", "Bubarkan PKI, rombak Kabinet Dwikora, turunkan harga", "Adili Soekarno, bubarkan Kabinet Dwikora, turunkan harga", "Bubarkan PKI, bubarkan DPR-GR, kembali ke UUD 1945", "Tumpas G30S, bentuk kabinet baru, nasionalisasi perusahaan asing"],
+      "answer": "Bubarkan PKI, rombak Kabinet Dwikora, turunkan harga",
+      "pembahasan": {
+        "inti": "Tritura: (1) bubarkan PKI beserta ormasnya; (2) perombakan (retool) Kabinet Dwikora dari unsur-unsur G30S/PKI; (3) turunkan harga. Krisis ekonomi pasca-sanering 1965 membuat tuntutan ketiga sangat populer.",
+        "analisis": ["Tuntutan menurunkan Soekarno tidak ada dalam Tritura.", "", "Tuntutannya merombak, bukan membubarkan, kabinet.", "DPR-GR tidak dituntut dibubarkan.", "Rumusan karangan."],
+        "kunci_ingat": "Tritura: PKI – kabinet (dirombak) – harga."
+      }
+    },
+    {
+      "id": "twk-s4-002", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["g30s_transisi"],
+      "question": "Tiga perwira tinggi yang menemui Presiden Soekarno di Istana Bogor sehingga lahir Supersemar adalah...",
+      "options": ["Soeharto, A.H. Nasution, Ahmad Yani", "Basuki Rachmat, M. Jusuf, Amirmachmud", "Sarwo Edhie Wibowo, Kemal Idris, Amirmachmud", "M. Jusuf, Ali Moertopo, Benny Moerdani", "Umar Wirahadikusumah, Basuki Rachmat, Sarwo Edhie"],
+      "answer": "Basuki Rachmat, M. Jusuf, Amirmachmud",
+      "pembahasan": {
+        "inti": "Pada 11 Maret 1966, Mayjen Basuki Rachmat, Brigjen M. Jusuf, dan Brigjen Amirmachmud menemui Soekarno di Bogor. Lahirlah Surat Perintah Sebelas Maret kepada Letjen Soeharto untuk mengambil tindakan yang dianggap perlu demi keamanan.",
+        "analisis": ["Ahmad Yani sudah gugur dalam G30S.", "", "Sarwo Edhie (RPKAD) dan Kemal Idris berperan di lapangan, bukan pembawa Supersemar.", "Ali Moertopo dan Benny Moerdani adalah tokoh intelijen Orde Baru.", "Bukan kombinasi yang tepat."],
+        "kunci_ingat": "Supersemar: BaJuAm — Basuki, Jusuf, Amirmachmud."
+      }
+    },
+    {
+      "id": "twk-s4-003", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["g30s_transisi"],
+      "question": "Ketetapan MPRS yang mencabut kekuasaan pemerintahan negara dari Presiden Soekarno dan mengangkat Soeharto sebagai Pejabat Presiden adalah...",
+      "options": ["Tap MPRS No. IX/MPRS/1966", "Tap MPRS No. XXV/MPRS/1966", "Tap MPRS No. XXXIII/MPRS/1967", "Tap MPRS No. III/MPRS/1963", "Tap MPR No. II/MPR/1978"],
+      "answer": "Tap MPRS No. XXXIII/MPRS/1967",
+      "pembahasan": {
+        "inti": "Setelah pidato Nawaksara dan pelengkapnya ditolak, Sidang Istimewa MPRS (Maret 1967) menetapkan Tap XXXIII/MPRS/1967: mencabut kekuasaan Soekarno dan mengangkat Soeharto sebagai Pejabat Presiden. Soeharto dilantik sebagai Presiden penuh pada 27 Maret 1968.",
+        "analisis": ["Tap IX/1966 mengukuhkan Supersemar.", "Tap XXV/1966 membubarkan PKI dan melarang ajaran komunisme.", "", "Tap III/1963 mengangkat Soekarno sebagai presiden seumur hidup.", "Tap II/1978 tentang P4."],
+        "kunci_ingat": "IX/66 Supersemar · XXV/66 larang PKI · XXXIII/67 cabut kekuasaan Soekarno."
+      }
+    },
+    {
+      "id": "twk-s4-004", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["orde_baru"],
+      "question": "Fusi (penyederhanaan) partai politik tahun 1973 menghasilkan PPP. Partai yang BUKAN merupakan unsur pembentuk PPP adalah...",
+      "options": ["Nahdlatul Ulama", "Parmusi", "PSII", "Perti", "Parkindo"],
+      "answer": "Parkindo",
+      "pembahasan": {
+        "inti": "PPP merupakan fusi partai-partai Islam: NU, Parmusi, PSII, dan Perti. PDI merupakan fusi PNI, Parkindo, Partai Katolik, IPKI, dan Murba.",
+        "analisis": ["Unsur PPP.", "Unsur PPP.", "Unsur PPP.", "Unsur PPP.", ""],
+        "kunci_ingat": "PPP = partai Islam · PDI = nasionalis + Kristen/Katolik (PNI, Parkindo, Katolik, IPKI, Murba)."
+      }
+    },
+    {
+      "id": "twk-s4-005", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["orde_baru", "pemilu_ri"],
+      "question": "Pemilu pertama pada masa Orde Baru diselenggarakan tahun ... dan diikuti ... kontestan.",
+      "options": ["1966; 3", "1971; 10", "1971; 3", "1977; 10", "1973; 48"],
+      "answer": "1971; 10",
+      "pembahasan": {
+        "inti": "Pemilu 1971 (3 Juli 1971) diikuti 10 kontestan (9 partai dan Golkar) dan dimenangkan Golkar. Setelah fusi 1973, pemilu 1977–1997 hanya diikuti tiga kontestan: PPP, Golkar, dan PDI.",
+        "analisis": ["Tahun 1966 belum ada pemilu.", "", "Tiga kontestan berlaku sejak 1977.", "Tahun 1977 hanya tiga kontestan.", "48 partai adalah peserta Pemilu 1999."],
+        "kunci_ingat": "1971 = 10 · 1977–1997 = 3 · 1999 = 48."
+      }
+    },
+    {
+      "id": "twk-s4-006", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["orde_baru"],
+      "question": "Wakil Presiden pertama yang mendampingi Presiden Soeharto (masa jabatan 1973–1978) adalah...",
+      "options": ["Adam Malik", "Sri Sultan Hamengkubuwono IX", "Umar Wirahadikusumah", "Try Sutrisno", "B.J. Habibie"],
+      "answer": "Sri Sultan Hamengkubuwono IX",
+      "pembahasan": {
+        "inti": "Pada periode 1968–1973 jabatan wakil presiden kosong. Wapres era Soeharto berturut-turut: HB IX (1973–78), Adam Malik (1978–83), Umar Wirahadikusumah (1983–88), Sudharmono (1988–93), Try Sutrisno (1993–98), dan B.J. Habibie (Maret–Mei 1998).",
+        "analisis": ["Adam Malik adalah wapres kedua (1978–1983).", "", "Umar adalah wapres ketiga.", "Try adalah wapres kelima.", "Habibie adalah wapres terakhir era Soeharto."],
+        "kunci_ingat": "Urutan wapres Soeharto: HB IX – Adam Malik – Umar – Sudharmono – Try – Habibie."
+      }
+    },
+    {
+      "id": "twk-s4-007", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["orde_baru"],
+      "question": "Kebijakan Orde Baru yang mewajibkan Pancasila sebagai satu-satunya asas bagi partai politik dan organisasi kemasyarakatan diatur melalui...",
+      "options": ["Tap MPR No. II/MPR/1978 tentang P4", "UU No. 3 Tahun 1985 dan UU No. 8 Tahun 1985", "Dekrit Presiden 5 Juli 1959", "Tap MPRS No. XXV/MPRS/1966", "UU No. 2 Tahun 2008 tentang Partai Politik"],
+      "answer": "UU No. 3 Tahun 1985 dan UU No. 8 Tahun 1985",
+      "pembahasan": {
+        "inti": "Asas tunggal Pancasila diwajibkan melalui UU No. 3/1985 (perubahan UU Parpol dan Golkar) dan UU No. 8/1985 tentang Organisasi Kemasyarakatan. Sebelumnya, P4 (Tap II/MPR/1978) menjadi pedoman penghayatan Pancasila yang dibina BP7.",
+        "analisis": ["Tap II/1978 mengatur P4 (penghayatan), bukan asas tunggal organisasi.", "", "Dekrit 1959 kembali ke UUD 1945.", "Tap XXV/1966 melarang PKI.", "UU Parpol era Reformasi."],
+        "kunci_ingat": "Asas tunggal = UU 3/1985 + UU 8/1985."
+      }
+    },
+    {
+      "id": "twk-s4-008", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["orde_baru"],
+      "question": "Peristiwa Malari pada 15 Januari 1974 terjadi bersamaan dengan kunjungan...",
+      "options": ["Presiden AS Richard Nixon", "Perdana Menteri Jepang Kakuei Tanaka", "Ratu Inggris Elizabeth II", "Presiden Filipina Ferdinand Marcos", "Sekjen PBB Kurt Waldheim"],
+      "answer": "Perdana Menteri Jepang Kakuei Tanaka",
+      "pembahasan": {
+        "inti": "Malari (Malapetaka Lima Belas Januari) adalah demonstrasi mahasiswa menentang dominasi modal asing, terutama Jepang, yang berujung kerusuhan saat PM Kakuei Tanaka berkunjung ke Jakarta.",
+        "analisis": ["Bukan Nixon.", "", "Bukan Ratu Elizabeth.", "Bukan Marcos.", "Bukan Waldheim."],
+        "kunci_ingat": "Malari 1974 = protes modal asing (Jepang)."
+      }
+    },
+    {
+      "id": "twk-s4-009", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["orde_baru"],
+      "question": "Pernyataan yang TIDAK tepat mengenai kebijakan luar negeri awal Orde Baru adalah...",
+      "options": ["Indonesia kembali menjadi anggota PBB pada 1966", "Konfrontasi dengan Malaysia diakhiri", "Indonesia turut memprakarsai berdirinya ASEAN pada 1967", "Indonesia memperkuat Poros Jakarta–Peking", "Indonesia menjalin kembali hubungan dengan negara Barat untuk bantuan ekonomi melalui IGGI"],
+      "answer": "Indonesia memperkuat Poros Jakarta–Peking",
+      "pembahasan": {
+        "inti": "Orde Baru meluruskan politik bebas aktif yang condong ke Blok Timur: kembali ke PBB (28 September 1966), mengakhiri konfrontasi (Agustus 1966), mendirikan ASEAN (8 Agustus 1967), dan membuka bantuan Barat lewat IGGI. Hubungan diplomatik dengan RRT justru dibekukan pada 1967.",
+        "analisis": ["Tepat.", "Tepat.", "Tepat.", "", "Tepat; IGGI dibentuk 1967."],
+        "kunci_ingat": "Poros Jakarta–Peking = Demokrasi Terpimpin; dibekukan di era Orde Baru."
+      }
+    },
+    {
+      "id": "twk-s4-010", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["reformasi"],
+      "question": "Kebijakan B.J. Habibie berikut yang paling berpengaruh terhadap keutuhan wilayah Indonesia adalah...",
+      "options": ["Pemberian kebebasan pers melalui UU No. 40 Tahun 1999", "Pembebasan tahanan politik Orde Baru", "Penyelenggaraan jajak pendapat di Timor Timur tahun 1999", "Pelaksanaan Pemilu 1999 dengan 48 partai", "Pemisahan Polri dari ABRI"],
+      "answer": "Penyelenggaraan jajak pendapat di Timor Timur tahun 1999",
+      "pembahasan": {
+        "inti": "Habibie menawarkan opsi otonomi luas atau merdeka bagi Timor Timur. Jajak pendapat 30 Agustus 1999 dimenangkan pihak prokemerdekaan (±78,5%), sehingga Timor Timur lepas dan kemudian menjadi Timor Leste (2002). Laporan pertanggungjawaban Habibie ditolak MPR, antara lain karena isu ini.",
+        "analisis": ["Kebijakan penting bagi demokrasi, tetapi tidak menyangkut keutuhan wilayah.", "Berdampak pada HAM, bukan wilayah.", "", "Berdampak pada demokrasi.", "Pemisahan Polri dimulai 1999, tetapi tidak menyangkut wilayah."],
+        "kunci_ingat": "Habibie → jajak pendapat Timtim (30 Agustus 1999) → Timor Leste."
+      }
+    },
+    {
+      "id": "twk-s4-011", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["reformasi", "pemilu_ri"],
+      "question": "Presiden Republik Indonesia pertama yang dipilih secara langsung oleh rakyat adalah...",
+      "options": ["Abdurrahman Wahid", "Megawati Soekarnoputri", "Susilo Bambang Yudhoyono", "B.J. Habibie", "Joko Widodo"],
+      "answer": "Susilo Bambang Yudhoyono",
+      "pembahasan": {
+        "inti": "Amandemen ketiga (2001) mengatur pemilihan presiden secara langsung (Pasal 6A). Pilpres langsung pertama (2004) dimenangkan SBY–JK dalam putaran kedua (20 September 2004).",
+        "analisis": ["Gus Dur dipilih MPR (1999).", "Megawati naik dari wapres lewat Sidang Istimewa MPR (2001).", "", "Habibie naik karena Soeharto mengundurkan diri (1998).", "Jokowi dipilih langsung, tetapi pada 2014."],
+        "kunci_ingat": "Pilpres langsung pertama = 2004 = SBY–JK."
+      }
+    },
+    {
+      "id": "twk-s4-012", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pemilu_ri"],
+      "question": "Pemilu yang untuk pertama kalinya menyelenggarakan pemilihan legislatif dan pemilihan presiden secara serentak pada hari yang sama adalah Pemilu...",
+      "options": ["2004", "2009", "2014", "2019", "2024"],
+      "answer": "2019",
+      "pembahasan": {
+        "inti": "Putusan MK No. 14/PUU-XI/2013 menyatakan pemilu legislatif dan presiden harus serentak, berlaku mulai 2019. Pemilu 17 April 2019 menjadi pemilu serentak pertama (DPR, DPD, DPRD, dan Presiden–Wapres).",
+        "analisis": ["Tahun 2004 legislatif (April) dan pilpres (Juli/September) terpisah.", "Tahun 2009 masih terpisah.", "Tahun 2014 masih terpisah (putusan MK baru berlaku 2019).", "", "Tahun 2024 juga serentak, tetapi bukan yang pertama."],
+        "kunci_ingat": "Serentak pertama = 2019."
+      }
+    },
+    {
+      "id": "twk-s4-013", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pemilu_ri"],
+      "question": "Pasangan pemenang pemilu legislatif yang tepat adalah...",
+      "options": ["1999 – Partai Golkar", "2004 – Partai Golkar", "2009 – PDI Perjuangan", "2014 – Partai Demokrat", "1971 – PNI"],
+      "answer": "2004 – Partai Golkar",
+      "pembahasan": {
+        "inti": "Pemenang pemilu legislatif: 1999 PDI-P; 2004 Golkar (meski presidennya SBY dari Demokrat); 2009 Partai Demokrat; 2014, 2019, dan 2024 PDI-P; 1971 Golkar.",
+        "analisis": ["Tahun 1999 dimenangkan PDI-P.", "", "Tahun 2009 dimenangkan Partai Demokrat.", "Tahun 2014 dimenangkan PDI-P.", "Tahun 1971 dimenangkan Golkar; PNI sudah melemah."],
+        "kunci_ingat": "99 PDIP · 04 Golkar · 09 Demokrat · 14-19-24 PDIP."
+      }
+    },
+    {
+      "id": "twk-s4-014", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["reformasi"],
+      "question": "Presiden Abdurrahman Wahid diberhentikan dari jabatannya pada 23 Juli 2001. Mekanisme yang digunakan adalah...",
+      "options": ["Putusan Mahkamah Konstitusi atas usul DPR", "Sidang Istimewa MPR", "Referendum nasional", "Mosi tidak percaya DPR yang langsung berlaku", "Pengunduran diri sukarela"],
+      "answer": "Sidang Istimewa MPR",
+      "pembahasan": {
+        "inti": "Setelah memorandum DPR (kasus Bulog dan Brunei) dan Dekrit Presiden yang membekukan MPR/DPR, MPR menggelar Sidang Istimewa pada 23 Juli 2001, memberhentikan Gus Dur, dan mengangkat Megawati sebagai Presiden.",
+        "analisis": ["MK baru dibentuk pada 2003; pemberhentian Gus Dur terjadi sebelum ada mekanisme pemakzulan melalui MK.", "", "Tidak ada referendum.", "Dalam sistem presidensial, mosi DPR tidak langsung menjatuhkan presiden.", "Gus Dur tidak mengundurkan diri."],
+        "kunci_ingat": "Gus Dur → Sidang Istimewa MPR 2001 (sebelum MK ada)."
+      }
+    },
+    {
+      "id": "twk-s4-015", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["reformasi"],
+      "question": "Agenda reformasi 1998 yang BUKAN merupakan tuntutan mahasiswa adalah...",
+      "options": ["Amandemen UUD 1945", "Penghapusan dwifungsi ABRI", "Pemberantasan KKN", "Otonomi daerah yang seluas-luasnya", "Penerapan kembali GBHN sebagai satu-satunya haluan negara"],
+      "answer": "Penerapan kembali GBHN sebagai satu-satunya haluan negara",
+      "pembahasan": {
+        "inti": "Enam agenda reformasi: amandemen UUD 1945, penghapusan dwifungsi ABRI, penegakan supremasi hukum dan HAM serta pemberantasan KKN, otonomi daerah seluas-luasnya, kebebasan pers, dan kehidupan demokrasi. GBHN justru ditiadakan setelah amandemen (presiden membawa visi-misi sendiri; kini RPJPN).",
+        "analisis": ["Agenda reformasi.", "Agenda reformasi.", "Agenda reformasi.", "Agenda reformasi.", ""],
+        "kunci_ingat": "Setelah amandemen, GBHN ditiadakan (diganti RPJPN/RPJMN)."
+      }
+    },
+    {
+      "id": "twk-s4-016", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["g30s_transisi"],
+      "question": "Perwira pertama (bukan jenderal) yang gugur dalam peristiwa G30S karena dikira A.H. Nasution adalah...",
+      "options": ["Kolonel Katamso", "Letnan Satu Pierre Andreas Tendean", "Brigjen D.I. Panjaitan", "Letkol Sugiyono", "AIP Karel Satsuit Tubun"],
+      "answer": "Letnan Satu Pierre Andreas Tendean",
+      "pembahasan": {
+        "inti": "Lettu Pierre Tendean, ajudan Jenderal Nasution, mengaku sebagai Nasution sehingga diculik dan dibunuh. Brigadir Polisi (anumerta AIP) K.S. Tubun, pengawal rumah Wakil PM J. Leimena, juga gugur. Katamso dan Sugiyono gugur di Yogyakarta.",
+        "analisis": ["Katamso gugur di Yogyakarta, bukan karena dikira Nasution.", "", "Panjaitan adalah jenderal yang menjadi sasaran.", "Sugiyono gugur di Yogyakarta.", "K.S. Tubun adalah polisi pengawal rumah Leimena."],
+        "kunci_ingat": "Tendean = ajudan yang 'menggantikan' Nasution."
+      }
+    },
+    {
+      "id": "twk-s4-017", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["orde_baru"],
+      "question": "Pengakuan FAO atas keberhasilan Indonesia mencapai swasembada beras diberikan pada tahun...",
+      "options": ["1969", "1974", "1984", "1985", "1997"],
+      "answer": "1985",
+      "pembahasan": {
+        "inti": "Indonesia mencapai swasembada beras pada 1984. Presiden Soeharto menerima penghargaan dan berpidato di Konferensi FAO di Roma pada November 1985.",
+        "analisis": ["Tahun dimulainya Repelita I.", "Tahun Malari.", "Tahun tercapainya swasembada, bukan tahun penghargaan FAO. Inilah jebakan utamanya.", "", "Tahun krisis moneter."],
+        "kunci_ingat": "Swasembada 1984 → penghargaan FAO 1985."
+      }
+    },
+    {
+      "id": "twk-s4-018", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["reformasi"],
+      "question": "Urutan presiden Indonesia beserta wakilnya yang TEPAT adalah...",
+      "options": ["Abdurrahman Wahid – Hamzah Haz", "Megawati Soekarnoputri – Hamzah Haz", "Susilo Bambang Yudhoyono – Ma'ruf Amin", "Joko Widodo – Boediono", "B.J. Habibie – Try Sutrisno"],
+      "answer": "Megawati Soekarnoputri – Hamzah Haz",
+      "pembahasan": {
+        "inti": "Pasangan yang benar: Gus Dur–Megawati (1999–2001), Megawati–Hamzah Haz (2001–2004), SBY–JK (2004–2009), SBY–Boediono (2009–2014), Jokowi–JK (2014–2019), Jokowi–Ma'ruf Amin (2019–2024), Prabowo–Gibran (2024–). Habibie tidak didampingi wapres.",
+        "analisis": ["Wapres Gus Dur adalah Megawati.", "", "Ma'ruf Amin adalah wapres Jokowi.", "Boediono adalah wapres SBY.", "Habibie tidak memiliki wapres; Try adalah wapres Soeharto."],
+        "kunci_ingat": "Habibie = presiden tanpa wapres."
+      }
+    }
+  ]
+}

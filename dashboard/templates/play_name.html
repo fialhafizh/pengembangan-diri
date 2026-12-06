@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero" style="margin-top:8px">
+  <div>
+    <h2>Siapa nama kamu? 👋</h2>
+    <p>Pakai nama yang sama dengan yang kamu isi/gunakan di bot Telegram supaya riwayat & statistiknya tergabung jadi satu.</p>
+  </div>
+</div>
+<div class="card">
+  <form method="post" action="/play/name">
+    <label for="name">Nama</label>
+    <input type="text" id="name" name="name" required autofocus placeholder="Nama kamu" style="width:100%">
+    <div style="margin-top:18px">
+      <button class="btn btn-lg" type="submit">Lanjut →</button>
+    </div>
+  </form>
+</div>
+{% endblock %}

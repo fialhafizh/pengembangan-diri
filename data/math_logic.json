@@ -1,0 +1,411 @@
+{
+  "category": "math_logic",
+  "questions": [
+    {
+      "id": "ml-aritmatika-001",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sedang",
+      "question": "Sebuah perusahaan memiliki 12.500 karyawan. 32% bekerja di departemen produksi, dan 18% bekerja di departemen pemasaran. Berapa total karyawan di kedua departemen tersebut?",
+      "options": [
+        "6.250",
+        "5.000",
+        "6.500",
+        "7.000"
+      ],
+      "answer": "6.250",
+      "explanation": "32% + 18% = 50% dari 12.500 = 6.250 karyawan."
+    },
+    {
+      "id": "ml-aritmatika-002",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "mudah",
+      "question": "Sebuah toko memberikan diskon 30% untuk barang seharga Rp250.000. Berapa harga barang tersebut setelah diskon?",
+      "options": [
+        "Rp175.000",
+        "Rp150.000",
+        "Rp180.000",
+        "Rp200.000"
+      ],
+      "answer": "Rp175.000",
+      "explanation": "Diskon 30% dari 250.000 = 75.000. Harga setelah diskon = 250.000 - 75.000 = 175.000."
+    },
+    {
+      "id": "ml-aritmatika-003",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sedang",
+      "question": "Harga sebuah produk naik dari Rp80.000 menjadi Rp100.000. Berapa persen kenaikan harganya?",
+      "options": [
+        "25%",
+        "20%",
+        "30%",
+        "40%"
+      ],
+      "answer": "25%",
+      "explanation": "Kenaikan = 20.000. Persentase = (20.000 / 80.000) x 100% = 25%."
+    },
+    {
+      "id": "ml-aritmatika-004",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sedang",
+      "question": "4 orang pekerja dapat menyelesaikan sebuah pekerjaan dalam 18 hari. Jika pekerja ditambah menjadi 6 orang, berapa hari yang dibutuhkan (asumsi kecepatan kerja sama)?",
+      "options": [
+        "12 hari",
+        "10 hari",
+        "14 hari",
+        "16 hari"
+      ],
+      "answer": "12 hari",
+      "explanation": "Total kerja = 4 x 18 = 72 orang-hari. Dengan 6 pekerja: 72 / 6 = 12 hari."
+    },
+    {
+      "id": "ml-aritmatika-005",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "mudah",
+      "question": "2 buku harganya Rp40.000. Berapa harga 5 buku dengan harga satuan yang sama?",
+      "options": [
+        "Rp100.000",
+        "Rp80.000",
+        "Rp90.000",
+        "Rp120.000"
+      ],
+      "answer": "Rp100.000",
+      "explanation": "Harga per buku = 40.000 / 2 = 20.000. Harga 5 buku = 5 x 20.000 = 100.000."
+    },
+    {
+      "id": "ml-aritmatika-006",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sedang",
+      "question": "Perbandingan jumlah pensil Andi dan Budi adalah 3:2. Jika Andi punya 12 pensil, berapa pensil yang dimiliki Budi?",
+      "options": [
+        "8",
+        "6",
+        "4",
+        "10"
+      ],
+      "answer": "8",
+      "explanation": "3 bagian = 12, maka 1 bagian = 4. Budi (2 bagian) = 2 x 4 = 8 pensil."
+    },
+    {
+      "id": "ml-aritmatika-007",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "mudah",
+      "question": "5 orang pekerja dapat menyelesaikan sebuah proyek dalam 20 hari. Jika pekerja ditambah menjadi 10 orang, berapa hari yang dibutuhkan?",
+      "options": [
+        "10 hari",
+        "5 hari",
+        "15 hari",
+        "20 hari"
+      ],
+      "answer": "10 hari",
+      "explanation": "Total kerja = 5 x 20 = 100 orang-hari. Dengan 10 pekerja: 100 / 10 = 10 hari."
+    },
+    {
+      "id": "ml-aritmatika-008",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "mudah",
+      "question": "Uang sebesar Rp250.000 dibagi rata ke 5 orang. Berapa yang diterima tiap orang?",
+      "options": [
+        "Rp50.000",
+        "Rp40.000",
+        "Rp45.000",
+        "Rp55.000"
+      ],
+      "answer": "Rp50.000",
+      "explanation": "250.000 / 5 = 50.000 per orang."
+    },
+    {
+      "id": "ml-aritmatika-009",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "mudah",
+      "question": "Seorang penjual online mendapat keuntungan 25% dari harga beli setiap produk. Jika harga beli Rp100.000, berapa harga jualnya?",
+      "options": [
+        "Rp125.000",
+        "Rp100.000",
+        "Rp150.000",
+        "Rp175.000"
+      ],
+      "answer": "Rp125.000",
+      "explanation": "Keuntungan = 25% x 100.000 = 25.000. Harga jual = 100.000 + 25.000 = 125.000."
+    },
+    {
+      "id": "ml-aritmatika-010",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "mudah",
+      "question": "Sebuah mobil menempuh jarak 240 km dengan kecepatan rata-rata 60 km/jam. Berapa lama waktu tempuhnya?",
+      "options": [
+        "4 jam",
+        "2 jam",
+        "3 jam",
+        "5 jam"
+      ],
+      "answer": "4 jam",
+      "explanation": "Waktu = jarak / kecepatan = 240 / 60 = 4 jam."
+    },
+    {
+      "id": "ml-aritmatika-011",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sedang",
+      "question": "Sebuah restoran menampung 60 orang per waktu makan, dengan 3 shift melayani total 240 orang per hari. Berapa orang yang dilayani tiap shift jika dibagi rata?",
+      "options": [
+        "80 orang",
+        "70 orang",
+        "90 orang",
+        "100 orang"
+      ],
+      "answer": "80 orang",
+      "explanation": "240 orang dibagi 3 shift = 80 orang per shift."
+    },
+    {
+      "id": "ml-aritmatika-012",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sulit",
+      "question": "Seseorang menabung 25% dari uangnya sebesar Rp500.000 setiap bulan. Berapa total tabungan setelah 5 bulan (tanpa bunga)?",
+      "options": [
+        "Rp625.000",
+        "Rp500.000",
+        "Rp562.500",
+        "Rp750.000"
+      ],
+      "answer": "Rp625.000",
+      "explanation": "Tabungan per bulan = 25% x 500.000 = 125.000. Setelah 5 bulan = 5 x 125.000 = 625.000."
+    },
+    {
+      "id": "ml-aritmatika-013",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sedang",
+      "question": "Jika 60% dari suatu bilangan adalah 9.000, maka bilangan tersebut adalah?",
+      "options": [
+        "15.000",
+        "12.000",
+        "18.000",
+        "20.000"
+      ],
+      "answer": "15.000",
+      "explanation": "Bilangan = 9.000 / 60% = 9.000 / 0,6 = 15.000."
+    },
+    {
+      "id": "ml-aritmatika-014",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sulit",
+      "question": "Sebuah gedung memiliki 9 lantai dengan 10 ruangan per lantai, masing-masing diisi rata-rata 6 orang. Ditambah 3 lantai khusus dengan 8 ruangan per lantai, masing-masing diisi 5 orang. Berapa total kapasitas maksimum gedung tersebut?",
+      "options": [
+        "660 orang",
+        "600 orang",
+        "630 orang",
+        "690 orang"
+      ],
+      "answer": "660 orang",
+      "explanation": "9 lantai biasa: 9 x 10 x 6 = 540 orang. 3 lantai khusus: 3 x 8 x 5 = 120 orang. Total = 540 + 120 = 660 orang."
+    },
+    {
+      "id": "ml-aritmatika-015",
+      "subcategory": "aritmatika_cerita",
+      "difficulty": "sedang",
+      "question": "Sebuah kantor memberi kenaikan gaji 15% dari gaji pokok Rp4.000.000. Berapa gaji pokok setelah kenaikan?",
+      "options": [
+        "Rp4.600.000",
+        "Rp4.400.000",
+        "Rp4.500.000",
+        "Rp4.800.000"
+      ],
+      "answer": "Rp4.600.000",
+      "explanation": "Kenaikan = 15% x 4.000.000 = 600.000. Gaji baru = 4.000.000 + 600.000 = 4.600.000."
+    },
+    {
+      "id": "ml-deret-001",
+      "subcategory": "deret_angka",
+      "difficulty": "sedang",
+      "question": "Lanjutkan deret berikut: 26, 23, 30, 27, 34, 31, …",
+      "options": [
+        "38",
+        "36",
+        "37",
+        "40"
+      ],
+      "answer": "38",
+      "explanation": "Polanya bergantian -3 lalu +7: 26-3=23, 23+7=30, 30-3=27, 27+7=34, 34-3=31, 31+7=38."
+    },
+    {
+      "id": "ml-deret-002",
+      "subcategory": "deret_angka",
+      "difficulty": "sedang",
+      "question": "Lanjutkan deret berikut: 1, 2, 4, 7, 11, 16, …",
+      "options": [
+        "22",
+        "20",
+        "21",
+        "23"
+      ],
+      "answer": "22",
+      "explanation": "Selisih antar angka bertambah 1 setiap langkah: +1, +2, +3, +4, +5, +6, sehingga 16+6=22."
+    },
+    {
+      "id": "ml-deret-003",
+      "subcategory": "deret_angka",
+      "difficulty": "sulit",
+      "question": "Lanjutkan deret berikut: 95, 90, 80, 65, …",
+      "options": [
+        "45",
+        "55",
+        "40",
+        "50"
+      ],
+      "answer": "45",
+      "explanation": "Selisih pengurangan bertambah 5 tiap langkah: -5, -10, -15, -20, sehingga 65-20=45."
+    },
+    {
+      "id": "ml-deret-004",
+      "subcategory": "deret_angka",
+      "difficulty": "sulit",
+      "question": "Lanjutkan deret berikut: 13, 18, 25, 34, 45, …",
+      "options": [
+        "58",
+        "56",
+        "57",
+        "60"
+      ],
+      "answer": "58",
+      "explanation": "Selisih antar angka adalah bilangan ganjil berurutan yang bertambah: +5, +7, +9, +11, +13, sehingga 45+13=58."
+    },
+    {
+      "id": "ml-deret-005",
+      "subcategory": "deret_angka",
+      "difficulty": "sulit",
+      "question": "Lanjutkan deret berikut: 5, 10, 17, 26, 37, …",
+      "options": [
+        "50",
+        "45",
+        "48",
+        "53"
+      ],
+      "answer": "50",
+      "explanation": "Selisih bertambah 2 setiap langkah: +5, +7, +9, +11, +13, sehingga 37+13=50."
+    },
+    {
+      "id": "ml-deret-006",
+      "subcategory": "deret_angka",
+      "difficulty": "sedang",
+      "question": "Lanjutkan deret berikut: 2, 6, 12, 20, 30, …",
+      "options": [
+        "42",
+        "38",
+        "40",
+        "44"
+      ],
+      "answer": "42",
+      "explanation": "Selisih antar angka bertambah 2 setiap langkah: +4, +6, +8, +10, +12, sehingga 30+12=42."
+    },
+    {
+      "id": "ml-deret-007",
+      "subcategory": "deret_angka",
+      "difficulty": "sulit",
+      "question": "Lanjutkan deret berikut: 3, 9, 12, 21, 33, …",
+      "options": [
+        "54",
+        "39",
+        "45",
+        "63"
+      ],
+      "answer": "54",
+      "explanation": "Polanya setiap dua suku dijumlahkan untuk suku berikutnya: 3+9=12, 9+12=21, 12+21=33, 21+33=54."
+    },
+    {
+      "id": "ml-deret-008",
+      "subcategory": "deret_angka",
+      "difficulty": "sedang",
+      "question": "Lanjutkan deret berikut: 11, 22, 44, 88, 176, …",
+      "options": [
+        "352",
+        "264",
+        "308",
+        "396"
+      ],
+      "answer": "352",
+      "explanation": "Polanya kali 2 setiap langkah: 11, 22, 44, 88, 176, 352."
+    },
+    {
+      "id": "ml-deret-009",
+      "subcategory": "deret_angka",
+      "difficulty": "sulit",
+      "question": "Lanjutkan deret berikut: 2, 1, 3, 2, 5, 3, 8, 5, …",
+      "options": [
+        "13",
+        "11",
+        "12",
+        "14"
+      ],
+      "answer": "13",
+      "explanation": "Deret ini adalah dua deret Fibonacci yang diselang-seling (posisi ganjil: 2,3,5,8,13 dan posisi genap: 1,2,3,5), sehingga suku berikutnya adalah 13."
+    },
+    {
+      "id": "ml-deret-010",
+      "subcategory": "deret_angka",
+      "difficulty": "mudah",
+      "question": "Lanjutkan deret berikut: 100, 90, 80, 70, 60, …",
+      "options": [
+        "50",
+        "45",
+        "55",
+        "65"
+      ],
+      "answer": "50",
+      "explanation": "Polanya berkurang 10 setiap langkah, sehingga 60-10=50."
+    },
+    {
+      "id": "ml-logikacerita-001",
+      "subcategory": "logika_cerita",
+      "difficulty": "sedang",
+      "question": "Sebuah kotak berisi 5 bola merah, 3 bola biru, dan 2 bola kuning. Jika diambil satu bola secara acak, berapa peluang terambilnya bola biru?",
+      "options": [
+        "30%",
+        "20%",
+        "50%",
+        "60%"
+      ],
+      "answer": "30%",
+      "explanation": "Peluang = 3/10 x 100% = 30%."
+    },
+    {
+      "id": "ml-logikacerita-002",
+      "subcategory": "logika_cerita",
+      "difficulty": "mudah",
+      "question": "Semua karyawan di sebuah perusahaan telah mengikuti pelatihan kepemimpinan. Rian adalah karyawan di perusahaan tersebut. Pernyataan yang pasti benar adalah?",
+      "options": [
+        "Rian telah mengikuti pelatihan kepemimpinan",
+        "Rian mungkin mengikuti pelatihan",
+        "Rian tidak mengikuti pelatihan",
+        "Tidak bisa disimpulkan"
+      ],
+      "answer": "Rian telah mengikuti pelatihan kepemimpinan",
+      "explanation": "Karena semua karyawan telah mengikuti pelatihan dan Rian adalah karyawan, maka Rian pasti telah mengikutinya."
+    },
+    {
+      "id": "ml-logikacerita-003",
+      "subcategory": "logika_cerita",
+      "difficulty": "sedang",
+      "question": "Sebuah produk awalnya berharga Rp200.000 dan mengalami kenaikan harga sebesar 15%. Berapa harga produk setelah kenaikan?",
+      "options": [
+        "Rp230.000",
+        "Rp220.000",
+        "Rp225.000",
+        "Rp235.000"
+      ],
+      "answer": "Rp230.000",
+      "explanation": "Kenaikan = 15% x 200.000 = 30.000. Harga baru = 200.000 + 30.000 = 230.000."
+    },
+    {
+      "id": "ml-logikacerita-004",
+      "subcategory": "logika_cerita",
+      "difficulty": "sedang",
+      "question": "Sebagian dokter adalah penulis. Semua penulis membaca buku. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian dokter membaca buku",
+        "Semua dokter membaca buku",
+        "Tidak ada dokter yang membaca buku",
+        "Semua dokter adalah penulis"
+      ],
+      "answer": "Sebagian dokter membaca buku",
+      "explanation": "Sebagian dokter adalah penulis, dan semua penulis membaca buku, sehingga sebagian dokter (yang penulis itu) membaca buku."
+    }
+  ]
+}

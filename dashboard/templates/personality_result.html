@@ -1,0 +1,39 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero" style="margin-top:8px">
+  <div>
+    <h2>🧭 {{ result.dominant_descriptions | map(attribute="name") | join(" & ") }}</h2>
+    <p>Ini bukan penilaian benar/salah, hanya gambaran kecenderungan gaya kerja yang bisa berbeda tergantung situasi.</p>
+  </div>
+</div>
+
+<h3>Rincian tiap dimensi</h3>
+<div class="card">
+  {% for trait, desc in result.all_descriptions.items() %}
+  <div class="bar-row" title="{{ desc.name }}: {{ result.percentages[trait] }}%">
+    <div class="bar-label">{{ trait }}</div>
+    <div class="bar-track"><div class="bar-fill" style="width: {{ result.percentages[trait] }}%; background: {{ trait_colors[trait] }};"></div></div>
+    <div class="bar-value">{{ result.percentages[trait] }}%</div>
+  </div>
+  {% endfor %}
+</div>
+
+<h3>🌟 Dimensi Paling Menonjol</h3>
+<div class="card">
+  {% for desc in result.dominant_descriptions %}
+  <p style="margin-top:0"><strong>{{ desc.name }}</strong> — {{ desc.description }}</p>
+  {% endfor %}
+</div>
+
+<h3>📋 Semua Dimensi</h3>
+<div class="card">
+  {% for trait, desc in result.all_descriptions.items() %}
+  <p style="margin-bottom: {% if not loop.last %}14{% else %}0{% endif %}px;"><strong>{{ trait }} — {{ desc.name }}</strong><br><span class="muted" style="font-size:0.88rem;">{{ desc.description }}</span></p>
+  {% endfor %}
+</div>
+
+<div class="card" style="display:flex; gap:12px; flex-wrap:wrap;">
+  <a class="btn" href="/play/personality">Coba Lagi 🔁</a>
+  <a class="btn btn-secondary" href="/">Lihat Statistik</a>
+</div>
+{% endblock %}

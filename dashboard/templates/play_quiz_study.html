@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+  <span class="badge badge-cat cat-{{ category_key }}">{{ category_icon }} {{ category_label }}</span>
+  <span class="badge">Soal {{ index + 1 }}/{{ total }} &middot; {{ q.difficulty | capitalize }}</span>
+</div>
+
+<div class="bar-track" style="height:8px; margin-bottom:16px;">
+  <div class="bar-fill" style="width: {{ (index / total * 100) }}%; background: var(--brand-1);"></div>
+</div>
+
+<div class="card" style="text-align:center;">
+  <p class="muted" style="margin-top:0; font-size:0.9rem;">🧠 HAFALKAN sebaik mungkin, soal akan muncul otomatis setelah waktu habis</p>
+  <div style="font-size:1.4rem; font-weight:700; letter-spacing:0.02em; padding:20px 10px; background:var(--surface-2); border-radius:12px; margin:10px 0;">
+    {{ q.study_content }}
+  </div>
+  <div class="timer-bar" style="margin-bottom:12px;"><div class="timer-fill" id="studyTimerFill" style="background:var(--good);"></div></div>
+  <a class="btn btn-block" href="/play/quiz" id="continueLink">Sudah Hafal, Lanjut ➡️</a>
+</div>
+
+<script>
+(function () {
+  var studySeconds = {{ q.study_seconds }};
+  var remaining = studySeconds;
+  var fill = document.getElementById('studyTimerFill');
+  var timer = setInterval(function () {
+    remaining -= 0.2;
+    var pct = Math.max(0, (remaining / studySeconds) * 100);
+    fill.style.width = pct + '%';
+    if (remaining <= 0) {
+      clearInterval(timer);
+      window.location.href = '/play/quiz';
+    }
+  }, 200);
+})();
+</script>
+{% endblock %}

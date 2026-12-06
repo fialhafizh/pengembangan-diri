@@ -1,0 +1,73 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+  <span class="badge badge-cat cat-{{ category_key }}">{{ category_icon }} {{ category_label }}</span>
+  <span class="badge">Soal {{ index + 1 }}/{{ total }} &middot; {{ q.difficulty | capitalize }}</span>
+</div>
+
+<div class="bar-track" style="height:8px; margin-bottom:16px;">
+  <div class="bar-fill" style="width: {{ ((index) / total * 100) }}%; background: var(--brand-1);"></div>
+</div>
+
+<div class="timer-bar"><div class="timer-fill" id="timerFill"></div></div>
+
+<div class="card">
+  {% if q.type == 'image' %}
+    {% if q.prompt_image %}
+    <img class="quiz-img" src="/play/quiz/image/prompt" alt="Pola soal">
+    {% endif %}
+    <p style="font-size:1.05rem; margin-top:0">{{ q.question }}</p>
+    <img class="quiz-img" src="/play/quiz/image/options" alt="Opsi jawaban">
+    <form method="post" action="/play/quiz/answer" id="answerForm">
+      <input type="hidden" name="timeout" id="timeoutField" value="0">
+      <div style="display:flex; gap:10px; flex-wrap:wrap;">
+        {% for letter in ['A', 'B', 'C', 'D'] %}
+        <button class="option-btn" style="width:auto; min-width:70px; text-align:center; flex:1;" type="submit" name="choice" value="{{ letter }}">{{ letter }}</button>
+        {% endfor %}
+      </div>
+    </form>
+  {% elif q.type == 'image_text' %}
+    <img class="quiz-img" src="/play/quiz/image/prompt" alt="Gambar soal">
+    <p style="font-size:1.05rem; margin-top:0">{{ q.question }}</p>
+    <form method="post" action="/play/quiz/answer" id="answerForm">
+      <input type="hidden" name="timeout" id="timeoutField" value="0">
+      {% for opt in q.options %}
+      <button class="option-btn" type="submit" name="choice" value="{{ loop.index0 }}">{{ opt }}</button>
+      {% endfor %}
+    </form>
+  {% else %}
+    <p style="font-size:1.05rem; margin-top:0">{{ q.question }}</p>
+    <form method="post" action="/play/quiz/answer" id="answerForm">
+      <input type="hidden" name="timeout" id="timeoutField" value="0">
+      {% for opt in q.options %}
+      <button class="option-btn" type="submit" name="choice" value="{{ loop.index0 }}">{{ opt }}</button>
+      {% endfor %}
+    </form>
+  {% endif %}
+</div>
+
+<script>
+(function () {
+  var timeLimit = {{ time_limit }};
+  var remaining = timeLimit;
+  var fill = document.getElementById('timerFill');
+  var timeoutField = document.getElementById('timeoutField');
+  var form = document.getElementById('answerForm');
+  var timer = setInterval(function () {
+    remaining -= 1;
+    var pct = Math.max(0, (remaining / timeLimit) * 100);
+    fill.style.width = pct + '%';
+    if (pct <= 20) {
+      fill.style.background = 'var(--bad)';
+    } else if (pct <= 50) {
+      fill.style.background = 'var(--warn)';
+    }
+    if (remaining <= 0) {
+      clearInterval(timer);
+      timeoutField.value = '1';
+      form.submit();
+    }
+  }, 1000);
+})();
+</script>
+{% endblock %}

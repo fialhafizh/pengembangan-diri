@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+{% block content %}
+<h2 style="margin-top:8px; text-align:center;">Sesi Selesai! 🎉</h2>
+
+{% set ring_color = 'var(--good)' if summary.score >= 80 else ('var(--warn)' if summary.score >= 50 else 'var(--bad)') %}
+<div class="card">
+  <div class="score-ring" style="background: conic-gradient({{ ring_color }} calc({{ summary.score }} * 1%), var(--gridline) 0);">
+    <div class="score-ring-value">
+      <div class="num">{{ summary.score }}%</div>
+      <div class="lbl">Skor akhir</div>
+    </div>
+  </div>
+  <p class="summary-msg">
+    {% if summary.score >= 80 %}
+      🌟 Luar biasa! Pertahankan performanya.
+    {% elif summary.score >= 50 %}
+      💪 Bagus, terus berlatih supaya makin tajam.
+    {% else %}
+      🔥 Jangan menyerah, yuk coba lagi!
+    {% endif %}
+  </p>
+</div>
+
+<div class="tiles">
+  <div class="tile" style="border-left-color: var(--good);">
+    <div class="value">{{ summary.correct }}/{{ summary.total }}</div>
+    <div class="label">Jawaban benar</div>
+  </div>
+  <div class="tile" style="border-left-color: var(--brand-2);">
+    <div class="value">{{ summary.score }}%</div>
+    <div class="label">Skor</div>
+  </div>
+</div>
+
+{% if domain_matrix %}
+<h3>🧠 Matriks Hasil per Domain (format TIU)</h3>
+<div class="card">
+  <p style="margin-top:0"><strong>Skor gaya TIU:</strong> {{ tiu_score }}/{{ tiu_max }} <span class="muted">(tiap jawaban benar = 5 poin, seperti penilaian TIU CPNS asli)</span></p>
+  {% for m in domain_matrix %}
+    {% if m.total > 0 %}
+    <div class="bar-row" title="{{ m.label }}: {{ m.accuracy }}% benar dari {{ m.total }} soal">
+      <div class="bar-label">{{ m.label }}</div>
+      <div class="bar-track"><div class="bar-fill" style="width: {{ m.accuracy }}%; background: var(--series-5);"></div></div>
+      <div class="bar-value">{{ m.accuracy }}% ({{ m.correct }}/{{ m.total }})</div>
+    </div>
+    {% endif %}
+  {% endfor %}
+  <p class="muted" style="font-size:0.8rem; margin:12px 0 0;">
+    Catatan: ini format latihan bergaya TIU (Verbal, Numerik, Figural), BUKAN skor IQ standar (deviation IQ, mean 100/SD 15), karena tidak ada sampel norma pembanding seperti tes psikometri resmi (WAIS-IV, Raven's Progressive Matrices, dsb). Anggap saja sebagai peta kekuatan dan kelemahan relatif antar domain.
+  </p>
+</div>
+{% endif %}
+
+<div class="card" style="display:flex; gap:12px; flex-wrap:wrap;">
+  <a class="btn" href="/play">Main Lagi 🔁</a>
+  <a class="btn btn-secondary" href="/">Lihat Statistik</a>
+</div>
+{% endblock %}

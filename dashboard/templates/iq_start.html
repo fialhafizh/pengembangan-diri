@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero" style="margin-top:8px">
+  <div>
+    <h2>🧠 Tes IQ (format TIU)</h2>
+    <p>35 soal tetap, terbagi 3 domain seperti TIU (Tes Intelegensia Umum) yang dipakai di seleksi CPNS/BUMN: Verbal, Numerik, dan Figural. Tidak ada pilihan kesulitan atau jumlah soal karena levelnya sudah campuran seperti tes aslinya.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Catatan penting</h3>
+  <p class="muted">
+    Ini format LATIHAN bergaya TIU (skor per domain + skor gaya TIU: benar x5), <strong>bukan tes IQ standar</strong>.
+    Skor IQ yang sah (deviation IQ, mean 100/SD 15) hanya bisa dihitung dari sampel norma ribuan orang yang diuji
+    dalam kondisi terkontrol, dan kami tidak memiliki data itu. Anggap hasilnya sebagai peta kekuatan/kelemahan
+    relatif antar domain, bukan angka IQ.
+  </p>
+  <form method="post" action="/play/iq/start">
+    <button class="btn btn-lg" type="submit">Mulai Tes IQ 🚀</button>
+  </form>
+</div>
+
+<a href="/play">&laquo; Kembali ke menu kuis</a>
+{% endblock %}

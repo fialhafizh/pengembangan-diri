@@ -1,0 +1,89 @@
+{% extends "base.html" %}
+{% block title %}Hasil · {{ st.title }}{% endblock %}
+{% block content %}
+{% include "_cpns_style.html" %}
+<div class="cpns-wrap">
+  <div class="hero" style="margin-top:8px">
+    <div>
+      <h2>Hasil {{ st.title }}</h2>
+      <p>Durasi pengerjaan {{ st.duration // 60 }} menit {{ st.duration % 60 }} detik. Nilai SKD: benar ×5, salah atau kosong 0.</p>
+    </div>
+  </div>
+
+  <div class="score-grid">
+    {% for s in sections %}
+    {% set r = res[s] %}
+    <div class="score-card">
+      <div style="display:flex; justify-content:space-between; align-items:center">
+        <b>{{ s }}</b>
+        <span class="pill {{ 'ok' if r.lulus else 'no' }}">{{ 'Memenuhi ambang' if r.lulus else 'Di bawah ambang' }}</span>
+      </div>
+      <div class="big">{{ r.skor }}<span class="muted" style="font-size:1rem"> / {{ r.maks }}</span></div>
+      <div class="muted">{{ r.benar }} benar dari {{ r.total }} soal · ambang batas {{ r.ambang }}</div>
+      <div class="bar-track" style="margin-top:8px"><div class="bar-fill" style="width: {{ (r.skor / r.maks * 100) if r.maks else 0 }}%; background: {{ 'var(--good)' if r.lulus else 'var(--bad)' }}"></div></div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="card" style="margin-top:16px">
+    <h3 style="margin-top:0">Peta kekuatan per topik</h3>
+    <p class="muted" style="margin-top:-6px">Diurutkan dari yang paling lemah. Fokuskan latihan berikutnya pada topik merah.</p>
+    {% for r in per_sub %}
+    <div class="bar-row">
+      <div class="bar-label">{{ r.section }} · {{ r.label }}</div>
+      <div class="bar-track"><div class="bar-fill" style="width: {{ r.pct }}%; background: {{ 'var(--good)' if r.pct >= 70 else ('var(--warn)' if r.pct >= 50 else 'var(--bad)') }}"></div></div>
+      <div class="bar-value">{{ r.benar }}/{{ r.total }}</div>
+    </div>
+    {% endfor %}
+  </div>
+
+  <div class="cpns-actions">
+    <form method="post" action="{{ url_for('cpns.baru') }}" style="margin:0"><button class="btn" type="submit">Latihan lagi</button></form>
+    <a class="btn btn-secondary" href="{{ url_for('cpns.materi') }}">📘 Buka ringkasan materi</a>
+  </div>
+
+  <h3 style="margin-top:26px">Pembahasan semua soal</h3>
+  <div class="filter-bar" id="filters">
+    <button class="btn btn-secondary active" data-f="all">Semua ({{ review|length }})</button>
+    <button class="btn btn-secondary" data-f="wrong">Salah/kosong ({{ review|rejectattr('ok')|list|length }})</button>
+    <button class="btn btn-secondary" data-f="ragu">Ragu-ragu ({{ review|selectattr('ragu')|list|length }})</button>
+    <button class="btn btn-secondary" data-f="ok">Benar ({{ review|selectattr('ok')|list|length }})</button>
+  </div>
+
+  {% for item in review %}
+  {% set q = item.q %}{% set chosen = item.chosen %}
+  <div class="card rv-item" data-ok="{{ 1 if item.ok else 0 }}" data-ragu="{{ 1 if item.ragu else 0 }}">
+    <div class="rv-head">
+      <span><b>No. {{ item.n }}</b> <span class="badge">{{ q.section }} · {{ sub_label(q.subcategory) }}</span></span>
+      <span>
+        {% if item.ragu %}<span class="pill rg">ragu</span>{% endif %}
+        <span class="pill {{ 'ok' if item.ok else 'no' }}">{{ 'Benar' if item.ok else ('Kosong' if chosen is none else 'Salah') }}</span>
+      </span>
+    </div>
+    <p class="cpns-q">{{ q.question }}</p>
+    {% if q.type == 'image' %}
+      {% if q.prompt_image %}<img class="quiz-img" src="{{ url_for('cpns.gambar', i=item.n - 1, which='prompt') }}" alt="Pola soal" loading="lazy">{% endif %}
+      <img class="quiz-img" src="{{ url_for('cpns.gambar', i=item.n - 1, which='options') }}" alt="Opsi" loading="lazy">
+    {% endif %}
+    {% if item.ok %}
+      <details class="pb" style="border:none; padding:0"><summary class="muted">Lihat pembahasan</summary>{% include "_cpns_pembahasan.html" %}</details>
+    {% else %}
+      {% include "_cpns_pembahasan.html" %}
+    {% endif %}
+  </div>
+  {% endfor %}
+</div>
+<script>
+document.querySelectorAll('#filters button').forEach(function (b) {
+  b.addEventListener('click', function () {
+    document.querySelectorAll('#filters button').forEach(function (x) { x.classList.remove('active'); });
+    b.classList.add('active');
+    var f = b.getAttribute('data-f');
+    document.querySelectorAll('.rv-item').forEach(function (el) {
+      var show = f === 'all' || (f === 'ok' && el.dataset.ok === '1') || (f === 'wrong' && el.dataset.ok === '0') || (f === 'ragu' && el.dataset.ragu === '1');
+      el.style.display = show ? '' : 'none';
+    });
+  });
+});
+</script>
+{% endblock %}

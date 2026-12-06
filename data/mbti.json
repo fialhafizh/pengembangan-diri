@@ -1,0 +1,3291 @@
+{
+  "type": "MBTI",
+  "note": "Tes ini terinspirasi dari kerangka MBTI/Jungian typology dan dibuat untuk tujuan refleksi diri, BUKAN instrumen diagnostik klinis. Riset psikometri (mis. laporan National Academy of Sciences 1991, serta McCrae & Costa 1989 di Journal of Personality) menunjukkan keempat dimensinya sebenarnya bersifat kontinu (spektrum), bukan kategori biner yang tegas, dan reliabilitas tes-ulang MBTI tergolong rendah (sebagian orang bisa mendapat tipe berbeda saat mengulang tes). Anggap hasilnya sebagai bahan refleksi dan pembuka diskusi, bukan label permanen atau dasar keputusan penting (rekrutmen, dsb).",
+  "dichotomies": {
+    "EI": {
+      "poles": [
+        "E",
+        "I"
+      ],
+      "items": [
+        [
+          "Ketika bertemu orang baru, kamu biasanya...",
+          "Langsung memulai obrolan",
+          "Menunggu orang lain memulai duluan"
+        ],
+        [
+          "Setelah seharian bersosialisasi dengan banyak orang, kamu merasa...",
+          "Berenergi dan ingin lanjut bersosialisasi",
+          "Lelah dan butuh waktu sendiri untuk memulihkan energi"
+        ],
+        [
+          "Dalam sebuah acara ramai, kamu lebih suka...",
+          "Berkeliling dan mengobrol dengan banyak orang",
+          "Mengobrol mendalam dengan satu-dua orang saja"
+        ],
+        [
+          "Saat mengerjakan tugas kelompok, kamu cenderung...",
+          "Berpikir sambil berbicara dan berdiskusi terbuka",
+          "Memikirkan dulu secara matang sebelum bicara"
+        ],
+        [
+          "Kamu lebih suka menghabiskan akhir pekan dengan...",
+          "Pergi keluar dan bertemu banyak orang",
+          "Di rumah atau tempat tenang bersama sedikit orang"
+        ],
+        [
+          "Ketika punya masalah, kamu lebih suka...",
+          "Membicarakannya dengan orang lain untuk mencari solusi",
+          "Memikirkannya sendiri dulu sebelum cerita ke orang lain"
+        ],
+        [
+          "Dalam rapat/diskusi, kamu cenderung...",
+          "Cepat menyampaikan ide begitu terpikir",
+          "Menyampaikan ide setelah dipikirkan matang-matang"
+        ],
+        [
+          "Secara umum kamu punya...",
+          "Banyak teman dari berbagai kalangan",
+          "Sedikit teman tapi hubungannya dekat dan mendalam"
+        ],
+        [
+          "Di lingkungan kerja baru, kamu biasanya...",
+          "Cepat berbaur dan mengenal banyak rekan kerja",
+          "Butuh waktu untuk merasa nyaman sebelum berbaur"
+        ],
+        [
+          "Kamu merasa lebih nyaman...",
+          "Menjadi pusat perhatian",
+          "Berada di belakang layar/tidak jadi sorotan"
+        ],
+        [
+          "Ketika sedang stres, kamu cenderung...",
+          "Mencari teman untuk mengalihkan pikiran",
+          "Menyendiri untuk menenangkan diri"
+        ],
+        [
+          "Kamu lebih menikmati...",
+          "Bekerja dalam tim yang ramai interaksi",
+          "Bekerja mandiri dengan fokus penuh"
+        ],
+        [
+          "Saat presentasi di depan umum, kamu...",
+          "Merasa bersemangat dan tertantang",
+          "Merasa lebih baik jika sudah mempersiapkan diri sendirian dulu"
+        ],
+        [
+          "Dalam percakapan sehari-hari, kamu lebih sering...",
+          "Berbicara lebih banyak daripada mendengarkan",
+          "Mendengarkan lebih banyak daripada berbicara"
+        ],
+        [
+          "Di grup chat atau media sosial, kamu...",
+          "Aktif merespons dan memulai percakapan",
+          "Lebih sering membaca saja tanpa banyak merespons"
+        ]
+      ],
+      "labels": {
+        "E": "Extraversion (Ekstraversi)",
+        "I": "Introversion (Introversi)"
+      },
+      "descriptions": {
+        "E": "Mendapatkan energi dari interaksi dengan dunia luar dan orang lain.",
+        "I": "Mendapatkan energi dari refleksi dan waktu sendiri."
+      }
+    },
+    "SN": {
+      "poles": [
+        "S",
+        "N"
+      ],
+      "items": [
+        [
+          "Saat mempelajari hal baru, kamu lebih suka...",
+          "Contoh nyata dan langkah-langkah praktis",
+          "Konsep besar dan kemungkinan di baliknya"
+        ],
+        [
+          "Kamu lebih percaya pada...",
+          "Fakta dan pengalaman yang sudah terbukti",
+          "Intuisi dan firasat tentang kemungkinan baru"
+        ],
+        [
+          "Saat membaca instruksi, kamu lebih suka...",
+          "Petunjuk rinci langkah demi langkah",
+          "Gambaran umum dan bebas menemukan caranya sendiri"
+        ],
+        [
+          "Kamu lebih tertarik membicarakan...",
+          "Hal-hal konkret yang terjadi saat ini",
+          "Ide, teori, dan kemungkinan masa depan"
+        ],
+        [
+          "Saat memecahkan masalah, kamu cenderung...",
+          "Menggunakan cara yang sudah terbukti berhasil",
+          "Mencoba pendekatan baru yang belum pernah dicoba"
+        ],
+        [
+          "Kamu lebih suka pekerjaan yang...",
+          "Jelas, terstruktur, dan berbasis prosedur",
+          "Terbuka untuk inovasi dan eksplorasi ide baru"
+        ],
+        [
+          "Ketika bercerita, kamu cenderung...",
+          "Detail dan runtut sesuai kejadian",
+          "Melompat ke inti/makna cerita, kadang lewati detail"
+        ],
+        [
+          "Kamu lebih nyaman dengan...",
+          "Rutinitas dan hal yang sudah dikenal",
+          "Perubahan dan hal-hal baru yang belum dicoba"
+        ],
+        [
+          "Saat menilai sebuah ide, kamu lebih dulu bertanya...",
+          "Apakah ini praktis dan bisa diterapkan sekarang?",
+          "Apakah ini punya potensi besar ke depannya?"
+        ],
+        [
+          "Kamu lebih suka membaca...",
+          "Buku/artikel berbasis fakta dan panduan praktis",
+          "Buku/artikel penuh teori atau fiksi imajinatif"
+        ],
+        [
+          "Ketika merencanakan liburan, kamu...",
+          "Menyusun itinerary detail dan pasti",
+          "Membiarkan rencana fleksibel dan spontan"
+        ],
+        [
+          "Kamu lebih ingin diingat sebagai orang yang...",
+          "Realistis dan dapat diandalkan",
+          "Kreatif dan penuh ide"
+        ],
+        [
+          "Saat rapat kerja, kamu lebih fokus pada...",
+          "Detail teknis dan implementasi",
+          "Visi besar dan arah jangka panjang"
+        ],
+        [
+          "Kamu cenderung lebih memperhatikan...",
+          "Apa yang benar-benar terjadi di depan mata",
+          "Pola tersembunyi dan makna di balik sesuatu"
+        ],
+        [
+          "Ketika belajar keterampilan baru, kamu lebih suka...",
+          "Praktik langsung berulang kali",
+          "Memahami konsep/teori di baliknya terlebih dahulu"
+        ]
+      ],
+      "labels": {
+        "S": "Sensing (Penginderaan)",
+        "N": "Intuition (Intuisi)"
+      },
+      "descriptions": {
+        "S": "Fokus pada fakta konkret, detail, dan pengalaman nyata.",
+        "N": "Fokus pada pola, makna, dan kemungkinan di masa depan."
+      }
+    },
+    "TF": {
+      "poles": [
+        "T",
+        "F"
+      ],
+      "items": [
+        [
+          "Saat mengambil keputusan penting, kamu lebih mengutamakan...",
+          "Logika dan analisis objektif",
+          "Perasaan dan dampaknya pada orang lain"
+        ],
+        [
+          "Ketika teman curhat masalah, kamu cenderung...",
+          "Memberi solusi praktis untuk masalahnya",
+          "Mendengarkan dan memvalidasi perasaannya dulu"
+        ],
+        [
+          "Dalam memberi kritik, kamu lebih...",
+          "Langsung dan berterus terang meski terasa keras",
+          "Berhati-hati memilih kata agar tidak menyakiti"
+        ],
+        [
+          "Kamu menilai sebuah keputusan baik berdasarkan...",
+          "Apakah itu masuk akal dan konsisten",
+          "Apakah itu adil dan selaras dengan nilai-nilai personal"
+        ],
+        [
+          "Saat ada konflik tim, kamu lebih fokus pada...",
+          "Menyelesaikan masalah secara objektif",
+          "Menjaga keharmonisan hubungan antaranggota"
+        ],
+        [
+          "Kamu lebih dianggap sebagai orang yang...",
+          "Tegas dan berprinsip pada logika",
+          "Empatik dan peduli perasaan orang lain"
+        ],
+        [
+          "Ketika harus memberhentikan seseorang dari tim, kamu...",
+          "Fokus pada alasan performa/kebutuhan bisnis",
+          "Sangat mempertimbangkan dampak emosional pada orang itu"
+        ],
+        [
+          "Kamu lebih mudah tersentuh oleh...",
+          "Argumen yang logis dan koheren",
+          "Cerita yang menyentuh perasaan"
+        ],
+        [
+          "Saat berdebat, kamu lebih peduli pada...",
+          "Siapa yang benar secara fakta",
+          "Bagaimana perasaan semua pihak yang terlibat"
+        ],
+        [
+          "Kamu menilai diri sendiri lebih sebagai orang yang...",
+          "Rasional dan objektif",
+          "Hangat dan penuh pertimbangan"
+        ],
+        [
+          "Saat membuat aturan, kamu lebih suka aturan yang...",
+          "Konsisten dan berlaku sama untuk semua",
+          "Fleksibel sesuai situasi dan kondisi tiap orang"
+        ],
+        [
+          "Ketika orang lain marah padamu, kamu lebih dulu...",
+          "Menganalisis apakah keluhannya masuk akal",
+          "Memikirkan bagaimana perasaan orang itu"
+        ],
+        [
+          "Kamu lebih menghargai rekan kerja yang...",
+          "Kompeten dan bisa diandalkan secara teknis",
+          "Suportif dan enak diajak kerja sama"
+        ],
+        [
+          "Saat menerima kritik, kamu cenderung...",
+          "Menilai apakah kritik itu valid secara objektif",
+          "Merasakan dulu dampaknya secara emosional"
+        ],
+        [
+          "Bagi kamu, keputusan yang 'benar' adalah keputusan yang...",
+          "Paling logis meski tidak populer",
+          "Paling mempertimbangkan perasaan semua pihak"
+        ]
+      ],
+      "labels": {
+        "T": "Thinking (Berpikir)",
+        "F": "Feeling (Merasakan)"
+      },
+      "descriptions": {
+        "T": "Mengambil keputusan berdasarkan logika dan analisis objektif.",
+        "F": "Mengambil keputusan berdasarkan nilai personal dan dampak pada orang lain."
+      }
+    },
+    "JP": {
+      "poles": [
+        "J",
+        "P"
+      ],
+      "items": [
+        [
+          "Kamu lebih suka hidup dengan...",
+          "Rencana dan jadwal yang jelas",
+          "Fleksibel dan terbuka pada perubahan mendadak"
+        ],
+        [
+          "Saat mengerjakan tugas, kamu cenderung...",
+          "Menyelesaikannya jauh sebelum tenggat waktu",
+          "Mengerjakannya mendekati tenggat waktu saat lebih terpacu"
+        ],
+        [
+          "Kamu merasa lebih nyaman ketika...",
+          "Semua sudah diputuskan dan pasti",
+          "Masih ada opsi terbuka yang bisa diubah"
+        ],
+        [
+          "Ruang kerja/kamarmu biasanya...",
+          "Rapi dan tertata",
+          "Cenderung berantakan tapi kamu tahu di mana barangnya"
+        ],
+        [
+          "Saat bepergian, kamu lebih suka...",
+          "Itinerary yang sudah pasti dan terjadwal",
+          "Rencana longgar, memutuskan di tempat sesuai suasana"
+        ],
+        [
+          "Kamu lebih suka pekerjaan yang...",
+          "Terstruktur dengan target dan tenggat jelas",
+          "Fleksibel tanpa rutinitas yang kaku"
+        ],
+        [
+          "Ketika rencana berubah mendadak, kamu...",
+          "Merasa terganggu dan perlu menyesuaikan ulang",
+          "Cukup santai dan mudah beradaptasi"
+        ],
+        [
+          "Kamu lebih suka menyelesaikan sesuatu dengan...",
+          "Membuat keputusan final secepatnya",
+          "Tetap membuka opsi selama mungkin sebelum memutuskan"
+        ],
+        [
+          "Gaya belajarmu untuk ujian biasanya...",
+          "Membuat jadwal belajar dan mengikutinya disiplin",
+          "Belajar spontan sesuai mood, kadang di menit terakhir"
+        ],
+        [
+          "Kamu lebih suka...",
+          "Daftar tugas (to-do list) yang harus diselesaikan",
+          "Mengikuti alur tanpa daftar tugas yang kaku"
+        ],
+        [
+          "Ketika membuat janji dengan teman, kamu lebih suka...",
+          "Menentukan waktu dan tempat pasti dari awal",
+          "Membiarkan rencana fleksibel, diputuskan belakangan"
+        ],
+        [
+          "Kamu merasa lebih puas ketika...",
+          "Sebuah proyek selesai tuntas sesuai rencana",
+          "Masih ada ruang bereksperimen sebelum menyelesaikannya"
+        ],
+        [
+          "Dalam bekerja, kamu lebih suka...",
+          "Instruksi dan proses yang jelas dari awal",
+          "Kebebasan menentukan sendiri cara kerja sambil berjalan"
+        ],
+        [
+          "Kamu cenderung...",
+          "Memutuskan cepat lalu bertindak",
+          "Menunda keputusan sampai mendapat lebih banyak informasi"
+        ],
+        [
+          "Menurutmu, hidup lebih baik dijalani dengan...",
+          "Struktur dan kepastian",
+          "Spontanitas dan keterbukaan pada kemungkinan baru"
+        ]
+      ],
+      "labels": {
+        "J": "Judging (Menilai/Terstruktur)",
+        "P": "Perceiving (Mengamati/Fleksibel)"
+      },
+      "descriptions": {
+        "J": "Menyukai struktur, rencana, dan kepastian.",
+        "P": "Menyukai fleksibilitas dan keterbukaan pada opsi baru."
+      }
+    }
+  },
+  "items": [
+    {
+      "id": "m-001",
+      "dichotomy": "EI",
+      "context": "Ketika bertemu orang baru, kamu biasanya...",
+      "options": [
+        {
+          "text": "Langsung memulai obrolan tanpa ragu",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Biasanya ikut menyapa duluan walau agak canggung",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Tergantung situasi -- kadang saya duluan, kadang menunggu",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih sering menunggu, tapi bisa membuka obrolan kalau perlu",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Menunggu orang lain memulai duluan",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-002",
+      "dichotomy": "EI",
+      "context": "Setelah seharian bersosialisasi dengan banyak orang, kamu merasa...",
+      "options": [
+        {
+          "text": "Berenergi dan ingin lanjut bersosialisasi",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Masih cukup semangat, meski mulai sedikit lelah",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- senang tapi juga butuh sedikit jeda",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Cukup lelah dan mulai ingin menyendiri sebentar",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Lelah dan butuh waktu sendiri untuk memulihkan energi",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-003",
+      "dichotomy": "EI",
+      "context": "Dalam sebuah acara ramai, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Berkeliling dan mengobrol dengan banyak orang sekaligus",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Mengobrol dengan beberapa orang secara bergantian",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Tergantung mood -- kadang aktif, kadang cuma ikut menyimak",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih nyaman mengobrol dengan satu-dua orang saja",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Mengobrol mendalam dengan satu-dua orang saja",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-004",
+      "dichotomy": "EI",
+      "context": "Saat mengerjakan tugas kelompok, kamu cenderung...",
+      "options": [
+        {
+          "text": "Berpikir sambil berbicara dan berdiskusi terbuka",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Suka melempar ide duluan, baru dipikirkan lebih matang",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Kadang langsung bicara, kadang mikir dulu, tergantung topiknya",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih suka menyusun pikiran dulu sebelum ikut bicara",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Memikirkan dulu secara matang sebelum bicara",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-005",
+      "dichotomy": "EI",
+      "context": "Kamu lebih suka menghabiskan akhir pekan dengan...",
+      "options": [
+        {
+          "text": "Pergi keluar dan bertemu banyak orang",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Keluar rumah tapi cuma dengan beberapa teman dekat",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- separuh waktu keluar, separuh di rumah",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Di rumah, sesekali ada tamu atau keluar sebentar",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Di rumah atau tempat tenang bersama sedikit orang",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-006",
+      "dichotomy": "EI",
+      "context": "Ketika punya masalah, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Membicarakannya dengan orang lain untuk mencari solusi",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cerita ke orang terdekat sambil mikir bareng",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Kadang cerita duluan, kadang mikir sendiri dulu",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Mikir sendiri dulu, baru cerita kalau memang perlu",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Memikirkannya sendiri dulu sebelum cerita ke orang lain",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-007",
+      "dichotomy": "EI",
+      "context": "Dalam rapat/diskusi, kamu cenderung...",
+      "options": [
+        {
+          "text": "Cepat menyampaikan ide begitu terpikir",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cukup cepat bicara, walau kadang sambil menyusun kata",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Tergantung topiknya -- kadang langsung, kadang mikir dulu",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih suka menyusun poin dulu sebelum akhirnya bicara",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Menyampaikan ide setelah dipikirkan matang-matang",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-008",
+      "dichotomy": "EI",
+      "context": "Secara umum kamu punya...",
+      "options": [
+        {
+          "text": "Banyak teman dari berbagai kalangan",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cukup banyak kenalan, meski tidak semuanya dekat",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Sejumlah teman -- tidak terlalu banyak, tidak terlalu sedikit",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lingkaran pertemanan kecil tapi cukup dekat",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Sedikit teman tapi hubungannya dekat dan mendalam",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-009",
+      "dichotomy": "EI",
+      "context": "Di lingkungan kerja baru, kamu biasanya...",
+      "options": [
+        {
+          "text": "Cepat berbaur dan mengenal banyak rekan kerja",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cukup cepat kenalan, meski butuh sedikit waktu",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Berbaur secara bertahap, tergantung orangnya",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Butuh waktu cukup lama sebelum benar-benar nyaman",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Butuh waktu untuk merasa nyaman sebelum berbaur",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-010",
+      "dichotomy": "EI",
+      "context": "Kamu merasa lebih nyaman...",
+      "options": [
+        {
+          "text": "Menjadi pusat perhatian",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cukup nyaman jadi sorotan sesekali",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Tidak masalah baik jadi sorotan atau tidak",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih suka tidak terlalu jadi sorotan",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Berada di belakang layar/tidak jadi sorotan",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-011",
+      "dichotomy": "EI",
+      "context": "Ketika sedang stres, kamu cenderung...",
+      "options": [
+        {
+          "text": "Mencari teman untuk mengalihkan pikiran",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Ngobrol dengan orang terdekat sambil menenangkan diri",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Kadang cari teman, kadang lebih suka sendiri",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih suka menenangkan diri sendiri dulu",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Menyendiri untuk menenangkan diri",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-012",
+      "dichotomy": "EI",
+      "context": "Kamu lebih menikmati...",
+      "options": [
+        {
+          "text": "Bekerja dalam tim yang ramai interaksi",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Kerja tim, tapi tetap butuh momen fokus sendiri",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Sama nyamannya kerja tim maupun sendiri",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Kerja mandiri, walau sesekali diskusi dengan tim",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Bekerja mandiri dengan fokus penuh",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-013",
+      "dichotomy": "EI",
+      "context": "Saat presentasi di depan umum, kamu...",
+      "options": [
+        {
+          "text": "Merasa bersemangat dan tertantang",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cukup percaya diri, apalagi kalau sudah familiar topiknya",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Biasa saja -- tergantung persiapan dan suasana",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Butuh persiapan matang sendirian dulu agar tenang",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Merasa lebih baik jika sudah mempersiapkan diri sendirian dulu",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-014",
+      "dichotomy": "EI",
+      "context": "Dalam percakapan sehari-hari, kamu lebih sering...",
+      "options": [
+        {
+          "text": "Berbicara lebih banyak daripada mendengarkan",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cukup banyak bicara, tapi tetap menyimak juga",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Seimbang antara bicara dan mendengarkan",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih banyak menyimak, sesekali menanggapi",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Mendengarkan lebih banyak daripada berbicara",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-015",
+      "dichotomy": "EI",
+      "context": "Di grup chat atau media sosial, kamu...",
+      "options": [
+        {
+          "text": "Aktif merespons dan memulai percakapan",
+          "weights": {
+            "E": 1.0,
+            "I": 0.0
+          }
+        },
+        {
+          "text": "Cukup aktif membalas, walau jarang memulai topik",
+          "weights": {
+            "E": 0.75,
+            "I": 0.25
+          }
+        },
+        {
+          "text": "Kadang aktif, kadang cuma baca-baca saja",
+          "weights": {
+            "E": 0.5,
+            "I": 0.5
+          }
+        },
+        {
+          "text": "Lebih sering membaca, sesekali menanggapi",
+          "weights": {
+            "E": 0.25,
+            "I": 0.75
+          }
+        },
+        {
+          "text": "Lebih sering membaca saja tanpa banyak merespons",
+          "weights": {
+            "E": 0.0,
+            "I": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-016",
+      "dichotomy": "SN",
+      "context": "Saat mempelajari hal baru, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Contoh nyata dan langkah-langkah praktis",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Contoh konkret dulu, baru sedikit teori",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara praktik dan teori, tergantung topiknya",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Memahami gambaran/konsep dulu, baru ke praktiknya",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Konsep besar dan kemungkinan di baliknya",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-017",
+      "dichotomy": "SN",
+      "context": "Kamu lebih percaya pada...",
+      "options": [
+        {
+          "text": "Fakta dan pengalaman yang sudah terbukti",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Fakta yang ada, meski tetap terbuka pada kemungkinan lain",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Kombinasi fakta dan firasat, tergantung situasinya",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Firasat, tapi tetap mempertimbangkan fakta yang ada",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Intuisi dan firasat tentang kemungkinan baru",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-018",
+      "dichotomy": "SN",
+      "context": "Saat membaca instruksi, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Petunjuk rinci langkah demi langkah",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Petunjuk yang cukup jelas, tapi tak perlu terlalu detail",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- garis besar plus beberapa detail penting",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Gambaran umum saja, detailnya dicari sendiri sambil jalan",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Gambaran umum dan bebas menemukan caranya sendiri",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-019",
+      "dichotomy": "SN",
+      "context": "Kamu lebih tertarik membicarakan...",
+      "options": [
+        {
+          "text": "Hal-hal konkret yang terjadi saat ini",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Kejadian nyata, meski sesekali ngobrol soal masa depan",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran obrolan -- kadang realita, kadang wacana",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Ide-ide dan wacana, walau tetap nyambung ke kenyataan",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Ide, teori, dan kemungkinan masa depan",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-020",
+      "dichotomy": "SN",
+      "context": "Saat memecahkan masalah, kamu cenderung...",
+      "options": [
+        {
+          "text": "Menggunakan cara yang sudah terbukti berhasil",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Cara yang biasa dipakai, dengan sedikit modifikasi",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- kadang cara lama, kadang coba yang baru",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Mencoba pendekatan baru, meski tetap belajar dari cara lama",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Mencoba pendekatan baru yang belum pernah dicoba",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-021",
+      "dichotomy": "SN",
+      "context": "Kamu lebih suka pekerjaan yang...",
+      "options": [
+        {
+          "text": "Jelas, terstruktur, dan berbasis prosedur",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Cukup terstruktur, tapi ada sedikit ruang bereksperimen",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara prosedur jelas dan ruang berinovasi",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Banyak ruang bereksperimen, walau tetap ada arahan",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Terbuka untuk inovasi dan eksplorasi ide baru",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-022",
+      "dichotomy": "SN",
+      "context": "Ketika bercerita, kamu cenderung...",
+      "options": [
+        {
+          "text": "Detail dan runtut sesuai kejadian",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Cukup detail, meski kadang lompat ke bagian penting",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara detail dan inti cerita",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Lebih sering ke inti cerita, detail hanya bila perlu",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Melompat ke inti/makna cerita, kadang lewati detail",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-023",
+      "dichotomy": "SN",
+      "context": "Kamu lebih nyaman dengan...",
+      "options": [
+        {
+          "text": "Rutinitas dan hal yang sudah dikenal",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Rutinitas, tapi sesekali senang mencoba hal baru",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara rutinitas dan variasi",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Hal baru, meski tetap butuh sedikit rutinitas",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Perubahan dan hal-hal baru yang belum dicoba",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-024",
+      "dichotomy": "SN",
+      "context": "Saat menilai sebuah ide, kamu lebih dulu bertanya...",
+      "options": [
+        {
+          "text": "Apakah ini praktis dan bisa diterapkan sekarang?",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Apakah ini cukup realistis untuk dijalankan?",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- realistis sekaligus punya potensi jangka panjang",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Apakah ini punya potensi menarik untuk dikembangkan?",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Apakah ini punya potensi besar ke depannya?",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-025",
+      "dichotomy": "SN",
+      "context": "Kamu lebih suka membaca...",
+      "options": [
+        {
+          "text": "Buku/artikel berbasis fakta dan panduan praktis",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Buku faktual, sesekali diselingi cerita ringan",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara bacaan faktual dan imajinatif",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Buku bertema ide/imajinatif, walau tetap suka yang faktual",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Buku/artikel penuh teori atau fiksi imajinatif",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-026",
+      "dichotomy": "SN",
+      "context": "Ketika merencanakan liburan, kamu...",
+      "options": [
+        {
+          "text": "Menyusun itinerary detail dan pasti",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Menyusun rencana garis besar dengan sedikit detail",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- ada rencana, tapi cukup fleksibel",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Rencana longgar, dengan sedikit catatan penting saja",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Membiarkan rencana fleksibel dan spontan",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-027",
+      "dichotomy": "SN",
+      "context": "Kamu lebih ingin diingat sebagai orang yang...",
+      "options": [
+        {
+          "text": "Realistis dan dapat diandalkan",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Bisa diandalkan, sekaligus cukup terbuka pada ide baru",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara realistis dan kreatif",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Kreatif, meski tetap membumi",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Kreatif dan penuh ide",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-028",
+      "dichotomy": "SN",
+      "context": "Saat rapat kerja, kamu lebih fokus pada...",
+      "options": [
+        {
+          "text": "Detail teknis dan implementasi",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Detail teknis, sambil tetap memperhatikan arah besarnya",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara detail dan visi besar",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Visi besar, meski tetap peduli detail penting",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Visi besar dan arah jangka panjang",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-029",
+      "dichotomy": "SN",
+      "context": "Kamu cenderung lebih memperhatikan...",
+      "options": [
+        {
+          "text": "Apa yang benar-benar terjadi di depan mata",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Fakta yang ada, sesekali menangkap pola tersembunyi",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara fakta nyata dan pola tersembunyi",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Pola tersembunyi, meski tetap memperhatikan fakta",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Pola tersembunyi dan makna di balik sesuatu",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-030",
+      "dichotomy": "SN",
+      "context": "Ketika belajar keterampilan baru, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Praktik langsung berulang kali",
+          "weights": {
+            "S": 1.0,
+            "N": 0.0
+          }
+        },
+        {
+          "text": "Praktik langsung, dengan sedikit penjelasan teori",
+          "weights": {
+            "S": 0.75,
+            "N": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara praktik dan memahami teori",
+          "weights": {
+            "S": 0.5,
+            "N": 0.5
+          }
+        },
+        {
+          "text": "Memahami konsep dulu, baru banyak praktik",
+          "weights": {
+            "S": 0.25,
+            "N": 0.75
+          }
+        },
+        {
+          "text": "Memahami konsep/teori di baliknya terlebih dahulu",
+          "weights": {
+            "S": 0.0,
+            "N": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-031",
+      "dichotomy": "TF",
+      "context": "Saat mengambil keputusan penting, kamu lebih mengutamakan...",
+      "options": [
+        {
+          "text": "Logika dan analisis objektif",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Logika, meski tetap mempertimbangkan perasaan orang",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara logika dan perasaan",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Perasaan orang lain, tapi tetap pakai logika juga",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Perasaan dan dampaknya pada orang lain",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-032",
+      "dichotomy": "TF",
+      "context": "Ketika teman curhat masalah, kamu cenderung...",
+      "options": [
+        {
+          "text": "Memberi solusi praktis untuk masalahnya",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Memberi saran praktis, sambil tetap mendengarkan",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- mendengarkan dulu, lalu kasih saran",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Mendengarkan dulu, baru kasih sedikit saran",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Mendengarkan dan memvalidasi perasaannya dulu",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-033",
+      "dichotomy": "TF",
+      "context": "Dalam memberi kritik, kamu lebih...",
+      "options": [
+        {
+          "text": "Langsung dan berterus terang meski terasa keras",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Cukup terus terang, meski coba lebih halus sedikit",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara jujur dan berhati-hati",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Berhati-hati memilih kata, meski tetap jujur",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Berhati-hati memilih kata agar tidak menyakiti",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-034",
+      "dichotomy": "TF",
+      "context": "Kamu menilai sebuah keputusan baik berdasarkan...",
+      "options": [
+        {
+          "text": "Apakah itu masuk akal dan konsisten",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Masuk akal, tapi tetap perhatikan dampaknya ke orang",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara logika dan keadilan bagi semua pihak",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Adil bagi semua, meski tetap logis",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Apakah itu adil dan selaras dengan nilai-nilai personal",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-035",
+      "dichotomy": "TF",
+      "context": "Saat ada konflik tim, kamu lebih fokus pada...",
+      "options": [
+        {
+          "text": "Menyelesaikan masalah secara objektif",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Objektif, tapi tetap jaga perasaan semua pihak",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara objektivitas dan keharmonisan",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Keharmonisan tim, meski tetap objektif menilai",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Menjaga keharmonisan hubungan antaranggota",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-036",
+      "dichotomy": "TF",
+      "context": "Kamu lebih dianggap sebagai orang yang...",
+      "options": [
+        {
+          "text": "Tegas dan berprinsip pada logika",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Tegas, tapi tetap peka pada perasaan orang",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara tegas dan empatik",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Empatik, meski tetap punya prinsip yang jelas",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Empatik dan peduli perasaan orang lain",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-037",
+      "dichotomy": "TF",
+      "context": "Ketika harus memberhentikan seseorang dari tim, kamu...",
+      "options": [
+        {
+          "text": "Fokus pada alasan performa/kebutuhan bisnis",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Fokus pada alasan bisnis, meski tetap ada empati",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara pertimbangan bisnis dan perasaan orang tsb",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Sangat memikirkan dampak emosionalnya, meski tetap profesional",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Sangat mempertimbangkan dampak emosional pada orang itu",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-038",
+      "dichotomy": "TF",
+      "context": "Kamu lebih mudah tersentuh oleh...",
+      "options": [
+        {
+          "text": "Argumen yang logis dan koheren",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Argumen yang masuk akal, meski cerita emosional bisa juga menyentuh",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara argumen logis dan cerita menyentuh",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Cerita yang menyentuh, meski argumen logis juga penting",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Cerita yang menyentuh perasaan",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-039",
+      "dichotomy": "TF",
+      "context": "Saat berdebat, kamu lebih peduli pada...",
+      "options": [
+        {
+          "text": "Siapa yang benar secara fakta",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Fakta yang benar, meski tetap peduli perasaan lawan bicara",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara kebenaran fakta dan perasaan semua pihak",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Perasaan semua pihak, meski tetap peduli fakta",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Bagaimana perasaan semua pihak yang terlibat",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-040",
+      "dichotomy": "TF",
+      "context": "Kamu menilai diri sendiri lebih sebagai orang yang...",
+      "options": [
+        {
+          "text": "Rasional dan objektif",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Rasional, tapi juga cukup peka pada perasaan",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara rasional dan penuh pertimbangan",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Hangat, meski tetap cukup rasional",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Hangat dan penuh pertimbangan",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-041",
+      "dichotomy": "TF",
+      "context": "Saat membuat aturan, kamu lebih suka aturan yang...",
+      "options": [
+        {
+          "text": "Konsisten dan berlaku sama untuk semua",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Konsisten, tapi bisa sedikit fleksibel bila perlu",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara konsisten dan fleksibel",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Fleksibel, meski tetap ada standar dasarnya",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Fleksibel sesuai situasi dan kondisi tiap orang",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-042",
+      "dichotomy": "TF",
+      "context": "Ketika orang lain marah padamu, kamu lebih dulu...",
+      "options": [
+        {
+          "text": "Menganalisis apakah keluhannya masuk akal",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Menganalisis keluhannya, sambil tetap dengarkan perasaannya",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara menganalisis dan berempati",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Memikirkan perasaannya, sambil tetap menilai keluhannya",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Memikirkan bagaimana perasaan orang itu",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-043",
+      "dichotomy": "TF",
+      "context": "Kamu lebih menghargai rekan kerja yang...",
+      "options": [
+        {
+          "text": "Kompeten dan bisa diandalkan secara teknis",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Kompeten, sekaligus cukup enak diajak kerja sama",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara kompeten dan suportif",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Suportif, meski tetap kompeten secara teknis",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Suportif dan enak diajak kerja sama",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-044",
+      "dichotomy": "TF",
+      "context": "Saat menerima kritik, kamu cenderung...",
+      "options": [
+        {
+          "text": "Menilai apakah kritik itu valid secara objektif",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Menilai validitasnya dulu, baru merasakan dampaknya",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara menilai objektif dan merasakan dampaknya",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Merasakan dampaknya dulu, baru menilai validitasnya",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Merasakan dulu dampaknya secara emosional",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-045",
+      "dichotomy": "TF",
+      "context": "Bagi kamu, keputusan yang 'benar' adalah keputusan yang...",
+      "options": [
+        {
+          "text": "Paling logis meski tidak populer",
+          "weights": {
+            "T": 1.0,
+            "F": 0.0
+          }
+        },
+        {
+          "text": "Logis, tapi tetap coba pertimbangkan perasaan semua pihak",
+          "weights": {
+            "T": 0.75,
+            "F": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara logika dan perasaan semua pihak",
+          "weights": {
+            "T": 0.5,
+            "F": 0.5
+          }
+        },
+        {
+          "text": "Mempertimbangkan perasaan semua pihak, meski tetap masuk akal",
+          "weights": {
+            "T": 0.25,
+            "F": 0.75
+          }
+        },
+        {
+          "text": "Paling mempertimbangkan perasaan semua pihak",
+          "weights": {
+            "T": 0.0,
+            "F": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-046",
+      "dichotomy": "JP",
+      "context": "Kamu lebih suka hidup dengan...",
+      "options": [
+        {
+          "text": "Rencana dan jadwal yang jelas",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Rencana yang cukup jelas, tapi masih ada ruang berubah",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara terjadwal dan fleksibel",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Fleksibel, meski tetap ada sedikit rencana",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Fleksibel dan terbuka pada perubahan mendadak",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-047",
+      "dichotomy": "JP",
+      "context": "Saat mengerjakan tugas, kamu cenderung...",
+      "options": [
+        {
+          "text": "Menyelesaikannya jauh sebelum tenggat waktu",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Menyelesaikannya lebih awal, meski tak selalu jauh-jauh hari",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- kadang cepat selesai, kadang mepet",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Mengerjakannya agak mendekati tenggat, tapi tetap selesai tepat waktu",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Mengerjakannya mendekati tenggat waktu saat lebih terpacu",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-048",
+      "dichotomy": "JP",
+      "context": "Kamu merasa lebih nyaman ketika...",
+      "options": [
+        {
+          "text": "Semua sudah diputuskan dan pasti",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Sebagian besar sudah pasti, meski ada sedikit ruang berubah",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara kepastian dan keterbukaan pilihan",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Masih ada beberapa opsi terbuka, meski arah besarnya jelas",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Masih ada opsi terbuka yang bisa diubah",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-049",
+      "dichotomy": "JP",
+      "context": "Ruang kerja/kamarmu biasanya...",
+      "options": [
+        {
+          "text": "Rapi dan tertata",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Cukup rapi, meski sesekali berantakan",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara rapi dan santai",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Agak berantakan, tapi masih cukup teratur",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Cenderung berantakan tapi kamu tahu di mana barangnya",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-050",
+      "dichotomy": "JP",
+      "context": "Saat bepergian, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Itinerary yang sudah pasti dan terjadwal",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Rencana yang cukup jelas, dengan sedikit ruang berubah",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara terjadwal dan spontan",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Rencana yang santai, dengan sedikit catatan penting",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Rencana longgar, memutuskan di tempat sesuai suasana",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-051",
+      "dichotomy": "JP",
+      "context": "Kamu lebih suka pekerjaan yang...",
+      "options": [
+        {
+          "text": "Terstruktur dengan target dan tenggat jelas",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Cukup terstruktur, meski ada sedikit fleksibilitas",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara struktur dan kebebasan",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Cukup fleksibel, meski tetap ada arahan dasar",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Fleksibel tanpa rutinitas yang kaku",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-052",
+      "dichotomy": "JP",
+      "context": "Ketika rencana berubah mendadak, kamu...",
+      "options": [
+        {
+          "text": "Merasa terganggu dan perlu menyesuaikan ulang",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Agak terganggu, tapi cukup cepat menyesuaikan diri",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran -- sedikit kaget, tapi bisa beradaptasi",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Cukup santai, meski butuh sedikit waktu menyesuaikan",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Cukup santai dan mudah beradaptasi",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-053",
+      "dichotomy": "JP",
+      "context": "Kamu lebih suka menyelesaikan sesuatu dengan...",
+      "options": [
+        {
+          "text": "Membuat keputusan final secepatnya",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Memutuskan cukup cepat, meski tetap pertimbangkan opsi lain",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara cepat memutuskan dan tetap terbuka",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Membuka opsi cukup lama, meski akhirnya tetap memutuskan",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Tetap membuka opsi selama mungkin sebelum memutuskan",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-054",
+      "dichotomy": "JP",
+      "context": "Gaya belajarmu untuk ujian biasanya...",
+      "options": [
+        {
+          "text": "Membuat jadwal belajar dan mengikutinya disiplin",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Ada jadwal belajar, meski kadang meleset sedikit",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara terjadwal dan spontan",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Belajar cukup spontan, meski ada sedikit persiapan",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Belajar spontan sesuai mood, kadang di menit terakhir",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-055",
+      "dichotomy": "JP",
+      "context": "Kamu lebih suka...",
+      "options": [
+        {
+          "text": "Daftar tugas (to-do list) yang harus diselesaikan",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Daftar tugas, meski tak selalu diikuti ketat",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara daftar tugas dan mengikuti alur",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Mengikuti alur, meski sesekali membuat catatan tugas",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Mengikuti alur tanpa daftar tugas yang kaku",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-056",
+      "dichotomy": "JP",
+      "context": "Ketika membuat janji dengan teman, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Menentukan waktu dan tempat pasti dari awal",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Menentukan waktu pasti, meski tempatnya bisa fleksibel",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara kepastian dan fleksibilitas",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Rencana fleksibel, meski ada perkiraan waktu",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Membiarkan rencana fleksibel, diputuskan belakangan",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-057",
+      "dichotomy": "JP",
+      "context": "Kamu merasa lebih puas ketika...",
+      "options": [
+        {
+          "text": "Sebuah proyek selesai tuntas sesuai rencana",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Proyek selesai sesuai rencana, meski ada sedikit penyesuaian",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara kepuasan menyelesaikan dan bereksperimen",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Masih ada ruang bereksperimen, meski proyek tetap selesai",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Masih ada ruang bereksperimen sebelum menyelesaikannya",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-058",
+      "dichotomy": "JP",
+      "context": "Dalam bekerja, kamu lebih suka...",
+      "options": [
+        {
+          "text": "Instruksi dan proses yang jelas dari awal",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Instruksi cukup jelas, meski ada ruang menyesuaikan",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara instruksi jelas dan kebebasan",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Kebebasan menentukan cara kerja, meski ada arahan dasar",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Kebebasan menentukan sendiri cara kerja sambil berjalan",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-059",
+      "dichotomy": "JP",
+      "context": "Kamu cenderung...",
+      "options": [
+        {
+          "text": "Memutuskan cepat lalu bertindak",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Memutuskan cukup cepat, meski sempat pertimbangkan sedikit",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara cepat memutuskan dan menimbang informasi",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Menimbang informasi cukup lama sebelum memutuskan",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Menunda keputusan sampai mendapat lebih banyak informasi",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    },
+    {
+      "id": "m-060",
+      "dichotomy": "JP",
+      "context": "Menurutmu, hidup lebih baik dijalani dengan...",
+      "options": [
+        {
+          "text": "Struktur dan kepastian",
+          "weights": {
+            "J": 1.0,
+            "P": 0.0
+          }
+        },
+        {
+          "text": "Struktur yang jelas, meski tetap terbuka sedikit perubahan",
+          "weights": {
+            "J": 0.75,
+            "P": 0.25
+          }
+        },
+        {
+          "text": "Campuran antara struktur dan spontanitas",
+          "weights": {
+            "J": 0.5,
+            "P": 0.5
+          }
+        },
+        {
+          "text": "Spontanitas, meski tetap butuh sedikit struktur",
+          "weights": {
+            "J": 0.25,
+            "P": 0.75
+          }
+        },
+        {
+          "text": "Spontanitas dan keterbukaan pada kemungkinan baru",
+          "weights": {
+            "J": 0.0,
+            "P": 1.0
+          }
+        }
+      ]
+    }
+  ],
+  "types": {
+    "ISTJ": {
+      "title": "Sang Inspektur",
+      "summary": "Praktis, faktual, bertanggung jawab, dan sangat menghargai tradisi serta loyalitas. ISTJ adalah tipe yang dapat diandalkan untuk menyelesaikan tugas sesuai prosedur.",
+      "strengths": [
+        "Dapat diandalkan dan konsisten",
+        "Teliti pada detail",
+        "Tekun menyelesaikan tugas hingga tuntas"
+      ],
+      "growth_areas": [
+        "Kadang kaku terhadap perubahan mendadak",
+        "Sulit mengekspresikan emosi secara terbuka",
+        "Bisa terlalu kritis pada diri sendiri maupun orang lain"
+      ],
+      "careers": [
+        "Akuntan/Auditor",
+        "Manajer operasional atau logistik",
+        "Aparatur sipil negara (PNS)",
+        "Analis keuangan",
+        "Insinyur quality assurance"
+      ],
+      "famous_examples": [
+        "Captain America / Steve Rogers (karakter fiksi)",
+        "George Washington (figur sejarah)",
+        "Ratu Elizabeth II (figur publik)"
+      ]
+    },
+    "ISFJ": {
+      "title": "Sang Pelindung",
+      "summary": "Hangat, teliti, dan sangat peduli pada kebutuhan orang lain. ISFJ bekerja keras di belakang layar tanpa suka menonjolkan diri.",
+      "strengths": [
+        "Setia dan suportif",
+        "Perhatian pada detail",
+        "Sabar dan pekerja keras"
+      ],
+      "growth_areas": [
+        "Cenderung terlalu mengalah",
+        "Sulit menolak permintaan orang lain",
+        "Menghindari konflik walau merugikan diri sendiri"
+      ],
+      "careers": [
+        "Perawat/Tenaga kesehatan",
+        "Guru sekolah dasar",
+        "Staf HR/Admin",
+        "Pekerja sosial",
+        "Layanan pelanggan"
+      ],
+      "famous_examples": [
+        "Samwise Gamgee, The Lord of the Rings (karakter fiksi)",
+        "Kate Middleton, Princess of Wales (figur publik)"
+      ]
+    },
+    "INFJ": {
+      "title": "Sang Penasihat",
+      "summary": "Idealis, penuh wawasan, dan peka terhadap makna serta motivasi orang lain. INFJ sering menjadi penggerak perubahan yang tenang namun berprinsip kuat.",
+      "strengths": [
+        "Empatik dan berwawasan",
+        "Visioner dan kreatif memecahkan masalah manusia",
+        "Berpegang teguh pada nilai/prinsip"
+      ],
+      "growth_areas": [
+        "Perfeksionis terhadap diri sendiri",
+        "Mudah mengalami kelelahan emosional (burnout)",
+        "Sulit menerima kritik terhadap idealismenya"
+      ],
+      "careers": [
+        "Psikolog/Konselor",
+        "Penulis",
+        "Dosen/Pengajar",
+        "HR Development",
+        "Aktivis sosial atau perancang kurikulum"
+      ],
+      "famous_examples": [
+        "Nelson Mandela (figur publik)",
+        "Martin Luther King Jr. (figur publik)"
+      ]
+    },
+    "INTJ": {
+      "title": "Sang Arsitek",
+      "summary": "Analitis, strategis, dan mandiri dengan visi jangka panjang serta standar tinggi pada diri sendiri dan orang lain.",
+      "strengths": [
+        "Pemikir sistemik",
+        "Percaya diri pada penilaian sendiri",
+        "Efisien dalam eksekusi rencana"
+      ],
+      "growth_areas": [
+        "Bisa terkesan dingin atau skeptis",
+        "Kurang sabar pada inefisiensi orang lain",
+        "Sulit mendelegasikan tugas"
+      ],
+      "careers": [
+        "Peneliti/Data scientist",
+        "Insinyur perangkat lunak",
+        "Konsultan strategi",
+        "Arsitek sistem IT",
+        "Analis keuangan/investasi"
+      ],
+      "famous_examples": [
+        "Sherlock Holmes (karakter fiksi)",
+        "Elon Musk (figur publik, sering diasosiasikan komunitas MBTI)"
+      ]
+    },
+    "ISTP": {
+      "title": "Sang Pengrajin",
+      "summary": "Praktis dan tenang, ISTP suka memahami cara kerja sesuatu secara langsung (hands-on) dan piawai memecahkan masalah teknis.",
+      "strengths": [
+        "Adaptif terhadap situasi baru",
+        "Tenang di bawah tekanan",
+        "Terampil secara teknis"
+      ],
+      "growth_areas": [
+        "Kurang suka komitmen jangka panjang",
+        "Bisa terkesan cuek pada perasaan orang lain",
+        "Menghindari perencanaan jangka panjang"
+      ],
+      "careers": [
+        "Teknisi/Mekanik",
+        "Pilot",
+        "Insinyur lapangan",
+        "Atlet",
+        "Fotografer atau pengembang perangkat keras"
+      ],
+      "famous_examples": [
+        "James Bond (karakter fiksi)",
+        "Han Solo, Star Wars (karakter fiksi)"
+      ]
+    },
+    "ISFP": {
+      "title": "Sang Petualang",
+      "summary": "Lembut, sensitif secara estetika, dan menikmati momen saat ini dengan menghargai kebebasan berekspresi.",
+      "strengths": [
+        "Kreatif dan estetis",
+        "Fleksibel dan mudah beradaptasi",
+        "Empatik secara personal"
+      ],
+      "growth_areas": [
+        "Menghindari konflik",
+        "Sulit merencanakan jangka panjang",
+        "Mudah terlalu sensitif terhadap kritik"
+      ],
+      "careers": [
+        "Desainer",
+        "Musisi/Seniman",
+        "Fotografer",
+        "Terapis okupasi",
+        "Chef atau ahli kecantikan/gaya"
+      ],
+      "famous_examples": [
+        "Bob Ross (figur publik, dikenal lewat gaya mengajarnya)",
+        "Michael Jackson (figur publik, sering diasosiasikan komunitas MBTI)"
+      ]
+    },
+    "INFP": {
+      "title": "Sang Mediator",
+      "summary": "Idealis dan penuh empati, INFP setia pada nilai-nilai personal serta kreatif dan reflektif dalam memandang dunia.",
+      "strengths": [
+        "Empatik mendalam",
+        "Kreatif dan terbuka pikiran",
+        "Idealisme yang mendorong perubahan positif"
+      ],
+      "growth_areas": [
+        "Terlalu perfeksionis pada karya sendiri",
+        "Menghindari konflik",
+        "Sulit menerima kritik langsung"
+      ],
+      "careers": [
+        "Penulis",
+        "Konselor",
+        "Desainer grafis",
+        "Terapis",
+        "Pekerja LSM/sosial atau psikolog"
+      ],
+      "famous_examples": [
+        "Luna Lovegood, Harry Potter (karakter fiksi)",
+        "William Shakespeare (figur sejarah, sering diasosiasikan berdasarkan analisis karyanya)"
+      ]
+    },
+    "INTP": {
+      "title": "Sang Pemikir",
+      "summary": "Analitis dan penasaran secara intelektual, INTP suka mengeksplorasi teori dan kemungkinan abstrak secara mendalam.",
+      "strengths": [
+        "Berpikir kritis dan objektif",
+        "Inovatif memecahkan masalah kompleks",
+        "Mandiri secara intelektual"
+      ],
+      "growth_areas": [
+        "Sulit menyelesaikan hal-hal praktis/rutin",
+        "Kurang peka pada aspek emosional situasi",
+        "Bisa terlalu banyak menganalisis (overthinking)"
+      ],
+      "careers": [
+        "Peneliti/Akademisi",
+        "Ilmuwan data",
+        "Programmer",
+        "Analis sistem",
+        "Insinyur riset dan pengembangan"
+      ],
+      "famous_examples": [
+        "Albert Einstein (figur sejarah, sering diasosiasikan komunitas MBTI)",
+        "Rick Sanchez, Rick and Morty (karakter fiksi)"
+      ]
+    },
+    "ESTP": {
+      "title": "Sang Wirausahawan",
+      "summary": "Energik dan pragmatis, ESTP suka aksi nyata dan tantangan langsung serta pandai membaca situasi secara real-time.",
+      "strengths": [
+        "Adaptif dan cepat bertindak",
+        "Berani mengambil risiko terukur",
+        "Persuasif"
+      ],
+      "growth_areas": [
+        "Kurang sabar pada teori/perencanaan panjang",
+        "Bisa impulsif",
+        "Kurang memperhatikan konsekuensi jangka panjang"
+      ],
+      "careers": [
+        "Sales/Marketing",
+        "Wirausahawan",
+        "Atlet profesional",
+        "Negosiator",
+        "Event organizer atau agen properti"
+      ],
+      "famous_examples": [
+        "Tony Stark / Iron Man, versi awal (karakter fiksi)"
+      ]
+    },
+    "ESFP": {
+      "title": "Sang Penghibur",
+      "summary": "Antusias dan spontan, ESFP sangat menikmati interaksi sosial dan momen saat ini serta membawa keceriaan ke lingkungan sekitar.",
+      "strengths": [
+        "Ramah dan membawa energi positif",
+        "Adaptif terhadap situasi baru",
+        "Praktis dalam bertindak"
+      ],
+      "growth_areas": [
+        "Kurang suka rutinitas/perencanaan jangka panjang",
+        "Mudah terdistraksi",
+        "Sensitif terhadap kritik publik"
+      ],
+      "careers": [
+        "Entertainer/Presenter",
+        "Event planner",
+        "Sales",
+        "Guru TK/PAUD",
+        "Public relations atau pariwisata"
+      ],
+      "famous_examples": [
+        "Peter Pan (karakter fiksi)"
+      ]
+    },
+    "ENFP": {
+      "title": "Sang Juru Kampanye",
+      "summary": "Antusias dan kreatif, ENFP penuh ide serta sangat menghargai koneksi personal dan kemungkinan baru.",
+      "strengths": [
+        "Komunikatif dan inspiratif",
+        "Adaptif dan penuh empati sosial",
+        "Kreatif dalam menghasilkan ide baru"
+      ],
+      "growth_areas": [
+        "Kesulitan fokus menyelesaikan proyek jangka panjang",
+        "Mudah bosan pada rutinitas",
+        "Kadang terlalu banyak ide tanpa eksekusi"
+      ],
+      "careers": [
+        "Konsultan kreatif",
+        "Jurnalis",
+        "Marketing/Brand strategist",
+        "Pengajar",
+        "Konselor karier atau content creator"
+      ],
+      "famous_examples": [
+        "Robin Williams (figur publik, dikenal lewat gaya spontannya)"
+      ]
+    },
+    "ENTP": {
+      "title": "Sang Pendebat",
+      "summary": "Cerdas dan suka tantangan intelektual, ENTP inovatif dan senang mengeksplorasi ide lewat perdebatan konstruktif.",
+      "strengths": [
+        "Berpikir cepat dan kreatif",
+        "Solutif pada masalah tak biasa",
+        "Persuasif"
+      ],
+      "growth_areas": [
+        "Kurang sabar pada detail administratif",
+        "Bisa terkesan suka berdebat demi berdebat",
+        "Sulit konsisten menyelesaikan proyek"
+      ],
+      "careers": [
+        "Konsultan bisnis/strategi",
+        "Entrepreneur",
+        "Pengacara",
+        "Jurnalis investigatif",
+        "Product manager"
+      ],
+      "famous_examples": [
+        "Tony Stark / Iron Man, versi lanjut (karakter fiksi)",
+        "Mark Twain (figur sejarah, sering diasosiasikan berdasarkan gaya tulisannya)"
+      ]
+    },
+    "ESTJ": {
+      "title": "Sang Eksekutif",
+      "summary": "Tegas dan terorganisir, ESTJ berorientasi hasil serta suka memimpin dan menjaga ketertiban.",
+      "strengths": [
+        "Kepemimpinan kuat",
+        "Disiplin dan efisien",
+        "Andal mengelola sumber daya"
+      ],
+      "growth_areas": [
+        "Bisa terlalu kaku pada aturan",
+        "Kurang sabar pada pendekatan tidak konvensional",
+        "Kadang mengabaikan aspek emosional tim"
+      ],
+      "careers": [
+        "Manajer operasional",
+        "Perwira militer/kepolisian",
+        "Hakim",
+        "Direktur eksekutif",
+        "Project manager"
+      ],
+      "famous_examples": [
+        "Hermione Granger, versi terorganisir, Harry Potter (karakter fiksi)"
+      ]
+    },
+    "ESFJ": {
+      "title": "Sang Konsul",
+      "summary": "Hangat dan kooperatif, ESFJ sangat peduli pada harmoni sosial dan kebutuhan orang di sekitarnya.",
+      "strengths": [
+        "Suportif dan terorganisir",
+        "Andal menjaga hubungan interpersonal",
+        "Bertanggung jawab pada komitmen sosial"
+      ],
+      "growth_areas": [
+        "Terlalu bergantung pada validasi sosial",
+        "Sulit menghadapi kritik",
+        "Menghindari konflik walau perlu diselesaikan"
+      ],
+      "careers": [
+        "Guru",
+        "Perawat",
+        "Event organizer",
+        "HR/People development",
+        "Customer relations atau koordinator komunitas"
+      ],
+      "famous_examples": [
+        "Molly Weasley, Harry Potter (karakter fiksi)"
+      ]
+    },
+    "ENFJ": {
+      "title": "Sang Protagonis",
+      "summary": "Karismatik dan penuh empati, ENFJ natural memimpin dan menginspirasi orang lain menuju tujuan bersama.",
+      "strengths": [
+        "Komunikator ulung",
+        "Empatik dan memotivasi tim",
+        "Mampu membangun visi bersama"
+      ],
+      "growth_areas": [
+        "Terlalu memprioritaskan kebutuhan orang lain di atas dirinya sendiri",
+        "Sensitif terhadap kritik",
+        "Mudah kelelahan emosional karena banyak memberi"
+      ],
+      "careers": [
+        "Pelatih/Motivator",
+        "Dosen",
+        "Manajer HR",
+        "Konselor karier",
+        "Pemimpin organisasi non-profit"
+      ],
+      "famous_examples": [
+        "Albus Dumbledore, Harry Potter (karakter fiksi)",
+        "Barack Obama (figur publik, sering diasosiasikan komunitas MBTI)"
+      ]
+    },
+    "ENTJ": {
+      "title": "Sang Komandan",
+      "summary": "Tegas dan strategis, ENTJ berorientasi jangka panjang serta natural memimpin dengan visi besar dan efisiensi tinggi.",
+      "strengths": [
+        "Kepemimpinan kuat",
+        "Pemikir strategis",
+        "Percaya diri mengambil keputusan sulit"
+      ],
+      "growth_areas": [
+        "Bisa terkesan otoriter atau kurang sabar",
+        "Mengabaikan aspek emosional tim",
+        "Terlalu fokus pada hasil hingga mengorbankan proses"
+      ],
+      "careers": [
+        "CEO/Direktur",
+        "Konsultan manajemen",
+        "Pengacara korporat",
+        "Investor/Pengusaha",
+        "Perwira militer tingkat tinggi"
+      ],
+      "famous_examples": [
+        "Miranda Priestly, The Devil Wears Prada (karakter fiksi)"
+      ]
+    }
+  },
+  "career_disclaimer": "Saran karier di bawah adalah kecenderungan umum berdasarkan preferensi kerja tiap tipe, bukan jaminan kecocokan -- riset menunjukkan MBTI tidak cukup valid untuk memprediksi performa/kepuasan kerja pada karier tertentu.",
+  "famous_examples_disclaimer": "Tokoh/karakter di bawah adalah asosiasi populer dari komunitas penggemar MBTI, BUKAN hasil diagnosis resmi atau pernyataan terverifikasi dari tokoh yang bersangkutan."
+}

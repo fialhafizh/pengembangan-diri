@@ -1,0 +1,366 @@
+{
+  "cards": [
+    {
+      "id": "pergerakan_nasional",
+      "section": "TWK",
+      "title": "Organisasi Pergerakan Nasional (1908–1930-an)",
+      "keywords": ["budi utomo", "boedi oetomo", "sarekat islam", "sarekat dagang", "indische partij", "muhammadiyah", "nahdlatul", "perhimpunan indonesia", "taman siswa", "pni 1927", "pergerakan nasional", "kebangkitan nasional", "tiga serangkai", "1908", "petisi sutardjo", "gapi"],
+      "points": [
+        "Budi Utomo — 20 Mei 1908, didirikan dr. Sutomo dkk. (pelajar STOVIA) atas gagasan dr. Wahidin Sudirohusodo. Tanggalnya diperingati sebagai Hari Kebangkitan Nasional. Awalnya bergerak di bidang sosial-budaya dan pendidikan.",
+        "Sarekat Dagang Islam (H. Samanhudi, Solo) berubah menjadi Sarekat Islam (1912) di bawah HOS Tjokroaminoto, yang menjadi organisasi massa pertama.",
+        "Indische Partij — 25 Desember 1912, didirikan Tiga Serangkai: E.F.E. Douwes Dekker, dr. Tjipto Mangoenkoesoemo, dan Suwardi Suryaningrat. Partai politik pertama ini terang-terangan menuntut Hindia merdeka, sehingga permohonan badan hukumnya ditolak (1913).",
+        "Muhammadiyah — 18 November 1912 di Yogyakarta (KH Ahmad Dahlan). NU — 31 Januari 1926 (KH Hasyim Asy'ari).",
+        "Indische Vereeniging (1908, mahasiswa di Belanda) berganti nama menjadi Perhimpunan Indonesia (1925); Manifesto Politik 1925.",
+        "Taman Siswa — 3 Juli 1922 (Ki Hajar Dewantara). PNI — 4 Juli 1927 di Bandung (Ir. Soekarno), bersifat nonkooperatif.",
+        "Era 1930-an (pasca-penangkapan tokoh radikal) lebih kooperatif: Petisi Sutardjo (1936), GAPI dengan tuntutan 'Indonesia Berparlemen' (1939)."
+      ],
+      "jebakan": [
+        "Organisasi pertama yang bersifat MODERN = Budi Utomo; partai POLITIK pertama = Indische Partij; organisasi MASSA pertama = Sarekat Islam.",
+        "Indische Partij ditolak bukan karena komunis atau angkat senjata, tetapi karena tujuannya menuntut kemerdekaan."
+      ]
+    },
+    {
+      "id": "sumpah_pemuda",
+      "section": "TWK",
+      "title": "Kongres Pemuda & Sumpah Pemuda",
+      "keywords": ["sumpah pemuda", "kongres pemuda", "jong java", "jong sumatranen", "1928", "supratman", "indonesia raya", "sugondo", "soegondo", "tabrani"],
+      "points": [
+        "Kongres Pemuda I: 30 April–2 Mei 1926, diketuai Mohammad Tabrani.",
+        "Kongres Pemuda II: 27–28 Oktober 1928 di Batavia, diketuai Soegondo Djojopoespito (PPPI). Naskah ikrar dirumuskan Mohammad Yamin.",
+        "Lagu Indonesia Raya ciptaan W.R. Supratman diperdengarkan pertama kali (dengan biola, tanpa syair) pada kongres ini.",
+        "Isi ikrar: bertumpah darah yang satu, tanah Indonesia; berbangsa yang satu, bangsa Indonesia; MENJUNJUNG bahasa persatuan, bahasa Indonesia."
+      ],
+      "jebakan": [
+        "Butir ketiga bukan 'berbahasa satu'. Bahasa daerah tidak dihapus; bahasa Indonesia dijunjung sebagai bahasa PERSATUAN."
+      ]
+    },
+    {
+      "id": "pendudukan_jepang",
+      "section": "TWK",
+      "title": "Masa Pendudukan Jepang (1942–1945)",
+      "keywords": ["jepang", "gerakan 3a", "putera", "jawa hokokai", "peta", "heiho", "romusha", "seinendan", "keibodan", "kalijati", "janji koiso", "chuo sangi"],
+      "points": [
+        "Belanda menyerah tanpa syarat kepada Jepang di Kalijati, Subang, 8 Maret 1942.",
+        "Organisasi bentukan Jepang: Gerakan 3A (1942); Putera (1943, Empat Serangkai: Soekarno, Hatta, Ki Hajar Dewantara, KH Mas Mansur); Jawa Hokokai (1944).",
+        "Organisasi semimiliter: Seinendan, Keibodan, Fujinkai. Militer: Heiho (bagian tentara Jepang) dan PETA (3 Oktober 1943, dipimpin perwira pribumi).",
+        "Janji Koiso (7 September 1944): PM Koiso menjanjikan kemerdekaan 'di kemudian hari' karena Jepang terdesak dalam Perang Pasifik."
+      ],
+      "jebakan": [
+        "PETA dipimpin perwira bangsa Indonesia; Heiho menjadi bagian langsung tentara Jepang. Keduanya sering ditukar di opsi."
+      ]
+    },
+    {
+      "id": "bpupki_ppki",
+      "section": "TWK",
+      "title": "BPUPKI, Panitia Sembilan & PPKI",
+      "keywords": ["bpupki", "ppki", "dokuritsu", "radjiman", "panitia sembilan", "piagam jakarta", "18 agustus 1945", "sidang pertama", "sidang kedua", "29 mei", "1 juni 1945", "22 juni", "integralistik", "soepomo", "yamin", "rumusan dasar negara"],
+      "points": [
+        "BPUPKI (Dokuritsu Junbi Cosakai): diumumkan 1 Maret 1945, dilantik 28 Mei 1945. Ketua dr. K.R.T. Radjiman Wedyodiningrat, wakil Ichibangase Yosio dan R.P. Soeroso.",
+        "Sidang I BPUPKI (29 Mei–1 Juni 1945) membahas dasar negara: Yamin (29 Mei), Soepomo (31 Mei, paham negara integralistik), Soekarno (1 Juni, pertama kali memakai nama 'Pancasila').",
+        "Panitia Sembilan (ketua Soekarno) menghasilkan Piagam Jakarta pada 22 Juni 1945. Anggotanya: Soekarno, Hatta, Yamin, Achmad Soebardjo, A.A. Maramis (satu-satunya nonmuslim), Abdulkadir Muzakir, KH Wahid Hasyim, H. Agus Salim, dan Abikusno Tjokrosujoso.",
+        "Sidang II BPUPKI (10–17 Juli 1945) membahas rancangan UUD, bentuk negara, wilayah, dan kewarganegaraan.",
+        "PPKI (Dokuritsu Junbi Inkai): 7 Agustus 1945, ketua Soekarno, wakil Hatta. Sidang 18 Agustus: mengesahkan UUD 1945, memilih Presiden dan Wakil Presiden, presiden dibantu komite nasional. Sidang 19 Agustus: 8 provinsi dan 12 kementerian. Sidang 22 Agustus: pembentukan KNI, PNI sebagai partai negara (kemudian batal), dan BKR.",
+        "Tujuh kata Piagam Jakarta ('dengan kewajiban menjalankan syariat Islam bagi pemeluk-pemeluknya') dihapus pada 18 Agustus 1945 atas keberatan tokoh Indonesia Timur. Hatta berkonsultasi dengan Ki Bagus Hadikusumo, KH Wahid Hasyim, Kasman Singodimedjo, dan Teuku Moh. Hasan."
+      ],
+      "jebakan": [
+        "Pancasila sebagai NAMA lahir 1 Juni 1945 (Soekarno). Rumusan FINAL yang sah ada di Pembukaan UUD 1945 yang disahkan PPKI 18 Agustus 1945.",
+        "Paham integralistik = Soepomo, bukan Yamin. Integralistik berarti negara mengatasi semua golongan, bukan negara totaliter."
+      ]
+    },
+    {
+      "id": "proklamasi",
+      "section": "TWK",
+      "title": "Detik-Detik Proklamasi",
+      "keywords": ["proklamasi", "rengasdengklok", "maeda", "sayuti melik", "pegangsaan", "golongan muda", "golongan tua", "sukarni", "wikana", "fatmawati", "17 agustus 1945"],
+      "points": [
+        "Bom atom Hiroshima (6 Agustus) dan Nagasaki (9 Agustus) membuat Jepang menyerah kepada Sekutu pada 14/15 Agustus 1945, sehingga terjadi kekosongan kekuasaan (vacuum of power).",
+        "Golongan muda (Sukarni, Wikana, Chaerul Saleh) mendesak proklamasi segera; golongan tua ingin melalui PPKI. Akibatnya terjadi Peristiwa Rengasdengklok, 16 Agustus 1945.",
+        "Naskah dirumuskan di rumah Laksamana Tadashi Maeda (kini Jl. Imam Bonjol No. 1). Konsep ditulis tangan Soekarno, diketik Sayuti Melik. Sukarni mengusulkan agar naskah ditandatangani Soekarno-Hatta atas nama bangsa Indonesia.",
+        "Proklamasi dibacakan Jumat, 17 Agustus 1945 pukul 10.00 di Jl. Pegangsaan Timur No. 56. Bendera jahitan Fatmawati dikibarkan oleh Latief Hendraningrat dan Suhud."
+      ],
+      "jebakan": [
+        "Perbedaan golongan tua dan muda menyangkut WAKTU dan CARA proklamasi, bukan soal setuju atau tidak merdeka."
+      ]
+    },
+    {
+      "id": "awal_kemerdekaan",
+      "section": "TWK",
+      "title": "Awal Kemerdekaan (1945–1946)",
+      "keywords": ["maklumat x", "maklumat wakil presiden", "3 november 1945", "knip", "kabinet sjahrir", "bkr", "tkr", "10 november", "bandung lautan api", "ambarawa", "parlementer 1945"],
+      "points": [
+        "Maklumat Wakil Presiden No. X (16 Oktober 1945): KNIP diberi kekuasaan legislatif dan ikut menetapkan GBHN sebelum MPR/DPR terbentuk.",
+        "Maklumat Pemerintah 3 November 1945 mendorong berdirinya partai politik. Pada 14 November 1945 sistem pemerintahan bergeser ke kabinet parlementer (PM Sutan Sjahrir), menyimpang dari sistem presidensial UUD 1945.",
+        "BKR (22 Agustus 1945) menjadi TKR pada 5 Oktober 1945 (kini Hari TNI).",
+        "Pertempuran: Surabaya 10 November 1945 (Hari Pahlawan), Palagan Ambarawa (Desember 1945), Bandung Lautan Api (24 Maret 1946). Ibu kota pindah ke Yogyakarta 4 Januari 1946."
+      ],
+      "jebakan": [
+        "Perubahan ke sistem parlementer 1945 terjadi tanpa mengubah teks UUD 1945. Itulah sebabnya ia dianggap penyimpangan konstitusional."
+      ]
+    },
+    {
+      "id": "linggarjati",
+      "section": "TWK",
+      "title": "Perundingan Linggarjati (1946–1947)",
+      "keywords": ["linggarjati", "linggajati", "lord killearn", "schermerhorn", "kuningan"],
+      "points": [
+        "Berlangsung 11–15 November 1946 di Linggarjati, Kuningan (dekat Cirebon); diparaf 15 November 1946 dan ditandatangani resmi 25 Maret 1947.",
+        "Penengah: Lord Killearn (Inggris). Delegasi RI dipimpin PM Sutan Sjahrir; delegasi Belanda dipimpin Prof. Wim Schermerhorn.",
+        "Isi pokok: (1) Belanda mengakui secara de facto wilayah RI atas Jawa, Madura, dan Sumatra; (2) Belanda meninggalkan wilayah RI paling lambat 1 Januari 1949; (3) RI dan Belanda membentuk negara serikat (RIS); (4) RIS dan Belanda membentuk Uni Indonesia-Belanda dengan Ratu Belanda sebagai kepala uni.",
+        "Dampak: wilayah RI menyempit; Kabinet Sjahrir dikritik keras dan jatuh. Perbedaan tafsir atas isi perjanjian menjadi dalih Belanda melancarkan Agresi Militer I."
+      ],
+      "jebakan": [
+        "Wilayah de facto Linggarjati = Jawa, MADURA, Sumatra (bukan Kalimantan).",
+        "Mediator Linggarjati = Inggris (Lord Killearn); KTN baru dibentuk SETELAH Agresi Militer I."
+      ]
+    },
+    {
+      "id": "agresi_1_ktn",
+      "section": "TWK",
+      "title": "Agresi Militer Belanda I & Komisi Tiga Negara",
+      "keywords": ["agresi militer belanda i", "agresi militer i", "agresi militer pertama", "operatie product", "21 juli 1947", "komisi tiga negara", "ktn", "richard kirby", "van zeeland", "frank graham", "garis van mook", "garis demarkasi"],
+      "points": [
+        "Agresi Militer Belanda I dimulai 21 Juli 1947 (Operatie Product). Sasarannya daerah ekonomi penting di Jawa dan Sumatra (perkebunan, tambang, pelabuhan).",
+        "India dan Australia membawa masalah ini ke Dewan Keamanan PBB. Gencatan senjata berlaku 4 Agustus 1947.",
+        "PBB membentuk Komisi Tiga Negara (KTN): Australia (Richard Kirby, dipilih RI), Belgia (Paul van Zeeland, dipilih Belanda), dan Amerika Serikat (Dr. Frank Graham, pihak netral pilihan keduanya).",
+        "Belanda menetapkan garis demarkasi 'Garis Van Mook' yang kemudian dikukuhkan dalam Perjanjian Renville."
+      ],
+      "jebakan": [
+        "Australia dipilih RI, Belgia dipilih Belanda, dan AS netral. Pasangan ini sangat sering diacak di opsi.",
+        "Tujuan utama Agresi I bersifat EKONOMI; Agresi II menyasar ibu kota politik (Yogyakarta)."
+      ]
+    },
+    {
+      "id": "renville",
+      "section": "TWK",
+      "title": "Perjanjian Renville (1947–1948)",
+      "keywords": ["renville", "amir sjarifuddin", "amir syarifuddin", "abdulkadir widjojoatmodjo", "hijrah siliwangi", "long march siliwangi", "kantong gerilya"],
+      "points": [
+        "Berunding 8 Desember 1947 di atas kapal USS Renville milik AS (berlabuh di Teluk Jakarta), ditandatangani 17 Januari 1948, difasilitasi KTN.",
+        "Delegasi RI dipimpin PM Amir Sjarifuddin; delegasi Belanda dipimpin R. Abdulkadir Widjojoatmodjo, orang Indonesia yang memihak Belanda.",
+        "Isi pokok: wilayah RI dibatasi Garis Van Mook (hanya sebagian Jawa Tengah, Yogyakarta, sebagian Jawa Timur, dan Sumatra); TNI wajib ditarik dari kantong-kantong gerilya di wilayah Belanda; RI menjadi bagian RIS.",
+        "Dampak: wilayah RI makin sempit dan terkepung blokade ekonomi; Divisi Siliwangi hijrah dari Jawa Barat ke Jawa Tengah; Kabinet Amir jatuh dan digantikan Kabinet Hatta (presidensial). Amir lalu bergabung dengan FDR, yang berujung pada Peristiwa PKI Madiun (18 September 1948, Musso)."
+      ],
+      "jebakan": [
+        "Renville adalah perjanjian yang PALING MERUGIKAN secara wilayah. Linggarjati masih mengakui Jawa-Madura-Sumatra.",
+        "Hijrah Siliwangi adalah akibat Renville; long march Siliwangi kembali ke Jawa Barat terjadi saat Agresi Militer II."
+      ]
+    },
+    {
+      "id": "agresi_2",
+      "section": "TWK",
+      "title": "Agresi Militer Belanda II, PDRI & Serangan Umum 1 Maret",
+      "keywords": ["agresi militer belanda ii", "agresi militer ii", "agresi militer kedua", "19 desember 1948", "operatie kraai", "pdri", "sjafruddin", "syafruddin", "serangan umum 1 maret", "soedirman", "sudirman gerilya", "unci", "bangka", "menumbing"],
+      "points": [
+        "Agresi Militer II dimulai 19 Desember 1948 (Operatie Kraai): Belanda menyerbu ibu kota Yogyakarta lewat Maguwo. Soekarno, Hatta, dan sejumlah menteri ditawan lalu diasingkan (antara lain ke Bangka/Menumbing dan Prapat).",
+        "Sebelum ditawan, pemerintah memberi mandat kepada Mr. Sjafruddin Prawiranegara yang membentuk PDRI (22 Desember 1948) di Sumatra Barat (Bukittinggi/Halaban), sehingga pemerintahan RI tetap ada.",
+        "Panglima Besar Jenderal Soedirman memimpin perang gerilya meski sedang sakit.",
+        "Serangan Umum 1 Maret 1949: TNI menguasai Yogyakarta selama ±6 jam (Letkol Soeharto, dengan dukungan Sri Sultan HB IX). Serangan ini membuktikan kepada dunia bahwa RI dan TNI masih ada.",
+        "Tekanan internasional, termasuk resolusi DK PBB 28 Januari 1949, membuat KTN diubah menjadi UNCI (United Nations Commission for Indonesia)."
+      ],
+      "jebakan": [
+        "Tujuan politik Serangan Umum 1 Maret = memperkuat posisi diplomasi RI di PBB, bukan merebut Yogyakarta secara permanen.",
+        "PDRI berpusat di Sumatra Barat, bukan di Yogyakarta atau Jakarta."
+      ]
+    },
+    {
+      "id": "roem_royen",
+      "section": "TWK",
+      "title": "Perjanjian Roem-Royen (1949)",
+      "keywords": ["roem-royen", "roem royen", "roem-roijen", "van roijen", "van royen", "mohammad roem", "hotel des indes", "merle cochran", "konferensi inter-indonesia", "inter indonesia"],
+      "points": [
+        "Berunding mulai 14 April 1949 di Hotel Des Indes, Jakarta, dan ditandatangani 7 Mei 1949, diawasi UNCI (Merle Cochran, AS).",
+        "Delegasi RI dipimpin Mr. Mohammad Roem; Belanda dipimpin Dr. J.H. van Roijen.",
+        "Kewajiban RI: menghentikan perang gerilya, bekerja sama memulihkan ketertiban, dan ikut KMB. Kewajiban Belanda: menghentikan operasi militer, mengembalikan pemerintah RI ke Yogyakarta, membebaskan tahanan politik, dan tidak mendirikan negara bagian baru di wilayah RI.",
+        "Pemerintah RI kembali ke Yogyakarta pada 6 Juli 1949; Sjafruddin menyerahkan kembali mandat PDRI pada 13 Juli 1949. Konferensi Inter-Indonesia (Juli–Agustus 1949) menyatukan sikap RI dan BFO menjelang KMB."
+      ],
+      "jebakan": [
+        "Roem-Royen adalah PENGANTAR KMB; isinya belum menyangkut penyerahan kedaulatan.",
+        "Pengawasnya UNCI (bukan KTN). KTN sudah berubah menjadi UNCI setelah Agresi II."
+      ]
+    },
+    {
+      "id": "kmb",
+      "section": "TWK",
+      "title": "Konferensi Meja Bundar (KMB) & Pengakuan Kedaulatan",
+      "keywords": ["konferensi meja bundar", "kmb", "den haag", "pengakuan kedaulatan", "27 desember 1949", "sultan hamid", "bfo", "van maarseveen", "uni indonesia-belanda", "utang hindia belanda"],
+      "points": [
+        "Berlangsung di Den Haag, 23 Agustus–2 November 1949. Delegasi RI dipimpin Drs. Moh. Hatta, BFO dipimpin Sultan Hamid II (Pontianak), Belanda dipimpin Mr. van Maarseveen; UNCI diwakili Tom Critchley.",
+        "Isi pokok: Belanda menyerahkan kedaulatan kepada Republik Indonesia Serikat (RIS) tanpa syarat; masalah Irian Barat diselesaikan setahun kemudian; RIS menanggung utang Hindia Belanda; dibentuk Uni Indonesia-Belanda.",
+        "Penyerahan/pengakuan kedaulatan: 27 Desember 1949 (Den Haag dan Jakarta).",
+        "Kerugian bagi Indonesia: Irian Barat belum diserahkan (baru lewat Perjanjian New York 1962 dan Pepera 1969), bentuk negara serikat, dan beban utang kolonial."
+      ],
+      "jebakan": [
+        "Kedaulatan diserahkan kepada RIS, bukan kepada 'Republik Indonesia' (yang hanya menjadi salah satu negara bagian RIS).",
+        "Irian Barat TIDAK termasuk yang diserahkan dalam KMB."
+      ]
+    },
+    {
+      "id": "ris_nkri",
+      "section": "TWK",
+      "title": "RIS, Kembali ke NKRI & Gangguan Keamanan 1950",
+      "keywords": ["ris", "republik indonesia serikat", "konstitusi ris", "mosi integral", "natsir 1950", "uuds 1950", "apra", "westerling", "andi aziz", "rms", "soumokil", "17 agustus 1950"],
+      "points": [
+        "RIS (27 Desember 1949–17 Agustus 1950) memakai Konstitusi RIS; terdiri atas 7 negara bagian dan 9 satuan kenegaraan. Presiden Soekarno, PM Hatta.",
+        "Mosi Integral Mohammad Natsir (3 April 1950) di parlemen RIS mendorong kembali ke negara kesatuan. NKRI kembali berdiri 17 Agustus 1950 dengan UUDS 1950 (sistem parlementer).",
+        "Gangguan keamanan yang terkait RIS: APRA (Kapten Westerling, Bandung, Januari 1950), Andi Aziz (Makassar, April 1950), dan RMS (Soumokil, Ambon, 25 April 1950)."
+      ],
+      "jebakan": [
+        "Mosi Integral = Natsir (Masyumi), bukan Hatta. Kembali ke NKRI terjadi lewat jalur konstitusional, tanpa dekrit."
+      ]
+    },
+    {
+      "id": "demokrasi_liberal",
+      "section": "TWK",
+      "title": "Demokrasi Liberal/Parlementer (1950–1959) & Kabinet-Kabinetnya",
+      "keywords": ["demokrasi liberal", "demokrasi parlementer", "kabinet natsir", "kabinet sukiman", "kabinet wilopo", "kabinet ali", "burhanuddin harahap", "kabinet djuanda", "zaken kabinet", "mutual security act", "17 oktober 1952", "tanjung morawa", "gerakan benteng", "ali-baba", "ali baba", "gunting syafruddin", "konferensi asia afrika", "kaa", "dasasila bandung", "deklarasi djuanda"],
+      "points": [
+        "Tujuh kabinet dalam ±9 tahun menyebabkan instabilitas politik: Natsir (Masyumi, 1950–51), Sukiman (Masyumi, 1951–52), Wilopo (PNI, 1952–53), Ali Sastroamidjojo I (PNI, 1953–55), Burhanuddin Harahap (Masyumi, 1955–56), Ali Sastroamidjojo II (1956–57), dan Djuanda (zaken kabinet, 1957–59).",
+        "Kabinet Natsir: Program Benteng (Soemitro Djojohadikusumo); jatuh antara lain akibat mosi soal DPRD. Gunting Syafruddin (Maret 1950) dikeluarkan oleh Menkeu Sjafruddin Prawiranegara pada masa RIS/Kabinet Hatta.",
+        "Kabinet Sukiman jatuh karena menandatangani bantuan Mutual Security Act (MSA) dari AS, yang dinilai melanggar politik bebas aktif.",
+        "Kabinet Wilopo: Peristiwa 17 Oktober 1952 (AD menuntut DPR dibubarkan) dan Peristiwa Tanjung Morawa (1953) yang menjatuhkan kabinet.",
+        "Kabinet Ali I: sukses menyelenggarakan Konferensi Asia Afrika (Bandung, 18–24 April 1955, 29 negara, menghasilkan Dasasila Bandung) dan mempersiapkan pemilu; sistem ekonomi Ali-Baba (Mr. Iskaq Tjokrohadisurjo).",
+        "Kabinet Burhanuddin Harahap: MELAKSANAKAN Pemilu 1955.",
+        "Kabinet Djuanda (zaken kabinet/kabinet ahli): Deklarasi Djuanda 13 Desember 1957, yang menetapkan laut di antara pulau-pulau sebagai wilayah Indonesia (wawasan negara kepulauan)."
+      ],
+      "jebakan": [
+        "Pemilu 1955 DIPERSIAPKAN Kabinet Ali I tetapi DILAKSANAKAN Kabinet Burhanuddin Harahap.",
+        "KAA = Kabinet Ali I; Deklarasi Djuanda = Kabinet Djuanda; MSA = Kabinet Sukiman."
+      ]
+    },
+    {
+      "id": "pemilu_1955",
+      "section": "TWK",
+      "title": "Pemilu 1955 — Pemilu Pertama Indonesia",
+      "keywords": ["pemilu 1955", "pemilihan umum 1955", "pemilu pertama", "konstituante", "29 september 1955", "15 desember 1955", "empat besar", "pni masyumi nu pki"],
+      "points": [
+        "Pemilu pertama Indonesia, berdasarkan UU No. 7 Tahun 1953; dilaksanakan Kabinet Burhanuddin Harahap.",
+        "Dua tahap: 29 September 1955 untuk memilih anggota DPR dan 15 Desember 1955 untuk memilih anggota Konstituante (badan pembuat UUD baru).",
+        "Empat besar DPR: PNI (±22,3% suara, 57 kursi), Masyumi (±20,9%, 57 kursi), NU (±18,4%, 45 kursi), PKI (±16,4%, 39 kursi). PNI unggul perolehan suara, tetapi kursinya sama dengan Masyumi.",
+        "Dikenal sebagai pemilu paling demokratis di masanya, diikuti puluhan partai dan perorangan.",
+        "Konstituante hasil pemilu gagal menyepakati dasar negara (kubu Pancasila vs Islam) sehingga Presiden mengeluarkan Dekrit 5 Juli 1959."
+      ],
+      "jebakan": [
+        "Pemenang suara terbanyak = PNI. Jika soal bertanya KURSI DPR, PNI dan Masyumi sama-sama 57 kursi.",
+        "Pemilu 1955 memilih DPR DAN Konstituante, bukan presiden. Pilpres langsung baru terjadi tahun 2004."
+      ]
+    },
+    {
+      "id": "demokrasi_terpimpin",
+      "section": "TWK",
+      "title": "Dekrit 5 Juli 1959 & Demokrasi Terpimpin (1959–1965)",
+      "keywords": ["dekrit presiden", "dekrit 5 juli", "demokrasi terpimpin", "manipol", "usdek", "nasakom", "dpr-gr", "dpr gr", "mprs", "seumur hidup", "iii/mprs/1963", "politik mercusuar", "poros jakarta", "ganefo", "keluar dari pbb", "nefo", "oldefo"],
+      "points": [
+        "Latar belakang Dekrit: Konstituante gagal menyusun UUD baru, situasi politik memanas, dan muncul pemberontakan daerah.",
+        "Isi Dekrit 5 Juli 1959: (1) membubarkan Konstituante; (2) memberlakukan kembali UUD 1945 dan menyatakan UUDS 1950 tidak berlaku; (3) membentuk MPRS dan DPAS dalam waktu sesingkat-singkatnya.",
+        "Manipol (pidato 17 Agustus 1959 'Penemuan Kembali Revolusi Kita') dijadikan GBHN; USDEK = UUD 1945, Sosialisme Indonesia, Demokrasi Terpimpin, Ekonomi Terpimpin, Kepribadian Indonesia.",
+        "Penyimpangan UUD 1945: DPR hasil Pemilu 1955 dibubarkan (1960) karena menolak RAPBN dan diganti DPR-GR; pimpinan MPRS/DPR-GR diangkat menjadi menteri; Soekarno diangkat presiden seumur hidup (Tap MPRS No. III/MPRS/1963); konsep Nasakom.",
+        "Politik luar negeri condong ke Blok Timur: konsep Nefo vs Oldefo, Poros Jakarta–Peking, proyek mercusuar (Ganefo 1963), dan keluar dari PBB (Januari 1965) karena Malaysia masuk DK PBB.",
+        "Ekonomi memburuk: hiperinflasi (ratusan persen) dan sanering/devaluasi Rupiah (1965: Rp1.000 menjadi Rp1)."
+      ],
+      "jebakan": [
+        "Dekrit TIDAK membubarkan DPR. DPR hasil pemilu baru dibubarkan tahun 1960 melalui penetapan presiden.",
+        "Presiden seumur hidup ditetapkan oleh MPRS (Tap III/MPRS/1963), bukan oleh Dekrit."
+      ]
+    },
+    {
+      "id": "irian_dwikora",
+      "section": "TWK",
+      "title": "Pembebasan Irian Barat (Trikora) & Konfrontasi Malaysia (Dwikora)",
+      "keywords": ["irian barat", "trikora", "komando mandala", "perjanjian new york", "untea", "pepera", "dwikora", "konfrontasi malaysia", "laut aru", "yos sudarso"],
+      "points": [
+        "Trikora dikumandangkan 19 Desember 1961 di Yogyakarta: gagalkan negara boneka Papua, kibarkan Merah Putih di Irian Barat, dan mobilisasi umum. Komando Mandala dipimpin Mayjen Soeharto.",
+        "Pertempuran Laut Aru (15 Januari 1962): Komodor Yos Sudarso gugur di KRI Macan Tutul.",
+        "Perjanjian New York (15 Agustus 1962, mediator Ellsworth Bunker): Irian Barat diserahkan ke UNTEA (1 Oktober 1962), lalu ke Indonesia (1 Mei 1963). Penentuan Pendapat Rakyat (Pepera) 1969 menetapkan Irian Barat tetap bagian Indonesia.",
+        "Dwikora (3 Mei 1964): konfrontasi menolak pembentukan Malaysia yang dianggap proyek neokolonialisme Inggris. Konfrontasi diakhiri di era Orde Baru melalui Persetujuan Jakarta (11 Agustus 1966)."
+      ],
+      "jebakan": [
+        "Irian masuk Indonesia secara administratif pada 1 Mei 1963; Pepera (1969) adalah PENGESAHAN melalui jajak pendapat."
+      ]
+    },
+    {
+      "id": "pemberontakan_daerah",
+      "section": "TWK",
+      "title": "Pemberontakan & Gangguan Disintegrasi 1948–1962",
+      "keywords": ["pki madiun", "musso", "di/tii", "darul islam", "kartosoewirjo", "kartosuwiryo", "kahar muzakkar", "daud beureueh", "prri", "permesta", "ventje sumual", "ibnu hadjar", "amir fatah"],
+      "points": [
+        "PKI Madiun (18 September 1948): Musso dan Amir Sjarifuddin (FDR) memproklamasikan 'Republik Soviet Indonesia'; ditumpas pasukan Siliwangi.",
+        "DI/TII: S.M. Kartosoewirjo memproklamasikan Negara Islam Indonesia (7 Agustus 1949, Jawa Barat), ditumpas lewat operasi Pagar Betis (Kartosoewirjo ditangkap 1962). Cabangnya: Amir Fatah (Jateng), Kahar Muzakkar (Sulsel), Ibnu Hadjar (Kalsel), Daud Beureueh (Aceh, diselesaikan lewat Musyawarah Kerukunan Rakyat Aceh).",
+        "PRRI (15 Februari 1958, Padang, PM Sjafruddin Prawiranegara) dan Permesta (2 Maret 1957, Makassar/Manado, Letkol Ventje Sumual) dilatari ketidakpuasan daerah atas ketimpangan pembangunan pusat–daerah."
+      ],
+      "jebakan": [
+        "Sjafruddin Prawiranegara memimpin PDRI (1948, menyelamatkan RI) DAN kemudian PRRI (1958, melawan pusat). Konteks tahun menentukan jawabannya."
+      ]
+    },
+    {
+      "id": "g30s_transisi",
+      "section": "TWK",
+      "title": "G30S 1965, Tritura, Supersemar & Peralihan Kekuasaan",
+      "keywords": ["g30s", "g 30 s", "gestapu", "1 oktober 1965", "tritura", "kami", "kappi", "supersemar", "surat perintah sebelas maret", "11 maret 1966", "nawaksara", "xxxiii/mprs/1967", "ix/mprs/1966", "xxv/mprs/1966", "ade irma", "pierre tendean"],
+      "points": [
+        "G30S (malam 30 September–1 Oktober 1965): enam perwira tinggi AD (A. Yani, Suprapto, M.T. Haryono, S. Parman, D.I. Panjaitan, Sutoyo Siswomiharjo) dan Lettu Pierre Tendean dibunuh. A.H. Nasution lolos, tetapi putrinya, Ade Irma Suryani, gugur. Di Yogyakarta gugur Kolonel Katamso dan Letkol Sugiyono.",
+        "Tritura (10 Januari 1966, KAMI/KAPPI dkk.): (1) bubarkan PKI; (2) rombak (bersihkan) Kabinet Dwikora dari unsur PKI; (3) turunkan harga.",
+        "Supersemar (11 Maret 1966) dibawa tiga jenderal (Basuki Rachmat, M. Jusuf, Amirmachmud). Soeharto memakainya untuk membubarkan PKI (12 Maret 1966). Supersemar dikukuhkan Tap MPRS No. IX/MPRS/1966; PKI dilarang lewat Tap MPRS No. XXV/MPRS/1966.",
+        "Pidato pertanggungjawaban Soekarno 'Nawaksara' ditolak MPRS. Sidang Istimewa MPRS (Maret 1967) mencabut kekuasaan Soekarno (Tap MPRS No. XXXIII/MPRS/1967) dan mengangkat Soeharto sebagai Pejabat Presiden (12 Maret 1967); Soeharto dilantik sebagai Presiden penuh pada 27 Maret 1968."
+      ],
+      "jebakan": [
+        "Tuntutan Tritura nomor dua adalah MEROMBAK kabinet, bukan membubarkan kabinet atau MPRS.",
+        "Pejabat Presiden 1967, Presiden penuh 1968. Kedua tahun ini sering dijadikan pengecoh."
+      ]
+    },
+    {
+      "id": "orde_baru",
+      "section": "TWK",
+      "title": "Orde Baru (1966–1998)",
+      "keywords": ["orde baru", "repelita", "trilogi pembangunan", "fusi partai", "1973", "asas tunggal", "p4", "bp7", "dwifungsi abri", "swasembada beras", "malari", "nkk/bkk", "golkar", "asean", "deklarasi bangkok", "adam malik", "timor timur 1976", "pemilu 1971", "petrus", "krisis moneter"],
+      "points": [
+        "Trilogi Pembangunan: stabilitas nasional yang dinamis, pertumbuhan ekonomi tinggi, dan pemerataan pembangunan. Repelita I dimulai 1 April 1969.",
+        "Politik luar negeri: kembali menjadi anggota PBB (28 September 1966), mengakhiri konfrontasi Malaysia (1966), dan ikut mendirikan ASEAN (Deklarasi Bangkok, 8 Agustus 1967, wakil RI Adam Malik).",
+        "Pemilu 1971 diikuti 10 kontestan dan dimenangkan Golkar. Fusi partai 1973 menghasilkan PPP (gabungan NU, Parmusi, PSII, Perti) dan PDI (gabungan PNI, Parkindo, Partai Katolik, IPKI, Murba). Pemilu 1977, 1982, 1987, 1992, dan 1997 selalu dimenangkan Golkar.",
+        "Ideologi: P4 melalui Tap MPR No. II/MPR/1978 (36 butir), dibina BP7; asas tunggal Pancasila diatur UU No. 3/1985 (parpol & Golkar) dan UU No. 8/1985 (ormas). Dwifungsi ABRI.",
+        "Capaian: swasembada beras 1984 (penghargaan FAO 1985) dan keberhasilan program KB. Masalah: KKN, sentralisasi, pembatasan pers, Peristiwa Malari (15 Januari 1974), dan NKK/BKK di kampus (1978).",
+        "Wakil presiden era Soeharto: Sri Sultan HB IX (1973–78), Adam Malik (1978–83), Umar Wirahadikusumah (1983–88), Sudharmono (1988–93), Try Sutrisno (1993–98), B.J. Habibie (Maret–Mei 1998).",
+        "Krisis moneter 1997–1998 mengakhiri Orde Baru."
+      ],
+      "jebakan": [
+        "Pemilu 1971 = 10 kontestan; sejak 1977 hanya 3 kontestan (PPP, Golkar, PDI). Golkar secara resmi bukan 'partai' pada masa itu.",
+        "Wapres PERTAMA era Soeharto adalah Sri Sultan HB IX (1973). Tahun 1968–1973 jabatan wapres kosong."
+      ]
+    },
+    {
+      "id": "reformasi",
+      "section": "TWK",
+      "title": "Reformasi 1998 & Pemerintahan Pasca-Reformasi",
+      "keywords": ["reformasi", "trisakti", "21 mei 1998", "habibie", "gus dur", "abdurrahman wahid", "megawati", "sby", "susilo bambang", "jokowi", "joko widodo", "prabowo", "referendum timor timur", "sidang istimewa 2001", "otonomi daerah", "uu 22 tahun 1999", "kebebasan pers"],
+      "points": [
+        "Tragedi Trisakti (12 Mei 1998, empat mahasiswa tewas), kerusuhan 13–15 Mei, dan pendudukan gedung MPR/DPR mendorong Soeharto mundur pada 21 Mei 1998. B.J. Habibie menggantikannya.",
+        "Agenda reformasi: amandemen UUD 1945, penghapusan dwifungsi ABRI, penegakan hukum dan pemberantasan KKN, otonomi daerah seluas-luasnya, kebebasan pers, dan demokratisasi.",
+        "Era Habibie: kebebasan pers (UU No. 40/1999), otonomi daerah (UU No. 22/1999), Pemilu 1999 (48 partai, dimenangkan PDI-P), dan referendum Timor Timur (30 Agustus 1999). Laporan pertanggungjawabannya ditolak MPR (Oktober 1999).",
+        "Abdurrahman Wahid (1999–2001) diberhentikan melalui Sidang Istimewa MPR (23 Juli 2001) dan digantikan Megawati Soekarnoputri (2001–2004, wapres Hamzah Haz).",
+        "Pemilu 2004: pertama kali presiden dipilih langsung; SBY-JK menang di putaran kedua. SBY menjabat dua periode (2004–2014; wapres JK lalu Boediono). Joko Widodo (2014–2024; wapres JK lalu Ma'ruf Amin). Prabowo Subianto–Gibran Rakabuming Raka sejak 20 Oktober 2024."
+      ],
+      "jebakan": [
+        "Presiden PERTAMA hasil pemilihan LANGSUNG = SBY (2004). Gus Dur dan Megawati dipilih oleh MPR."
+      ]
+    },
+    {
+      "id": "pemilu_ri",
+      "section": "TWK",
+      "title": "Daftar Pemilu Indonesia & Pemenangnya",
+      "keywords": ["pemilu 1971", "pemilu 1977", "pemilu 1999", "pemilu 2004", "pemilu 2009", "pemilu 2014", "pemilu 2019", "pemilu 2024", "pemenang pemilu", "pemilu serentak", "pilpres langsung"],
+      "points": [
+        "1955 — PNI (suara terbanyak); memilih DPR dan Konstituante.",
+        "1971 — Golkar (10 peserta). 1977, 1982, 1987, 1992, 1997 — Golkar (3 peserta: PPP, Golkar, PDI).",
+        "1999 — PDI Perjuangan (48 partai); presiden masih dipilih MPR (terpilih Abdurrahman Wahid).",
+        "2004 — legislatif dimenangkan Golkar; pilpres langsung pertama dimenangkan SBY–JK (dua putaran). DPD dipilih pertama kali.",
+        "2009 — Partai Demokrat; SBY–Boediono menang satu putaran.",
+        "2014 — PDI-P; Joko Widodo–Jusuf Kalla.",
+        "2019 — PDI-P; Joko Widodo–Ma'ruf Amin; pemilu serentak pertama (legislatif dan presiden di hari yang sama).",
+        "2024 — PDI-P; Prabowo Subianto–Gibran Rakabuming Raka menang satu putaran."
+      ],
+      "jebakan": [
+        "Pemilu serentak legislatif dan presiden pertama = 2019, bukan 2014 (dasarnya Putusan MK No. 14/PUU-XI/2013).",
+        "Pemenang legislatif 2004 adalah Golkar, sedangkan presiden terpilihnya dari Partai Demokrat."
+      ]
+    }
+  ]
+}

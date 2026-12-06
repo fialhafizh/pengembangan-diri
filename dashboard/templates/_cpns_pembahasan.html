@@ -1,0 +1,44 @@
+{# Pembahasan satu soal. Butuh variabel: q, chosen (index/None), img_base (url gambar figural atau None) #}
+<div class="pb">
+  {% if q.type == 'image' %}
+    <div class="pb-opt {{ 'right' if chosen is not none and q.options[chosen] == q.answer else 'wrong' }}">
+      <span class="mk">{{ '✓' if chosen is not none and q.options[chosen] == q.answer else '✗' }}</span>
+      <span>Jawabanmu: <b>{{ q.options[chosen] if chosen is not none else 'tidak dijawab' }}</b> &middot; Kunci: <b>{{ q.answer }}</b></span>
+    </div>
+  {% else %}
+    {% for opt in q.options %}
+      {% set is_ans = (opt == q.answer) %}
+      {% set is_mine = (chosen is not none and loop.index0 == chosen) %}
+      <div class="pb-opt {{ 'right' if is_ans else ('wrong' if is_mine else '') }}">
+        <span class="mk">{{ '✓' if is_ans else ('✗' if is_mine else 'ABCDE'[loop.index0]) }}</span>
+        <span>
+          {{ opt }}{% if is_mine %} <span class="pill {{ 'ok' if is_ans else 'no' }}">pilihanmu</span>{% endif %}
+          {% if q.notes[loop.index0] %}<span class="note">{{ '✔ ' if is_ans else '✘ ' }}{{ q.notes[loop.index0] }}</span>{% endif %}
+        </span>
+      </div>
+    {% endfor %}
+    {% if chosen is none %}<p class="muted" style="margin:6px 0">Soal ini tidak kamu jawab.</p>{% endif %}
+  {% endif %}
+
+  {% if q.inti %}
+  <div class="pb-box pb-inti"><h4>💡 Pembahasan</h4>{{ q.inti }}</div>
+  {% endif %}
+  {% if q.langkah %}
+  <div class="pb-box pb-langkah"><h4>🧮 Langkah penyelesaian</h4>
+    <ol>{% for s in q.langkah %}<li>{{ s }}</li>{% endfor %}</ol>
+  </div>
+  {% endif %}
+  {% if q.kunci_ingat %}
+  <div class="pb-box pb-ingat"><h4>🧠 Cara mengingat</h4>{{ q.kunci_ingat }}</div>
+  {% endif %}
+  {% for c in q.cards %}
+  <details>
+    <summary>📘 Materi terkait: {{ c.title }}</summary>
+    <ul>{% for p in c.points %}<li>{{ p }}</li>{% endfor %}</ul>
+    {% if c.jebakan %}
+      <p class="trap" style="margin:10px 0 4px">⚠️ Jebakan yang sering muncul</p>
+      <ul>{% for j in c.jebakan %}<li>{{ j }}</li>{% endfor %}</ul>
+    {% endif %}
+  </details>
+  {% endfor %}
+</div>

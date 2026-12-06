@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero" style="margin-top:8px">
+  <div>
+    <h2>🧬 Tes MBTI</h2>
+    <p>60 pertanyaan forced-choice (pilih salah satu dari 2 pernyataan), tanpa timer, tanpa skor benar/salah. Hasilnya berupa tipe 4-huruf lengkap dengan saran karier dan tokoh yang sering diasosiasikan dengan tipe tersebut.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Catatan ilmiah</h3>
+  <p class="muted">{{ note }}</p>
+  <form method="post" action="/play/mbti/start">
+    <button class="btn btn-lg" type="submit">Mulai Tes MBTI 🚀</button>
+  </form>
+</div>
+
+<a href="/play">&laquo; Kembali ke menu kuis</a>
+{% endblock %}

@@ -1,0 +1,144 @@
+{
+  "type": "DISC",
+  "note": "Bukan tes benar/salah. Hasilnya berupa profil kecenderungan gaya kerja (Dominance, Influence, Steadiness, Compliance), bukan skor kelulusan.",
+  "trait_descriptions": {
+    "D": {
+      "name": "Dominance (Dominan)",
+      "description": "Cenderung tegas, cepat mengambil keputusan, berorientasi hasil, suka tantangan dan kendali atas situasi. Cocok pada peran yang butuh ketegasan dan pengambilan keputusan cepat."
+    },
+    "I": {
+      "name": "Influence (Pengaruh)",
+      "description": "Cenderung komunikatif, antusias, optimis, dan pandai meyakinkan atau memotivasi orang lain. Cocok pada peran yang banyak berinteraksi dan membangun relasi."
+    },
+    "S": {
+      "name": "Steadiness (Stabil)",
+      "description": "Cenderung sabar, konsisten, suportif, dan menyukai stabilitas serta kerja sama tim yang harmonis. Cocok pada peran yang butuh keandalan dan ketekunan jangka panjang."
+    },
+    "C": {
+      "name": "Compliance (Teliti/Analitis)",
+      "description": "Cenderung teliti, sistematis, taat prosedur, dan berhati-hati sebelum mengambil keputusan. Cocok pada peran yang butuh akurasi, analisis, dan kepatuhan pada standar."
+    }
+  },
+  "items": [
+    {"id": "p-001", "context": "Dalam bekerja, saya cenderung...", "options": [
+      {"text": "Cepat mengambil keputusan meski berisiko", "trait": "D"},
+      {"text": "Suka berdiskusi dan meyakinkan orang lain", "trait": "I"},
+      {"text": "Sabar menyelesaikan tugas secara konsisten", "trait": "S"},
+      {"text": "Teliti memeriksa detail sebelum menyerahkan pekerjaan", "trait": "C"}
+    ]},
+    {"id": "p-002", "context": "Saat menghadapi tenggat waktu (deadline) yang ketat, saya...", "options": [
+      {"text": "Langsung menentukan prioritas dan bertindak cepat", "trait": "D"},
+      {"text": "Mengajak rekan tim berdiskusi mencari solusi bersama", "trait": "I"},
+      {"text": "Tetap tenang dan mengerjakan sesuai rencana yang sudah ada", "trait": "S"},
+      {"text": "Membuat daftar rinci agar tidak ada yang terlewat", "trait": "C"}
+    ]},
+    {"id": "p-003", "context": "Ketika terjadi konflik di tempat kerja, saya biasanya...", "options": [
+      {"text": "Langsung menghadapi masalah dan menyelesaikannya", "trait": "D"},
+      {"text": "Mencoba mencairkan suasana dengan komunikasi terbuka", "trait": "I"},
+      {"text": "Menjadi penengah yang menenangkan semua pihak", "trait": "S"},
+      {"text": "Menganalisis akar masalah secara objektif dan berbasis fakta", "trait": "C"}
+    ]},
+    {"id": "p-004", "context": "Dalam rapat tim, saya paling sering berperan sebagai...", "options": [
+      {"text": "Orang yang mendorong keputusan segera diambil", "trait": "D"},
+      {"text": "Orang yang aktif berbicara dan memberi ide baru", "trait": "I"},
+      {"text": "Pendengar yang mendukung pendapat semua orang", "trait": "S"},
+      {"text": "Orang yang mencatat detail dan memeriksa data pendukung", "trait": "C"}
+    ]},
+    {"id": "p-005", "context": "Motivasi terbesar saya dalam bekerja adalah...", "options": [
+      {"text": "Mencapai target dan memenangkan tantangan", "trait": "D"},
+      {"text": "Diakui dan dihargai oleh orang lain", "trait": "I"},
+      {"text": "Suasana kerja yang harmonis dan stabil", "trait": "S"},
+      {"text": "Melakukan pekerjaan dengan akurat dan sempurna", "trait": "C"}
+    ]},
+    {"id": "p-006", "context": "Saat menerima kritik terhadap pekerjaan saya, saya cenderung...", "options": [
+      {"text": "Langsung memperbaiki tanpa banyak berdebat", "trait": "D"},
+      {"text": "Membicarakannya secara terbuka dengan pemberi kritik", "trait": "I"},
+      {"text": "Menerimanya dengan tenang dan introspeksi", "trait": "S"},
+      {"text": "Meninjau ulang detail pekerjaan untuk validasi", "trait": "C"}
+    ]},
+    {"id": "p-007", "context": "Dalam menghadapi perubahan mendadak di kantor, saya...", "options": [
+      {"text": "Cepat beradaptasi dan mengambil kendali situasi", "trait": "D"},
+      {"text": "Mencoba melihat sisi positif dan memotivasi rekan", "trait": "I"},
+      {"text": "Butuh waktu menyesuaikan diri tapi tetap tenang", "trait": "S"},
+      {"text": "Mempelajari dampak perubahan secara rinci dahulu", "trait": "C"}
+    ]},
+    {"id": "p-008", "context": "Gaya komunikasi saya dengan rekan kerja umumnya...", "options": [
+      {"text": "Singkat, langsung ke inti masalah", "trait": "D"},
+      {"text": "Ramah, ekspresif, dan penuh semangat", "trait": "I"},
+      {"text": "Hangat dan penuh perhatian", "trait": "S"},
+      {"text": "Formal dan berbasis data/fakta", "trait": "C"}
+    ]},
+    {"id": "p-009", "context": "Dalam mengerjakan proyek baru, hal pertama yang saya lakukan adalah...", "options": [
+      {"text": "Menentukan target dan langsung memulai aksi", "trait": "D"},
+      {"text": "Mengumpulkan tim dan bertukar ide", "trait": "I"},
+      {"text": "Memastikan semua anggota tim nyaman dengan rencana", "trait": "S"},
+      {"text": "Menyusun rencana kerja dan detail teknisnya", "trait": "C"}
+    ]},
+    {"id": "p-010", "context": "Saya merasa paling tidak nyaman ketika...", "options": [
+      {"text": "Harus menunggu keputusan terlalu lama", "trait": "D"},
+      {"text": "Bekerja sendirian tanpa interaksi sosial", "trait": "I"},
+      {"text": "Terjadi perubahan mendadak tanpa persiapan", "trait": "S"},
+      {"text": "Diminta bekerja tanpa data atau prosedur yang jelas", "trait": "C"}
+    ]},
+    {"id": "p-011", "context": "Rekan kerja biasanya menggambarkan saya sebagai orang yang...", "options": [
+      {"text": "Tegas dan berorientasi hasil", "trait": "D"},
+      {"text": "Ceria dan mudah bergaul", "trait": "I"},
+      {"text": "Dapat diandalkan dan sabar", "trait": "S"},
+      {"text": "Cermat dan sistematis", "trait": "C"}
+    ]},
+    {"id": "p-012", "context": "Saat memimpin sebuah tim, gaya saya adalah...", "options": [
+      {"text": "Memberi arahan jelas dan menuntut hasil", "trait": "D"},
+      {"text": "Menginspirasi dan memotivasi anggota tim", "trait": "I"},
+      {"text": "Mendukung dan menjaga kekompakan tim", "trait": "S"},
+      {"text": "Memastikan setiap proses dilakukan sesuai standar", "trait": "C"}
+    ]},
+    {"id": "p-013", "context": "Dalam mengambil keputusan penting, saya lebih mengandalkan...", "options": [
+      {"text": "Insting dan keberanian mengambil risiko", "trait": "D"},
+      {"text": "Masukan dan opini banyak orang", "trait": "I"},
+      {"text": "Pengalaman masa lalu yang telah terbukti stabil", "trait": "S"},
+      {"text": "Data dan analisis yang mendalam", "trait": "C"}
+    ]},
+    {"id": "p-014", "context": "Ketika bekerja dalam tekanan tinggi, saya cenderung...", "options": [
+      {"text": "Semakin fokus dan agresif mengejar target", "trait": "D"},
+      {"text": "Mencari dukungan dan berbagi cerita dengan rekan", "trait": "I"},
+      {"text": "Tetap tenang dan menjaga ritme kerja seperti biasa", "trait": "S"},
+      {"text": "Membuat checklist agar tidak ada kesalahan", "trait": "C"}
+    ]},
+    {"id": "p-015", "context": "Hal yang paling saya hindari dalam bekerja adalah...", "options": [
+      {"text": "Kehilangan kendali atas hasil kerja saya", "trait": "D"},
+      {"text": "Diabaikan atau tidak didengarkan pendapatnya", "trait": "I"},
+      {"text": "Konflik yang berkepanjangan dalam tim", "trait": "S"},
+      {"text": "Kesalahan kecil yang bisa dihindari", "trait": "C"}
+    ]},
+    {"id": "p-016", "context": "Saya paling menikmati pekerjaan yang melibatkan...", "options": [
+      {"text": "Tantangan besar dan pencapaian target ambisius", "trait": "D"},
+      {"text": "Interaksi dengan banyak orang dan presentasi", "trait": "I"},
+      {"text": "Rutinitas yang stabil dan kerja sama tim", "trait": "S"},
+      {"text": "Analisis data dan penyusunan laporan detail", "trait": "C"}
+    ]},
+    {"id": "p-017", "context": "Ketika rekan kerja meminta bantuan mendadak, saya...", "options": [
+      {"text": "Membantu cepat jika itu penting, tapi tetap fokus prioritas saya", "trait": "D"},
+      {"text": "Dengan senang hati membantu dan mengobrol sambil bekerja", "trait": "I"},
+      {"text": "Selalu bersedia membantu meski harus menunda pekerjaan sendiri", "trait": "S"},
+      {"text": "Membantu setelah memastikan tidak mengganggu jadwal dan prosedur", "trait": "C"}
+    ]},
+    {"id": "p-018", "context": "Dalam menyampaikan pendapat di forum, saya...", "options": [
+      {"text": "Berbicara singkat, tegas, dan meyakinkan", "trait": "D"},
+      {"text": "Berbicara panjang lebar dengan penuh semangat", "trait": "I"},
+      {"text": "Berbicara secukupnya, lebih memilih mendengarkan", "trait": "S"},
+      {"text": "Berbicara dengan menyertakan data dan bukti pendukung", "trait": "C"}
+    ]},
+    {"id": "p-019", "context": "Saya menilai keberhasilan sebuah pekerjaan dari...", "options": [
+      {"text": "Seberapa besar target tercapai", "trait": "D"},
+      {"text": "Seberapa baik hubungan dan kesan yang ditinggalkan", "trait": "I"},
+      {"text": "Seberapa stabil proses berjalan tanpa gejolak", "trait": "S"},
+      {"text": "Seberapa akurat dan minim kesalahan hasilnya", "trait": "C"}
+    ]},
+    {"id": "p-020", "context": "Jika diberi tugas tanpa instruksi yang jelas, saya akan...", "options": [
+      {"text": "Langsung mengambil keputusan sendiri dan bertindak", "trait": "D"},
+      {"text": "Bertanya ke banyak orang untuk mendapat gambaran", "trait": "I"},
+      {"text": "Mengerjakan pelan-pelan sesuai pemahaman terbaik saya", "trait": "S"},
+      {"text": "Mencari panduan/referensi tertulis terlebih dahulu", "trait": "C"}
+    ]}
+  ]
+}

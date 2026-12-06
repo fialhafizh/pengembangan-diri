@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.pyc
+*.db
+.venv/
+venv/
+*.log
+*.zip
+_figural_preview/

@@ -1,0 +1,60 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero" style="margin-top:8px">
+  <div>
+    <h2>Halo, {{ display_name }}! 👋</h2>
+    <p>Pilih kategori untuk langsung mulai. Setiap sesi berisi 30 soal dengan tingkat kesulitan campuran, jadi kamu tidak perlu mengatur apa-apa lagi.</p>
+  </div>
+</div>
+
+<div class="card cat-iq" style="margin-top:8px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; border-color:var(--cc); background:var(--cc-bg);">
+  <div>
+    <div class="choice-title">🏛️ Latihan CPNS · SKD (TWK 30 + TIU 35)</div>
+    <p class="muted" style="margin:4px 0 0;">Simulasi bergaya CAT, latihan TWK/TIU, mode belajar per topik, dan pembahasan lengkap setiap opsi.</p>
+  </div>
+  <a class="btn" href="/cpns/">Buka Latihan CPNS</a>
+</div>
+
+<h3>Kategori Latihan</h3>
+<div class="choice-grid">
+  {% for key, meta in categories.items() %}
+    {% if meta.type not in ('personality', 'mbti', 'combined') %}
+    <form method="post" action="/play/start" class="card cat-{{ key }}" style="display:flex; flex-direction:column; gap:6px; margin-bottom:0; border-color:var(--cc); background:var(--cc-bg);">
+      <input type="hidden" name="category" value="{{ key }}">
+      <span class="choice-icon">{{ meta.icon }}</span>
+      <span class="choice-title">{{ meta.label }}</span>
+      <span class="choice-desc">{{ meta.desc }}</span>
+      <button type="submit" class="btn" style="margin-top:8px;">Mulai 🚀</button>
+    </form>
+    {% endif %}
+  {% endfor %}
+</div>
+
+<form method="post" action="/play/logout" style="margin-top:20px">
+  <button class="btn btn-secondary" type="submit">Ganti nama</button>
+</form>
+
+<div class="card cat-personality" style="margin-top:28px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+  <div>
+    <div class="choice-title">🧭 Tes Kepribadian (DISC)</div>
+    <p class="muted" style="margin:4px 0 0;">20 pertanyaan, tanpa timer, tanpa skor benar/salah. Hasilnya berupa profil kecenderungan gaya kerja.</p>
+  </div>
+  <a class="btn" href="/play/personality">Coba DISC</a>
+</div>
+
+<div class="card cat-mbti" style="margin-top:12px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+  <div>
+    <div class="choice-title">🧬 Tes MBTI (16 Tipe Kepribadian)</div>
+    <p class="muted" style="margin:4px 0 0;">60 pertanyaan berjenjang, tanpa timer, tanpa skor benar/salah. Hasilnya berupa tipe 4-huruf lengkap dengan saran karier.</p>
+  </div>
+  <a class="btn" href="/play/mbti">Coba MBTI</a>
+</div>
+
+<div class="card cat-iq" style="margin-top:12px; display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap;">
+  <div>
+    <div class="choice-title">🧠 Tes IQ (format TIU)</div>
+    <p class="muted" style="margin:4px 0 0;">35 soal tetap (Verbal, Numerik, Figural) mengikuti format TIU CPNS/BUMN.</p>
+  </div>
+  <a class="btn" href="/play/iq">Coba Tes IQ</a>
+</div>
+{% endblock %}

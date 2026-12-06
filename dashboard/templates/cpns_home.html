@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+{% block title %}Latihan CPNS (SKD){% endblock %}
+{% block content %}
+{% include "_cpns_style.html" %}
+<div class="cpns-wrap">
+  <div class="hero" style="margin-top:8px">
+    <div>
+      <h2>🏛️ Latihan CPNS · SKD</h2>
+      <p>Halo, {{ display_name }}! Bank soal: <b>{{ stats.TWK.total }}</b> soal TWK dan <b>{{ stats.TIU.total }}</b> soal TIU, ditambah generator TIU yang terus membuat soal hitungan baru. Soal yang belum pernah kamu kerjakan didahulukan.</p>
+    </div>
+  </div>
+
+  {% if active %}
+  <div class="card" style="border-color:var(--warn); background:var(--warn-bg); display:flex; justify-content:space-between; align-items:center; gap:10px; flex-wrap:wrap">
+    <span>Kamu masih punya sesi yang belum selesai.</span>
+    <a class="btn" href="{{ url_for('cpns.soal', i=0) }}">Lanjutkan →</a>
+  </div>
+  {% endif %}
+
+  <h3>Pilih mode</h3>
+  <div class="mode-grid">
+    <form method="post" action="{{ url_for('cpns.start') }}" class="card mode-card cat-iq" style="margin:0; border-color:var(--cc)">
+      <input type="hidden" name="mode" value="skd">
+      <span class="t">🏛️ Simulasi SKD (TWK + TIU)</span>
+      <span class="muted">TWK 30 soal + TIU 35 soal · 60 menit · bergaya CAT: navigasi bebas, tanda ragu-ragu, nilai keluar di akhir.</span>
+      <span class="muted">Ambang batas: TWK 65, TIU 80.</span>
+      <button class="btn" type="submit" style="margin-top:auto">Mulai simulasi</button>
+    </form>
+    <form method="post" action="{{ url_for('cpns.start') }}" class="card mode-card cat-sejarah_pkn" style="margin:0; border-color:var(--cc)">
+      <input type="hidden" name="mode" value="twk">
+      <span class="t">🇮🇩 Latihan TWK</span>
+      <span class="muted">30 soal · 30 menit. Sejarah (pergerakan → reformasi), pilar negara, butir Pancasila, integritas, bela negara, bahasa.</span>
+      <button class="btn" type="submit" style="margin-top:auto">Mulai TWK</button>
+    </form>
+    <form method="post" action="{{ url_for('cpns.start') }}" class="card mode-card cat-verbal" style="margin:0; border-color:var(--cc)">
+      <input type="hidden" name="mode" value="tiu">
+      <span class="t">🧠 Latihan TIU</span>
+      <span class="muted">35 soal · 35 menit. Verbal, silogisme, analitis, deret, soal cerita, perbandingan kuantitatif, figural.</span>
+      <button class="btn" type="submit" style="margin-top:auto">Mulai TIU</button>
+    </form>
+  </div>
+
+  <div class="card" style="margin-top:18px">
+    <h3 style="margin-top:0">📚 Mode belajar per topik</h3>
+    <p class="muted" style="margin-top:-6px">15 soal tanpa batas waktu. Pembahasan muncul <b>langsung setelah menjawab</b>: alasan setiap opsi salah, cara mengingat, dan kartu materi.</p>
+    {% for section in ('TWK', 'TIU') %}
+    <div style="font-weight:700; margin:12px 0 8px">{{ section }}</div>
+    <form method="post" action="{{ url_for('cpns.start') }}" class="topic-list" style="margin:0">
+      <input type="hidden" name="mode" value="topik">
+      {% for sub, label, n in topics[section] %}
+        <button type="submit" name="topic" value="{{ section }}:{{ sub }}">{{ label }}<small>{{ n }}</small></button>
+      {% endfor %}
+    </form>
+    {% endfor %}
+  </div>
+
+  <div class="card" style="display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap">
+    <div>
+      <div style="font-weight:800">📘 Ringkasan materi TWK & TIU</div>
+      <p class="muted" style="margin:4px 0 0">Kronologi sejarah, perjanjian Linggarjati–KMB, Pemilu 1955, 45 butir Pancasila, pasal kunci UUD, rumus TIU, dan daftar jebakan.</p>
+    </div>
+    <a class="btn btn-secondary" href="{{ url_for('cpns.materi') }}">Buka materi</a>
+  </div>
+</div>
+{% endblock %}

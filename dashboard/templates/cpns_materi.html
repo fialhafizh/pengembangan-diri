@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+{% block title %}Ringkasan Materi CPNS{% endblock %}
+{% block content %}
+{% include "_cpns_style.html" %}
+<div class="cpns-wrap">
+  <div class="hero" style="margin-top:8px">
+    <div>
+      <h2>📘 Ringkasan Materi SKD</h2>
+      <p>Ringkasan padat untuk dibaca sebelum latihan. Setiap kartu memuat poin inti dan jebakan yang sering muncul di soal.</p>
+    </div>
+    <a class="btn" href="{{ url_for('cpns.home') }}">Ke latihan</a>
+  </div>
+  {% for title, cards in (('TWK · Tes Wawasan Kebangsaan', twk), ('TIU · Tes Intelegensia Umum', tiu)) %}
+  <h3>{{ title }}</h3>
+  <div class="pb">
+    {% for c in cards %}
+    <details>
+      <summary>{{ c.title }}</summary>
+      <ul>{% for p in c.points %}<li>{{ p }}</li>{% endfor %}</ul>
+      {% if c.jebakan %}
+        <p class="trap" style="margin:10px 0 4px">⚠️ Jebakan yang sering muncul</p>
+        <ul>{% for j in c.jebakan %}<li>{{ j }}</li>{% endfor %}</ul>
+      {% endif %}
+    </details>
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
+{% endblock %}

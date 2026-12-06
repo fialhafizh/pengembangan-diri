@@ -1,0 +1,193 @@
+{
+  "section": "TWK",
+  "note": "Soal disusun sendiri. Setiap item: 'analisis' sejajar urutan 'options' (alasan tiap opsi).",
+  "questions": [
+    {
+      "id": "twk-s1-001", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pergerakan_nasional"],
+      "question": "Pemerintah kolonial menolak memberikan status badan hukum kepada Indische Partij pada tahun 1913. Alasan yang paling tepat adalah...",
+      "options": ["Indische Partij dianggap berafiliasi dengan Komintern", "Anggaran dasarnya secara terang-terangan bertujuan mencapai Hindia yang merdeka", "Keanggotaannya terbatas bagi kaum Indo-Eropa sehingga dinilai diskriminatif", "Indische Partij terbukti mendalangi pemogokan buruh kereta api", "Tokohnya menolak menggunakan bahasa Belanda dalam rapat resmi"],
+      "answer": "Anggaran dasarnya secara terang-terangan bertujuan mencapai Hindia yang merdeka",
+      "pembahasan": {
+        "inti": "Indische Partij (25 Desember 1912, Tiga Serangkai) adalah partai politik pertama yang terang-terangan mencantumkan tujuan Hindia merdeka. Tujuan ini dianggap mengancam ketertiban kolonial, sehingga permohonan badan hukumnya ditolak dan para pendirinya kemudian diasingkan (1913) setelah tulisan Suwardi 'Als ik eens Nederlander was'.",
+        "analisis": ["Komintern baru berdiri 1919 dan terkait PKI/ISDV, bukan IP.", "", "Justru IP terbuka bagi semua 'Indiers' (siapa pun yang menganggap Hindia tanah airnya), tidak terbatas Indo-Eropa.", "Pemogokan buruh kereta api terkait VSTP/ISDV, bukan dasar penolakan badan hukum IP.", "Bahasa rapat bukan alasan penolakan; tokoh IP justru banyak menulis dalam bahasa Belanda."],
+        "kunci_ingat": "IP = partai politik pertama + tujuan merdeka → ditolak."
+      }
+    },
+    {
+      "id": "twk-s1-002", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["pergerakan_nasional"],
+      "question": "Hari Kebangkitan Nasional diperingati setiap 20 Mei karena merujuk pada lahirnya Budi Utomo. Pemilihan Budi Utomo sebagai tonggak kebangkitan lebih didasarkan pada...",
+      "options": ["Budi Utomo adalah organisasi pertama yang menuntut kemerdekaan Indonesia", "Budi Utomo merupakan partai politik pertama di Hindia Belanda", "Budi Utomo adalah organisasi pertama yang dikelola secara modern oleh kaum terpelajar bumiputra", "Budi Utomo merupakan organisasi massa terbesar sebelum tahun 1920", "Budi Utomo mempelopori sikap nonkooperatif terhadap pemerintah kolonial"],
+      "answer": "Budi Utomo adalah organisasi pertama yang dikelola secara modern oleh kaum terpelajar bumiputra",
+      "pembahasan": {
+        "inti": "Budi Utomo (20 Mei 1908, pelajar STOVIA, digagas dr. Wahidin) dipandang sebagai tonggak karena menjadi organisasi pertama dengan struktur modern (pengurus, anggaran dasar, kongres) yang dimotori kaum terpelajar. Awalnya ia bergerak di bidang sosial-budaya-pendidikan dan bersifat kooperatif.",
+        "analisis": ["Yang pertama menuntut merdeka adalah Indische Partij (1912).", "Partai politik pertama juga Indische Partij.", "", "Organisasi massa terbesar saat itu adalah Sarekat Islam.", "Sikap nonkooperatif dipelopori IP, PI, dan PNI; Budi Utomo kooperatif."],
+        "kunci_ingat": "Modern = BU · Politik = IP · Massa = SI."
+      }
+    },
+    {
+      "id": "twk-s1-003", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pergerakan_nasional"],
+      "question": "Perubahan nama Indische Vereeniging menjadi Perhimpunan Indonesia (1925) memiliki makna politis yang paling mendalam, yaitu...",
+      "options": ["Organisasi beralih dari perkumpulan sosial mahasiswa menjadi organisasi politik yang memakai identitas 'Indonesia' sebagai bangsa", "Organisasi resmi menjadi cabang Budi Utomo di negeri Belanda", "Organisasi menghentikan kegiatan politik agar diizinkan beroperasi di Belanda", "Organisasi menyatakan diri sebagai partai komunis Hindia di Eropa", "Organisasi menggabungkan diri dengan Indische Partij yang telah dibubarkan"],
+      "answer": "Organisasi beralih dari perkumpulan sosial mahasiswa menjadi organisasi politik yang memakai identitas 'Indonesia' sebagai bangsa",
+      "pembahasan": {
+        "inti": "Indische Vereeniging (1908) awalnya perkumpulan sosial mahasiswa Hindia di Belanda. Pergantian nama menjadi Indonesische Vereeniging (1922) lalu Perhimpunan Indonesia (1925) menandai radikalisasi: memakai kata 'Indonesia' sebagai identitas politik bangsa dan mengeluarkan Manifesto Politik 1925 (kesatuan, kemerdekaan, nonkooperasi, swadaya).",
+        "analisis": ["", "PI tidak pernah menjadi cabang Budi Utomo.", "Sebaliknya, PI makin politis dan radikal.", "PI bukan partai komunis meskipun ada tokoh berhaluan kiri.", "IP sudah bubar/dilarang; tidak ada penggabungan formal."],
+        "kunci_ingat": "PI 1925 = kata 'Indonesia' dipakai sebagai identitas politik + Manifesto Politik."
+      }
+    },
+    {
+      "id": "twk-s1-004", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["sumpah_pemuda"],
+      "question": "Rumusan ketiga Sumpah Pemuda berbunyi 'menjunjung bahasa persatuan, bahasa Indonesia', bukan 'berbahasa satu'. Implikasi paling tepat dari pilihan diksi tersebut adalah...",
+      "options": ["Bahasa daerah wajib ditinggalkan dalam pergaulan sehari-hari", "Bahasa Indonesia ditempatkan sebagai pemersatu tanpa meniadakan bahasa daerah", "Bahasa Melayu dinyatakan sebagai bahasa resmi pemerintahan kolonial", "Bahasa Belanda tetap menjadi bahasa pengantar resmi organisasi pemuda", "Bahasa Indonesia hanya digunakan dalam forum internasional"],
+      "answer": "Bahasa Indonesia ditempatkan sebagai pemersatu tanpa meniadakan bahasa daerah",
+      "pembahasan": {
+        "inti": "Butir ketiga sengaja berbeda dari dua butir pertama ('satu'). Bahasa Indonesia dijunjung sebagai bahasa PERSATUAN, bukan satu-satunya bahasa. Bahasa daerah tetap hidup dan kemudian dilindungi negara (Pasal 32 ayat 2 UUD 1945).",
+        "analisis": ["Justru diksi 'menjunjung' tidak menghapus bahasa daerah.", "", "Sumpah Pemuda adalah ikrar pemuda, bukan keputusan bahasa resmi kolonial.", "Ikrar ini menegaskan bahasa Indonesia, bukan Belanda.", "Bahasa persatuan dipakai di dalam negeri untuk mempersatukan bangsa."],
+        "kunci_ingat": "Tumpah darah SATU, bangsa SATU, bahasa PERSATUAN (dijunjung)."
+      }
+    },
+    {
+      "id": "twk-s1-005", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["sumpah_pemuda"],
+      "question": "Pasangan tokoh dan perannya dalam Kongres Pemuda II (1928) berikut yang tepat adalah...",
+      "options": ["Mohammad Tabrani – ketua kongres", "Soegondo Djojopoespito – perumus naskah ikrar", "Mohammad Yamin – perumus naskah ikrar", "W.R. Supratman – ketua panitia kongres", "Sugondo Djojopuspito – pencipta lagu Indonesia Raya"],
+      "answer": "Mohammad Yamin – perumus naskah ikrar",
+      "pembahasan": {
+        "inti": "Kongres Pemuda II (27–28 Oktober 1928) diketuai Soegondo Djojopoespito dari PPPI. Naskah ikrar dirumuskan Mohammad Yamin, dan W.R. Supratman memperdengarkan lagu Indonesia Raya dengan biola.",
+        "analisis": ["Tabrani adalah ketua Kongres Pemuda I (1926).", "Soegondo adalah ketua, bukan perumus.", "", "Supratman adalah pencipta lagu, bukan ketua panitia.", "Pencipta lagu adalah W.R. Supratman."],
+        "kunci_ingat": "KP I = Tabrani · KP II = Soegondo (ketua), Yamin (naskah), Supratman (lagu)."
+      }
+    },
+    {
+      "id": "twk-s1-006", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pendudukan_jepang"],
+      "question": "Jepang membentuk Putera (Pusat Tenaga Rakyat) pada 1943 dengan dipimpin Empat Serangkai. Di balik tujuan resmi Jepang, para tokoh nasional memanfaatkan Putera terutama untuk...",
+      "options": ["Mengumpulkan senjata secara diam-diam guna pemberontakan bersenjata", "Membina dan mempersiapkan mental rakyat menuju kemerdekaan melalui rapat-rapat umum", "Menjalin hubungan diplomatik rahasia dengan pemerintah Belanda di pengasingan", "Membentuk tentara reguler yang sepenuhnya lepas dari komando Jepang", "Menghapus kewajiban romusha di seluruh Jawa"],
+      "answer": "Membina dan mempersiapkan mental rakyat menuju kemerdekaan melalui rapat-rapat umum",
+      "pembahasan": {
+        "inti": "Bagi Jepang, Putera adalah alat mobilisasi perang. Para tokoh (Soekarno, Hatta, Ki Hajar Dewantara, KH Mas Mansur) memanfaatkannya secara taktis untuk berkomunikasi langsung dengan rakyat, menanamkan semangat kebangsaan, dan mempersiapkan kemerdekaan. Karena itu Jepang membubarkannya dan menggantinya dengan Jawa Hokokai (1944).",
+        "analisis": ["Putera tidak bergerak dalam pengumpulan senjata.", "", "Tidak ada kerja sama dengan Belanda; justru Belanda adalah musuh Jepang.", "Organisasi militer bentukan Jepang (PETA) tetap di bawah kendali Jepang.", "Romusha tetap berlangsung; Putera tidak berwenang menghapusnya."],
+        "kunci_ingat": "Putera dibubarkan karena 'terlalu nasionalis' → diganti Jawa Hokokai."
+      }
+    },
+    {
+      "id": "twk-s1-007", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["bpupki_ppki"],
+      "question": "Dalam sidang BPUPKI 31 Mei 1945, Soepomo mengemukakan paham negara integralistik. Inti gagasan tersebut adalah...",
+      "options": ["Negara menjamin kebebasan individu seluas-luasnya sebagaimana negara liberal", "Negara dikuasai satu golongan terkuat demi stabilitas", "Negara bersatu dengan seluruh rakyat dan mengatasi semua golongan dalam segala bidang", "Negara terdiri atas negara-negara bagian yang berdaulat", "Negara berdasarkan perjuangan kelas sebagaimana teori Marxis"],
+      "answer": "Negara bersatu dengan seluruh rakyat dan mengatasi semua golongan dalam segala bidang",
+      "pembahasan": {
+        "inti": "Soepomo menolak teori individualistik (liberal) dan teori golongan/kelas (Marxis). Ia mengusulkan negara integralistik, yakni negara yang menyatu dengan rakyatnya, tidak memihak golongan terkuat atau terbesar, dan mengatasi semua golongan.",
+        "analisis": ["Itu teori individualistik yang ditolak Soepomo.", "Integralistik justru tidak memihak golongan terkuat.", "", "Itu bentuk federasi; Soepomo mendukung negara kesatuan.", "Teori kelas (Marx, Lenin) ditolak Soepomo."],
+        "kunci_ingat": "Soepomo menolak 2 teori: individualistik & golongan → pilih integralistik."
+      }
+    },
+    {
+      "id": "twk-s1-008", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["bpupki_ppki", "pancasila_rumusan"],
+      "question": "Urutan rumusan dasar negara yang diusulkan Ir. Soekarno pada 1 Juni 1945 adalah...",
+      "options": ["Ketuhanan, Kemanusiaan, Persatuan, Kerakyatan, Keadilan sosial", "Kebangsaan Indonesia, Internasionalisme atau Perikemanusiaan, Mufakat atau Demokrasi, Kesejahteraan Sosial, Ketuhanan yang Berkebudayaan", "Peri Kebangsaan, Peri Kemanusiaan, Peri Ketuhanan, Peri Kerakyatan, Kesejahteraan Rakyat", "Persatuan, Kekeluargaan, Keseimbangan lahir dan batin, Musyawarah, Keadilan rakyat", "Ketuhanan dengan kewajiban menjalankan syariat Islam, Kemanusiaan, Persatuan, Kerakyatan, Keadilan sosial"],
+      "answer": "Kebangsaan Indonesia, Internasionalisme atau Perikemanusiaan, Mufakat atau Demokrasi, Kesejahteraan Sosial, Ketuhanan yang Berkebudayaan",
+      "pembahasan": {
+        "inti": "Pada 1 Juni 1945 Soekarno mengusulkan lima prinsip yang ia namai Pancasila, dengan ketuhanan di urutan TERAKHIR. Ia juga menawarkan perasan Trisila dan Ekasila (gotong royong).",
+        "analisis": ["Itu urutan rumusan final (18 Agustus 1945).", "", "Itu usulan lisan Mohammad Yamin (29 Mei 1945).", "Itu usulan Soepomo (31 Mei 1945).", "Itu rumusan Piagam Jakarta (22 Juni 1945)."],
+        "kunci_ingat": "Soekarno: Kebangsaan di AWAL, Ketuhanan di AKHIR."
+      }
+    },
+    {
+      "id": "twk-s1-009", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["bpupki_ppki"],
+      "question": "Satu-satunya anggota Panitia Sembilan yang beragama nonmuslim adalah...",
+      "options": ["Achmad Soebardjo", "Abikusno Tjokrosujoso", "A.A. Maramis", "Abdulkadir Muzakir", "Johannes Latuharhary"],
+      "answer": "A.A. Maramis",
+      "pembahasan": {
+        "inti": "Panitia Sembilan terdiri atas Soekarno, Hatta, Yamin, Achmad Soebardjo, A.A. Maramis, Abdulkadir Muzakir, KH Wahid Hasyim, H. Agus Salim, dan Abikusno Tjokrosujoso. A.A. Maramis (Kristen, Minahasa) adalah satu-satunya anggota nonmuslim.",
+        "analisis": ["Achmad Soebardjo muslim, golongan nasionalis.", "Abikusno muslim, golongan Islam (PSII).", "", "Abdulkadir Muzakir muslim, golongan Islam (Muhammadiyah).", "Latuharhary anggota BPUPKI dan dikenal keberatan atas tujuh kata, tetapi BUKAN anggota Panitia Sembilan."],
+        "kunci_ingat": "Panitia Sembilan: 4 Islam (Wahid Hasyim, Agus Salim, Abikusno, Abdulkadir) + 5 nasionalis (Soekarno, Hatta, Yamin, Soebardjo, Maramis)."
+      }
+    },
+    {
+      "id": "twk-s1-010", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["bpupki_ppki"],
+      "question": "Sebelum sidang PPKI 18 Agustus 1945, Moh. Hatta berkonsultasi untuk menghapus 'tujuh kata' dalam Piagam Jakarta. Tokoh yang TIDAK termasuk dalam konsultasi tersebut adalah...",
+      "options": ["Ki Bagus Hadikusumo", "KH Wahid Hasyim", "Kasman Singodimedjo", "Teuku Mohammad Hasan", "Abdul Kahar Muzakkar"],
+      "answer": "Abdul Kahar Muzakkar",
+      "pembahasan": {
+        "inti": "Hatta menerima keberatan tokoh Indonesia bagian timur, lalu berkonsultasi dengan wakil golongan Islam: Ki Bagus Hadikusumo, KH Wahid Hasyim, Kasman Singodimedjo, dan Teuku Mohammad Hasan. Mereka setuju mengganti tujuh kata menjadi 'Yang Maha Esa' demi persatuan.",
+        "analisis": ["Termasuk; tokoh Muhammadiyah yang awalnya paling keberatan.", "Termasuk; tokoh NU.", "Termasuk; ia ikut membujuk Ki Bagus.", "Termasuk; wakil dari Sumatra.", ""],
+        "kunci_ingat": "Kahar Muzakkar dikenal kemudian sebagai pemimpin DI/TII Sulawesi Selatan."
+      }
+    },
+    {
+      "id": "twk-s1-011", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["bpupki_ppki"],
+      "question": "Hasil sidang PPKI tanggal 19 Agustus 1945 adalah...",
+      "options": ["Mengesahkan UUD 1945 serta memilih Presiden dan Wakil Presiden", "Membentuk 8 provinsi dan 12 kementerian", "Membentuk Komite Nasional, PNI, dan BKR", "Menetapkan Pancasila sebagai dasar negara tanpa tujuh kata", "Membentuk Kabinet Presidensial pertama di bawah Sutan Sjahrir"],
+      "answer": "Membentuk 8 provinsi dan 12 kementerian",
+      "pembahasan": {
+        "inti": "PPKI bersidang tiga kali: 18 Agustus (pengesahan UUD, pemilihan Presiden dan Wapres), 19 Agustus (8 provinsi dan 12 kementerian), dan 22 Agustus (Komite Nasional, PNI, BKR).",
+        "analisis": ["Itu hasil sidang 18 Agustus.", "", "Itu hasil sidang 22 Agustus.", "Penetapan dasar negara bersama UUD terjadi 18 Agustus.", "Sjahrir memimpin kabinet PARLEMENTER (November 1945), bukan lewat sidang PPKI."],
+        "kunci_ingat": "18 = UUD + Presiden · 19 = 8 provinsi + 12 kementerian · 22 = KNI, PNI, BKR."
+      }
+    },
+    {
+      "id": "twk-s1-012", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["proklamasi"],
+      "question": "Perbedaan pendapat antara golongan tua dan golongan muda menjelang proklamasi pada hakikatnya menyangkut...",
+      "options": ["Perlu atau tidaknya Indonesia merdeka", "Siapa yang layak menjadi presiden pertama", "Waktu dan cara pelaksanaan proklamasi kemerdekaan", "Bentuk negara kesatuan atau federal", "Dasar negara Pancasila atau Islam"],
+      "answer": "Waktu dan cara pelaksanaan proklamasi kemerdekaan",
+      "pembahasan": {
+        "inti": "Kedua golongan sama-sama menginginkan kemerdekaan. Golongan muda ingin segera memproklamasikan tanpa campur tangan Jepang; golongan tua ingin melalui PPKI agar tidak terjadi pertumpahan darah. Perbedaan inilah yang memicu Peristiwa Rengasdengklok.",
+        "analisis": ["Kedua golongan sepakat perlunya merdeka.", "Kepemimpinan Soekarno-Hatta tidak diperdebatkan.", "", "Bentuk negara dibahas di BPUPKI, bukan pokok perselisihan ini.", "Dasar negara adalah perdebatan di BPUPKI/PPKI, bukan antara golongan tua dan muda."],
+        "kunci_ingat": "Tua vs muda = KAPAN & BAGAIMANA, bukan APAKAH merdeka."
+      }
+    },
+    {
+      "id": "twk-s1-013", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["proklamasi"],
+      "question": "Usul agar naskah proklamasi ditandatangani Soekarno dan Hatta 'atas nama bangsa Indonesia' berasal dari...",
+      "options": ["Sayuti Melik", "Achmad Soebardjo", "Sukarni", "Chaerul Saleh", "Wikana"],
+      "answer": "Sukarni",
+      "pembahasan": {
+        "inti": "Saat perumusan di rumah Laksamana Maeda, Soekarno awalnya mengusulkan seluruh hadirin ikut menandatangani. Sukarni (golongan muda) mengusulkan cukup Soekarno dan Hatta 'atas nama bangsa Indonesia'. Usul itu diterima.",
+        "analisis": ["Sayuti Melik yang MENGETIK naskah.", "Soebardjo ikut merumuskan dan menjemput dari Rengasdengklok.", "", "Chaerul Saleh tokoh muda yang menolak naskah ditandatangani semua hadirin, tetapi bukan pengusul formula itu.", "Wikana tokoh muda yang mendesak Soekarno pada 15 Agustus malam."],
+        "kunci_ingat": "Tulis = Soekarno · Ketik = Sayuti Melik · Usul tanda tangan = Sukarni."
+      }
+    },
+    {
+      "id": "twk-s1-014", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["awal_kemerdekaan"],
+      "question": "Maklumat Wakil Presiden No. X tanggal 16 Oktober 1945 dianggap sebagai titik awal penyimpangan dari UUD 1945 karena...",
+      "options": ["Memindahkan ibu kota negara dari Jakarta ke Yogyakarta", "Memberikan kekuasaan legislatif kepada KNIP yang semula hanya pembantu Presiden", "Membubarkan PPKI dan membentuk MPRS", "Menetapkan sistem satu partai di bawah PNI", "Mengganti UUD 1945 dengan Konstitusi RIS"],
+      "answer": "Memberikan kekuasaan legislatif kepada KNIP yang semula hanya pembantu Presiden",
+      "pembahasan": {
+        "inti": "Menurut Aturan Peralihan UUD 1945, sebelum MPR/DPR terbentuk Presiden menjalankan kekuasaannya dibantu sebuah komite nasional. Maklumat X mengubah KNIP menjadi lembaga yang ikut memegang kekuasaan legislatif dan ikut menetapkan GBHN. Langkah ini membuka jalan bagi sistem parlementer (Kabinet Sjahrir, 14 November 1945).",
+        "analisis": ["Pemindahan ibu kota terjadi 4 Januari 1946 dan tidak melalui Maklumat X.", "", "MPRS baru ada setelah Dekrit 1959.", "Rencana PNI sebagai partai tunggal justru ditinggalkan; Maklumat 3 November 1945 mendorong sistem multipartai.", "Konstitusi RIS berlaku 1949–1950."],
+        "kunci_ingat": "Maklumat X = KNIP berfungsi legislatif · Maklumat 3 Nov = multipartai · 14 Nov = kabinet parlementer."
+      }
+    },
+    {
+      "id": "twk-s1-015", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["pendudukan_jepang"],
+      "question": "Perbedaan mendasar antara PETA dan Heiho pada masa pendudukan Jepang adalah...",
+      "options": ["PETA dibentuk di Sumatra, sedangkan Heiho di Jawa", "PETA dipimpin perwira bangsa Indonesia, sedangkan Heiho menjadi bagian langsung dari tentara Jepang", "PETA berstatus organisasi sipil, sedangkan Heiho organisasi militer", "PETA dibentuk atas inisiatif Belanda, sedangkan Heiho atas inisiatif Jepang", "PETA hanya beranggotakan pemuda Islam, sedangkan Heiho terbuka untuk umum"],
+      "answer": "PETA dipimpin perwira bangsa Indonesia, sedangkan Heiho menjadi bagian langsung dari tentara Jepang",
+      "pembahasan": {
+        "inti": "PETA (3 Oktober 1943) adalah tentara sukarela untuk mempertahankan Jawa dengan perwira (daidanco, cudanco, shodanco) dari bangsa Indonesia. Heiho adalah pembantu prajurit yang dimasukkan langsung ke dalam struktur tentara Jepang dan bisa dikirim ke medan perang luar negeri.",
+        "analisis": ["PETA dibentuk di Jawa (di Sumatra dikenal Giyugun).", "", "Keduanya bersifat militer.", "Keduanya bentukan Jepang; Belanda sudah menyerah.", "PETA tidak dibatasi agama; organisasi pemuda Islam semimiliter adalah Hizbullah."],
+        "kunci_ingat": "PETA = komandan pribumi; Heiho = bagian tentara Jepang."
+      }
+    },
+    {
+      "id": "twk-s1-016", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["pergerakan_nasional"],
+      "question": "Pada dekade 1930-an pergerakan nasional cenderung menempuh jalur kooperatif, misalnya lewat Petisi Sutardjo dan tuntutan 'Indonesia Berparlemen' oleh GAPI. Faktor utama yang mendorong perubahan strategi tersebut adalah...",
+      "options": ["Pemerintah kolonial memberikan otonomi luas kepada bumiputra", "Tekanan represif pemerintah kolonial yang menangkap dan mengasingkan tokoh-tokoh nonkooperatif", "Kemenangan Jepang atas Belanda sehingga organisasi bebas bergerak", "Bubarnya seluruh organisasi berbasis agama", "Desakan Liga Bangsa-Bangsa agar Belanda memberikan kemerdekaan"],
+      "answer": "Tekanan represif pemerintah kolonial yang menangkap dan mengasingkan tokoh-tokoh nonkooperatif",
+      "pembahasan": {
+        "inti": "Di bawah Gubernur Jenderal De Jonge (1931–1936), pemerintah sangat represif: Soekarno, Hatta, dan Sjahrir ditangkap dan diasingkan, dan partai radikal dibatasi. Pergerakan lalu memilih jalur moderat atau kooperatif melalui Volksraad (Petisi Sutardjo 1936, GAPI 1939).",
+        "analisis": ["Tidak ada otonomi luas pada masa itu.", "", "Jepang baru masuk 1942, setelah era ini.", "Organisasi agama (Muhammadiyah, NU) tetap ada.", "Liga Bangsa-Bangsa tidak berperan dalam kebijakan ini."],
+        "kunci_ingat": "Represi De Jonge → strategi kooperatif (Volksraad)."
+      }
+    },
+    {
+      "id": "twk-s1-017", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["proklamasi"],
+      "question": "Dari sudut pandang hukum internasional, golongan muda menolak proklamasi dilakukan melalui PPKI karena...",
+      "options": ["PPKI belum memiliki ketua dan wakil ketua", "PPKI adalah badan bentukan Jepang sehingga kemerdekaan dapat dianggap 'hadiah' Jepang", "PPKI hanya beranggotakan tokoh dari Pulau Jawa", "PPKI telah dibubarkan Sekutu sejak 14 Agustus 1945", "PPKI menolak bentuk negara republik"],
+      "answer": "PPKI adalah badan bentukan Jepang sehingga kemerdekaan dapat dianggap 'hadiah' Jepang",
+      "pembahasan": {
+        "inti": "Golongan muda khawatir kemerdekaan melalui PPKI (Dokuritsu Junbi Inkai) akan dicap sebagai pemberian Jepang. Dengan begitu Sekutu bisa menganggap RI sebagai negara boneka Jepang. Proklamasi harus menjadi tindakan bangsa sendiri.",
+        "analisis": ["PPKI sudah diketuai Soekarno dan wakil Hatta.", "", "Anggota PPKI mewakili berbagai daerah, termasuk luar Jawa.", "PPKI tidak dibubarkan Sekutu; ia bersidang 18–22 Agustus 1945.", "Bentuk republik justru disepakati."],
+        "kunci_ingat": "PPKI = buatan Jepang → takut dicap 'hadiah Jepang'."
+      }
+    }
+  ]
+}

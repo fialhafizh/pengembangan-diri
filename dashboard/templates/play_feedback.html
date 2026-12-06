@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="card feedback-box {{ 'correct' if feedback.is_correct else 'wrong' }}">
+  {% if feedback.is_correct %}
+    <div class="feedback-icon">🎉</div>
+    <p class="feedback-correct">Benar!</p>
+  {% elif feedback.timed_out %}
+    <div class="feedback-icon">⏰</div>
+    <p class="feedback-wrong">Waktu habis! Jawaban yang benar: {{ feedback.correct_answer }}</p>
+  {% else %}
+    <div class="feedback-icon">✗</div>
+    <p class="feedback-wrong">Kurang tepat. Jawaban yang benar: {{ feedback.correct_answer }}</p>
+  {% endif %}
+  <p class="muted" style="text-align:left; margin-top:14px;">💡 {{ feedback.explanation }}</p>
+</div>
+
+{% if is_last %}
+<a class="btn btn-lg btn-block" href="/play/quiz/summary">Lihat Ringkasan →</a>
+{% else %}
+<a class="btn btn-lg btn-block" href="/play/quiz">Soal Berikutnya →</a>
+{% endif %}
+{% endblock %}

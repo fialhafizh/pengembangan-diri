@@ -1,0 +1,2007 @@
+{
+  "category": "verbal_reasoning",
+  "questions": [
+    {
+      "id": "vb-sinonim-001",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata AMBIGU adalah?",
+      "options": [
+        "Bermakna ganda",
+        "Jelas",
+        "Tunggal",
+        "Pasti"
+      ],
+      "answer": "Bermakna ganda",
+      "explanation": "Ambigu berarti memiliki makna ganda atau tidak jelas."
+    },
+    {
+      "id": "vb-sinonim-002",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata ASUMSI adalah?",
+      "options": [
+        "Anggapan",
+        "Kepastian",
+        "Bukti",
+        "Kesimpulan"
+      ],
+      "answer": "Anggapan",
+      "explanation": "Asumsi berarti anggapan dasar yang diterima sebagai benar tanpa bukti."
+    },
+    {
+      "id": "vb-sinonim-003",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata KONTRADIKSI adalah?",
+      "options": [
+        "Pertentangan",
+        "Kesesuaian",
+        "Persetujuan",
+        "Keselarasan"
+      ],
+      "answer": "Pertentangan",
+      "explanation": "Kontradiksi berarti pertentangan antara dua pernyataan atau lebih."
+    },
+    {
+      "id": "vb-sinonim-004",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata MUTAKHIR adalah?",
+      "options": [
+        "Terbaru",
+        "Kuno",
+        "Using",
+        "Lampau"
+      ],
+      "answer": "Terbaru",
+      "explanation": "Mutakhir berarti terbaru atau paling modern."
+    },
+    {
+      "id": "vb-sinonim-005",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata RELEVAN adalah?",
+      "options": [
+        "Berhubungan",
+        "Bertentangan",
+        "Terpisah",
+        "Acak"
+      ],
+      "answer": "Berhubungan",
+      "explanation": "Relevan berarti ada hubungannya/kaitannya dengan hal yang dibicarakan."
+    },
+    {
+      "id": "vb-sinonim-006",
+      "subcategory": "sinonim",
+      "difficulty": "sulit",
+      "question": "Persamaan kata TENDENSI adalah?",
+      "options": [
+        "Kecenderungan",
+        "Kepastian",
+        "Penolakan",
+        "Larangan"
+      ],
+      "answer": "Kecenderungan",
+      "explanation": "Tendensi berarti kecenderungan atau arah/gejala yang mengarah ke sesuatu."
+    },
+    {
+      "id": "vb-sinonim-007",
+      "subcategory": "sinonim",
+      "difficulty": "sulit",
+      "question": "Persamaan kata EKSPLISIT adalah?",
+      "options": [
+        "Tegas/jelas dinyatakan",
+        "Tersirat",
+        "Samar",
+        "Rahasia"
+      ],
+      "answer": "Tegas/jelas dinyatakan",
+      "explanation": "Eksplisit berarti dinyatakan secara jelas dan tegas, berbeda dengan implisit (tersirat)."
+    },
+    {
+      "id": "vb-sinonim-008",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata FENOMENA adalah?",
+      "options": [
+        "Gejala",
+        "Solusi",
+        "Penyebab",
+        "Aturan"
+      ],
+      "answer": "Gejala",
+      "explanation": "Fenomena berarti gejala atau hal yang dapat diamati/terjadi."
+    },
+    {
+      "id": "vb-sinonim-009",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata ESTIMASI adalah?",
+      "options": [
+        "Perkiraan",
+        "Kepastian",
+        "Fakta",
+        "Bukti"
+      ],
+      "answer": "Perkiraan",
+      "explanation": "Estimasi berarti perkiraan atau taksiran nilai/jumlah."
+    },
+    {
+      "id": "vb-sinonim-010",
+      "subcategory": "sinonim",
+      "difficulty": "sulit",
+      "question": "Persamaan kata JUSTIFIKASI adalah?",
+      "options": [
+        "Pembenaran",
+        "Penolakan",
+        "Larangan",
+        "Kesalahan"
+      ],
+      "answer": "Pembenaran",
+      "explanation": "Justifikasi berarti alasan/pembenaran atas suatu tindakan atau keputusan."
+    },
+    {
+      "id": "vb-sinonim-011",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata KONSENSUS adalah?",
+      "options": [
+        "Mufakat",
+        "Perselisihan",
+        "Pemungutan suara",
+        "Perdebatan"
+      ],
+      "answer": "Mufakat",
+      "explanation": "Konsensus berarti kesepakatan bersama/mufakat."
+    },
+    {
+      "id": "vb-sinonim-012",
+      "subcategory": "sinonim",
+      "difficulty": "sulit",
+      "question": "Persamaan kata KREDIBEL adalah?",
+      "options": [
+        "Dapat dipercaya",
+        "Meragukan",
+        "Palsu",
+        "Tidak jelas"
+      ],
+      "answer": "Dapat dipercaya",
+      "explanation": "Kredibel berarti dapat dipercaya atau memiliki kredibilitas."
+    },
+    {
+      "id": "vb-sinonim-013",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata RASIONAL adalah?",
+      "options": [
+        "Masuk akal",
+        "Emosional",
+        "Aneh",
+        "Mustahil"
+      ],
+      "answer": "Masuk akal",
+      "explanation": "Rasional berarti sesuai dengan akal/logika, masuk akal."
+    },
+    {
+      "id": "vb-sinonim-014",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata SIMULTAN adalah?",
+      "options": [
+        "Bersamaan",
+        "Berurutan",
+        "Terpisah",
+        "Bergantian"
+      ],
+      "answer": "Bersamaan",
+      "explanation": "Simultan berarti terjadi/dilakukan secara bersamaan."
+    },
+    {
+      "id": "vb-sinonim-015",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata SUBSTANSI adalah?",
+      "options": [
+        "Inti/isi",
+        "Kulit luar",
+        "Bungkus",
+        "Judul"
+      ],
+      "answer": "Inti/isi",
+      "explanation": "Substansi berarti inti atau isi pokok dari sesuatu."
+    },
+    {
+      "id": "vb-sinonim-016",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata TRANSPARAN adalah?",
+      "options": [
+        "Terbuka/tembus pandang",
+        "Tertutup",
+        "Rahasia",
+        "Gelap"
+      ],
+      "answer": "Terbuka/tembus pandang",
+      "explanation": "Transparan berarti tembus pandang atau bersifat terbuka, tidak disembunyikan."
+    },
+    {
+      "id": "vb-sinonim-017",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata KOLABORASI adalah?",
+      "options": [
+        "Kerja sama",
+        "Persaingan",
+        "Konflik",
+        "Perpecahan"
+      ],
+      "answer": "Kerja sama",
+      "explanation": "Kolaborasi berarti kerja sama antar pihak untuk mencapai tujuan bersama."
+    },
+    {
+      "id": "vb-sinonim-018",
+      "subcategory": "sinonim",
+      "difficulty": "sulit",
+      "question": "Persamaan kata MARJINAL adalah?",
+      "options": [
+        "Kecil/tidak signifikan",
+        "Besar/utama",
+        "Sentral",
+        "Dominan"
+      ],
+      "answer": "Kecil/tidak signifikan",
+      "explanation": "Marjinal berarti berada di pinggir/tidak signifikan, dampaknya kecil."
+    },
+    {
+      "id": "vb-sinonim-019",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata SPONTAN adalah?",
+      "options": [
+        "Serta-merta",
+        "Direncanakan",
+        "Terjadwal",
+        "Dipaksa"
+      ],
+      "answer": "Serta-merta",
+      "explanation": "Spontan berarti dilakukan serta-merta tanpa direncanakan sebelumnya."
+    },
+    {
+      "id": "vb-sinonim-020",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata VITAL adalah?",
+      "options": [
+        "Penting",
+        "Sepele",
+        "Opsional",
+        "Tambahan"
+      ],
+      "answer": "Penting",
+      "explanation": "Vital berarti sangat penting, menyangkut hidup mati atau hal pokok."
+    },
+    {
+      "id": "vb-antonim-001",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata GASAL adalah?",
+      "options": [
+        "Genap",
+        "Ganjil",
+        "Tunggal",
+        "Ganda"
+      ],
+      "answer": "Genap",
+      "explanation": "Gasal berarti ganjil, lawan katanya adalah genap."
+    },
+    {
+      "id": "vb-antonim-002",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata EKSPLISIT adalah?",
+      "options": [
+        "Implisit",
+        "Tegas",
+        "Jelas",
+        "Terbuka"
+      ],
+      "answer": "Implisit",
+      "explanation": "Eksplisit (jelas dinyatakan) berlawanan dengan implisit (tersirat)."
+    },
+    {
+      "id": "vb-antonim-003",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata KONKRET adalah?",
+      "options": [
+        "Abstrak",
+        "Nyata",
+        "Jelas",
+        "Pasti"
+      ],
+      "answer": "Abstrak",
+      "explanation": "Konkret (nyata/berwujud) berlawanan dengan abstrak (tidak berwujud)."
+    },
+    {
+      "id": "vb-antonim-004",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata OPTIMIS adalah?",
+      "options": [
+        "Pesimis",
+        "Yakin",
+        "Percaya diri",
+        "Berharap"
+      ],
+      "answer": "Pesimis",
+      "explanation": "Optimis (berpandangan positif) berlawanan dengan pesimis (berpandangan negatif/putus asa)."
+    },
+    {
+      "id": "vb-antonim-005",
+      "subcategory": "antonim",
+      "difficulty": "sulit",
+      "question": "Lawan kata HETEROGEN adalah?",
+      "options": [
+        "Homogen",
+        "Beragam",
+        "Bervariasi",
+        "Campuran"
+      ],
+      "answer": "Homogen",
+      "explanation": "Heterogen (beragam jenis) berlawanan dengan homogen (sejenis/seragam)."
+    },
+    {
+      "id": "vb-antonim-006",
+      "subcategory": "antonim",
+      "difficulty": "sulit",
+      "question": "Lawan kata INDUKTIF adalah?",
+      "options": [
+        "Deduktif",
+        "Analitis",
+        "Sistematis",
+        "Logis"
+      ],
+      "answer": "Deduktif",
+      "explanation": "Penalaran induktif (khusus ke umum) berlawanan dengan deduktif (umum ke khusus)."
+    },
+    {
+      "id": "vb-antonim-007",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata STATIS adalah?",
+      "options": [
+        "Dinamis",
+        "Diam",
+        "Tetap",
+        "Stabil"
+      ],
+      "answer": "Dinamis",
+      "explanation": "Statis (tidak berubah/diam) berlawanan dengan dinamis (bergerak/berubah)."
+    },
+    {
+      "id": "vb-antonim-008",
+      "subcategory": "antonim",
+      "difficulty": "sulit",
+      "question": "Lawan kata SENTRIPETAL adalah?",
+      "options": [
+        "Sentrifugal",
+        "Sentral",
+        "Rotasi",
+        "Orbital"
+      ],
+      "answer": "Sentrifugal",
+      "explanation": "Gaya sentripetal (menuju pusat) berlawanan dengan sentrifugal (menjauhi pusat)."
+    },
+    {
+      "id": "vb-antonim-009",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata MAYORITAS adalah?",
+      "options": [
+        "Minoritas",
+        "Kebanyakan",
+        "Sebagian besar",
+        "Umumnya"
+      ],
+      "answer": "Minoritas",
+      "explanation": "Mayoritas (bagian terbesar) berlawanan dengan minoritas (bagian terkecil)."
+    },
+    {
+      "id": "vb-antonim-010",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata OTORITER adalah?",
+      "options": [
+        "Demokratis",
+        "Tegas",
+        "Berkuasa",
+        "Diktator"
+      ],
+      "answer": "Demokratis",
+      "explanation": "Otoriter (berkuasa mutlak/sepihak) berlawanan dengan demokratis (melibatkan musyawarah)."
+    },
+    {
+      "id": "vb-antonim-011",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata KOLEKTIF adalah?",
+      "options": [
+        "Individual",
+        "Bersama",
+        "Gotong royong",
+        "Kelompok"
+      ],
+      "answer": "Individual",
+      "explanation": "Kolektif (bersama-sama) berlawanan dengan individual (perseorangan)."
+    },
+    {
+      "id": "vb-antonim-012",
+      "subcategory": "antonim",
+      "difficulty": "sulit",
+      "question": "Lawan kata ELASTIS adalah?",
+      "options": [
+        "Kaku/rigid",
+        "Lentur",
+        "Fleksibel",
+        "Mudah berubah"
+      ],
+      "answer": "Kaku/rigid",
+      "explanation": "Elastis (mudah melentur/berubah) berlawanan dengan kaku atau rigid."
+    },
+    {
+      "id": "vb-antonim-013",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata SEKULER adalah?",
+      "options": [
+        "Religius",
+        "Modern",
+        "Umum",
+        "Duniawi"
+      ],
+      "answer": "Religius",
+      "explanation": "Sekuler (bersifat keduniawian, terpisah dari agama) berlawanan dengan religius."
+    },
+    {
+      "id": "vb-antonim-014",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata PROGRESIF adalah?",
+      "options": [
+        "Regresif/Konservatif",
+        "Maju",
+        "Berkembang",
+        "Modern"
+      ],
+      "answer": "Regresif/Konservatif",
+      "explanation": "Progresif (bergerak maju) berlawanan dengan regresif atau konservatif (mempertahankan yang lama)."
+    },
+    {
+      "id": "vb-antonim-015",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata NAIF adalah?",
+      "options": [
+        "Berpengalaman/licik",
+        "Polos",
+        "Lugu",
+        "Sederhana"
+      ],
+      "answer": "Berpengalaman/licik",
+      "explanation": "Naif (polos/mudah percaya) berlawanan dengan orang yang berpengalaman atau licik."
+    },
+    {
+      "id": "vb-analogi-001",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "DOKTER : PASIEN = GURU : ?",
+      "options": [
+        "Murid",
+        "Sekolah",
+        "Buku",
+        "Papan tulis"
+      ],
+      "answer": "Murid",
+      "explanation": "Dokter melayani/menangani pasien, sebagaimana guru mengajar murid. Hubungannya adalah pelaku dan objek yang dilayani."
+    },
+    {
+      "id": "vb-analogi-002",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "KUCING : MENGEONG = ANJING : ?",
+      "options": [
+        "Menggonggong",
+        "Berlari",
+        "Melompat",
+        "Mengaum"
+      ],
+      "answer": "Menggonggong",
+      "explanation": "Kucing bersuara mengeong, anjing bersuara menggonggong. Hubungannya adalah hewan dan suara khasnya."
+    },
+    {
+      "id": "vb-analogi-003",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "PADI : BERAS = KEDELAI : ?",
+      "options": [
+        "Tempe",
+        "Sawah",
+        "Petani",
+        "Tanaman"
+      ],
+      "answer": "Tempe",
+      "explanation": "Padi diolah menjadi beras, kedelai diolah menjadi tempe. Hubungannya adalah bahan mentah dan hasil olahannya."
+    },
+    {
+      "id": "vb-analogi-004",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "BUKU : HALAMAN = POHON : ?",
+      "options": [
+        "Daun",
+        "Akar",
+        "Buah",
+        "Kebun"
+      ],
+      "answer": "Daun",
+      "explanation": "Buku terdiri dari kumpulan halaman, pohon terdiri dari kumpulan daun. Hubungannya adalah keseluruhan dan bagian penyusunnya."
+    },
+    {
+      "id": "vb-analogi-005",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "IKAN : AIR = BURUNG : ?",
+      "options": [
+        "Udara",
+        "Sangkar",
+        "Sarang",
+        "Pohon"
+      ],
+      "answer": "Udara",
+      "explanation": "Ikan hidup dan bergerak di air, burung hidup dan terbang di udara. Hubungannya adalah makhluk hidup dan habitat alaminya."
+    },
+    {
+      "id": "vb-analogi-006",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "PISAU : MEMOTONG = PALU : ?",
+      "options": [
+        "Memukul",
+        "Mengukir",
+        "Menggergaji",
+        "Mengebor"
+      ],
+      "answer": "Memukul",
+      "explanation": "Pisau digunakan untuk memotong, palu digunakan untuk memukul. Hubungannya adalah alat dan fungsi utamanya."
+    },
+    {
+      "id": "vb-analogi-007",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "RODA : MOBIL = KAKI : ?",
+      "options": [
+        "Manusia",
+        "Sepatu",
+        "Lantai",
+        "Jalan"
+      ],
+      "answer": "Manusia",
+      "explanation": "Roda adalah alat gerak mobil, kaki adalah alat gerak manusia. Hubungannya adalah alat penggerak dan pemiliknya."
+    },
+    {
+      "id": "vb-analogi-008",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "PETANI : CANGKUL = NELAYAN : ?",
+      "options": [
+        "Jala",
+        "Laut",
+        "Perahu",
+        "Ikan"
+      ],
+      "answer": "Jala",
+      "explanation": "Petani menggunakan cangkul sebagai alat kerja utama, nelayan menggunakan jala. Hubungannya adalah profesi dan alat kerjanya."
+    },
+    {
+      "id": "vb-analogi-009",
+      "subcategory": "analogi",
+      "difficulty": "sulit",
+      "question": "AIR : ES = LILIN CAIR : ?",
+      "options": [
+        "Lilin padat",
+        "Api",
+        "Sumbu",
+        "Asap"
+      ],
+      "answer": "Lilin padat",
+      "explanation": "Air membeku menjadi es, lilin cair membeku menjadi lilin padat. Hubungannya adalah perubahan wujud dari cair ke padat."
+    },
+    {
+      "id": "vb-analogi-010",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "JARI : TANGAN = RANTING : ?",
+      "options": [
+        "Pohon",
+        "Daun",
+        "Akar",
+        "Buah"
+      ],
+      "answer": "Pohon",
+      "explanation": "Jari adalah bagian dari tangan, ranting adalah bagian dari pohon. Hubungannya adalah bagian dan keseluruhannya."
+    },
+    {
+      "id": "vb-analogi-011",
+      "subcategory": "analogi",
+      "difficulty": "sulit",
+      "question": "TELUR : AYAM = KEPOMPONG : ?",
+      "options": [
+        "Kupu-kupu",
+        "Ulat",
+        "Daun",
+        "Sarang"
+      ],
+      "answer": "Kupu-kupu",
+      "explanation": "Telur adalah tahap awal sebelum menjadi ayam, kepompong adalah tahap sebelum menjadi kupu-kupu. Hubungannya adalah tahap metamorfosis menuju bentuk dewasa."
+    },
+    {
+      "id": "vb-analogi-012",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "GURU : SEKOLAH = DOKTER : ?",
+      "options": [
+        "Rumah Sakit",
+        "Pasien",
+        "Obat",
+        "Stetoskop"
+      ],
+      "answer": "Rumah Sakit",
+      "explanation": "Guru umumnya bekerja di sekolah, dokter umumnya bekerja di rumah sakit. Hubungannya adalah profesi dan tempat kerjanya."
+    },
+    {
+      "id": "vb-analogi-013",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "API : PANAS = ES : ?",
+      "options": [
+        "Dingin",
+        "Air",
+        "Beku",
+        "Cair"
+      ],
+      "answer": "Dingin",
+      "explanation": "Api memiliki sifat panas, es memiliki sifat dingin. Hubungannya adalah benda dan sifat utamanya."
+    },
+    {
+      "id": "vb-analogi-014",
+      "subcategory": "analogi",
+      "difficulty": "sulit",
+      "question": "LEBAH : MADU = SAPI : ?",
+      "options": [
+        "Susu",
+        "Rumput",
+        "Kandang",
+        "Peternak"
+      ],
+      "answer": "Susu",
+      "explanation": "Lebah menghasilkan madu, sapi menghasilkan susu. Hubungannya adalah hewan dan produk yang dihasilkannya."
+    },
+    {
+      "id": "vb-analogi-015",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "BINTANG : LANGIT = IKAN : ?",
+      "options": [
+        "Laut",
+        "Kolam",
+        "Akuarium",
+        "Sungai"
+      ],
+      "answer": "Laut",
+      "explanation": "Bintang berada di langit, ikan (secara umum) berada di laut. Hubungannya adalah objek dan tempat keberadaan umumnya."
+    },
+    {
+      "id": "vb-silogisme-001",
+      "subcategory": "silogisme",
+      "difficulty": "mudah",
+      "question": "Premis 1: Semua kucing adalah mamalia. Premis 2: Semua mamalia adalah hewan berdarah panas. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Semua kucing adalah hewan berdarah panas",
+        "Semua hewan berdarah panas adalah kucing",
+        "Sebagian kucing bukan mamalia",
+        "Semua mamalia adalah kucing"
+      ],
+      "answer": "Semua kucing adalah hewan berdarah panas",
+      "explanation": "Silogisme kategorial: jika semua A adalah B, dan semua B adalah C, maka semua A adalah C."
+    },
+    {
+      "id": "vb-silogisme-002",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Semua siswa SMA memakai seragam putih abu-abu. Premis 2: Budi adalah siswa SMA. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Budi memakai seragam putih abu-abu",
+        "Budi bukan siswa SMA",
+        "Semua orang memakai seragam putih abu-abu",
+        "Budi tidak memakai seragam"
+      ],
+      "answer": "Budi memakai seragam putih abu-abu",
+      "explanation": "Ini adalah bentuk silogisme dasar: premis umum berlaku untuk kasus khusus yang memenuhi syarat premis."
+    },
+    {
+      "id": "vb-silogisme-003",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Jika hujan turun, maka jalan menjadi basah. Premis 2: Hujan turun hari ini. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Jalan menjadi basah",
+        "Jalan tetap kering",
+        "Hujan tidak turun",
+        "Tidak dapat disimpulkan"
+      ],
+      "answer": "Jalan menjadi basah",
+      "explanation": "Ini adalah modus ponens: jika P maka Q, P benar, maka Q pasti benar."
+    },
+    {
+      "id": "vb-silogisme-004",
+      "subcategory": "silogisme",
+      "difficulty": "sulit",
+      "question": "Premis 1: Jika hujan turun, maka jalan menjadi basah. Premis 2: Jalan tidak basah. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Hujan tidak turun",
+        "Hujan turun",
+        "Jalan basah",
+        "Tidak dapat disimpulkan"
+      ],
+      "answer": "Hujan tidak turun",
+      "explanation": "Ini adalah modus tollens: jika P maka Q, dan Q salah (tidak basah), maka P pasti salah (hujan tidak turun)."
+    },
+    {
+      "id": "vb-silogisme-005",
+      "subcategory": "silogisme",
+      "difficulty": "sulit",
+      "question": "Premis 1: Semua pegawai rajin mendapat bonus. Premis 2: Sebagian pegawai tidak mendapat bonus. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian pegawai tidak rajin",
+        "Semua pegawai rajin",
+        "Semua pegawai mendapat bonus",
+        "Tidak ada pegawai yang rajin"
+      ],
+      "answer": "Sebagian pegawai tidak rajin",
+      "explanation": "Karena semua pegawai rajin pasti mendapat bonus, maka pegawai yang tidak mendapat bonus pastilah tidak termasuk pegawai rajin."
+    },
+    {
+      "id": "vb-silogisme-006",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Semua burung memiliki sayap. Premis 2: Sebagian hewan berbulu adalah burung. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian hewan berbulu memiliki sayap",
+        "Semua hewan berbulu adalah burung",
+        "Semua hewan bersayap adalah burung",
+        "Tidak ada hewan berbulu yang bersayap"
+      ],
+      "answer": "Sebagian hewan berbulu memiliki sayap",
+      "explanation": "Karena sebagian hewan berbulu adalah burung, dan semua burung bersayap, maka sebagian hewan berbulu (yang burung itu) memiliki sayap."
+    },
+    {
+      "id": "vb-silogisme-007",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Semua anggota tim harus hadir rapat. Premis 2: Rani tidak hadir rapat. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Rani bukan anggota tim",
+        "Rani adalah anggota tim",
+        "Semua anggota tim tidak hadir",
+        "Rapat dibatalkan"
+      ],
+      "answer": "Rani bukan anggota tim",
+      "explanation": "Modus tollens: jika semua anggota tim pasti hadir, dan Rani tidak hadir, maka Rani bukan anggota tim."
+    },
+    {
+      "id": "vb-silogisme-008",
+      "subcategory": "silogisme",
+      "difficulty": "sulit",
+      "question": "Premis 1: Beberapa dokter adalah dosen. Premis 2: Semua dosen pernah kuliah S2. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian dokter pernah kuliah S2",
+        "Semua dokter pernah kuliah S2",
+        "Semua dosen adalah dokter",
+        "Tidak ada dokter yang kuliah S2"
+      ],
+      "answer": "Sebagian dokter pernah kuliah S2",
+      "explanation": "Karena sebagian dokter adalah dosen, dan semua dosen kuliah S2, maka sebagian dokter (yang dosen itu) pernah kuliah S2."
+    },
+    {
+      "id": "vb-silogisme-009",
+      "subcategory": "silogisme",
+      "difficulty": "mudah",
+      "question": "Premis 1: Semua buah mangga manis rasanya matang sempurna. Premis 2: Mangga ini tidak manis. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Mangga ini belum matang sempurna",
+        "Mangga ini matang sempurna",
+        "Semua mangga manis",
+        "Mangga ini busuk"
+      ],
+      "answer": "Mangga ini belum matang sempurna",
+      "explanation": "Modus tollens: jika matang sempurna maka manis, mangga ini tidak manis, maka mangga ini belum matang sempurna."
+    },
+    {
+      "id": "vb-silogisme-010",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Semua yang lulus ujian mendapat sertifikat. Premis 2: Andi mendapat sertifikat. Kesimpulan yang PALING TEPAT adalah?",
+      "options": [
+        "Tidak dapat dipastikan Andi lulus ujian",
+        "Andi pasti lulus ujian",
+        "Andi tidak lulus ujian",
+        "Semua orang lulus ujian"
+      ],
+      "answer": "Tidak dapat dipastikan Andi lulus ujian",
+      "explanation": "Ini jebakan logika umum (affirming the consequent): mendapat sertifikat tidak otomatis berarti lulus ujian ini, bisa jadi ada sumber sertifikat lain, sehingga tidak dapat dipastikan."
+    },
+    {
+      "id": "vb-sinonim-021",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata INSOMNIA adalah?",
+      "options": [
+        "Tidak bisa tidur",
+        "Cemas berlebihan",
+        "Sering lupa",
+        "Mudah marah"
+      ],
+      "answer": "Tidak bisa tidur",
+      "explanation": "Insomnia adalah gangguan sulit tidur atau tidak bisa tidur."
+    },
+    {
+      "id": "vb-sinonim-022",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata ABSTRAK adalah?",
+      "options": [
+        "Tidak berwujud nyata",
+        "Berwujud nyata",
+        "Mudah diraba",
+        "Konkret"
+      ],
+      "answer": "Tidak berwujud nyata",
+      "explanation": "Abstrak berarti tidak berwujud secara fisik/nyata, hanya berupa konsep."
+    },
+    {
+      "id": "vb-sinonim-023",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata MELANKOLIS adalah?",
+      "options": [
+        "Murung",
+        "Ceria",
+        "Bersemangat",
+        "Marah"
+      ],
+      "answer": "Murung",
+      "explanation": "Melankolis berarti bersifat sedih/murung secara berkepanjangan."
+    },
+    {
+      "id": "vb-sinonim-024",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata KONVENSIONAL adalah?",
+      "options": [
+        "Tradisional/lazim",
+        "Modern",
+        "Revolusioner",
+        "Eksperimental"
+      ],
+      "answer": "Tradisional/lazim",
+      "explanation": "Konvensional berarti sesuai kebiasaan/tradisi yang berlaku umum."
+    },
+    {
+      "id": "vb-sinonim-025",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata MOBILITAS adalah?",
+      "options": [
+        "Pergerakan",
+        "Kediaman",
+        "Kekakuan",
+        "Kepastian"
+      ],
+      "answer": "Pergerakan",
+      "explanation": "Mobilitas berarti kemampuan bergerak atau berpindah."
+    },
+    {
+      "id": "vb-sinonim-026",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata PROTEKSI adalah?",
+      "options": [
+        "Perlindungan",
+        "Ancaman",
+        "Pengabaian",
+        "Serangan"
+      ],
+      "answer": "Perlindungan",
+      "explanation": "Proteksi berarti perlindungan dari suatu bahaya/ancaman."
+    },
+    {
+      "id": "vb-sinonim-027",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata FRIKSI adalah?",
+      "options": [
+        "Perselisihan",
+        "Perdamaian",
+        "Kesepakatan",
+        "Kerja sama"
+      ],
+      "answer": "Perselisihan",
+      "explanation": "Friksi berarti gesekan atau perselisihan antarpihak."
+    },
+    {
+      "id": "vb-sinonim-028",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata AKURAT adalah?",
+      "options": [
+        "Cermat/tepat",
+        "Salah",
+        "Kira-kira",
+        "Acak"
+      ],
+      "answer": "Cermat/tepat",
+      "explanation": "Akurat berarti tepat dan cermat, sesuai kenyataan."
+    },
+    {
+      "id": "vb-sinonim-029",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata DAUR adalah?",
+      "options": [
+        "Siklus",
+        "Garis lurus",
+        "Akhir",
+        "Awal mula"
+      ],
+      "answer": "Siklus",
+      "explanation": "Daur berarti siklus atau putaran yang berulang."
+    },
+    {
+      "id": "vb-sinonim-030",
+      "subcategory": "sinonim",
+      "difficulty": "sulit",
+      "question": "Persamaan kata NABATI adalah?",
+      "options": [
+        "Bersifat tumbuhan",
+        "Bersifat hewan",
+        "Bersifat manusia",
+        "Bersifat mineral"
+      ],
+      "answer": "Bersifat tumbuhan",
+      "explanation": "Nabati berkaitan dengan tumbuh-tumbuhan (berbeda dengan hewani)."
+    },
+    {
+      "id": "vb-sinonim-031",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata DEPENDEN adalah?",
+      "options": [
+        "Bergantung",
+        "Mandiri",
+        "Bebas",
+        "Berdaulat"
+      ],
+      "answer": "Bergantung",
+      "explanation": "Dependen berarti bergantung/terikat pada pihak lain."
+    },
+    {
+      "id": "vb-sinonim-032",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata ILUSI adalah?",
+      "options": [
+        "Khayalan",
+        "Kenyataan",
+        "Bukti nyata",
+        "Fakta"
+      ],
+      "answer": "Khayalan",
+      "explanation": "Ilusi berarti sesuatu yang tampak nyata padahal hanya khayalan."
+    },
+    {
+      "id": "vb-sinonim-033",
+      "subcategory": "sinonim",
+      "difficulty": "sedang",
+      "question": "Persamaan kata INTENSIF adalah?",
+      "options": [
+        "Mendalam/sungguh-sungguh",
+        "Ringan",
+        "Santai",
+        "Sederhana"
+      ],
+      "answer": "Mendalam/sungguh-sungguh",
+      "explanation": "Intensif berarti dilakukan secara sungguh-sungguh dan mendalam."
+    },
+    {
+      "id": "vb-sinonim-034",
+      "subcategory": "sinonim",
+      "difficulty": "mudah",
+      "question": "Persamaan kata GLOBAL adalah?",
+      "options": [
+        "Mendunia",
+        "Lokal",
+        "Terbatas",
+        "Kedaerahan"
+      ],
+      "answer": "Mendunia",
+      "explanation": "Global berarti mencakup seluruh dunia/internasional."
+    },
+    {
+      "id": "vb-sinonim-035",
+      "subcategory": "sinonim",
+      "difficulty": "sulit",
+      "question": "Persamaan kata RESESI adalah?",
+      "options": [
+        "Kemunduran ekonomi",
+        "Kemajuan ekonomi",
+        "Pemulihan ekonomi",
+        "Kestabilan ekonomi"
+      ],
+      "answer": "Kemunduran ekonomi",
+      "explanation": "Resesi adalah masa kemunduran/krisis ekonomi yang ditandai penurunan aktivitas ekonomi."
+    },
+    {
+      "id": "vb-antonim-016",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata ABADI adalah?",
+      "options": [
+        "Sementara",
+        "Kekal",
+        "Awet",
+        "Langgeng"
+      ],
+      "answer": "Sementara",
+      "explanation": "Abadi (kekal selamanya) berlawanan dengan sementara (tidak bertahan lama)."
+    },
+    {
+      "id": "vb-antonim-017",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata CERDAS adalah?",
+      "options": [
+        "Bodoh",
+        "Pandai",
+        "Genius",
+        "Cerdik"
+      ],
+      "answer": "Bodoh",
+      "explanation": "Cerdas (pandai) berlawanan dengan bodoh."
+    },
+    {
+      "id": "vb-antonim-018",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata GEMUK adalah?",
+      "options": [
+        "Kurus",
+        "Gempal",
+        "Tambun",
+        "Subur"
+      ],
+      "answer": "Kurus",
+      "explanation": "Gemuk berlawanan dengan kurus."
+    },
+    {
+      "id": "vb-antonim-019",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata FAKTA adalah?",
+      "options": [
+        "Fiksi",
+        "Bukti",
+        "Data",
+        "Kebenaran"
+      ],
+      "answer": "Fiksi",
+      "explanation": "Fakta (kenyataan) berlawanan dengan fiksi (rekaan)."
+    },
+    {
+      "id": "vb-antonim-020",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata DUKA adalah?",
+      "options": [
+        "Suka",
+        "Gundah",
+        "Nestapa",
+        "Malang"
+      ],
+      "answer": "Suka",
+      "explanation": "Duka (kesedihan) berlawanan dengan suka (kegembiraan)."
+    },
+    {
+      "id": "vb-antonim-021",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata PAKAR adalah?",
+      "options": [
+        "Awam",
+        "Ahli",
+        "Empu",
+        "Juru"
+      ],
+      "answer": "Awam",
+      "explanation": "Pakar (ahli) berlawanan dengan awam (tidak mengerti bidang tersebut)."
+    },
+    {
+      "id": "vb-antonim-022",
+      "subcategory": "antonim",
+      "difficulty": "sulit",
+      "question": "Lawan kata PARADOKSAL adalah?",
+      "options": [
+        "Sejalan",
+        "Bertentangan",
+        "Bertubrukan",
+        "Bentrok"
+      ],
+      "answer": "Sejalan",
+      "explanation": "Paradoksal (bertentangan/berlawanan) berlawanan dengan sejalan (konsisten/selaras)."
+    },
+    {
+      "id": "vb-antonim-023",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata NETRAL adalah?",
+      "options": [
+        "Berpihak",
+        "Adil",
+        "Objektif",
+        "Bebas"
+      ],
+      "answer": "Berpihak",
+      "explanation": "Netral (tidak memihak) berlawanan dengan berpihak."
+    },
+    {
+      "id": "vb-antonim-024",
+      "subcategory": "antonim",
+      "difficulty": "sulit",
+      "question": "Lawan kata NISBI adalah?",
+      "options": [
+        "Mutlak",
+        "Relatif",
+        "Rasio",
+        "Proporsi"
+      ],
+      "answer": "Mutlak",
+      "explanation": "Nisbi (relatif) berlawanan dengan mutlak (pasti/absolut)."
+    },
+    {
+      "id": "vb-antonim-025",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata STAGNAN adalah?",
+      "options": [
+        "Progresif",
+        "Mandek",
+        "Statis",
+        "Beku"
+      ],
+      "answer": "Progresif",
+      "explanation": "Stagnan (tidak berkembang) berlawanan dengan progresif (terus maju)."
+    },
+    {
+      "id": "vb-antonim-026",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata EKSPANSIF adalah?",
+      "options": [
+        "Terbatas",
+        "Meluas",
+        "Berkembang",
+        "Terbuka"
+      ],
+      "answer": "Terbatas",
+      "explanation": "Ekspansif (meluas) berlawanan dengan terbatas."
+    },
+    {
+      "id": "vb-antonim-027",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata LOYAL adalah?",
+      "options": [
+        "Khianat",
+        "Setia",
+        "Taat",
+        "Jujur"
+      ],
+      "answer": "Khianat",
+      "explanation": "Loyal (setia) berlawanan dengan khianat (berkhianat)."
+    },
+    {
+      "id": "vb-antonim-028",
+      "subcategory": "antonim",
+      "difficulty": "mudah",
+      "question": "Lawan kata MINIMAL adalah?",
+      "options": [
+        "Maksimal",
+        "Sedikit",
+        "Sederhana",
+        "Lumayan"
+      ],
+      "answer": "Maksimal",
+      "explanation": "Minimal (paling sedikit) berlawanan dengan maksimal (paling banyak)."
+    },
+    {
+      "id": "vb-antonim-029",
+      "subcategory": "antonim",
+      "difficulty": "sedang",
+      "question": "Lawan kata RETRO adalah?",
+      "options": [
+        "Modern",
+        "Lawas",
+        "Kuno",
+        "Using"
+      ],
+      "answer": "Modern",
+      "explanation": "Retro (bergaya lama) berlawanan dengan modern (masa kini)."
+    },
+    {
+      "id": "vb-antonim-030",
+      "subcategory": "antonim",
+      "difficulty": "sulit",
+      "question": "Lawan kata ALTRUISTIK adalah?",
+      "options": [
+        "Egois",
+        "Dermawan",
+        "Baik hati",
+        "Peduli"
+      ],
+      "answer": "Egois",
+      "explanation": "Altruistik (mementingkan orang lain) berlawanan dengan egois (mementingkan diri sendiri)."
+    },
+    {
+      "id": "vb-analogi-016",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "MOTOR : BENSIN = PELARI : ?",
+      "options": [
+        "Makanan",
+        "Sepatu",
+        "Lintasan",
+        "Jalan"
+      ],
+      "answer": "Makanan",
+      "explanation": "Motor membutuhkan bensin sebagai sumber tenaga, pelari membutuhkan makanan sebagai sumber energi."
+    },
+    {
+      "id": "vb-analogi-017",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "SIANG : MATAHARI = MALAM : ?",
+      "options": [
+        "Bulan",
+        "Gelap",
+        "Bintang",
+        "Awan"
+      ],
+      "answer": "Bulan",
+      "explanation": "Siang identik dengan matahari yang bersinar, malam identik dengan bulan."
+    },
+    {
+      "id": "vb-analogi-018",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "TELEVISI : GAMBAR = RADIO : ?",
+      "options": [
+        "Suara",
+        "Siaran",
+        "Listrik",
+        "Penyiar"
+      ],
+      "answer": "Suara",
+      "explanation": "Televisi menampilkan gambar, radio menghasilkan suara."
+    },
+    {
+      "id": "vb-analogi-019",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "BELALAI : GAJAH = KUMIS : ?",
+      "options": [
+        "Kucing",
+        "Ular",
+        "Beruang",
+        "Ayam"
+      ],
+      "answer": "Kucing",
+      "explanation": "Belalai adalah ciri khas gajah, kumis adalah ciri khas kucing."
+    },
+    {
+      "id": "vb-analogi-020",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "SEMIR : SEPATU = SIKAT : ?",
+      "options": [
+        "Gigi",
+        "Tangan",
+        "Kaki",
+        "Rambut"
+      ],
+      "answer": "Gigi",
+      "explanation": "Semir digunakan untuk merawat sepatu, sikat digunakan untuk merawat gigi."
+    },
+    {
+      "id": "vb-analogi-021",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "HANDPHONE : KOMUNIKASI = MOTOR : ?",
+      "options": [
+        "Transportasi",
+        "Kendaraan",
+        "Roda",
+        "Bensin"
+      ],
+      "answer": "Transportasi",
+      "explanation": "Handphone berfungsi untuk komunikasi, motor berfungsi untuk transportasi."
+    },
+    {
+      "id": "vb-analogi-022",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "APEL : BUAH = KUCING : ?",
+      "options": [
+        "Binatang",
+        "Kumis",
+        "Kambing",
+        "Gemuk"
+      ],
+      "answer": "Binatang",
+      "explanation": "Apel termasuk kategori buah, kucing termasuk kategori binatang."
+    },
+    {
+      "id": "vb-analogi-023",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "KAKI : SEPATU = KEPALA : ?",
+      "options": [
+        "Topi",
+        "Dasi",
+        "Baju",
+        "Sabuk"
+      ],
+      "answer": "Topi",
+      "explanation": "Kaki dilindungi/dilengkapi sepatu, kepala dilindungi/dilengkapi topi."
+    },
+    {
+      "id": "vb-analogi-024",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "SEKOLAH : SISWA = PERUSAHAAN : ?",
+      "options": [
+        "Karyawan",
+        "Aktor",
+        "Pelancong",
+        "Penyanyi"
+      ],
+      "answer": "Karyawan",
+      "explanation": "Sekolah diisi oleh siswa, perusahaan diisi oleh karyawan."
+    },
+    {
+      "id": "vb-analogi-025",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "LAMPU : GELAP = MAKANAN : ?",
+      "options": [
+        "Lapar",
+        "Enak",
+        "Kenyang",
+        "Mengantuk"
+      ],
+      "answer": "Lapar",
+      "explanation": "Lampu digunakan untuk mengatasi gelap, makanan digunakan untuk mengatasi lapar."
+    },
+    {
+      "id": "vb-analogi-026",
+      "subcategory": "analogi",
+      "difficulty": "sulit",
+      "question": "PEMERINTAH : PERPU = MPR : ?",
+      "options": [
+        "UU",
+        "Kepres",
+        "Demokrasi",
+        "Peraturan Daerah"
+      ],
+      "answer": "UU",
+      "explanation": "Perpu adalah produk hukum yang dibuat oleh pemerintah, UU adalah produk hukum yang dibuat oleh MPR/DPR."
+    },
+    {
+      "id": "vb-analogi-027",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "OTAK : BERPIKIR = TANGAN : ?",
+      "options": [
+        "Menulis",
+        "Mendengar",
+        "Mencerna",
+        "Membaca"
+      ],
+      "answer": "Menulis",
+      "explanation": "Otak digunakan untuk berpikir, tangan digunakan untuk menulis."
+    },
+    {
+      "id": "vb-analogi-028",
+      "subcategory": "analogi",
+      "difficulty": "sedang",
+      "question": "BIJI : POHON = TELUR : ?",
+      "options": [
+        "Ayam",
+        "Ular",
+        "Ikan",
+        "Katak"
+      ],
+      "answer": "Ayam",
+      "explanation": "Biji tumbuh dan berkembang menjadi pohon, telur menetas dan berkembang menjadi ayam."
+    },
+    {
+      "id": "vb-analogi-029",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "MELATI : PUTIH = MAWAR : ?",
+      "options": [
+        "Merah",
+        "Harum",
+        "Tajam",
+        "Indah"
+      ],
+      "answer": "Merah",
+      "explanation": "Melati identik dengan warna putih, mawar identik dengan warna merah."
+    },
+    {
+      "id": "vb-analogi-030",
+      "subcategory": "analogi",
+      "difficulty": "mudah",
+      "question": "TOKO : PEMBELI = RUMAH SAKIT : ?",
+      "options": [
+        "Pasien",
+        "Dokter",
+        "Obat",
+        "Ruangan"
+      ],
+      "answer": "Pasien",
+      "explanation": "Toko didatangi oleh pembeli, rumah sakit didatangi oleh pasien."
+    },
+    {
+      "id": "vb-silogisme-011",
+      "subcategory": "silogisme",
+      "difficulty": "mudah",
+      "question": "Andi lebih tinggi dari Budi. Budi lebih tinggi dari Caca. Siapa yang paling pendek?",
+      "options": [
+        "Caca",
+        "Andi",
+        "Budi",
+        "Tidak dapat ditentukan"
+      ],
+      "answer": "Caca",
+      "explanation": "Urutan tinggi: Andi > Budi > Caca, sehingga Caca yang paling pendek."
+    },
+    {
+      "id": "vb-silogisme-012",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Rani finis lari setelah Dina, tapi sebelum Tika. Urutan finis dari tercepat ke lambat yang benar adalah?",
+      "options": [
+        "Dina - Rani - Tika",
+        "Rani - Dina - Tika",
+        "Tika - Rani - Dina",
+        "Dina - Tika - Rani"
+      ],
+      "answer": "Dina - Rani - Tika",
+      "explanation": "Dina lebih cepat dari Rani, dan Rani lebih cepat dari Tika, sehingga urutannya Dina, Rani, Tika."
+    },
+    {
+      "id": "vb-silogisme-013",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Semua programmer adalah pekerja. Premis 2: Sebagian pekerja adalah penulis. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian pekerja belum tentu penulis",
+        "Semua programmer adalah penulis",
+        "Semua pekerja adalah penulis",
+        "Semua penulis adalah programmer"
+      ],
+      "answer": "Sebagian pekerja belum tentu penulis",
+      "explanation": "Karena hanya sebagian pekerja yang penulis, tidak semua pekerja bisa dipastikan sebagai penulis."
+    },
+    {
+      "id": "vb-silogisme-014",
+      "subcategory": "silogisme",
+      "difficulty": "mudah",
+      "question": "Premis 1: Jika seseorang rajin berolahraga, maka tubuhnya sehat. Premis 2: Rudi rajin berolahraga. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Rudi memiliki tubuh yang sehat",
+        "Rudi mungkin sehat",
+        "Tidak semua yang olahraga itu sehat",
+        "Rudi tidak sehat"
+      ],
+      "answer": "Rudi memiliki tubuh yang sehat",
+      "explanation": "Modus ponens: jika P maka Q, P benar (Rudi rajin olahraga), maka Q pasti benar (tubuhnya sehat)."
+    },
+    {
+      "id": "vb-silogisme-015",
+      "subcategory": "silogisme",
+      "difficulty": "sulit",
+      "question": "Premis 1: Jika seseorang punya pekerjaan tetap, maka ia bisa mengajukan kredit. Premis 2: Jika bisa mengajukan kredit, maka ia bisa membeli mobil baru. Premis 3: Doni tidak bisa membeli mobil baru. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Doni tidak memiliki pekerjaan tetap",
+        "Doni memiliki pekerjaan tetap",
+        "Doni bisa mengajukan kredit",
+        "Doni membeli mobil tanpa kredit"
+      ],
+      "answer": "Doni tidak memiliki pekerjaan tetap",
+      "explanation": "Modus tollens berantai: karena Doni tidak bisa membeli mobil baru, maka ia tidak bisa mengajukan kredit, sehingga ia juga tidak memiliki pekerjaan tetap."
+    },
+    {
+      "id": "vb-silogisme-016",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Sebagian guru adalah penulis. Premis 2: Semua penulis adalah pembaca buku. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian guru adalah pembaca buku",
+        "Semua guru adalah pembaca buku",
+        "Semua pembaca buku adalah penulis",
+        "Tidak ada hubungan"
+      ],
+      "answer": "Sebagian guru adalah pembaca buku",
+      "explanation": "Sebagian guru adalah penulis, dan semua penulis adalah pembaca buku, sehingga sebagian guru (yang penulis itu) adalah pembaca buku."
+    },
+    {
+      "id": "vb-silogisme-017",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Seorang siswa hanya bisa mendapatkan ijazah jika telah menyelesaikan semua mata pelajaran wajib dan lulus ujian akhir. Rina telah mendapatkan ijazah. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Rina telah menyelesaikan semua mata pelajaran wajib dan lulus ujian akhir",
+        "Rina tidak menyelesaikan semua mata pelajaran wajib",
+        "Rina mendapat ijazah meski tidak lulus ujian",
+        "Rina mendapat ijazah sebelum menyelesaikan mata pelajaran wajib"
+      ],
+      "answer": "Rina telah menyelesaikan semua mata pelajaran wajib dan lulus ujian akhir",
+      "explanation": "Karena syarat mendapat ijazah adalah menyelesaikan mapel wajib dan lulus ujian, dan Rina sudah mendapat ijazah, berarti ia memenuhi kedua syarat tersebut."
+    },
+    {
+      "id": "vb-silogisme-018",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Jika Santi suka membaca buku, maka ia sering ke perpustakaan. Premis 2: Santi tidak pernah ke perpustakaan. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Santi tidak suka membaca buku",
+        "Santi suka membaca buku",
+        "Santi suka ke toko buku",
+        "Tidak dapat disimpulkan"
+      ],
+      "answer": "Santi tidak suka membaca buku",
+      "explanation": "Modus tollens: karena Santi tidak pernah ke perpustakaan, maka ia tidak suka membaca buku."
+    },
+    {
+      "id": "vb-silogisme-019",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Semua barang elektronik membutuhkan listrik. Premis 2: Sebagian barang elektronik adalah barang impor. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian barang impor membutuhkan listrik",
+        "Semua barang impor membutuhkan listrik",
+        "Semua barang yang butuh listrik adalah impor",
+        "Tidak ada barang impor yang butuh listrik"
+      ],
+      "answer": "Sebagian barang impor membutuhkan listrik",
+      "explanation": "Sebagian barang impor termasuk barang elektronik, dan semua barang elektronik butuh listrik, sehingga sebagian barang impor pasti butuh listrik."
+    },
+    {
+      "id": "vb-silogisme-020",
+      "subcategory": "silogisme",
+      "difficulty": "sedang",
+      "question": "Premis 1: Semua peserta lomba memakai nomor punggung. Premis 2: Sebagian peserta lomba adalah pelajar SMA. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian pelajar SMA yang ikut lomba memakai nomor punggung",
+        "Semua pelajar SMA memakai nomor punggung",
+        "Semua yang memakai nomor punggung adalah pelajar SMA",
+        "Tidak ada pelajar SMA yang ikut lomba"
+      ],
+      "answer": "Sebagian pelajar SMA yang ikut lomba memakai nomor punggung",
+      "explanation": "Sebagian peserta lomba adalah pelajar SMA, dan semua peserta lomba memakai nomor punggung, sehingga pelajar SMA yang ikut lomba itu pasti memakai nomor punggung."
+    },
+    {
+      "id": "vb-pengelompokan-001",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "mudah",
+      "question": "Manakah yang tidak termasuk kelompok yang sama: Kucing, Harimau, Singa, Sapi?",
+      "options": [
+        "Sapi",
+        "Kucing",
+        "Harimau",
+        "Singa"
+      ],
+      "answer": "Sapi",
+      "explanation": "Kucing, harimau, singa termasuk keluarga kucing (Felidae); sapi adalah mamalia berkuku genap, bukan famili kucing."
+    },
+    {
+      "id": "vb-pengelompokan-002",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "mudah",
+      "question": "Meja, Kursi, Sofa, Piring - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Piring",
+        "Meja",
+        "Kursi",
+        "Sofa"
+      ],
+      "answer": "Piring",
+      "explanation": "Meja, kursi, sofa adalah perabotan rumah tangga; piring adalah peralatan makan."
+    },
+    {
+      "id": "vb-pengelompokan-003",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "mudah",
+      "question": "Ayam, Itik, Angsa, Kambing - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Kambing",
+        "Ayam",
+        "Itik",
+        "Angsa"
+      ],
+      "answer": "Kambing",
+      "explanation": "Ayam, itik, angsa adalah unggas; kambing adalah mamalia."
+    },
+    {
+      "id": "vb-pengelompokan-004",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sedang",
+      "question": "Sabun Mandi, Sampo, Pasta Gigi, Parfum, Pelembap - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Parfum",
+        "Sabun Mandi",
+        "Sampo",
+        "Pasta Gigi"
+      ],
+      "answer": "Parfum",
+      "explanation": "Sabun mandi, sampo, pasta gigi, pelembap adalah produk perawatan tubuh; parfum adalah produk pewangi."
+    },
+    {
+      "id": "vb-pengelompokan-005",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "mudah",
+      "question": "Kambing, Domba, Sapi, Ayam, Kuda - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Ayam",
+        "Kambing",
+        "Domba",
+        "Sapi"
+      ],
+      "answer": "Ayam",
+      "explanation": "Kambing, domba, sapi, kuda adalah mamalia; ayam adalah unggas."
+    },
+    {
+      "id": "vb-pengelompokan-006",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sedang",
+      "question": "Catur, Golf, Basket, Bola Voli, Tenis - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Catur",
+        "Golf",
+        "Basket",
+        "Bola Voli"
+      ],
+      "answer": "Catur",
+      "explanation": "Golf, basket, bola voli, tenis menggunakan bola sebagai alat utama; catur tidak menggunakan bola."
+    },
+    {
+      "id": "vb-pengelompokan-007",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sedang",
+      "question": "Piring, Sendok, Garpu, Pisau, Sumpit - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Piring",
+        "Sendok",
+        "Garpu",
+        "Pisau"
+      ],
+      "answer": "Piring",
+      "explanation": "Sendok, garpu, pisau, sumpit adalah alat makan; piring adalah wadah makanan."
+    },
+    {
+      "id": "vb-pengelompokan-008",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sedang",
+      "question": "Jawa, Sumatera, Sulawesi, Papua, Maladewa - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Maladewa",
+        "Jawa",
+        "Sumatera",
+        "Sulawesi"
+      ],
+      "answer": "Maladewa",
+      "explanation": "Jawa, Sumatera, Sulawesi, Papua adalah pulau di Indonesia; Maladewa adalah nama negara."
+    },
+    {
+      "id": "vb-pengelompokan-009",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sulit",
+      "question": "Mengubah, Merubah, Mengganti, Memodifikasi, Menyesuaikan - mana kata yang tidak baku?",
+      "options": [
+        "Merubah",
+        "Mengubah",
+        "Mengganti",
+        "Memodifikasi"
+      ],
+      "answer": "Merubah",
+      "explanation": "'Merubah' adalah bentuk tidak baku; bentuk baku yang benar adalah 'mengubah'."
+    },
+    {
+      "id": "vb-pengelompokan-010",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sedang",
+      "question": "Terminal, Bandara, Pelabuhan, Stasiun, Tol - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Tol",
+        "Terminal",
+        "Bandara",
+        "Stasiun"
+      ],
+      "answer": "Tol",
+      "explanation": "Terminal, bandara, pelabuhan, stasiun adalah tempat transportasi umum; tol adalah jalur kendaraan pribadi berbayar."
+    },
+    {
+      "id": "vb-pengelompokan-011",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "mudah",
+      "question": "Pensil, Penghapus, Bolpoin, Penggaris, Buku - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Buku",
+        "Pensil",
+        "Penghapus",
+        "Bolpoin"
+      ],
+      "answer": "Buku",
+      "explanation": "Pensil, penghapus, bolpoin, penggaris adalah alat tulis; buku adalah media untuk menulis/membaca."
+    },
+    {
+      "id": "vb-pengelompokan-012",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sulit",
+      "question": "Singa, Harimau, Serigala, Macan, Cheetah - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Serigala",
+        "Singa",
+        "Harimau",
+        "Macan"
+      ],
+      "answer": "Serigala",
+      "explanation": "Singa, harimau, macan, cheetah termasuk keluarga kucing besar (Felidae); serigala termasuk keluarga anjing (Canidae)."
+    },
+    {
+      "id": "vb-pengelompokan-013",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sulit",
+      "question": "Padi, Gandum, Jagung, Kedelai, Oat - mana yang tidak termasuk kelompok yang sama?",
+      "options": [
+        "Kedelai",
+        "Padi",
+        "Gandum",
+        "Jagung"
+      ],
+      "answer": "Kedelai",
+      "explanation": "Padi, gandum, jagung, oat adalah tanaman serealia (biji-bijian); kedelai termasuk kelompok kacang-kacangan (legum)."
+    },
+    {
+      "id": "vb-pengelompokan-014",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sedang",
+      "question": "Manakah penulisan baku yang benar sesuai KBBI untuk kata yang berarti 'hanya/asal saja'?",
+      "options": [
+        "Sekadar",
+        "Sekedar",
+        "Sakadar",
+        "Sekeder"
+      ],
+      "answer": "Sekadar",
+      "explanation": "Sesuai KBBI, bentuk baku yang benar adalah 'sekadar', bukan 'sekedar', 'sakadar', atau 'sekeder'."
+    },
+    {
+      "id": "vb-pengelompokan-015",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "sedang",
+      "question": "Manakah penulisan baku yang benar sesuai KBBI untuk dokumen bea/pajak resmi ini?",
+      "options": [
+        "Meterai",
+        "Materei",
+        "Meterei",
+        "Matrai"
+      ],
+      "answer": "Meterai",
+      "explanation": "Sesuai KBBI, bentuk baku yang benar adalah 'meterai'."
+    },
+    {
+      "id": "vb-pengelompokan-016",
+      "subcategory": "pengelompokan_kata",
+      "difficulty": "mudah",
+      "question": "Manakah penulisan baku yang benar sesuai KBBI untuk kata yang berarti 'berhasil guna'?",
+      "options": [
+        "Efektif",
+        "Effektif",
+        "Efektip",
+        "Epektip"
+      ],
+      "answer": "Efektif",
+      "explanation": "Sesuai KBBI, bentuk baku yang benar adalah 'efektif'."
+    },
+    {
+      "id": "vb-analitika-001",
+      "subcategory": "analitika",
+      "difficulty": "mudah",
+      "question": "Rina lebih tua daripada Santi. Santi lebih muda daripada Tono dan Joko. Siapa yang paling muda di antara mereka?",
+      "options": [
+        "Santi",
+        "Tono",
+        "Joko",
+        "Rina"
+      ],
+      "answer": "Santi",
+      "explanation": "Santi lebih muda dari Rina, Tono, dan Joko sekaligus, sehingga Santi adalah yang paling muda."
+    },
+    {
+      "id": "vb-analitika-002",
+      "subcategory": "analitika",
+      "difficulty": "sedang",
+      "question": "Susan adalah adik dari Jim. Peter adalah kakak dari Susan dan lebih muda dari Jim. Siapa yang paling muda di antara ketiganya?",
+      "options": [
+        "Susan",
+        "Jim",
+        "Peter",
+        "Tidak dapat ditentukan"
+      ],
+      "answer": "Susan",
+      "explanation": "Peter lebih muda dari Jim tapi lebih tua dari Susan (karena Peter kakak Susan), sehingga urutan dari yang tertua: Jim, Peter, Susan. Susan paling muda."
+    },
+    {
+      "id": "vb-analitika-003",
+      "subcategory": "analitika",
+      "difficulty": "sedang",
+      "question": "Proyek B hanya boleh dikerjakan jika proyek C sudah selesai. Jika proyek C belum dikerjakan sama sekali, apa yang pasti benar?",
+      "options": [
+        "Proyek B juga belum bisa dikerjakan",
+        "Proyek B pasti sudah selesai",
+        "Proyek B sedang dikerjakan",
+        "Tidak dapat ditentukan"
+      ],
+      "answer": "Proyek B juga belum bisa dikerjakan",
+      "explanation": "Karena proyek B mensyaratkan proyek C selesai lebih dulu, jika C belum selesai maka B pasti belum bisa dikerjakan."
+    },
+    {
+      "id": "vb-analitika-004",
+      "subcategory": "analitika",
+      "difficulty": "sedang",
+      "question": "Proyek D hanya boleh dikerjakan bersamaan dengan proyek E. Jika proyek E tidak dikerjakan, apa yang pasti benar tentang proyek D?",
+      "options": [
+        "Proyek D juga tidak dikerjakan",
+        "Proyek D tetap bisa dikerjakan sendiri",
+        "Proyek D dikerjakan setelah E",
+        "Tidak dapat ditentukan"
+      ],
+      "answer": "Proyek D juga tidak dikerjakan",
+      "explanation": "Karena D hanya boleh dikerjakan bersamaan dengan E, jika E tidak dikerjakan maka D juga tidak bisa dikerjakan."
+    },
+    {
+      "id": "vb-analitika-005",
+      "subcategory": "analitika",
+      "difficulty": "sulit",
+      "question": "Semua yang belajar Kimia juga belajar Fisika. Sebagian yang belajar Fisika juga belajar Biologi. Jika seseorang TIDAK belajar Fisika, apa yang pasti benar tentang orang tersebut?",
+      "options": [
+        "Orang itu pasti tidak belajar Kimia",
+        "Orang itu pasti belajar Biologi",
+        "Orang itu pasti belajar Kimia",
+        "Tidak dapat ditentukan"
+      ],
+      "answer": "Orang itu pasti tidak belajar Kimia",
+      "explanation": "Karena semua yang belajar Kimia pasti juga belajar Fisika, maka secara kontraposisi: jika tidak belajar Fisika, pasti tidak belajar Kimia."
+    },
+    {
+      "id": "vb-analitika-006",
+      "subcategory": "analitika",
+      "difficulty": "sulit",
+      "question": "Kota H harus dikunjungi sesudah kota J dan K. Kota L harus dikunjungi sesudah kota J tapi sebelum kota K. Manakah urutan kunjungan yang tepat?",
+      "options": [
+        "J, L, K, H",
+        "H, J, K, L",
+        "K, J, L, H",
+        "J, K, L, H"
+      ],
+      "answer": "J, L, K, H",
+      "explanation": "L harus setelah J tapi sebelum K, dan H harus paling akhir (setelah J dan K), sehingga urutannya J, L, K, H."
+    },
+    {
+      "id": "vb-analitika-007",
+      "subcategory": "analitika",
+      "difficulty": "sulit",
+      "question": "Ikan kakap merah bergizi dan indah penampilannya. Udang, walau kecil, memiliki nilai gizi lebih tinggi daripada ikan kakap merah. Ikan tuna rasanya enak tapi biasa saja penampilannya. Hidangan mana yang paling menarik (indah) dan bergizi tinggi sekaligus?",
+      "options": [
+        "Ikan kakap merah dan udang",
+        "Ikan tuna dan udang",
+        "Ikan kakap merah dan ikan tuna",
+        "Udang saja"
+      ],
+      "answer": "Ikan kakap merah dan udang",
+      "explanation": "Ikan kakap merah unggul dari sisi penampilan (indah), dan udang unggul dari sisi gizi (lebih tinggi dari kakap merah), sehingga kombinasi keduanya paling menarik dan bergizi."
+    },
+    {
+      "id": "vb-analitika-008",
+      "subcategory": "analitika",
+      "difficulty": "sulit",
+      "question": "Jika seseorang rajin menabung, maka ia punya dana darurat. Jika punya dana darurat, maka ia lebih tenang menghadapi masalah keuangan. Rian tidak tenang menghadapi masalah keuangan. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Rian tidak rajin menabung",
+        "Rian rajin menabung",
+        "Rian punya dana darurat",
+        "Tidak dapat disimpulkan"
+      ],
+      "answer": "Rian tidak rajin menabung",
+      "explanation": "Modus tollens berantai: karena Rian tidak tenang, maka ia tidak punya dana darurat, maka ia tidak rajin menabung."
+    },
+    {
+      "id": "vb-analitika-009",
+      "subcategory": "analitika",
+      "difficulty": "sedang",
+      "question": "Semua peserta lomba memakai nomor punggung. Sebagian peserta lomba adalah pelajar SMA. Kesimpulan yang tepat adalah?",
+      "options": [
+        "Sebagian pelajar SMA yang ikut lomba memakai nomor punggung",
+        "Semua pelajar SMA memakai nomor punggung",
+        "Semua yang memakai nomor punggung adalah pelajar SMA",
+        "Tidak ada pelajar SMA yang ikut lomba"
+      ],
+      "answer": "Sebagian pelajar SMA yang ikut lomba memakai nomor punggung",
+      "explanation": "Karena sebagian peserta lomba adalah pelajar SMA, dan semua peserta lomba memakai nomor punggung, maka pelajar SMA yang ikut lomba itu pasti memakai nomor punggung."
+    },
+    {
+      "id": "vb-analitika-010",
+      "subcategory": "analitika",
+      "difficulty": "sulit",
+      "question": "Dika berumur dua kali umur Rafi sekarang. Tiga tahun yang lalu, umur Dika adalah tiga kali umur Rafi saat itu. Berapa umur Dika sekarang?",
+      "options": [
+        "12",
+        "9",
+        "6",
+        "7"
+      ],
+      "answer": "12",
+      "explanation": "Misalkan umur Rafi sekarang = r, maka umur Dika = 2r. Tiga tahun lalu: 2r-3 = 3(r-3) sehingga r = 6, dan umur Dika sekarang = 2 x 6 = 12 tahun."
+    },
+    {
+      "id": "vb-analitika-011",
+      "subcategory": "analitika",
+      "difficulty": "sulit",
+      "question": "Semua orang yang berolahraga rutin memiliki tubuh yang sehat. Budi memiliki tubuh yang sehat. Kesimpulan yang PALING TEPAT adalah?",
+      "options": [
+        "Tidak dapat dipastikan Budi berolahraga rutin",
+        "Budi pasti berolahraga rutin",
+        "Budi tidak berolahraga rutin",
+        "Semua orang sehat pasti berolahraga rutin"
+      ],
+      "answer": "Tidak dapat dipastikan Budi berolahraga rutin",
+      "explanation": "Ini jebakan logika (affirming the consequent): tubuh sehat bisa disebabkan hal lain selain olahraga rutin, sehingga tidak bisa dipastikan Budi berolahraga rutin hanya dari informasi ini."
+    },
+    {
+      "id": "vb-analitika-012",
+      "subcategory": "analitika",
+      "difficulty": "sedang",
+      "question": "Rani, Tono, dan Dika duduk berurutan dalam satu baris. Rani tidak duduk di samping Tono. Tono duduk paling kiri. Siapa yang duduk di tengah?",
+      "options": [
+        "Rani",
+        "Dika",
+        "Tono",
+        "Tidak dapat ditentukan"
+      ],
+      "answer": "Dika",
+      "explanation": "Tono di kursi paling kiri, sehingga kursi tengah bersebelahan dengan Tono. Karena Rani tidak boleh di samping Tono, Rani harus di kursi paling kanan. Susunannya Tono–Dika–Rani, jadi Dika di tengah."
+    }
+  ]
+}

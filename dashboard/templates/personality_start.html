@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero" style="margin-top:8px">
+  <div>
+    <h2>🧭 Tes Kepribadian (DISC)</h2>
+    <p>20 pertanyaan forced-choice (pilih satu dari 4 pernyataan yang paling menggambarkan dirimu dalam bekerja). Tanpa timer, tanpa skor benar/salah. Hasilnya berupa profil kecenderungan gaya kerja pada empat dimensi: Dominance, Influence, Steadiness, dan Compliance.</p>
+  </div>
+</div>
+
+<div class="card">
+  <h3 style="margin-top:0">Catatan</h3>
+  <p class="muted">{{ note }}</p>
+  <form method="post" action="/play/personality/start">
+    <button class="btn btn-lg" type="submit">Mulai Tes DISC 🚀</button>
+  </form>
+</div>
+
+<a href="/play">&laquo; Kembali ke menu kuis</a>
+{% endblock %}

@@ -1,0 +1,61 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="hero" style="margin-top:8px">
+  <div>
+    <h2>{{ result.type }} — {{ result.profile.title }}</h2>
+    <p>{{ result.profile.summary }}</p>
+  </div>
+</div>
+
+<h3>Rincian tiap dimensi</h3>
+<div class="card">
+  {% for dich_key, dr in result.dichotomy_results.items() %}
+  {% set winner = dr.winner %}
+  <div class="bar-row" title="{{ dr.labels[winner] }}: {{ dr.percentages[winner] }}% ({{ dr.strength }})">
+    <div class="bar-label">{{ dr.labels[winner] }}</div>
+    <div class="bar-track"><div class="bar-fill" style="width: {{ dr.percentages[winner] }}%; background: var(--series-5);"></div></div>
+    <div class="bar-value">{{ dr.percentages[winner] }}%</div>
+  </div>
+  <p class="muted" style="font-size:0.78rem; margin: -6px 0 10px;">Kekuatan preferensi: {{ dr.strength }}</p>
+  {% endfor %}
+</div>
+
+<div class="tiles">
+  <div class="tile" style="border-left-color: var(--good); flex-basis:100%;">
+    <div class="label" style="margin-bottom:6px; font-weight:700;">💪 Kekuatan</div>
+    <ul style="margin:0; padding-left:18px;">
+      {% for s in result.profile.strengths %}<li>{{ s }}</li>{% endfor %}
+    </ul>
+  </div>
+</div>
+
+<div class="tiles">
+  <div class="tile" style="border-left-color: var(--warn); flex-basis:100%;">
+    <div class="label" style="margin-bottom:6px; font-weight:700;">🌱 Area Pengembangan</div>
+    <ul style="margin:0; padding-left:18px;">
+      {% for g in result.profile.growth_areas %}<li>{{ g }}</li>{% endfor %}
+    </ul>
+  </div>
+</div>
+
+<h3>💼 Saran Karier</h3>
+<div class="card">
+  <p style="margin-top:0">{{ result.profile.careers | join(", ") }}</p>
+  <p class="muted" style="font-size:0.82rem; margin-bottom:0;">{{ result.career_disclaimer }}</p>
+</div>
+
+<h3>🎭 Sering Diasosiasikan Dengan</h3>
+<div class="card">
+  <p style="margin-top:0">{{ result.profile.famous_examples | join(", ") }}</p>
+  <p class="muted" style="font-size:0.82rem; margin-bottom:0;">{{ result.famous_examples_disclaimer }}</p>
+</div>
+
+<div class="card">
+  <p class="muted" style="font-size:0.82rem; margin:0;">📖 {{ result.note }}</p>
+</div>
+
+<div class="card" style="display:flex; gap:12px; flex-wrap:wrap;">
+  <a class="btn" href="/play/mbti">Coba Lagi 🔁</a>
+  <a class="btn btn-secondary" href="/">Lihat Statistik</a>
+</div>
+{% endblock %}

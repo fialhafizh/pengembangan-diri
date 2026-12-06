@@ -1,0 +1,132 @@
+{% extends "base.html" %}
+{% block title %}{{ st.title }} · Soal {{ i + 1 }}{% endblock %}
+{% block content %}
+{% include "_cpns_style.html" %}
+<div class="cpns-wrap">
+  <div class="cpns-top">
+    <div>
+      <span class="badge">{{ st.title }}</span>
+      <span class="badge">{{ q.section }} · {{ sub_label(q.subcategory) }}</span>
+      <span class="badge">{{ q.difficulty | capitalize }}</span>
+    </div>
+    {% if remaining is not none %}
+      <span class="cpns-timer" id="timer" data-left="{{ remaining }}">⏱ --:--</span>
+    {% else %}
+      <span class="badge">📚 Mode belajar · tanpa batas waktu</span>
+    {% endif %}
+  </div>
+
+  <div class="cpns-layout">
+    <form method="post" action="{{ url_for('cpns.jawab') }}" id="qform" class="card" style="margin:0">
+      <input type="hidden" name="i" value="{{ i }}">
+      <input type="hidden" name="goto" id="goto" value="next">
+      <div class="muted" style="font-size:.85rem; margin-bottom:6px">Soal {{ i + 1 }} dari {{ total }}</div>
+      {% if q.type == 'image' %}
+        <p class="cpns-q">{{ q.question }}</p>
+        {% if q.prompt_image %}<img class="quiz-img" src="{{ url_for('cpns.gambar', i=i, which='prompt') }}" alt="Pola soal">{% endif %}
+        <img class="quiz-img" src="{{ url_for('cpns.gambar', i=i, which='options') }}" alt="Opsi jawaban">
+      {% else %}
+        <p class="cpns-q">{{ q.question }}</p>
+      {% endif %}
+
+      {% if revealed %}
+        <div class="feedback-box {{ 'correct' if correct else 'wrong' }}" style="padding:14px; margin-bottom:6px">
+          <p class="{{ 'feedback-correct' if correct else 'feedback-wrong' }}" style="margin:0">
+            {{ '🎉 Benar!' if correct else '✗ Kurang tepat. Kunci: ' ~ q.answer }}
+          </p>
+        </div>
+        {% include "_cpns_pembahasan.html" %}
+        <div class="cpns-actions">
+          {% if i + 1 < total %}
+            <a class="btn" href="{{ url_for('cpns.soal', i=i + 1) }}">Soal berikutnya →</a>
+          {% else %}
+            <a class="btn" href="{{ url_for('cpns.konfirmasi') }}">Selesai & lihat rekap →</a>
+          {% endif %}
+        </div>
+      {% else %}
+        {% for opt in q.options %}
+        <label class="cpns-opt {{ 'is-chosen' if chosen == loop.index0 else '' }}">
+          <input type="radio" name="choice" value="{{ loop.index0 }}" {{ 'checked' if chosen == loop.index0 else '' }}>
+          <span class="ltr">{{ 'ABCDE'[loop.index0] }}</span>
+          <span>{{ opt if q.type != 'image' else 'Pilihan ' ~ opt }}</span>
+        </label>
+        {% endfor %}
+
+        <div class="cpns-actions">
+          {% if i > 0 %}<button class="btn btn-secondary" type="submit" data-goto="prev">← Sebelumnya</button>{% endif %}
+          {% if not belajar %}
+          <label class="cpns-ragu"><input type="checkbox" name="ragu" value="1" {{ 'checked' if st.ragu[i] else '' }}> Ragu-ragu</label>
+          {% endif %}
+          {% if belajar %}
+            <button class="btn" type="submit" data-goto="next">Jawab & lihat pembahasan</button>
+          {% elif i + 1 < total %}
+            <button class="btn" type="submit" data-goto="next">Simpan & lanjut →</button>
+          {% else %}
+            <button class="btn" type="submit" data-goto="finish">Simpan & selesai</button>
+          {% endif %}
+        </div>
+      {% endif %}
+    </form>
+
+    <aside class="card" style="margin:0">
+      <div style="font-weight:700; margin-bottom:8px">Navigasi soal</div>
+      <div class="cpns-nav">
+        {% for n in range(total) %}
+          {% set cls = ('ragu' if st.ragu[n] else ('ans' if st.answers[n] is not none else '')) %}
+          <button type="submit" form="qform" data-goto="{{ n }}" class="{{ cls }} {{ 'cur' if n == i else '' }}"
+            title="{{ st.questions[n].section }}">{{ n + 1 }}</button>
+        {% endfor %}
+      </div>
+      <div class="cpns-legend">
+        <span><i style="background:var(--good)"></i>Dijawab</span>
+        <span><i style="background:var(--warn)"></i>Ragu</span>
+        <span><i style="background:var(--surface-2); border:1px solid var(--border)"></i>Kosong</span>
+      </div>
+      {% if not belajar %}
+      <button class="btn btn-block" style="margin-top:14px" type="submit" form="qform" data-goto="finish">Selesai ujian</button>
+      {% else %}
+      <a class="btn btn-secondary btn-block" style="margin-top:14px" href="{{ url_for('cpns.konfirmasi') }}">Akhiri sesi belajar</a>
+      {% endif %}
+    </aside>
+  </div>
+</div>
+
+<script>
+(function () {
+  var form = document.getElementById('qform');
+  var go = document.getElementById('goto');
+  document.querySelectorAll('[data-goto]').forEach(function (b) {
+    b.addEventListener('click', function () { go.value = b.getAttribute('data-goto'); });
+  });
+  document.querySelectorAll('.cpns-opt input').forEach(function (r) {
+    r.addEventListener('change', function () {
+      document.querySelectorAll('.cpns-opt').forEach(function (l) { l.classList.remove('is-chosen'); });
+      r.closest('.cpns-opt').classList.add('is-chosen');
+    });
+  });
+  // pintasan keyboard: A–E memilih opsi, panah kiri/kanan pindah soal
+  document.addEventListener('keydown', function (e) {
+    if (e.target.tagName === 'INPUT' && e.target.type !== 'radio') return;
+    var k = e.key.toUpperCase();
+    var idx = 'ABCDE'.indexOf(k);
+    var radios = document.querySelectorAll('.cpns-opt input');
+    if (idx >= 0 && radios[idx]) { radios[idx].checked = true; radios[idx].dispatchEvent(new Event('change')); }
+    if (e.key === 'ArrowRight' && radios.length) { go.value = 'next'; form.submit(); }
+    if (e.key === 'ArrowLeft' && {{ i }} > 0 && radios.length) { go.value = 'prev'; form.submit(); }
+  });
+  var t = document.getElementById('timer');
+  if (t) {
+    var left = parseInt(t.getAttribute('data-left'), 10);
+    var tick = function () {
+      var m = Math.floor(left / 60), s = left % 60;
+      t.textContent = '⏱ ' + (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+      if (left <= 300) t.classList.add('low');
+      if (left <= 0) { go.value = 'timeout'; form.submit(); return; }
+      left -= 1;
+      setTimeout(tick, 1000);
+    };
+    tick();
+  }
+})();
+</script>
+{% endblock %}

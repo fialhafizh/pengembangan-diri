@@ -1,0 +1,270 @@
+{
+  "section": "TWK",
+  "note": "Revolusi fisik 1946–1950: perjanjian, agresi militer, KTN/UNCI, RIS.",
+  "questions": [
+    {
+      "id": "twk-s2-001", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["linggarjati"],
+      "question": "Dalam Perundingan Linggarjati, Belanda mengakui secara de facto wilayah Republik Indonesia yang meliputi...",
+      "options": ["Jawa, Sumatra, dan Kalimantan", "Jawa, Madura, dan Sumatra", "Jawa, Madura, dan Bali", "Jawa Tengah, Yogyakarta, dan sebagian Jawa Timur", "Seluruh bekas wilayah Hindia Belanda kecuali Irian Barat"],
+      "answer": "Jawa, Madura, dan Sumatra",
+      "pembahasan": {
+        "inti": "Pasal pertama Persetujuan Linggarjati: Belanda mengakui secara de facto kekuasaan RI atas Jawa, Madura, dan Sumatra. Belanda harus meninggalkan wilayah itu paling lambat 1 Januari 1949.",
+        "analisis": ["Kalimantan tidak termasuk; ia akan menjadi bagian negara lain dalam RIS.", "", "Bali tidak termasuk; Madura yang termasuk.", "Itu gambaran wilayah RI SETELAH Renville yang lebih sempit.", "Pengakuan seluas itu tidak terjadi di Linggarjati."],
+        "kunci_ingat": "Linggarjati = Jawa–MADURA–Sumatra (de facto)."
+      }
+    },
+    {
+      "id": "twk-s2-002", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["linggarjati"],
+      "question": "Pihak yang bertindak sebagai penengah dalam Perundingan Linggarjati adalah...",
+      "options": ["Komisi Tiga Negara", "Lord Killearn dari Inggris", "Frank Graham dari Amerika Serikat", "UNCI", "Merle Cochran dari Amerika Serikat"],
+      "answer": "Lord Killearn dari Inggris",
+      "pembahasan": {
+        "inti": "Inggris berkepentingan menyelesaikan konflik sebelum menarik pasukan Sekutu dari Indonesia, sehingga diplomatnya, Lord Killearn, menjadi penengah di Linggarjati (November 1946).",
+        "analisis": ["KTN baru dibentuk Agustus 1947 setelah Agresi Militer I, dan menengahi Renville.", "", "Frank Graham adalah anggota KTN (Renville).", "UNCI dibentuk 1949 dan mengawasi Roem-Royen serta KMB.", "Merle Cochran adalah wakil AS di UNCI (Roem-Royen)."],
+        "kunci_ingat": "Linggarjati–Inggris · Renville–KTN · Roem-Royen & KMB–UNCI."
+      }
+    },
+    {
+      "id": "twk-s2-003", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["linggarjati"],
+      "question": "Salah satu dampak politik dalam negeri dari Persetujuan Linggarjati adalah...",
+      "options": ["Jatuhnya Kabinet Sjahrir karena ditentang partai-partai yang menganggap isi perjanjian merugikan", "Pemberontakan PKI di Madiun yang dipimpin Musso", "Terbentuknya Pemerintahan Darurat Republik Indonesia", "Pindahnya ibu kota RI ke Bukittinggi", "Dibubarkannya Komite Nasional Indonesia Pusat"],
+      "answer": "Jatuhnya Kabinet Sjahrir karena ditentang partai-partai yang menganggap isi perjanjian merugikan",
+      "pembahasan": {
+        "inti": "Banyak kelompok (Masyumi, PNI, Persatuan Perjuangan) menilai Linggarjati terlalu banyak mengalah. Kabinet Sjahrir III akhirnya jatuh pada Juni 1947 dan digantikan Kabinet Amir Sjarifuddin.",
+        "analisis": ["", "Peristiwa Madiun (1948) adalah dampak Renville dan jatuhnya Kabinet Amir.", "PDRI dibentuk saat Agresi Militer II (Desember 1948).", "Bukittinggi menjadi pusat PDRI, bukan ibu kota akibat Linggarjati.", "KNIP tetap ada; untuk meratifikasi Linggarjati justru anggota KNIP ditambah (Perpres No. 6/1946)."],
+        "kunci_ingat": "Linggarjati → Sjahrir jatuh · Renville → Amir jatuh."
+      }
+    },
+    {
+      "id": "twk-s2-004", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["agresi_1_ktn"],
+      "question": "Tujuan utama Belanda melancarkan Agresi Militer I pada 21 Juli 1947 adalah...",
+      "options": ["Menangkap Presiden Soekarno dan Wakil Presiden Hatta", "Menguasai daerah-daerah ekonomi penting seperti perkebunan dan pertambangan", "Merebut Irian Barat yang belum diserahkan", "Menghancurkan PDRI di Sumatra Barat", "Menduduki Yogyakarta sebagai ibu kota RI"],
+      "answer": "Menguasai daerah-daerah ekonomi penting seperti perkebunan dan pertambangan",
+      "pembahasan": {
+        "inti": "Agresi I (Operatie Product) bermotif ekonomi: Belanda yang terbebani biaya perang ingin menguasai perkebunan, tambang, dan pelabuhan di Jawa dan Sumatra. Dalihnya adalah perbedaan tafsir atas Linggarjati.",
+        "analisis": ["Penangkapan pemimpin RI terjadi saat Agresi Militer II.", "", "Irian Barat bukan sasaran agresi ini.", "PDRI belum ada (baru dibentuk Desember 1948).", "Pendudukan Yogyakarta terjadi saat Agresi Militer II."],
+        "kunci_ingat": "Agresi I = ekonomi (Operatie Product) · Agresi II = ibu kota politik (Operatie Kraai)."
+      }
+    },
+    {
+      "id": "twk-s2-005", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["agresi_1_ktn"],
+      "question": "Dalam Komisi Tiga Negara (KTN), negara yang dipilih oleh Indonesia, dipilih oleh Belanda, dan dipilih bersama sebagai pihak netral secara berturut-turut adalah...",
+      "options": ["Amerika Serikat, Belgia, Australia", "Australia, Amerika Serikat, Belgia", "Australia, Belgia, Amerika Serikat", "Belgia, Australia, Amerika Serikat", "India, Belgia, Amerika Serikat"],
+      "answer": "Australia, Belgia, Amerika Serikat",
+      "pembahasan": {
+        "inti": "Indonesia memilih Australia (Richard C. Kirby), Belanda memilih Belgia (Paul van Zeeland), dan keduanya sepakat memilih Amerika Serikat (Dr. Frank Graham) sebagai pihak netral.",
+        "analisis": ["Urutannya terbalik.", "Belgia bukan pihak netral; ia pilihan Belanda.", "", "Belgia pilihan Belanda, bukan Indonesia.", "India mendukung RI di PBB, tetapi bukan anggota KTN."],
+        "kunci_ingat": "A-B-A: Australia (RI) – Belgia (Belanda) – Amerika (netral)."
+      }
+    },
+    {
+      "id": "twk-s2-006", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["renville"],
+      "question": "Ketua delegasi Belanda dalam Perundingan Renville adalah orang Indonesia yang memihak Belanda, yaitu...",
+      "options": ["Sultan Hamid II", "R. Abdulkadir Widjojoatmodjo", "Mr. Mohammad Roem", "Ali Sastroamidjojo", "Anak Agung Gde Agung"],
+      "answer": "R. Abdulkadir Widjojoatmodjo",
+      "pembahasan": {
+        "inti": "Dalam Renville, delegasi RI dipimpin PM Amir Sjarifuddin, sedangkan Belanda menunjuk R. Abdulkadir Widjojoatmodjo, seorang Indonesia, sebagai ketua delegasi. Ini taktik politik untuk memberi kesan bahwa konflik adalah urusan 'antarorang Indonesia'.",
+        "analisis": ["Sultan Hamid II memimpin delegasi BFO di KMB (1949).", "", "Roem memimpin delegasi RI di Roem-Royen.", "Ali Sastroamidjojo anggota delegasi RI, kelak menjadi Perdana Menteri.", "Anak Agung Gde Agung tokoh Negara Indonesia Timur/BFO."],
+        "kunci_ingat": "Renville: RI = Amir Sjarifuddin · Belanda = Abdulkadir Widjojoatmodjo."
+      }
+    },
+    {
+      "id": "twk-s2-007", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["renville"],
+      "question": "Perjanjian Renville dinilai paling merugikan Indonesia dibandingkan perjanjian lain pada masa revolusi karena...",
+      "options": ["Indonesia harus menanggung utang Hindia Belanda", "Wilayah RI makin sempit dibatasi Garis Van Mook dan TNI harus meninggalkan kantong-kantong gerilya", "Irian Barat secara resmi menjadi milik Belanda selamanya", "Indonesia wajib menjadi negara bagian Kerajaan Belanda", "Presiden dan Wakil Presiden diasingkan ke Bangka"],
+      "answer": "Wilayah RI makin sempit dibatasi Garis Van Mook dan TNI harus meninggalkan kantong-kantong gerilya",
+      "pembahasan": {
+        "inti": "Renville (ditandatangani 17 Januari 1948) mengukuhkan Garis Van Mook. Wilayah RI tinggal sebagian Jawa Tengah, Yogyakarta, sebagian Jawa Timur, dan Sumatra; TNI di kantong-kantong gerilya (misalnya Divisi Siliwangi) wajib hijrah. RI juga terkepung blokade ekonomi.",
+        "analisis": ["Kewajiban menanggung utang adalah hasil KMB.", "", "Irian Barat ditunda penyelesaiannya di KMB, tidak diserahkan 'selamanya'.", "Konsep Uni Indonesia-Belanda bukan berarti menjadi negara bagian Belanda, dan bukan inti kerugian Renville.", "Pengasingan pemimpin terjadi saat Agresi Militer II."],
+        "kunci_ingat": "Renville = Garis Van Mook + hijrah TNI → wilayah PALING sempit."
+      }
+    },
+    {
+      "id": "twk-s2-008", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["renville", "pemberontakan_daerah"],
+      "question": "Rangkaian sebab-akibat yang tepat setelah Perjanjian Renville adalah...",
+      "options": ["Kabinet Amir jatuh → Kabinet Hatta terbentuk → Amir bergabung dengan FDR → Peristiwa Madiun 1948", "Kabinet Sjahrir jatuh → Kabinet Amir terbentuk → Agresi Militer I", "Kabinet Hatta jatuh → Amir menjadi PM → PDRI terbentuk", "Kabinet Amir jatuh → Agresi Militer II → Peristiwa Madiun 1948", "Kabinet Natsir terbentuk → Mosi Integral → NKRI"],
+      "answer": "Kabinet Amir jatuh → Kabinet Hatta terbentuk → Amir bergabung dengan FDR → Peristiwa Madiun 1948",
+      "pembahasan": {
+        "inti": "Renville membuat Kabinet Amir Sjarifuddin kehilangan dukungan (Januari 1948). Hatta membentuk kabinet presidensial. Amir yang beroposisi bergabung dengan Front Demokrasi Rakyat (FDR) bersama Musso, yang berujung pada Peristiwa PKI Madiun (18 September 1948).",
+        "analisis": ["", "Itu rangkaian peristiwa sekitar Linggarjati (1947).", "Kabinet Hatta tidak jatuh sebelum PDRI; PDRI muncul karena Agresi II.", "Urutannya salah: Madiun (September 1948) terjadi SEBELUM Agresi II (Desember 1948).", "Itu rangkaian peristiwa tahun 1950."],
+        "kunci_ingat": "Renville → Amir jatuh → Hatta → FDR/Musso → Madiun (Sept 1948) → Agresi II (Des 1948)."
+      }
+    },
+    {
+      "id": "twk-s2-009", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["renville"],
+      "question": "Perundingan Renville dinamai demikian karena...",
+      "options": ["Dilaksanakan di kota Renville, Belanda", "Dilaksanakan di atas kapal perang Amerika Serikat USS Renville yang berlabuh di Teluk Jakarta", "Nama ketua KTN adalah Renville", "Dilaksanakan di Hotel Renville, Jakarta", "Diambil dari nama operasi militer Belanda"],
+      "answer": "Dilaksanakan di atas kapal perang Amerika Serikat USS Renville yang berlabuh di Teluk Jakarta",
+      "pembahasan": {
+        "inti": "Agar netral, perundingan diadakan di atas kapal angkut USS Renville milik AS yang berlabuh di Teluk Jakarta (Tanjung Priok), mulai 8 Desember 1947.",
+        "analisis": ["Tidak ada kota bernama Renville dalam konteks ini.", "", "Ketua-ketua KTN adalah Kirby, van Zeeland, dan Graham.", "Hotel tempat perundingan Roem-Royen adalah Hotel Des Indes.", "Operasi militer Belanda bernama Operatie Product dan Operatie Kraai."],
+        "kunci_ingat": "Renville = kapal AS (netral)."
+      }
+    },
+    {
+      "id": "twk-s2-010", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["agresi_2"],
+      "question": "Ketika Belanda melancarkan Agresi Militer II, para pemimpin RI memberi mandat kepada Mr. Sjafruddin Prawiranegara. Makna terpenting langkah tersebut adalah...",
+      "options": ["Memindahkan ibu kota secara permanen ke Sumatra", "Menjaga kesinambungan pemerintahan RI sehingga klaim Belanda bahwa RI telah lenyap dapat dibantah", "Mengalihkan kepemimpinan TNI dari Jenderal Soedirman ke pemerintahan sipil", "Membentuk negara federal Sumatra yang terpisah dari Jawa", "Menyerahkan kedaulatan RI kepada UNCI untuk sementara"],
+      "answer": "Menjaga kesinambungan pemerintahan RI sehingga klaim Belanda bahwa RI telah lenyap dapat dibantah",
+      "pembahasan": {
+        "inti": "Dengan tertawannya Soekarno-Hatta, Belanda berpropaganda bahwa RI sudah tidak ada. PDRI (22 Desember 1948, Sumatra Barat) membuktikan RI tetap memiliki pemerintahan yang berfungsi, sehingga posisi diplomasi RI di forum internasional tetap terjaga.",
+        "analisis": ["PDRI bersifat darurat; mandat dikembalikan 13 Juli 1949.", "", "Soedirman tetap memimpin perang gerilya.", "PDRI adalah pemerintahan pusat RI, bukan negara bagian.", "Kedaulatan tidak pernah diserahkan kepada UNCI."],
+        "kunci_ingat": "PDRI = bukti RI masih ada."
+      }
+    },
+    {
+      "id": "twk-s2-011", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["agresi_2"],
+      "question": "Serangan Umum 1 Maret 1949 di Yogyakarta memiliki tujuan politik yang paling utama, yaitu...",
+      "options": ["Merebut kembali Yogyakarta secara permanen dari Belanda", "Menunjukkan kepada dunia internasional bahwa TNI dan Republik Indonesia masih ada", "Membebaskan Soekarno dan Hatta dari pengasingan", "Menghentikan pemberontakan PKI di Madiun", "Memaksa Belanda menandatangani Perjanjian Renville"],
+      "answer": "Menunjukkan kepada dunia internasional bahwa TNI dan Republik Indonesia masih ada",
+      "pembahasan": {
+        "inti": "TNI menduduki Yogyakarta sekitar enam jam. Tujuannya bukan mempertahankan kota, melainkan membuktikan kepada dunia, terutama sidang Dewan Keamanan PBB, bahwa propaganda Belanda keliru dan RI masih eksis. Ini memperkuat posisi diplomasi menjelang Roem-Royen.",
+        "analisis": ["Serangan memang direncanakan berlangsung singkat, bukan pendudukan permanen.", "", "Para pemimpin baru dikembalikan ke Yogyakarta setelah Roem-Royen (Juli 1949).", "Peristiwa Madiun sudah ditumpas pada 1948.", "Renville sudah ditandatangani Januari 1948."],
+        "kunci_ingat": "SU 1 Maret = 6 jam → pesan diplomatik ke PBB."
+      }
+    },
+    {
+      "id": "twk-s2-012", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["agresi_2", "roem_royen"],
+      "question": "Setelah Agresi Militer Belanda II dan tekanan Dewan Keamanan PBB, Komisi Tiga Negara diubah menjadi...",
+      "options": ["UNTEA", "UNCI", "UNCLOS", "BFO", "UNTAET"],
+      "answer": "UNCI",
+      "pembahasan": {
+        "inti": "Resolusi DK PBB 28 Januari 1949 mengubah KTN menjadi UNCI (United Nations Commission for Indonesia) dengan kewenangan lebih besar. UNCI mengawasi Perundingan Roem-Royen dan KMB.",
+        "analisis": ["UNTEA adalah otoritas sementara PBB di Irian Barat (1962–1963).", "", "UNCLOS adalah konvensi hukum laut (1982).", "BFO adalah perkumpulan negara-negara federal bentukan Belanda.", "UNTAET adalah misi PBB di Timor Timur (1999–2002)."],
+        "kunci_ingat": "KTN (1947) → UNCI (1949)."
+      }
+    },
+    {
+      "id": "twk-s2-013", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["roem_royen"],
+      "question": "Berikut ini yang merupakan kewajiban pihak Indonesia dalam Perjanjian Roem-Royen adalah...",
+      "options": ["Mengembalikan pemerintahan RI ke Yogyakarta", "Membebaskan seluruh tahanan politik", "Menghentikan perang gerilya dan bersedia mengikuti KMB", "Tidak mendirikan negara bagian baru di wilayah RI", "Menyerahkan Irian Barat kepada PBB"],
+      "answer": "Menghentikan perang gerilya dan bersedia mengikuti KMB",
+      "pembahasan": {
+        "inti": "Roem-Royen (7 Mei 1949) memuat pernyataan dua pihak. RI: menghentikan gerilya, bekerja sama memulihkan ketertiban, dan ikut KMB. Belanda: menghentikan operasi militer, mengembalikan pemerintah RI ke Yogyakarta, membebaskan tahanan politik, dan tidak membentuk negara bagian baru di wilayah RI.",
+        "analisis": ["Itu kewajiban Belanda.", "Itu kewajiban Belanda.", "", "Itu kewajiban Belanda.", "Tidak ada ketentuan seperti itu."],
+        "kunci_ingat": "RI: stop gerilya + ikut KMB. Sisanya kewajiban Belanda."
+      }
+    },
+    {
+      "id": "twk-s2-014", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["roem_royen"],
+      "question": "Perundingan Roem-Royen berlangsung di ... dan diawasi oleh ...",
+      "options": ["Kapal USS Renville; KTN", "Hotel Des Indes, Jakarta; UNCI", "Linggarjati, Kuningan; Inggris", "Den Haag; UNCI", "Kaliurang, Yogyakarta; KTN"],
+      "answer": "Hotel Des Indes, Jakarta; UNCI",
+      "pembahasan": {
+        "inti": "Perundingan Mohammad Roem dan J.H. van Roijen dimulai 14 April 1949 di Hotel Des Indes, Jakarta, di bawah pengawasan UNCI (Merle Cochran), dan ditandatangani 7 Mei 1949.",
+        "analisis": ["Itu tempat dan penengah Renville.", "", "Itu tempat dan penengah Linggarjati.", "Den Haag adalah tempat KMB.", "Kaliurang adalah tempat kedudukan KTN dan sejumlah perundingan awal, bukan lokasi Roem-Royen."],
+        "kunci_ingat": "Roem-Royen = Hotel Des Indes + UNCI."
+      }
+    },
+    {
+      "id": "twk-s2-015", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["kmb"],
+      "question": "Delegasi BFO (Bijeenkomst voor Federaal Overleg) dalam Konferensi Meja Bundar dipimpin oleh...",
+      "options": ["Drs. Mohammad Hatta", "Sultan Hamid II dari Pontianak", "Mr. van Maarseveen", "Tom Critchley", "Ide Anak Agung Gde Agung"],
+      "answer": "Sultan Hamid II dari Pontianak",
+      "pembahasan": {
+        "inti": "KMB (Den Haag, 23 Agustus–2 November 1949) dihadiri tiga pihak: RI (Moh. Hatta), BFO (Sultan Hamid II), dan Belanda (Mr. van Maarseveen), dengan UNCI diwakili Tom Critchley.",
+        "analisis": ["Hatta memimpin delegasi RI.", "", "Van Maarseveen memimpin delegasi Belanda.", "Critchley adalah wakil UNCI dari Australia.", "Anak Agung tokoh BFO/NIT, tetapi ketua delegasi BFO di KMB adalah Sultan Hamid II."],
+        "kunci_ingat": "KMB: Hatta (RI) – Hamid II (BFO) – Maarseveen (Belanda) – Critchley (UNCI)."
+      }
+    },
+    {
+      "id": "twk-s2-016", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["kmb"],
+      "question": "Hasil KMB yang paling merugikan Indonesia dan memicu perjuangan panjang hingga 1960-an adalah...",
+      "options": ["Pembentukan Uni Indonesia-Belanda", "Penundaan penyelesaian status Irian Barat hingga setahun kemudian", "Penyerahan kedaulatan kepada Republik Indonesia Serikat", "Penarikan pasukan Belanda dari Indonesia", "Pembubaran KNIL"],
+      "answer": "Penundaan penyelesaian status Irian Barat hingga setahun kemudian",
+      "pembahasan": {
+        "inti": "KMB menunda masalah Irian Barat untuk dirundingkan setahun kemudian, tetapi Belanda tidak pernah menyerahkannya. Akibatnya Indonesia menempuh diplomasi, konfrontasi ekonomi (nasionalisasi), hingga Trikora (1961) dan Perjanjian New York (1962).",
+        "analisis": ["Uni Indonesia-Belanda bersifat longgar dan dibubarkan sepihak oleh Indonesia (1956); dampaknya tidak sepanjang masalah Irian.", "", "Penyerahan kedaulatan justru keuntungan, meski dalam bentuk RIS.", "Penarikan pasukan adalah keuntungan bagi Indonesia.", "KNIL dibubarkan dan anggotanya bisa masuk APRIS; ini bukan kerugian terbesar."],
+        "kunci_ingat": "KMB → Irian Barat tertunda → Trikora 1961 → New York 1962 → Pepera 1969."
+      }
+    },
+    {
+      "id": "twk-s2-017", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["kmb", "ris_nkri"],
+      "question": "Pada 27 Desember 1949, kedaulatan atas Indonesia secara resmi diserahkan oleh Belanda kepada...",
+      "options": ["Republik Indonesia yang beribu kota di Yogyakarta", "Republik Indonesia Serikat", "Perserikatan Bangsa-Bangsa sebagai perwalian", "Pemerintahan Darurat Republik Indonesia", "Negara Indonesia Timur"],
+      "answer": "Republik Indonesia Serikat",
+      "pembahasan": {
+        "inti": "Sesuai KMB, Belanda menyerahkan (mengakui) kedaulatan kepada RIS. Republik Indonesia (Yogyakarta) hanya menjadi salah satu negara bagian RIS, dengan Mr. Assaat sebagai pemangku jabatan Presiden RI.",
+        "analisis": ["RI Yogyakarta hanya negara bagian RIS.", "", "PBB tidak menjadi wali.", "PDRI sudah mengembalikan mandat pada Juli 1949.", "NIT hanya salah satu negara bagian RIS."],
+        "kunci_ingat": "Kedaulatan → RIS (bukan RI)."
+      }
+    },
+    {
+      "id": "twk-s2-018", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["linggarjati", "renville", "roem_royen", "kmb"],
+      "question": "Urutan kronologis perundingan Indonesia–Belanda yang benar adalah...",
+      "options": ["Renville – Linggarjati – Roem-Royen – KMB", "Linggarjati – Renville – KMB – Roem-Royen", "Linggarjati – Renville – Roem-Royen – KMB", "Linggarjati – Roem-Royen – Renville – KMB", "Roem-Royen – Linggarjati – Renville – KMB"],
+      "answer": "Linggarjati – Renville – Roem-Royen – KMB",
+      "pembahasan": {
+        "inti": "Linggarjati (November 1946, ditandatangani Maret 1947) → Agresi I (Juli 1947) → Renville (Desember 1947–Januari 1948) → Agresi II (Desember 1948) → Roem-Royen (April–Mei 1949) → KMB (Agustus–November 1949).",
+        "analisis": ["Renville terjadi setelah Linggarjati.", "Roem-Royen adalah pengantar KMB, jadi terjadi lebih dulu.", "", "Roem-Royen terjadi setelah Renville.", "Roem-Royen paling akhir sebelum KMB."],
+        "kunci_ingat": "Jembatan keledai 'LiRe-RoK': Linggarjati, Renville, Roem-Royen, KMB. Setiap perjanjian diselingi agresi."
+      }
+    },
+    {
+      "id": "twk-s2-019", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["ris_nkri"],
+      "question": "Kembalinya Indonesia dari bentuk RIS ke negara kesatuan pada 17 Agustus 1950 diawali oleh...",
+      "options": ["Dekrit Presiden yang membubarkan RIS", "Mosi Integral yang diajukan Mohammad Natsir di parlemen RIS", "Keputusan KMB lanjutan di Den Haag", "Resolusi Dewan Keamanan PBB", "Referendum di seluruh negara bagian RIS"],
+      "answer": "Mosi Integral yang diajukan Mohammad Natsir di parlemen RIS",
+      "pembahasan": {
+        "inti": "Banyak negara bagian bergabung kembali dengan RI. Mosi Integral Natsir (3 April 1950) mendorong pembentukan negara kesatuan melalui jalan konstitusional. RIS dan RI kemudian bersepakat (Piagam Persetujuan 19 Mei 1950), lalu NKRI kembali dengan UUDS 1950 pada 17 Agustus 1950.",
+        "analisis": ["Dekrit Presiden terjadi pada 1959 dan menyangkut Konstituante.", "", "Tidak ada KMB lanjutan untuk itu.", "PBB tidak terlibat dalam peleburan RIS.", "Tidak ada referendum."],
+        "kunci_ingat": "Mosi Integral Natsir → UUDS 1950 → NKRI 17 Agustus 1950."
+      }
+    },
+    {
+      "id": "twk-s2-020", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["ris_nkri"],
+      "question": "Pemberontakan yang dipimpin Kapten Raymond Westerling di Bandung pada Januari 1950 dikenal sebagai...",
+      "options": ["RMS", "APRA", "PRRI", "Andi Aziz", "DI/TII"],
+      "answer": "APRA",
+      "pembahasan": {
+        "inti": "APRA (Angkatan Perang Ratu Adil) di bawah Westerling menyerang Bandung pada 23 Januari 1950 dan berencana menyerang sidang kabinet RIS. Gerakan ini didukung kalangan yang ingin mempertahankan negara federal (Negara Pasundan).",
+        "analisis": ["RMS dipimpin Soumokil di Ambon (April 1950).", "", "PRRI terjadi pada 1958 di Sumatra Barat.", "Andi Aziz memberontak di Makassar (April 1950).", "DI/TII dipimpin Kartosoewirjo dan lainnya."],
+        "kunci_ingat": "1950: APRA (Bandung) – Andi Aziz (Makassar) – RMS (Ambon)."
+      }
+    },
+    {
+      "id": "twk-s2-021", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["agresi_2"],
+      "question": "Pernyataan berikut yang TIDAK sesuai dengan peristiwa Agresi Militer Belanda II adalah...",
+      "options": ["Belanda menyerang lapangan udara Maguwo, Yogyakarta", "Soekarno, Hatta, dan beberapa menteri ditawan Belanda", "Jenderal Soedirman memimpin perang gerilya", "Agresi ini merupakan pelanggaran atas Persetujuan Renville", "Agresi ini membuat Indonesia segera menandatangani Persetujuan Linggarjati"],
+      "answer": "Agresi ini membuat Indonesia segera menandatangani Persetujuan Linggarjati",
+      "pembahasan": {
+        "inti": "Agresi II (19 Desember 1948) dimulai dengan serangan ke Maguwo. Belanda menawan para pemimpin, Soedirman bergerilya, dan dunia mengecamnya sebagai pelanggaran Renville. Linggarjati sudah ditandatangani pada 1947, jauh sebelum Agresi II.",
+        "analisis": ["Sesuai fakta.", "Sesuai fakta.", "Sesuai fakta.", "Sesuai fakta; Renville masih berlaku saat itu.", ""],
+        "kunci_ingat": "Pada soal 'TIDAK sesuai', cari opsi yang anakronistis (urutan waktunya salah)."
+      }
+    },
+    {
+      "id": "twk-s2-022", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["agresi_1_ktn", "agresi_2"],
+      "question": "Negara yang pertama kali membawa masalah Agresi Militer Belanda I ke Dewan Keamanan PBB adalah...",
+      "options": ["Amerika Serikat dan Inggris", "India dan Australia", "Mesir dan Arab Saudi", "Belgia dan Australia", "Uni Soviet dan Tiongkok"],
+      "answer": "India dan Australia",
+      "pembahasan": {
+        "inti": "Pada 30–31 Juli 1947, India dan Australia mengajukan masalah Indonesia ke DK PBB. DK PBB lalu menyerukan gencatan senjata (1 Agustus 1947) dan membentuk KTN.",
+        "analisis": ["AS kemudian menjadi anggota KTN, tetapi bukan pengusul awal.", "", "Mesir dan negara Arab berjasa sebagai negara pertama yang mengakui kemerdekaan RI, bukan pengusul ke DK PBB.", "Belgia justru pilihan Belanda di KTN.", "Bukan pengusul awal."],
+        "kunci_ingat": "Pengusul ke DK PBB = India & Australia · Pengakuan de jure pertama = Mesir (1947)."
+      }
+    },
+    {
+      "id": "twk-s2-023", "subcategory": "sejarah", "difficulty": "sulit", "materi": ["linggarjati", "renville", "kmb"],
+      "question": "Konsep 'Uni Indonesia-Belanda' dengan Ratu Belanda sebagai kepala uni pertama kali muncul dalam...",
+      "options": ["Perjanjian Renville", "Perjanjian Roem-Royen", "Persetujuan Linggarjati", "Konferensi Inter-Indonesia", "Perjanjian New York"],
+      "answer": "Persetujuan Linggarjati",
+      "pembahasan": {
+        "inti": "Pasal Linggarjati sudah menetapkan bahwa RIS dan Kerajaan Belanda akan membentuk Uni Indonesia-Belanda dengan Ratu Belanda sebagai ketuanya. Konsep ini kemudian dikukuhkan lagi dalam KMB (1949) dan dibubarkan sepihak oleh Indonesia pada 1956.",
+        "analisis": ["Renville meneruskan konsep negara serikat, tetapi bukan yang pertama.", "Roem-Royen mengatur pengembalian pemerintahan ke Yogyakarta.", "", "Konferensi Inter-Indonesia adalah musyawarah RI–BFO.", "Perjanjian New York (1962) mengatur Irian Barat."],
+        "kunci_ingat": "Uni Indonesia-Belanda: lahir di Linggarjati → dikukuhkan KMB → dibubarkan 1956."
+      }
+    },
+    {
+      "id": "twk-s2-024", "subcategory": "sejarah", "difficulty": "sedang", "materi": ["awal_kemerdekaan"],
+      "question": "Peristiwa Bandung Lautan Api (24 Maret 1946) terjadi karena...",
+      "options": ["Ultimatum Sekutu agar pejuang mengosongkan Bandung Utara, yang dijawab dengan membakar kota sebelum mundur", "Serangan udara Jepang terhadap gudang senjata Sekutu", "Pemberontakan APRA yang dipimpin Westerling", "Agresi Militer Belanda I yang menyerang Bandung", "Konflik antara laskar rakyat dan TKR"],
+      "answer": "Ultimatum Sekutu agar pejuang mengosongkan Bandung Utara, yang dijawab dengan membakar kota sebelum mundur",
+      "pembahasan": {
+        "inti": "Sekutu (Inggris) mengultimatum agar TRI dan pejuang mundur sejauh 11 km dari pusat kota. Atas perintah pemerintah pusat, pejuang mundur, tetapi lebih dulu membumihanguskan Bandung Selatan agar tidak bisa dimanfaatkan musuh.",
+        "analisis": ["", "Jepang sudah menyerah sejak Agustus 1945.", "APRA terjadi pada 1950.", "Agresi Militer I terjadi pada 1947.", "Bukan konflik internal."],
+        "kunci_ingat": "Bandung Lautan Api = ultimatum Sekutu → bumi hangus."
+      }
+    }
+  ]
+}

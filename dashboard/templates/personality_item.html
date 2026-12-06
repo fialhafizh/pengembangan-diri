@@ -1,0 +1,37 @@
+{% extends "base.html" %}
+{% block content %}
+<div style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:10px;">
+  <span class="badge badge-cat cat-personality">🧭 Tes DISC</span>
+  <span class="badge">Soal {{ index + 1 }}/{{ total }}</span>
+</div>
+
+<div class="bar-track" style="height:8px; margin-bottom:20px;">
+  <div class="bar-fill" style="width: {{ (index / total * 100) }}%; background: var(--brand-1);"></div>
+</div>
+
+<div class="card">
+  <p style="font-size:1.05rem; margin-top:0">{{ item.context }}</p>
+  {% if chosen is not none %}
+  <p class="muted" style="font-size:0.85rem; margin-top:-8px;">Jawaban tersimpan. Pilih opsi lain untuk mengganti, atau tekan Lanjut.</p>
+  {% endif %}
+  <form method="post" action="/play/personality/answer">
+    <input type="hidden" name="index" value="{{ index }}">
+    {% for opt in item.options %}
+    <button class="option-btn{% if chosen == loop.index0 %} selected{% endif %}" type="submit" name="option_idx" value="{{ loop.index0 }}">
+      {% if chosen == loop.index0 %}✅ {% endif %}{{ opt.text }}
+    </button>
+    {% endfor %}
+  </form>
+
+  <div style="display:flex; justify-content:space-between; gap:10px; margin-top:14px;">
+    {% if prev_url %}
+    <a class="btn btn-secondary" href="{{ prev_url }}">⬅️ Kembali</a>
+    {% else %}
+    <span></span>
+    {% endif %}
+    {% if next_url %}
+    <a class="btn" href="{{ next_url }}">Lanjut ➡️</a>
+    {% endif %}
+  </div>
+</div>
+{% endblock %}

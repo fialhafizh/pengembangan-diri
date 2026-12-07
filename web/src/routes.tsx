@@ -20,6 +20,7 @@ const ProgressPage = named(() => import("./features/progress/ProgressPage"), "Pr
 const PersonalityHub = named(() => import("./features/personality/PersonalityHub"), "PersonalityHub");
 const DiscPage = named(() => import("./features/personality/DiscPage"), "DiscPage");
 const MbtiPage = named(() => import("./features/personality/MbtiPage"), "MbtiPage");
+const MbtiTypePage = named(() => import("./features/personality/MbtiTypePage"), "MbtiTypePage");
 
 const page = (el: ReactNode) => <PageBoundary><Suspense fallback={<Loading />}>{el}</Suspense></PageBoundary>;
 
@@ -39,6 +40,8 @@ export function AppRoutes() {
         <Route path="kepribadian" element={page(<PersonalityHub />)} />
         <Route path="disc" element={page(<DiscPage />)} />
         <Route path="mbti" element={page(<MbtiPage />)} />
+        <Route path="mbti/tipe" element={page(<MbtiTypePage />)} />
+        <Route path="mbti/tipe/:type" element={page(<MbtiTypePage />)} />
         <Route path="*" element={<ComingSoon title="Halaman tidak ditemukan" />} />
       </Route>
     </Routes>

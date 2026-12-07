@@ -144,3 +144,38 @@ body {
     transition-duration: 0.01ms !important;
   }
 }
+
+/* ---------- Tema aksen per tipe MBTI ---------- */
+.mbti-theme {
+  --acc: var(--acc-l);
+  --acc-soft: color-mix(in oklab, var(--acc-l) 11%, var(--surface));
+  --acc-line: color-mix(in oklab, var(--acc-l) 35%, var(--line));
+  --on-acc: #ffffff;
+}
+[data-theme="dark"] .mbti-theme {
+  --acc: var(--acc-d);
+  --acc-soft: color-mix(in oklab, var(--acc-d) 16%, var(--surface));
+  --acc-line: color-mix(in oklab, var(--acc-d) 40%, var(--line));
+  --on-acc: #0f1530;
+}
+/* Motif latar hero berbeda per kelompok temperamen */
+.mbti-hero { background: linear-gradient(140deg, var(--acc-soft) 0%, var(--surface) 70%); }
+.mbti-hero::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.55; }
+.mbti-hero[data-group="analis"]::before {
+  background-image: radial-gradient(color-mix(in oklab, var(--acc) 45%, transparent) 1.2px, transparent 1.6px);
+  background-size: 22px 22px; mask-image: linear-gradient(115deg, transparent 35%, #000 100%);
+}
+.mbti-hero[data-group="diplomat"]::before {
+  background-image: radial-gradient(circle at 85% 20%, color-mix(in oklab, var(--acc) 28%, transparent) 0 18%, transparent 19%),
+    radial-gradient(circle at 70% 85%, color-mix(in oklab, var(--acc) 18%, transparent) 0 12%, transparent 13%),
+    radial-gradient(circle at 98% 70%, color-mix(in oklab, var(--acc) 22%, transparent) 0 8%, transparent 9%);
+}
+.mbti-hero[data-group="penjaga"]::before {
+  background-image: repeating-linear-gradient(135deg, color-mix(in oklab, var(--acc) 16%, transparent) 0 2px, transparent 2px 16px);
+  mask-image: linear-gradient(110deg, transparent 40%, #000 100%);
+}
+.mbti-hero[data-group="penjelajah"]::before {
+  background-image: conic-gradient(from 200deg at 92% 10%, color-mix(in oklab, var(--acc) 25%, transparent) 0 8%, transparent 8% 16%,
+    color-mix(in oklab, var(--acc) 18%, transparent) 16% 24%, transparent 24% 32%, color-mix(in oklab, var(--acc) 12%, transparent) 32% 40%, transparent 40%);
+  mask-image: linear-gradient(110deg, transparent 30%, #000 100%);
+}

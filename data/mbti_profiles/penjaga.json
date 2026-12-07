@@ -1,0 +1,254 @@
+{
+ "ISTJ": {
+  "nickname": "Sang Inspektur", "group": "penjaga", "icon": "ShieldCheck", "accent": ["#1f5fbf", "#7aaeff"], "population": 11.6,
+  "tagline": "Pilar yang paling bisa diandalkan; janjimu adalah jaminan.",
+  "hero": "Ketika semua orang panik, semua mata tertuju padamu, karena mereka tahu kamu tidak akan goyah. Kamu adalah orang yang menepati janji, menyelesaikan tugas sampai tuntas, dan menjaga agar segala sesuatu berjalan dengan benar. Integritasmu tidak bisa ditawar. Kamu tidak butuh panggung; kerja kerasmu yang berbicara. Negara, perusahaan, dan keluarga berdiri kokoh karena ada orang-orang sepertimu yang setia memikul tanggung jawab.",
+  "motto": "Kata-kataku adalah janjiku.",
+  "superpowers": [
+   {"title": "Sangat bisa diandalkan", "desc": "Apa pun yang kamu janjikan, pasti kamu selesaikan."},
+   {"title": "Teliti pada detail", "desc": "Kamu menemukan kesalahan kecil yang lolos dari mata orang lain."},
+   {"title": "Integritas tinggi", "desc": "Kamu jujur dan konsisten, bahkan ketika tidak ada yang melihat."},
+   {"title": "Terorganisasi", "desc": "Kamu membangun sistem yang membuat pekerjaan berjalan rapi dan efisien."},
+   {"title": "Tekun dan sabar", "desc": "Kamu bertahan menyelesaikan tugas panjang yang membuat orang lain menyerah."}
+  ],
+  "traits": {"visi": 50, "empati": 50, "logika": 85, "ketelitian": 98, "kepemimpinan": 70, "kreativitas": 40, "spontanitas": 15, "sosial": 40},
+  "functions": [
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Mesin utamamu: memori detail dan pengalaman yang menjadi dasar keputusan yang teruji."},
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Mengatur pekerjaan secara logis, efisien, dan terukur."},
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Nilai pribadi yang kuat dan kesetiaan yang dalam, meski jarang diungkapkan."},
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Sisi paling menantang: kemungkinan baru dan perubahan mendadak. Saat stres bisa muncul sebagai kekhawatiran berlebihan."}
+  ],
+  "work": {
+   "style": "Kamu pekerja yang disiplin, teliti, dan konsisten. Kamu adalah orang yang memastikan semua prosedur dijalankan dengan benar.",
+   "ideal": ["Struktur dan peran yang jelas", "Prosedur yang logis", "Penghargaan atas kerja keras dan ketepatan", "Lingkungan yang stabil"],
+   "avoid": ["Perubahan mendadak tanpa alasan", "Kekacauan dan ketidakjelasan", "Rekan yang tidak bertanggung jawab"]
+  },
+  "careers": [
+   {"title": "Auditor atau akuntan", "why": "Ketelitianmu menjaga agar angka dan laporan benar-benar akurat."},
+   {"title": "Aparatur sipil negara (ASN)", "why": "Integritas dan kepatuhanmu pada aturan adalah fondasi pelayanan publik yang baik."},
+   {"title": "Manajer operasional atau logistik", "why": "Kamu memastikan setiap proses berjalan tepat waktu."},
+   {"title": "Hakim atau jaksa", "why": "Kamu menegakkan aturan secara konsisten dan adil."},
+   {"title": "Insinyur sipil atau quality control", "why": "Kamu tidak berkompromi soal standar keselamatan dan kualitas."},
+   {"title": "Analis keuangan atau perbankan", "why": "Kamu berhati-hati dan akurat dengan angka."},
+   {"title": "Perwira militer atau polisi", "why": "Disiplin dan tanggung jawabmu sangat dibutuhkan."},
+   {"title": "Administrator database atau sistem", "why": "Kamu menjaga data tetap rapi dan aman."}
+  ],
+  "famous": [
+   {"name": "George Washington", "kind": "nyata", "why": "Pemimpin yang memegang prinsip dan tanggung jawab di atas segalanya."},
+   {"name": "Ratu Elizabeth II", "kind": "nyata", "why": "70 tahun mengabdi dengan konsistensi dan dedikasi yang luar biasa."},
+   {"name": "Mohammad Hatta", "kind": "nyata", "why": "Proklamator yang dikenal disiplin, jujur, dan sederhana."},
+   {"name": "Angela Merkel", "kind": "nyata", "why": "Pemimpin tenang, rasional, dan sangat terencana."},
+   {"name": "Warren Buffett", "kind": "nyata", "why": "Investor yang sabar dan konsisten pada prinsipnya selama puluhan tahun."},
+   {"name": "Levi Ackerman", "kind": "anime", "why": "Disiplin, rapi, dan menjalankan tugas dengan presisi tanpa kompromi."},
+   {"name": "Mikasa Ackerman", "kind": "anime", "why": "Setia, fokus, dan selalu bisa diandalkan."},
+   {"name": "Captain America", "kind": "fiksi", "why": "Prajurit berprinsip yang tidak pernah mengkhianati nilainya."},
+   {"name": "Hermione Granger", "kind": "fiksi", "why": "Pekerja keras, teliti, dan selalu siap."},
+   {"name": "Ned Stark", "kind": "fiksi", "why": "Menjunjung kehormatan dan kebenaran di atas kepentingan pribadi."}
+  ],
+  "love": "Kamu pasangan yang setia, stabil, dan bertanggung jawab. Kamu menunjukkan cinta lewat tindakan nyata: menepati janji, membantu urusan sehari-hari, dan membangun masa depan yang aman.",
+  "friendship": "Kamu teman yang selalu datang tepat waktu, mengingat janji, dan bisa diandalkan dalam keadaan apa pun.",
+  "compatible": [
+   {"type": "ESFP", "why": "Keceriaan mereka mengimbangi keseriusanmu."},
+   {"type": "ESTP", "why": "Energi mereka membawamu keluar dari zona nyaman."},
+   {"type": "ISFJ", "why": "Sama-sama setia dan menghargai tanggung jawab."}
+  ],
+  "blindspots": [
+   {"title": "Kaku terhadap perubahan", "tip": "Coba satu hal baru kecil setiap minggu."},
+   {"title": "Sulit mengungkapkan perasaan", "tip": "Kata \"terima kasih\" dan \"aku bangga padamu\" sangat berarti bagi orang terdekat."},
+   {"title": "Terlalu kritis", "tip": "Puji usaha orang sebelum memberi koreksi."},
+   {"title": "Memikul semua sendiri", "tip": "Meminta bantuan bukan tanda lemah."}
+  ],
+  "stress": "Saat tertekan, kamu bisa membayangkan skenario terburuk secara berlebihan. Kembali ke fakta yang ada, dan buat rencana satu langkah demi satu langkah.",
+  "growth": ["Terbuka pada cara baru yang lebih efisien", "Ungkapkan apresiasi secara verbal", "Beri ruang untuk spontanitas sesekali", "Percayai orang lain untuk mengerjakan dengan caranya"],
+  "funfacts": ["ISTJ termasuk tipe paling umum, sekitar 11–14% populasi.", "Banyak ISTJ bekerja di sektor pemerintahan, militer, dan keuangan.", "ISTJ sering punya rutinitas pagi yang sama selama bertahun-tahun."]
+ },
+ "ISFJ": {
+  "nickname": "Sang Pelindung", "group": "penjaga", "icon": "HeartHandshake", "accent": ["#2a76c9", "#86bfff"], "population": 13.8,
+  "tagline": "Hati paling setia yang diam-diam menjaga semua orang tetap baik-baik saja.",
+  "hero": "Kamu adalah alasan banyak orang merasa dicintai. Kamu mengingat makanan favorit temanmu, menyadari ketika seseorang sedang tidak baik-baik saja, dan selalu hadir tanpa diminta. Kebaikanmu tidak pernah berisik, tetapi dampaknya terasa ke mana-mana. Kamu bekerja keras, setia, dan rela mengorbankan kenyamananmu demi orang yang kamu sayangi. Dunia menjadi tempat yang lebih aman karena ada orang sepertimu.",
+  "motto": "Kebaikan kecil yang dilakukan setiap hari adalah bentuk cinta terbesar.",
+  "superpowers": [
+   {"title": "Kepedulian tulus", "desc": "Kamu memperhatikan kebutuhan orang lain bahkan sebelum mereka memintanya."},
+   {"title": "Setia sampai akhir", "desc": "Sekali kamu peduli, kamu akan selalu ada."},
+   {"title": "Ingatan detail tentang orang", "desc": "Kamu mengingat hal-hal kecil yang membuat orang merasa istimewa."},
+   {"title": "Pekerja keras yang rendah hati", "desc": "Kamu bekerja tanpa pamrih dan tanpa butuh sorotan."},
+   {"title": "Penjaga harmoni", "desc": "Kamu menciptakan suasana hangat dan stabil di sekitarmu."}
+  ],
+  "traits": {"visi": 45, "empati": 90, "logika": 60, "ketelitian": 90, "kepemimpinan": 50, "kreativitas": 55, "spontanitas": 20, "sosial": 65},
+  "functions": [
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Mesin utamamu: memori detail dan pengalaman yang membuatmu teliti dan konsisten."},
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Kepekaan pada kebutuhan orang lain dan dorongan menjaga keharmonisan."},
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Analisis logis yang membantumu memecahkan masalah praktis."},
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Sisi paling menantang: menghadapi ketidakpastian dan kemungkinan baru."}
+  ],
+  "work": {
+   "style": "Kamu pekerja yang teliti, setia, dan suportif. Kamu senang membantu tim dan memastikan semua detail beres.",
+   "ideal": ["Lingkungan yang hangat dan stabil", "Peran membantu orang secara langsung", "Apresiasi atas kerja keras", "Ekspektasi yang jelas"],
+   "avoid": ["Konflik dan persaingan tidak sehat", "Perubahan mendadak terus-menerus", "Pekerjaan yang terasa tidak berguna bagi orang lain"]
+  },
+  "careers": [
+   {"title": "Perawat atau tenaga kesehatan", "why": "Kepedulian dan ketelitianmu menyelamatkan dan menenangkan pasien."},
+   {"title": "Guru SD atau PAUD", "why": "Kesabaran dan kehangatanmu membuat anak merasa aman belajar."},
+   {"title": "ASN bidang pelayanan publik", "why": "Kamu melayani masyarakat dengan tulus dan teliti."},
+   {"title": "Staf administrasi atau sekretaris", "why": "Kamu memastikan semua urusan rapi dan tidak ada yang terlewat."},
+   {"title": "Pekerja sosial", "why": "Kamu ingin melindungi mereka yang rentan."},
+   {"title": "Apoteker atau ahli gizi", "why": "Kamu teliti dan peduli pada kesehatan orang lain."},
+   {"title": "HR atau staf kesejahteraan karyawan", "why": "Kamu memperhatikan kebutuhan setiap orang di organisasi."},
+   {"title": "Pustakawan atau arsiparis", "why": "Kamu menjaga dan merawat sesuatu yang berharga dengan teliti."}
+  ],
+  "famous": [
+   {"name": "Bunda Teresa", "kind": "nyata", "why": "Mengabdikan hidup untuk merawat yang paling miskin dan terlupakan."},
+   {"name": "Rosa Parks", "kind": "nyata", "why": "Ketenangan dan keteguhan yang memicu gerakan hak sipil."},
+   {"name": "Florence Nightingale", "kind": "nyata", "why": "Merawat prajurit terluka dan merevolusi dunia keperawatan."},
+   {"name": "Beyoncé", "kind": "nyata", "why": "Pekerja keras yang perfeksionis dan sangat melindungi keluarganya."},
+   {"name": "Kate Middleton", "kind": "nyata", "why": "Hangat, anggun, dan penuh dedikasi pada tugasnya."},
+   {"name": "Samwise Gamgee", "kind": "fiksi", "why": "Sahabat paling setia yang tidak pernah meninggalkan Frodo."},
+   {"name": "Hinata Hyuga", "kind": "anime", "why": "Lembut, setia, dan diam-diam sangat berani demi orang yang ia cintai."},
+   {"name": "Dr. John Watson", "kind": "fiksi", "why": "Sahabat setia yang selalu menjaga Sherlock."},
+   {"name": "Tohru Honda", "kind": "anime", "why": "Kebaikan tulus yang menyembuhkan orang-orang di sekitarnya."},
+   {"name": "Marge Simpson", "kind": "fiksi", "why": "Menjaga keluarganya tetap utuh dengan kesabaran tanpa batas."}
+  ],
+  "love": "Kamu pasangan yang penuh perhatian, setia, dan mengungkapkan cinta lewat pelayanan dan perhatian kecil setiap hari. Kamu butuh pasangan yang menghargai dan mengapresiasi usahamu.",
+  "friendship": "Kamu teman yang mengingat hari ulang tahun, membawakan makanan saat temanmu sakit, dan selalu siap mendengarkan.",
+  "compatible": [
+   {"type": "ESFP", "why": "Keceriaan mereka mengajakmu menikmati hidup."},
+   {"type": "ESTP", "why": "Mereka membawa petualangan; kamu memberi rumah yang hangat."},
+   {"type": "ISTJ", "why": "Sama-sama setia, stabil, dan bertanggung jawab."}
+  ],
+  "blindspots": [
+   {"title": "Sulit berkata \"tidak\"", "tip": "Menolak dengan sopan menjaga energimu untuk orang yang paling penting."},
+   {"title": "Memendam perasaan", "tip": "Sampaikan kebutuhanmu; orang yang menyayangimu ingin tahu."},
+   {"title": "Kurang menghargai diri sendiri", "tip": "Catat pencapaianmu; kamu lebih hebat dari yang kamu kira."},
+   {"title": "Khawatir pada perubahan", "tip": "Hadapi perubahan sedikit demi sedikit dengan rencana kecil."}
+  ],
+  "stress": "Saat tertekan, kamu bisa membayangkan semua kemungkinan buruk sekaligus. Berhenti sejenak, tarik napas, dan fokus pada hal yang bisa kamu kendalikan hari ini.",
+  "growth": ["Prioritaskan kebutuhanmu sendiri tanpa rasa bersalah", "Ungkapkan ketidaksetujuan dengan jujur", "Coba pengalaman baru secara bertahap", "Terima pujian dengan ucapan terima kasih"],
+  "funfacts": ["ISFJ termasuk tipe paling umum di dunia, sekitar 13–14% populasi.", "ISFJ sering mengingat detail kecil tentang orang lain selama bertahun-tahun.", "Banyak tenaga kesehatan dan guru memiliki ciri ISFJ."]
+ },
+ "ESTJ": {
+  "nickname": "Sang Eksekutif", "group": "penjaga", "icon": "Landmark", "accent": ["#1d4fa8", "#8fb0ff"], "population": 8.7,
+  "tagline": "Pemimpin tegas yang membuat semuanya berjalan, tepat waktu, sesuai aturan.",
+  "hero": "Kamu adalah orang yang membuat sesuatu benar-benar terjadi. Saat sebuah tim kacau, kamu turun tangan, membagi tugas, menetapkan tenggat, dan memastikan semuanya selesai. Kamu menghargai kerja keras, kejujuran, dan tanggung jawab, dan kamu menjalankan semua itu lebih dulu sebelum menuntutnya dari orang lain. Organisasi, komunitas, dan keluarga menjadi kuat karena ada pemimpin sepertimu yang tegas, adil, dan bisa diandalkan.",
+  "motto": "Rencanakan pekerjaanmu, lalu kerjakan rencanamu.",
+  "superpowers": [
+   {"title": "Organisator ulung", "desc": "Kamu mengubah kekacauan menjadi sistem yang berjalan lancar."},
+   {"title": "Tegas dan jelas", "desc": "Orang tahu persis apa yang kamu harapkan."},
+   {"title": "Bertanggung jawab", "desc": "Kamu tidak lari dari tugas dan selalu menyelesaikannya."},
+   {"title": "Jujur dan lugas", "desc": "Kamu berkata apa adanya, dan orang menghargai kejujuranmu."},
+   {"title": "Pemimpin teladan", "desc": "Kamu bekerja paling keras dan memberi contoh disiplin."}
+  ],
+  "traits": {"visi": 60, "empati": 45, "logika": 85, "ketelitian": 90, "kepemimpinan": 95, "kreativitas": 40, "spontanitas": 25, "sosial": 75},
+  "functions": [
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Mesin utamamu: mengatur orang dan proses secara logis dan efisien."},
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Mengandalkan pengalaman dan prosedur yang terbukti berhasil."},
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Membantumu melihat alternatif ketika rencana utama tidak berjalan."},
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Sisi paling tersembunyi: nilai dan emosi pribadi yang dalam."}
+  ],
+  "work": {
+   "style": "Kamu manajer alami yang menyukai struktur, target jelas, dan hasil nyata. Kamu menjaga agar standar dan tenggat dipatuhi.",
+   "ideal": ["Peran kepemimpinan atau koordinasi", "Struktur organisasi yang jelas", "Target terukur", "Rekan yang disiplin"],
+   "avoid": ["Ketidakjelasan peran", "Orang yang tidak menepati janji", "Pekerjaan tanpa hasil nyata"]
+  },
+  "careers": [
+   {"title": "Manajer atau kepala bagian", "why": "Kamu mengatur orang dan proses dengan tegas dan adil."},
+   {"title": "Pejabat struktural ASN", "why": "Kamu menggerakkan unit kerja sesuai aturan dan target."},
+   {"title": "Manajer proyek", "why": "Kamu memastikan semua selesai tepat waktu dan anggaran."},
+   {"title": "Perwira militer atau polisi", "why": "Kepemimpinan dan disiplinmu sangat cocok dengan struktur komando."},
+   {"title": "Hakim atau pengacara", "why": "Kamu menegakkan aturan dengan logika dan ketegasan."},
+   {"title": "Manajer keuangan atau bank", "why": "Kamu teliti dan bertanggung jawab atas sumber daya."},
+   {"title": "Kepala sekolah", "why": "Kamu membangun sistem pendidikan yang tertib dan berkualitas."},
+   {"title": "Manajer operasional", "why": "Kamu menjaga roda organisasi berputar dengan efisien."}
+  ],
+  "famous": [
+   {"name": "Henry Ford", "kind": "nyata", "why": "Merevolusi industri dengan sistem produksi yang efisien."},
+   {"name": "John D. Rockefeller", "kind": "nyata", "why": "Membangun bisnis raksasa dengan organisasi dan disiplin tinggi."},
+   {"name": "Judge Judy", "kind": "nyata", "why": "Tegas, lugas, dan tidak menoleransi alasan."},
+   {"name": "Vince Lombardi", "kind": "nyata", "why": "Pelatih legendaris yang menuntut disiplin dan kerja keras."},
+   {"name": "Lyndon B. Johnson", "kind": "nyata", "why": "Pemimpin yang tegas dalam mendorong kebijakan menjadi kenyataan."},
+   {"name": "Tenya Iida", "kind": "anime", "why": "Ketua kelas yang disiplin, tegas, dan bertanggung jawab."},
+   {"name": "Vegeta", "kind": "anime", "why": "Bangga, disiplin, dan tidak pernah berhenti berlatih."},
+   {"name": "Monica Geller", "kind": "fiksi", "why": "Teratur, kompetitif, dan selalu memastikan semuanya beres."},
+   {"name": "Boromir", "kind": "fiksi", "why": "Pemimpin pemberani yang sangat setia pada rakyatnya."},
+   {"name": "Mr. Krabs", "kind": "fiksi", "why": "Menjalankan bisnis dengan aturan dan target yang jelas."}
+  ],
+  "love": "Kamu pasangan yang setia, bertanggung jawab, dan melindungi. Kamu menunjukkan cinta dengan menyediakan keamanan dan menepati komitmen.",
+  "friendship": "Kamu teman yang mengorganisasi acara, menepati janji, dan memberi nasihat praktis yang jujur.",
+  "compatible": [
+   {"type": "ISFP", "why": "Kelembutan mereka melunakkan ketegasanmu."},
+   {"type": "ISTP", "why": "Kemampuan praktis mereka melengkapi organisasimu."},
+   {"type": "ESFJ", "why": "Sama-sama menghargai tradisi dan tanggung jawab."}
+  ],
+  "blindspots": [
+   {"title": "Terlalu mengontrol", "tip": "Beri orang ruang untuk melakukan dengan caranya."},
+   {"title": "Kurang sabar dengan perasaan", "tip": "Tanyakan \"bagaimana perasaanmu?\" sebelum mencari solusi."},
+   {"title": "Kaku pada cara lama", "tip": "Uji cara baru dalam skala kecil sebelum menolaknya."},
+   {"title": "Terlalu blak-blakan", "tip": "Kejujuran yang disampaikan dengan lembut lebih mudah diterima."}
+  ],
+  "stress": "Saat tertekan, kamu bisa merasa tidak dihargai dan menjadi sangat emosional. Beri dirimu waktu tenang dan ingat bahwa nilaimu tidak hanya diukur dari produktivitas.",
+  "growth": ["Dengarkan sudut pandang yang berbeda", "Apresiasi usaha, bukan hanya hasil", "Terima bahwa perubahan kadang perlu", "Jaga waktu untuk keluarga dan istirahat"],
+  "funfacts": ["ESTJ sering menjadi ketua kelas, ketua organisasi, atau koordinator acara.", "ESTJ sangat menghargai ketepatan waktu.", "ESTJ banyak ditemukan di posisi manajemen."]
+ },
+ "ESFJ": {
+  "nickname": "Sang Konsul", "group": "penjaga", "icon": "Users", "accent": ["#24699a", "#79c3f2"], "population": 12.3,
+  "tagline": "Jantung setiap kelompok yang membuat semua orang merasa diterima.",
+  "hero": "Kamu adalah orang yang membuat sebuah kelompok menjadi keluarga. Kamu ingat siapa yang ulang tahun, siapa yang sedang kesusahan, dan siapa yang belum kebagian makanan. Kamu punya bakat luar biasa untuk membuat orang merasa diterima, dihargai, dan diperhatikan. Kamu bekerja keras demi kebahagiaan orang lain, dan kamu melakukannya dengan senyuman. Komunitas menjadi hangat dan kuat karena ada orang sepertimu.",
+  "motto": "Kebahagiaan terasa lebih besar kalau dibagi bersama.",
+  "superpowers": [
+   {"title": "Kehangatan sosial", "desc": "Kamu membuat orang baru langsung merasa nyaman."},
+   {"title": "Peka pada kebutuhan orang", "desc": "Kamu tahu siapa yang butuh bantuan dan bagaimana menolongnya."},
+   {"title": "Organisator acara", "desc": "Kamu bisa mengatur acara dari kecil sampai besar dengan rapi."},
+   {"title": "Setia dan bertanggung jawab", "desc": "Kamu menepati janji dan menjaga komitmen."},
+   {"title": "Perekat komunitas", "desc": "Kamu menjaga hubungan baik dan tradisi kebersamaan."}
+  ],
+  "traits": {"visi": 45, "empati": 90, "logika": 55, "ketelitian": 80, "kepemimpinan": 75, "kreativitas": 50, "spontanitas": 40, "sosial": 98},
+  "functions": [
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Mesin utamamu: merasakan dan memenuhi kebutuhan emosional kelompok."},
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Mengingat detail, tradisi, dan pengalaman yang menjaga stabilitas."},
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Membantumu menemukan cara kreatif untuk membuat orang bahagia."},
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Sisi paling menantang: analisis dingin yang lepas dari pertimbangan perasaan."}
+  ],
+  "work": {
+   "style": "Kamu bersinar dalam peran yang melibatkan orang, kerja sama, dan pelayanan. Kamu membuat lingkungan kerja terasa hangat dan teratur.",
+   "ideal": ["Tim yang harmonis", "Peran melayani atau membantu", "Apresiasi yang jelas", "Struktur yang rapi"],
+   "avoid": ["Konflik dan kritik yang kasar", "Bekerja sendirian terlalu lama", "Lingkungan dingin dan impersonal"]
+  },
+  "careers": [
+   {"title": "Perawat atau bidan", "why": "Kepedulianmu membuat pasien merasa aman dan diperhatikan."},
+   {"title": "Guru atau wali kelas", "why": "Kamu membuat kelas terasa seperti keluarga."},
+   {"title": "HR atau people partner", "why": "Kamu menjaga kesejahteraan dan hubungan antarkaryawan."},
+   {"title": "Event organizer", "why": "Kamu memastikan setiap tamu merasa disambut."},
+   {"title": "Customer service atau front office", "why": "Kamu melayani dengan hangat dan sabar."},
+   {"title": "ASN bidang pelayanan masyarakat", "why": "Kamu senang membantu warga secara langsung."},
+   {"title": "Public relations", "why": "Kamu membangun hubungan baik dengan siapa saja."},
+   {"title": "Konselor sekolah", "why": "Kamu peduli pada kesejahteraan setiap murid."}
+  ],
+  "famous": [
+   {"name": "Taylor Swift", "kind": "nyata", "why": "Sangat peduli pada penggemar dan mengingat detail tentang mereka."},
+   {"name": "Hugh Jackman", "kind": "nyata", "why": "Dikenal hangat, ramah, dan sangat profesional."},
+   {"name": "Steve Harvey", "kind": "nyata", "why": "Hangat, lucu, dan pandai membuat orang merasa nyaman."},
+   {"name": "Jennifer Garner", "kind": "nyata", "why": "Dikenal ramah dan sangat peduli pada keluarga dan sesama."},
+   {"name": "Bill Clinton", "kind": "nyata", "why": "Karismatik dan pandai terhubung dengan orang banyak."},
+   {"name": "Molly Weasley", "kind": "fiksi", "why": "Ibu yang hangat dan melindungi semua orang seperti anaknya sendiri."},
+   {"name": "Eijiro Kirishima", "kind": "anime", "why": "Ramah, setia kawan, dan selalu menyemangati teman."},
+   {"name": "Sakura Haruno", "kind": "anime", "why": "Peduli pada tim dan tumbuh menjadi penyembuh yang hebat."},
+   {"name": "Sanji", "kind": "anime", "why": "Memasak untuk semua orang tanpa membedakan siapa pun."},
+   {"name": "Anna (Frozen)", "kind": "fiksi", "why": "Hangat, tulus, dan rela berkorban demi kakaknya."}
+  ],
+  "love": "Kamu pasangan yang penuh kasih, perhatian, dan suka merayakan momen bersama. Kamu butuh pasangan yang mengekspresikan apresiasi dan menjaga komitmen.",
+  "friendship": "Kamu adalah teman yang menyatukan geng, mengatur acara kumpul, dan memastikan tidak ada yang merasa ditinggalkan.",
+  "compatible": [
+   {"type": "ISFP", "why": "Ketulusan mereka melengkapi kehangatanmu."},
+   {"type": "ISTP", "why": "Ketenangan mereka menyeimbangkan energimu."},
+   {"type": "ESTJ", "why": "Sama-sama menghargai tanggung jawab dan tradisi."}
+  ],
+  "blindspots": [
+   {"title": "Terlalu butuh persetujuan", "tip": "Nilai dirimu tidak ditentukan oleh pendapat semua orang."},
+   {"title": "Sulit menerima kritik", "tip": "Kritik pada pekerjaan bukan penolakan pada dirimu."},
+   {"title": "Lupa diri sendiri", "tip": "Sisihkan waktu untuk kebahagiaanmu sendiri."},
+   {"title": "Ikut campur terlalu jauh", "tip": "Tanyakan dulu apakah orang ingin dibantu."}
+  ],
+  "stress": "Saat tertekan, kamu bisa menjadi sangat kritis dan menganalisis kesalahan berulang-ulang. Bicarakan dengan orang terdekat dan beri dirimu waktu untuk pulih.",
+  "growth": ["Latih mengatakan \"tidak\" dengan sopan", "Ambil keputusan berdasarkan data juga", "Terima bahwa tidak semua orang harus menyukaimu", "Jaga batas antara membantu dan mengorbankan diri"],
+  "funfacts": ["ESFJ termasuk tipe yang cukup umum, sekitar 12% populasi.", "ESFJ sering menjadi \"ibu\" atau \"ayah\" dalam kelompok pertemanan.", "ESFJ hampir tidak pernah lupa ulang tahun orang terdekatnya."]
+ }
+}

@@ -7,6 +7,7 @@ import { subLabel } from "../../lib/labels";
 import { Button, ButtonLink } from "../../ui/Button";
 import { Card } from "../../ui/Card";
 import { EmptyState } from "../../ui/States";
+import { Radar } from "../../ui/Radar";
 import { cx } from "../../ui/cx";
 import { fmtDate, TrendChart } from "./TrendChart";
 
@@ -153,6 +154,13 @@ export function ProgressPage() {
               </button>
             ))}
           </div>
+          <div className={cx("grid gap-3", weak.length >= 3 && "lg:grid-cols-[minmax(0,26rem)_1fr]")}>
+          {weak.length >= 3 && (
+            <Card className="p-4">
+              <Radar title={`Kekuatan ${groupLabel(active!)} (gabungan)`} axes={weak.map((w) => ({ key: w.sub, label: subLabel(w.sub) }))}
+                series={[{ name: "Semua percobaan", values: Object.fromEntries(weak.map((w) => [w.sub, w.percent])) }]} />
+            </Card>
+          )}
           <Card className="p-2 sm:p-3">
             <ul>
               {weak.map((w) => (
@@ -173,6 +181,7 @@ export function ProgressPage() {
               ))}
             </ul>
           </Card>
+          </div>
         </section>
       )}
 

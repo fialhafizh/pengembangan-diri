@@ -1,6 +1,8 @@
 """Ekspor data tes kepribadian (DISC & MBTI) apa adanya, plus fixture uji:
 jawaban acak (seed tetap) beserta hasil skoring versi Python, supaya port
 TypeScript bisa dicek setara (web/tests/fixtures/*_cases.json)."""
+import glob
+import json
 import os
 import random
 
@@ -38,9 +40,32 @@ def _mbti_cases():
     return cases
 
 
+GROUPS = {
+    "analis": {"label": "Analis", "desc": "Rasional, strategis, haus pengetahuan."},
+    "diplomat": {"label": "Diplomat", "desc": "Empatik, idealis, penggerak kebaikan."},
+    "penjaga": {"label": "Penjaga", "desc": "Setia, teliti, pilar yang bisa diandalkan."},
+    "penjelajah": {"label": "Penjelajah", "desc": "Spontan, praktis, hidup di saat ini."},
+}
+
+
+def _mbti_profiles(out_dir):
+    """Profil lengkap per tipe (data/mbti_profiles/*.json) digabung judul &
+    ringkasan dari mbti.json; satu berkas per tipe supaya halaman hasil ringan."""
+    base = load_data("mbti.json")["types"]
+    index = {}
+    for path in sorted(glob.glob(os.path.join(ROOT, "data", "mbti_profiles", "*.json"))):
+        with open(path, encoding="utf-8") as f:
+            for code, prof in json.load(f).items():
+                full = {"type": code, "title": base[code]["title"], "summary": base[code]["summary"], **prof}
+                write_json(os.path.join(out_dir, "personality", "mbti", f"{code}.json"), full)
+                index[code] = {k: prof[k] for k in ("nickname", "group", "icon", "accent", "tagline", "population")}
+    write_json(os.path.join(out_dir, "personality", "mbti", "index.json"), {"groups": GROUPS, "types": index})
+
+
 def export_personality(out_dir):
     write_json(os.path.join(out_dir, "personality", "disc.json"), load_data("personality.json"))
     write_json(os.path.join(out_dir, "personality", "mbti.json"), load_data("mbti.json"))
+    _mbti_profiles(out_dir)
     write_json(os.path.join(FIXTURE_DIR, "disc_cases.json"), _disc_cases())
     write_json(os.path.join(FIXTURE_DIR, "mbti_cases.json"), _mbti_cases())
     return {}

@@ -15,6 +15,10 @@ interface Props<D, I> {
   icon: LucideIcon;
   facts: string[];
   graded?: boolean;
+  /** Halaman hasil lebar (profil MBTI). */
+  wide?: boolean;
+  /** Konten tambahan di kartu pengantar. */
+  extra?: ReactNode;
   makeItems: (data: D) => I[];
   question: (item: I) => { context: string; options: string[] };
   result: (data: D, items: I[], answers: number[]) => ReactNode;
@@ -32,7 +36,7 @@ export function PersonalityFlow<D, I>(p: Props<D, I>) {
 
   if (s?.done) {
     return (
-      <div className="mx-auto max-w-3xl space-y-5">
+      <div className={`mx-auto space-y-5 ${p.wide ? "max-w-5xl" : "max-w-3xl"}`}>
         {p.result(data, s.items, s.answers as number[])}
         <div className="grid gap-2 sm:grid-cols-2">
           <Button size="lg" variant="secondary" onClick={() => start(p.makeItems(data))}>Ulangi tes</Button>
@@ -65,6 +69,7 @@ export function PersonalityFlow<D, I>(p: Props<D, I>) {
         <p className="mt-2 leading-relaxed text-graphite-2">{p.desc}</p>
         <ul className="mt-5 list-disc space-y-1.5 pl-5 text-graphite">{p.facts.map((f) => <li key={f}>{f}</li>)}</ul>
         <Button size="lg" className="mt-7 w-full sm:w-auto" onClick={() => start(p.makeItems(data))}>Mulai tes</Button>
+        {p.extra && <div>{p.extra}</div>}
       </Card>
     </div>
   );

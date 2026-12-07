@@ -1,0 +1,254 @@
+{
+ "INTJ": {
+  "nickname": "Sang Arsitek", "group": "analis", "icon": "Telescope", "accent": ["#5b3fd6", "#a28bff"], "population": 2.1,
+  "tagline": "Ahli strategi yang melihat papan catur kehidupan sepuluh langkah ke depan.",
+  "hero": "Kamu adalah pikiran yang langka: tajam, mandiri, dan selalu selangkah di depan. Saat orang lain masih bingung, kamu sudah menyusun rencana A sampai Z. Kamu tidak puas dengan jawaban dangkal atau aturan tanpa alasan. Kamu ingin memahami bagaimana sesuatu bekerja, lalu membuatnya lebih baik. Kepercayaan dirimu tidak berasal dari pujian orang, melainkan dari kompetensi yang kamu bangun sendiri. Banyak inovasi besar dunia lahir dari orang sepertimu.",
+  "motto": "Setiap masalah punya solusi; aku hanya perlu memikirkannya lebih dalam.",
+  "superpowers": [
+   {"title": "Pemikir strategis", "desc": "Kamu menyusun rencana jangka panjang dan mengantisipasi hambatan sebelum muncul."},
+   {"title": "Mandiri dan percaya diri", "desc": "Kamu tidak butuh persetujuan orang lain untuk tahu kamu benar."},
+   {"title": "Haus pengetahuan", "desc": "Kamu belajar dengan cepat dan mendalam, sering secara otodidak."},
+   {"title": "Standar tinggi", "desc": "Kamu menuntut kualitas terbaik, dan itu membuat hasil kerjamu menonjol."},
+   {"title": "Memecahkan masalah rumit", "desc": "Semakin rumit sebuah teka-teki, semakin bersemangat kamu."}
+  ],
+  "traits": {"visi": 95, "empati": 45, "logika": 95, "ketelitian": 80, "kepemimpinan": 75, "kreativitas": 85, "spontanitas": 20, "sosial": 30},
+  "functions": [
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Mesin utamamu: melihat pola tersembunyi dan arah masa depan dengan keyakinan tinggi."},
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Mengubah visi menjadi sistem, rencana, dan hasil yang terukur."},
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Nilai pribadi yang kuat tetapi jarang ditunjukkan; kamu sangat setia pada orang yang kamu percaya."},
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Sisi paling lemah: spontanitas dan menikmati momen fisik. Saat stres bisa muncul sebagai pelampiasan impulsif."}
+  ],
+  "work": {
+   "style": "Kamu bekerja paling efektif secara mandiri, dengan tujuan yang jelas dan wewenang untuk memperbaiki sistem. Kamu tidak sabar dengan ketidakefisienan.",
+   "ideal": ["Otonomi tinggi", "Masalah kompleks yang menantang", "Rekan kerja yang kompeten", "Penilaian berdasarkan hasil, bukan politik"],
+   "avoid": ["Rapat panjang tanpa keputusan", "Aturan tanpa alasan logis", "Atasan yang tidak kompeten"]
+  },
+  "careers": [
+   {"title": "Ilmuwan atau peneliti", "why": "Kamu menyukai pertanyaan sulit dan sabar mencari jawabannya."},
+   {"title": "Software architect atau engineer", "why": "Kamu merancang sistem yang rapi, efisien, dan tahan lama."},
+   {"title": "Konsultan strategi", "why": "Kamu melihat akar masalah organisasi dan solusi jangka panjang."},
+   {"title": "Analis data atau data scientist", "why": "Kamu menemukan pola yang tidak terlihat orang lain."},
+   {"title": "Perencana kebijakan atau perencana kota", "why": "Visi jangka panjangmu menghasilkan rencana yang matang."},
+   {"title": "Investor atau analis keuangan", "why": "Kamu berpikir dingin dan strategis menghadapi risiko."},
+   {"title": "Dokter spesialis atau ahli bedah", "why": "Ketelitian dan logikamu sangat dibutuhkan di bidang presisi tinggi."},
+   {"title": "Pengacara atau ahli hukum", "why": "Kamu membangun argumen yang sulit dipatahkan."}
+  ],
+  "famous": [
+   {"name": "Isaac Newton", "kind": "nyata", "why": "Menyusun hukum alam semesta dengan kejeniusan yang mandiri."},
+   {"name": "B.J. Habibie", "kind": "nyata", "why": "Visioner teknologi yang membawa Indonesia membuat pesawat sendiri."},
+   {"name": "Friedrich Nietzsche", "kind": "nyata", "why": "Pemikir yang berani mempertanyakan segala sesuatu."},
+   {"name": "Christopher Nolan", "kind": "nyata", "why": "Merancang film seperti teka-teki yang presisi."},
+   {"name": "Michelle Obama", "kind": "nyata", "why": "Cerdas, terencana, dan sangat kompeten di balik layar maupun di depan publik."},
+   {"name": "Elon Musk", "kind": "nyata", "why": "Visi jangka panjang yang ambisius tentang teknologi dan masa depan."},
+   {"name": "Light Yagami", "kind": "anime", "why": "Strategi jenius yang selalu beberapa langkah di depan lawannya."},
+   {"name": "Bruce Wayne (Batman)", "kind": "fiksi", "why": "Selalu punya rencana cadangan untuk setiap kemungkinan."},
+   {"name": "Doctor Strange", "kind": "fiksi", "why": "Melihat jutaan kemungkinan masa depan dan memilih satu-satunya jalan menang."},
+   {"name": "Walter White", "kind": "fiksi", "why": "Kecerdasan dan perencanaan yang dingin dan presisi."}
+  ],
+  "love": "Kamu tidak mudah jatuh cinta, tetapi sekali berkomitmen, kamu sangat setia dan serius. Kamu menunjukkan cinta lewat tindakan nyata: membantu memecahkan masalah dan merencanakan masa depan bersama.",
+  "friendship": "Kamu memilih teman dengan selektif. Lingkaranmu kecil, berisi orang yang bisa diajak berdiskusi dalam dan jujur.",
+  "compatible": [
+   {"type": "ENFP", "why": "Kehangatan dan spontanitas mereka membuka sisi lembutmu."},
+   {"type": "ENTP", "why": "Debat ide yang seru dan saling mengasah."},
+   {"type": "INFJ", "why": "Sama-sama visioner; saling memahami kedalaman masing-masing."}
+  ],
+  "blindspots": [
+   {"title": "Terkesan dingin atau arogan", "tip": "Tunjukkan apresiasi dan ucapkan terima kasih secara eksplisit."},
+   {"title": "Tidak sabar dengan orang lain", "tip": "Ingat bahwa setiap orang punya kecepatan belajar yang berbeda."},
+   {"title": "Mengabaikan perasaan", "tip": "Perasaan juga data. Pertimbangkan dampak emosional keputusanmu."},
+   {"title": "Perfeksionisme", "tip": "Lebih baik selesai dan baik daripada sempurna tetapi tidak pernah dirilis."}
+  ],
+  "stress": "Saat sangat tertekan, kamu bisa tiba-tiba impulsif, berlebihan dalam hal fisik, atau terobsesi pada detail sensorik. Itu sinyal untuk istirahat dan menjauh sejenak dari masalah.",
+  "growth": ["Bagikan visimu dengan cara yang mudah dipahami", "Latih kesabaran dan kehangatan dalam tim", "Terima masukan sebagai data, bukan serangan", "Sesekali nikmati hal spontan tanpa rencana"],
+  "funfacts": ["INTJ termasuk tipe paling langka, terutama di kalangan perempuan.", "INTJ sering dianggap \"tahu segalanya\" karena gemar membaca berbagai topik.", "INTJ cenderung punya rencana cadangan untuk rencana cadangannya."]
+ },
+ "INTP": {
+  "nickname": "Sang Ahli Logika", "group": "analis", "icon": "Atom", "accent": ["#4f55d9", "#9aa3ff"], "population": 3.3,
+  "tagline": "Penjelajah ide yang terus bertanya \"mengapa\" sampai menemukan kebenaran.",
+  "hero": "Pikiranmu adalah laboratorium yang tidak pernah tutup. Kamu bisa tenggelam berjam-jam dalam satu konsep, membongkarnya sampai ke akar, lalu menyusunnya kembali dengan cara yang lebih elegan. Kamu tidak menerima sesuatu hanya karena \"memang begitu aturannya\". Rasa ingin tahumu murni dan tulus; kamu belajar bukan untuk pamer, melainkan karena dunia terlalu menarik untuk tidak dipahami. Banyak penemuan terbesar umat manusia lahir dari pikiran sepertimu.",
+  "motto": "Aku tidak gagal; aku menemukan sepuluh ribu cara yang tidak berhasil.",
+  "superpowers": [
+   {"title": "Analisis super tajam", "desc": "Kamu melihat celah logika yang dilewatkan semua orang."},
+   {"title": "Pemikir orisinal", "desc": "Kamu menemukan solusi yang tidak terpikirkan karena tidak terikat cara lama."},
+   {"title": "Belajar cepat", "desc": "Kamu bisa menguasai topik baru dengan kecepatan mengejutkan bila tertarik."},
+   {"title": "Objektif", "desc": "Kamu menilai ide berdasarkan kebenarannya, bukan siapa yang mengatakannya."},
+   {"title": "Tenang saat krisis", "desc": "Kamu tetap berpikir jernih ketika orang lain panik."}
+  ],
+  "traits": {"visi": 80, "empati": 40, "logika": 95, "ketelitian": 60, "kepemimpinan": 40, "kreativitas": 90, "spontanitas": 60, "sosial": 30},
+  "functions": [
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Inti dirimu: membangun kerangka logika yang presisi dan konsisten."},
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Menjelajahi kemungkinan, teori, dan hubungan antaride."},
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Mengingat detail dan pengalaman yang relevan untuk analisis."},
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Sisi paling menantang: mengekspresikan emosi dan menjaga harmoni sosial. Bisa dilatih seiring waktu."}
+  ],
+  "work": {
+   "style": "Kamu bekerja terbaik ketika diberi masalah menarik dan kebebasan memecahkannya dengan caramu. Kamu unggul dalam riset, analisis, dan desain sistem.",
+   "ideal": ["Masalah intelektual yang menantang", "Fleksibilitas waktu dan cara kerja", "Sedikit birokrasi", "Rekan yang menghargai ide"],
+   "avoid": ["Pekerjaan berulang tanpa tantangan", "Pengawasan mikro", "Basa-basi sosial berlebihan"]
+  },
+  "careers": [
+   {"title": "Programmer atau software engineer", "why": "Kamu menikmati logika murni dan membangun sistem yang elegan."},
+   {"title": "Peneliti atau ilmuwan", "why": "Rasa ingin tahumu adalah bahan bakar riset yang tidak habis."},
+   {"title": "Matematikawan atau statistikawan", "why": "Kamu menikmati keindahan pola dan pembuktian."},
+   {"title": "Analis sistem", "why": "Kamu melihat bagaimana setiap bagian sistem saling berhubungan."},
+   {"title": "Filsuf atau akademisi", "why": "Kamu senang mempertanyakan asumsi yang paling mendasar."},
+   {"title": "Insinyur riset dan pengembangan", "why": "Kamu menemukan cara baru yang lebih baik."},
+   {"title": "Analis keamanan siber", "why": "Kamu menemukan celah yang tidak terpikirkan orang lain."},
+   {"title": "Game designer", "why": "Kamu merancang sistem dan aturan yang menarik."}
+  ],
+  "famous": [
+   {"name": "Albert Einstein", "kind": "nyata", "why": "Rasa ingin tahu yang mengubah cara manusia memahami ruang dan waktu."},
+   {"name": "Marie Curie", "kind": "nyata", "why": "Peneliti tekun yang meraih dua Nobel di bidang berbeda."},
+   {"name": "Charles Darwin", "kind": "nyata", "why": "Mengamati dan menganalisis bertahun-tahun hingga lahir teori evolusi."},
+   {"name": "Nikola Tesla", "kind": "nyata", "why": "Imajinasi teknis yang jauh melampaui zamannya."},
+   {"name": "Bill Gates", "kind": "nyata", "why": "Pemikir sistem yang membawa komputer ke setiap rumah."},
+   {"name": "L Lawliet", "kind": "anime", "why": "Detektif eksentrik dengan analisis paling tajam."},
+   {"name": "Shikamaru Nara", "kind": "anime", "why": "Malas di luar, jenius strategi di dalam."},
+   {"name": "Senku Ishigami", "kind": "anime", "why": "Membangun ulang peradaban dengan ilmu pengetahuan."},
+   {"name": "Sherlock Holmes", "kind": "fiksi", "why": "Deduksi logis yang memecahkan kasus mustahil."},
+   {"name": "Kurisu Makise", "kind": "anime", "why": "Ilmuwan muda brilian yang skeptis dan rasional."}
+  ],
+  "love": "Kamu mungkin canggung mengekspresikan perasaan, tetapi kamu sangat setia dan tulus. Kamu menunjukkan cinta dengan berbagi dunia idemu dan memberi ruang pada pasanganmu untuk menjadi dirinya sendiri.",
+  "friendship": "Kamu teman yang jujur, santai, dan selalu punya obrolan menarik di jam dua pagi.",
+  "compatible": [
+   {"type": "ENTJ", "why": "Mereka mengeksekusi idemu menjadi kenyataan."},
+   {"type": "ENFJ", "why": "Kehangatan mereka membantumu terhubung dengan orang lain."},
+   {"type": "INTJ", "why": "Diskusi mendalam dengan sesama pemikir."}
+  ],
+  "blindspots": [
+   {"title": "Terjebak analisis tanpa aksi", "tip": "Tentukan tenggat untuk berhenti menganalisis dan mulai bertindak."},
+   {"title": "Lupa perasaan orang lain", "tip": "Sebelum mengoreksi, akui dulu sudut pandang orang lain."},
+   {"title": "Menunda pekerjaan membosankan", "tip": "Gamifikasi tugas rutin agar lebih menarik."},
+   {"title": "Terkesan cuek", "tip": "Kabari orang-orang terdekat secara rutin, walau singkat."}
+  ],
+  "stress": "Saat tertekan, kamu bisa tiba-tiba sangat emosional atau sensitif pada pendapat orang tentangmu. Beri dirimu waktu sendiri, lalu bicarakan dengan orang yang kamu percaya.",
+  "growth": ["Selesaikan proyek sampai tuntas", "Latih menjelaskan ide dengan bahasa sederhana", "Jaga kesehatan fisik dan jam tidur", "Ungkapkan apresiasi pada orang lain"],
+  "funfacts": ["INTP sering bisa lupa makan karena terlalu fokus pada satu ide.", "INTP cenderung punya selera humor yang kering dan cerdas.", "Banyak ilmuwan besar sering dikaitkan dengan tipe INTP."]
+ },
+ "ENTJ": {
+  "nickname": "Sang Komandan", "group": "analis", "icon": "Crown", "accent": ["#7a2fc4", "#c592ff"], "population": 1.8,
+  "tagline": "Pemimpin visioner yang mengubah ambisi besar menjadi kenyataan.",
+  "hero": "Kamu dilahirkan untuk memimpin. Kamu melihat tujuan, menyusun strategi, lalu menggerakkan orang dan sumber daya untuk mencapainya dengan efisiensi yang membuat orang lain kagum. Kamu tidak takut keputusan sulit, dan kamu tidak mundur dari tantangan besar. Di saat orang lain ragu, kamu mengambil kendali. Ambisimu bukan sekadar untuk dirimu; kamu ingin membangun sesuatu yang besar dan bertahan lama. Dunia digerakkan oleh orang-orang sepertimu.",
+  "motto": "Kalau tidak ada jalan, aku akan membuatnya.",
+  "superpowers": [
+   {"title": "Kepemimpinan tegas", "desc": "Kamu mengambil keputusan cepat dan berani menanggung risikonya."},
+   {"title": "Strategi dan eksekusi", "desc": "Kamu bukan hanya bermimpi; kamu tahu langkah demi langkah untuk mewujudkannya."},
+   {"title": "Efisiensi luar biasa", "desc": "Kamu melihat pemborosan dan langsung memperbaikinya."},
+   {"title": "Percaya diri dan karismatik", "desc": "Orang merasa aman mengikuti arahmu."},
+   {"title": "Mental juara", "desc": "Kegagalan bagimu hanyalah data untuk serangan berikutnya."}
+  ],
+  "traits": {"visi": 90, "empati": 40, "logika": 90, "ketelitian": 75, "kepemimpinan": 98, "kreativitas": 70, "spontanitas": 35, "sosial": 75},
+  "functions": [
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Mesin utamamu: mengatur orang, sistem, dan sumber daya untuk hasil maksimal."},
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Memberimu visi jangka panjang dan kemampuan membaca arah persaingan."},
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Membuatmu sigap bertindak dan responsif pada peluang."},
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Sisi paling lembut dan tersembunyi: nilai dan emosi pribadi yang jarang kamu tunjukkan."}
+  ],
+  "work": {
+   "style": "Kamu pemimpin alami yang berorientasi target. Kamu menyukai tanggung jawab besar, keputusan strategis, dan tim yang kompeten.",
+   "ideal": ["Posisi kepemimpinan dan wewenang", "Target ambisius yang jelas", "Budaya meritokrasi", "Lingkungan yang bergerak cepat"],
+   "avoid": ["Ketidakefisienan dan birokrasi berbelit", "Tim yang tidak berkomitmen", "Pekerjaan tanpa peluang berkembang"]
+  },
+  "careers": [
+   {"title": "CEO atau eksekutif", "why": "Kamu memimpin organisasi menuju visi besar dengan tegas."},
+   {"title": "Wirausaha", "why": "Kamu berani membangun sesuatu dari nol dan memimpinnya hingga besar."},
+   {"title": "Konsultan manajemen", "why": "Kamu memperbaiki organisasi dengan strategi yang tajam."},
+   {"title": "Pengacara", "why": "Argumenmu kuat, terstruktur, dan meyakinkan."},
+   {"title": "Manajer proyek", "why": "Kamu mengatur waktu, orang, dan sumber daya dengan presisi."},
+   {"title": "Pejabat publik atau pimpinan instansi", "why": "Kamu mampu menggerakkan birokrasi menuju hasil nyata."},
+   {"title": "Investment banker", "why": "Kamu nyaman dengan keputusan besar bertaruh tinggi."},
+   {"title": "Perwira militer", "why": "Kepemimpinan dan strategimu bersinar dalam struktur yang jelas."}
+  ],
+  "famous": [
+   {"name": "Steve Jobs", "kind": "nyata", "why": "Visi tanpa kompromi yang mengubah industri teknologi."},
+   {"name": "Napoleon Bonaparte", "kind": "nyata", "why": "Ahli strategi yang membangun kekaisaran dengan kepemimpinan tegas."},
+   {"name": "Margaret Thatcher", "kind": "nyata", "why": "Pemimpin berjuluk \"Wanita Besi\" yang tegas dan tidak gentar."},
+   {"name": "Julius Caesar", "kind": "nyata", "why": "Pemimpin ambisius yang mengubah arah sejarah Roma."},
+   {"name": "Gordon Ramsay", "kind": "nyata", "why": "Standar tinggi dan kepemimpinan dapur yang legendaris."},
+   {"name": "Lelouch vi Britannia", "kind": "anime", "why": "Ahli strategi karismatik yang memimpin revolusi."},
+   {"name": "Erwin Smith", "kind": "anime", "why": "Komandan yang berani mengambil keputusan berat demi masa depan umat manusia."},
+   {"name": "Roy Mustang", "kind": "anime", "why": "Ambisius dan strategis, dengan visi untuk memperbaiki negaranya."},
+   {"name": "Miranda Priestly", "kind": "fiksi", "why": "Standar tinggi dan kendali penuh di dunia mode."},
+   {"name": "Tywin Lannister", "kind": "fiksi", "why": "Strategis, tegas, dan selalu berpikir tentang warisan jangka panjang."}
+  ],
+  "love": "Kamu pasangan yang serius, berkomitmen, dan suka membangun masa depan bersama. Kamu menunjukkan cinta dengan melindungi dan memastikan pasanganmu sukses.",
+  "friendship": "Kamu teman yang mendorong orang lain naik level, memberi nasihat jujur, dan selalu siap membantu menyusun rencana.",
+  "compatible": [
+   {"type": "INFP", "why": "Kelembutan mereka menyeimbangkan ketegasanmu."},
+   {"type": "INTP", "why": "Ide-ide mereka kamu jadikan kenyataan."},
+   {"type": "ENFP", "why": "Kreativitas mereka memberi warna pada visimu."}
+  ],
+  "blindspots": [
+   {"title": "Terlalu keras pada orang lain", "tip": "Apresiasi proses, bukan hanya hasil."},
+   {"title": "Kurang sabar mendengar", "tip": "Biarkan orang selesai bicara sebelum memutuskan."},
+   {"title": "Mengabaikan emosi", "tip": "Emosi tim memengaruhi kinerja; perhatikan itu."},
+   {"title": "Workaholic", "tip": "Istirahat adalah bagian dari strategi jangka panjang."}
+  ],
+  "stress": "Saat tertekan, kamu bisa merasa tidak dihargai, sangat emosional, atau mempertanyakan nilai dirimu. Ambil jeda dan ingat bahwa kamu tidak harus memikul semuanya sendirian.",
+  "growth": ["Latih empati dan dengarkan lebih banyak", "Rayakan kemenangan kecil bersama tim", "Akui kesalahan secara terbuka", "Jaga keseimbangan kerja dan hidup"],
+  "funfacts": ["ENTJ termasuk tipe paling langka, sekitar 2% populasi.", "ENTJ sering menjadi pemimpin di sekolah, organisasi, atau tim olahraga sejak muda.", "ENTJ cenderung menikmati debat dan negosiasi."]
+ },
+ "ENTP": {
+  "nickname": "Sang Pendebat", "group": "analis", "icon": "Lightbulb", "accent": ["#9b3bc0", "#de8cff"], "population": 3.2,
+  "tagline": "Pikiran gesit yang menantang segalanya, dan selalu menemukan cara baru.",
+  "hero": "Kamu adalah badai ide yang tidak bisa dibendung. Kamu melihat dunia sebagai taman bermain intelektual: setiap aturan bisa dipertanyakan, setiap masalah punya solusi kreatif, setiap debat adalah kesempatan untuk belajar. Kecerdasanmu cepat, lidahmu tajam, dan humormu membuat orang betah berdebat denganmu berjam-jam. Kamu tidak takut menjadi berbeda. Banyak penemu, pengusaha, dan pemikir revolusioner punya keberanian yang sama denganmu.",
+  "motto": "Aturan dibuat untuk dipahami, lalu diperbaiki.",
+  "superpowers": [
+   {"title": "Berpikir cepat", "desc": "Kamu bisa memutar argumen dan menemukan solusi dalam hitungan detik."},
+   {"title": "Inovator", "desc": "Kamu melihat cara baru di tempat orang lain melihat batasan."},
+   {"title": "Debater ulung", "desc": "Kamu bisa membela posisi apa pun dengan argumen cerdas."},
+   {"title": "Karisma dan humor", "desc": "Kamu membuat obrolan berat terasa ringan dan menyenangkan."},
+   {"title": "Adaptif", "desc": "Perubahan tidak membuatmu panik; justru membuatmu bersemangat."}
+  ],
+  "traits": {"visi": 85, "empati": 50, "logika": 85, "ketelitian": 40, "kepemimpinan": 75, "kreativitas": 95, "spontanitas": 85, "sosial": 80},
+  "functions": [
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Mesin utamamu: menghasilkan kemungkinan, ide, dan hubungan baru tanpa henti."},
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Menguji ide dengan logika tajam dan menemukan celah."},
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Membantumu membaca suasana dan memikat orang dengan pesona."},
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Sisi paling sulit: rutinitas, detail, dan tradisi. Bisa dilatih dengan sistem sederhana."}
+  ],
+  "work": {
+   "style": "Kamu unggul dalam brainstorming, memecahkan masalah baru, dan menjual ide. Kamu butuh variasi dan tantangan intelektual.",
+   "ideal": ["Proyek baru dan inovatif", "Kebebasan bereksperimen", "Diskusi terbuka tanpa hierarki kaku", "Tantangan yang terus berubah"],
+   "avoid": ["Pekerjaan rutin dan administratif", "Aturan kaku tanpa alasan", "Lingkungan yang menolak perubahan"]
+  },
+  "careers": [
+   {"title": "Wirausaha atau founder startup", "why": "Kamu melihat peluang dan berani mencoba hal baru."},
+   {"title": "Pengacara atau litigator", "why": "Debat adalah habitat alamimu."},
+   {"title": "Konsultan inovasi", "why": "Kamu menemukan cara baru untuk masalah lama."},
+   {"title": "Product manager", "why": "Kamu menghubungkan ide, teknologi, dan kebutuhan pasar."},
+   {"title": "Jurnalis atau komentator", "why": "Kamu tajam dalam bertanya dan menganalisis."},
+   {"title": "Marketing strategist", "why": "Kamu menciptakan kampanye yang berani dan berbeda."},
+   {"title": "Engineer atau penemu", "why": "Kamu senang mengutak-atik dan memperbaiki sistem."},
+   {"title": "Politisi atau diplomat", "why": "Kamu pandai bernegosiasi dan meyakinkan orang."}
+  ],
+  "famous": [
+   {"name": "Thomas Edison", "kind": "nyata", "why": "Penemu yang terus mencoba tanpa takut gagal."},
+   {"name": "Mark Twain", "kind": "nyata", "why": "Kecerdasan dan humor tajam yang menantang norma masyarakat."},
+   {"name": "Leonardo da Vinci", "kind": "nyata", "why": "Rasa ingin tahu tanpa batas di seni, sains, dan teknik."},
+   {"name": "Benjamin Franklin", "kind": "nyata", "why": "Penemu, penulis, dan diplomat yang serba bisa."},
+   {"name": "Socrates", "kind": "nyata", "why": "Mengajar dengan terus bertanya dan menantang asumsi."},
+   {"name": "Tony Stark", "kind": "fiksi", "why": "Jenius inovatif dengan lidah tajam dan humor khas."},
+   {"name": "Satoru Gojo", "kind": "anime", "why": "Percaya diri, jenaka, dan menantang sistem lama."},
+   {"name": "Edward Elric", "kind": "anime", "why": "Cerdas, keras kepala, dan selalu mencari cara baru."},
+   {"name": "Jack Sparrow", "kind": "fiksi", "why": "Lolos dari situasi mustahil dengan improvisasi cerdas."},
+   {"name": "Rick Sanchez", "kind": "fiksi", "why": "Jenius eksentrik yang mempertanyakan segala aturan."}
+  ],
+  "love": "Kamu pasangan yang seru, penuh kejutan, dan selalu membawa ide baru dalam hubungan. Kamu butuh pasangan yang bisa diajak berdiskusi dan tidak mudah tersinggung saat diajak berdebat.",
+  "friendship": "Kamu teman yang membuat setiap obrolan menjadi petualangan pikiran. Teman-temanmu tidak pernah bosan bersamamu.",
+  "compatible": [
+   {"type": "INFJ", "why": "Kedalaman mereka mengimbangi kecepatan pikiranmu."},
+   {"type": "INTJ", "why": "Diskusi tajam dan saling menghormati kecerdasan."},
+   {"type": "ENFP", "why": "Sama-sama penuh ide dan semangat petualangan."}
+  ],
+  "blindspots": [
+   {"title": "Berdebat sampai menyakiti", "tip": "Tanyakan dulu: apakah orang ini ingin berdebat, atau ingin didengar?"},
+   {"title": "Banyak ide, sedikit eksekusi", "tip": "Gandeng partner yang kuat dalam menyelesaikan."},
+   {"title": "Bosan dengan detail", "tip": "Pakai daftar periksa untuk tugas penting."},
+   {"title": "Menyepelekan aturan", "tip": "Pahami alasan aturan sebelum melanggarnya."}
+  ],
+  "stress": "Saat tertekan, kamu bisa terobsesi pada detail kecil, kesehatan, atau masa lalu. Kembali ke hal yang membuatmu penasaran dan beri dirimu ruang bernapas.",
+  "growth": ["Selesaikan satu proyek sebelum memulai lima yang baru", "Latih empati dalam berdebat", "Bangun rutinitas sederhana", "Dengarkan sampai selesai sebelum membantah"],
+  "funfacts": ["ENTP sering membela pendapat yang berlawanan hanya untuk menguji argumen.", "ENTP cenderung bosan bila semuanya terlalu mudah.", "Banyak penemu dan pelawak cerdas sering dikaitkan dengan tipe ENTP."]
+ }
+}

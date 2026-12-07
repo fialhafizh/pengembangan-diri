@@ -10,6 +10,7 @@ import { ButtonLink } from "../../ui/Button";
 import { Card } from "../../ui/Card";
 import { cx } from "../../ui/cx";
 import { Pembahasan } from "./Pembahasan";
+import { SkdRadar } from "./SkdRadar";
 
 type Filter = "semua" | "salah" | "ragu" | "benar";
 const FILTERS: [Filter, string][] = [["semua", "Semua"], ["salah", "Salah/kosong"], ["ragu", "Ragu"], ["benar", "Benar"]];
@@ -81,8 +82,10 @@ export function Result() {
 
       <Card className="p-5 sm:p-6">
         <h2 className="text-lg font-bold">Peta kekuatan per topik</h2>
-        <p className="mt-1 text-sm text-graphite-2">Mulai belajar dari yang paling atas.</p>
-        <div className="mt-4 space-y-3">
+        <p className="mt-1 text-sm text-graphite-2">Radar menunjukkan sisi yang menonjol dan yang masih cekung; daftar di sampingnya diurutkan dari yang paling lemah. Mulai belajar dari yang paling atas.</p>
+        <div className="mt-4 grid items-center gap-6 lg:grid-cols-2">
+        <SkdRadar perSub={r.perSub} excludeId={`cpns:${s.startedAt}`} />
+        <div className="space-y-3">
           {r.perSub.map((p) => (
             <div key={p.section + p.subcategory} className="grid grid-cols-[minmax(0,8.5rem)_1fr_auto] items-center gap-3 sm:grid-cols-[14rem_1fr_auto]">
               <span className="truncate text-sm text-graphite-2"><b className="text-graphite">{p.section}</b> {subLabel(p.subcategory)}</span>
@@ -92,6 +95,7 @@ export function Result() {
               <span className="w-14 text-right text-sm font-semibold tabular-nums">{p.section === "TKP" ? `${p.percent}%` : `${p.correct}/${p.total}`}</span>
             </div>
           ))}
+        </div>
         </div>
       </Card>
 

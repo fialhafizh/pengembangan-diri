@@ -26,3 +26,12 @@ test("hasil: skor, status ambang, dan filter pembahasan", async () => {
   fireEvent.click(screen.getByRole("button", { name: /Ragu \(1\)/ }));
   expect(within(list()).getAllByText(/^Soal /).length).toBe(1);
 });
+
+test("hasil: radar per bagian, dibandingkan dengan rata-rata percobaan sebelumnya", async () => {
+  const prev = { id: "cpns:1", kind: "cpns", mode: "twk", title: "x", at: 1, durationSec: 1, correct: 0, total: 3, percent: 0, sections: {},
+    subs: ["sub0", "sub1", "sub2"].map((sub) => ({ section: "TWK", sub, correct: 0, total: 2, points: 5, max: 10 })) };
+  localStorage.setItem("pd.history", JSON.stringify({ app: "pengembangan-diri", version: 1, attempts: [prev] }));
+  render(<App />);
+  expect(await screen.findByRole("img", { name: /Peta kekuatan TWK/ })).toBeInTheDocument();
+  expect(screen.getByTestId("radar-legend")).toHaveTextContent("Rata-rata sebelumnya");
+});

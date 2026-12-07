@@ -1,0 +1,254 @@
+{
+ "ISTP": {
+  "nickname": "Sang Virtuoso", "group": "penjelajah", "icon": "Wrench", "accent": ["#9a5b00", "#ffb84d"], "population": 5.4,
+  "tagline": "Tenang, cekatan, dan paling bisa diandalkan ketika keadaan genting.",
+  "hero": "Kamu adalah orang yang tetap dingin ketika semua orang panik. Kamu tidak banyak bicara, tetapi begitu turun tangan, masalah selesai. Kamu memahami cara kerja sesuatu dengan menyentuh, membongkar, dan mencobanya langsung. Kamu mandiri, efisien, dan punya keberanian untuk mengambil risiko yang terukur. Ada daya tarik tersendiri dalam ketenanganmu, karena orang tahu kamu bisa diandalkan saat benar-benar dibutuhkan.",
+  "motto": "Sedikit bicara, banyak bekerja.",
+  "superpowers": [
+   {"title": "Tenang di bawah tekanan", "desc": "Saat krisis, kamu justru berpikir paling jernih."},
+   {"title": "Pemecah masalah praktis", "desc": "Kamu menemukan solusi nyata, bukan sekadar teori."},
+   {"title": "Terampil dengan tangan", "desc": "Kamu cepat menguasai alat, mesin, atau teknik baru."},
+   {"title": "Mandiri", "desc": "Kamu tidak butuh banyak arahan untuk menyelesaikan pekerjaan."},
+   {"title": "Logis dan efisien", "desc": "Kamu langsung ke inti masalah tanpa basa-basi."}
+  ],
+  "traits": {"visi": 45, "empati": 40, "logika": 90, "ketelitian": 70, "kepemimpinan": 50, "kreativitas": 70, "spontanitas": 85, "sosial": 35},
+  "functions": [
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Mesin utamamu: memahami cara kerja sesuatu dengan logika yang presisi."},
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Membuatmu sigap, peka pada lingkungan fisik, dan cepat bereaksi."},
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Firasat yang membantumu memprediksi hasil tindakan."},
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Sisi paling menantang: mengekspresikan emosi dan menjaga harmoni sosial."}
+  ],
+  "work": {
+   "style": "Kamu bekerja terbaik dengan tangan dan pikiran sekaligus, diberi kebebasan, dan menghadapi masalah nyata yang bisa langsung dipecahkan.",
+   "ideal": ["Pekerjaan praktis dan langsung", "Kebebasan menentukan cara", "Variasi dan tantangan", "Sedikit rapat dan birokrasi"],
+   "avoid": ["Pekerjaan administratif berulang", "Atasan yang mengatur setiap detail", "Rapat panjang tanpa aksi"]
+  },
+  "careers": [
+   {"title": "Teknisi atau mekanik", "why": "Kamu memahami mesin dan cara memperbaikinya."},
+   {"title": "Engineer (sipil, mesin, elektro)", "why": "Logika dan kemampuan praktismu menghasilkan solusi yang kokoh."},
+   {"title": "Pilot", "why": "Ketenangan dan refleksmu sangat dibutuhkan."},
+   {"title": "Ahli forensik atau penyidik", "why": "Kamu teliti menganalisis bukti fisik."},
+   {"title": "Atlet atau pelatih olahraga", "why": "Kamu menguasai teknik dengan cepat."},
+   {"title": "Petugas pemadam kebakaran atau SAR", "why": "Kamu tenang dan cekatan di situasi darurat."},
+   {"title": "Programmer atau ahli jaringan", "why": "Kamu senang membongkar sistem dan memperbaikinya."},
+   {"title": "Chef", "why": "Kamu menikmati keterampilan tangan dan kreativitas praktis."}
+  ],
+  "famous": [
+   {"name": "Clint Eastwood", "kind": "nyata", "why": "Ikon ketenangan dan keterampilan yang tidak banyak bicara."},
+   {"name": "Michael Jordan", "kind": "nyata", "why": "Fokus, kompetitif, dan cemerlang di saat genting."},
+   {"name": "Bear Grylls", "kind": "nyata", "why": "Ahli bertahan hidup yang cekatan menghadapi alam liar."},
+   {"name": "Bruce Lee", "kind": "nyata", "why": "Menyempurnakan teknik bela diri dengan efisiensi dan filosofi praktis."},
+   {"name": "Amelia Earhart", "kind": "nyata", "why": "Pilot pemberani yang menantang batas."},
+   {"name": "Roronoa Zoro", "kind": "anime", "why": "Pendiam, fokus pada keterampilannya, dan tidak tergoyahkan."},
+   {"name": "Killua Zoldyck", "kind": "anime", "why": "Tenang, cerdas, dan cekatan dalam setiap situasi."},
+   {"name": "Saitama", "kind": "anime", "why": "Santai di luar, tetapi menyelesaikan masalah dengan satu pukulan."},
+   {"name": "James Bond", "kind": "fiksi", "why": "Tenang dan terampil di situasi paling berbahaya."},
+   {"name": "Arya Stark", "kind": "fiksi", "why": "Mandiri, terampil, dan menentukan jalannya sendiri."}
+  ],
+  "love": "Kamu pasangan yang santai, setia, dan menunjukkan cinta lewat tindakan: memperbaiki, membantu, dan hadir. Kamu butuh pasangan yang menghargai ruang pribadimu.",
+  "friendship": "Kamu teman yang asyik diajak berpetualang, tidak banyak drama, dan selalu bisa diandalkan saat ada masalah.",
+  "compatible": [
+   {"type": "ESTJ", "why": "Organisasi mereka melengkapi keterampilan praktismu."},
+   {"type": "ESFJ", "why": "Kehangatan mereka membuka sisi sosialmu."},
+   {"type": "ISFP", "why": "Sama-sama menikmati kebebasan dan pengalaman nyata."}
+  ],
+  "blindspots": [
+   {"title": "Sulit mengungkapkan perasaan", "tip": "Ucapkan apresiasi dengan kata-kata, tidak hanya dengan tindakan."},
+   {"title": "Mudah bosan", "tip": "Cari variasi dalam pekerjaan agar tetap bersemangat."},
+   {"title": "Terlalu mengambil risiko", "tip": "Pertimbangkan dampak jangka panjang sebelum bertindak."},
+   {"title": "Menghindari komitmen", "tip": "Komitmen kecil yang ditepati membangun kepercayaan besar."}
+  ],
+  "stress": "Saat tertekan, kamu bisa tiba-tiba sangat emosional atau merasa tidak dihargai. Beri dirimu waktu sendiri dan aktivitas fisik untuk mengembalikan keseimbangan.",
+  "growth": ["Rencanakan tujuan jangka panjang", "Latih komunikasi perasaan", "Selesaikan komitmen walau mulai membosankan", "Terbuka pada masukan orang lain"],
+  "funfacts": ["ISTP sering menyukai olahraga ekstrem, otomotif, atau kerajinan tangan.", "ISTP belajar paling cepat dengan mencoba langsung.", "ISTP cenderung tenang di situasi darurat."]
+ },
+ "ISFP": {
+  "nickname": "Sang Petualang", "group": "penjelajah", "icon": "Palette", "accent": ["#c2521f", "#ff9a6b"], "population": 8.8,
+  "tagline": "Seniman jiwa bebas yang membuat dunia terasa lebih indah.",
+  "hero": "Kamu melihat keindahan di tempat yang terlewat oleh orang lain: cahaya sore, nada sebuah lagu, ekspresi di wajah seseorang. Kamu hidup sepenuhnya di saat ini, dengan hati yang lembut dan tulus. Kamu tidak suka memaksakan pendapat, tetapi nilaimu sangat dalam dan kamu setia padanya. Kehadiranmu menenangkan, dan karyamu, apa pun bentuknya, selalu punya jiwa. Dunia butuh lebih banyak keindahan, dan kamu adalah salah satu sumbernya.",
+  "motto": "Hidup adalah karya seni; nikmati setiap goresannya.",
+  "superpowers": [
+   {"title": "Kepekaan estetika", "desc": "Kamu punya selera yang tajam terhadap keindahan dan harmoni."},
+   {"title": "Hati yang lembut dan tulus", "desc": "Orang merasa diterima apa adanya di dekatmu."},
+   {"title": "Hidup di saat ini", "desc": "Kamu menikmati momen dengan sepenuh hati."},
+   {"title": "Kreatif dan ekspresif", "desc": "Kamu menuangkan perasaan ke dalam karya nyata."},
+   {"title": "Fleksibel dan santai", "desc": "Kamu mudah beradaptasi dan tidak suka drama."}
+  ],
+  "traits": {"visi": 50, "empati": 85, "logika": 50, "ketelitian": 60, "kepemimpinan": 35, "kreativitas": 95, "spontanitas": 85, "sosial": 50},
+  "functions": [
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Mesin utamamu: nilai pribadi yang dalam dan autentik."},
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Kepekaan pada keindahan dunia fisik dan momen saat ini."},
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Firasat tentang makna yang lebih dalam di balik pengalaman."},
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Sisi paling menantang: perencanaan, struktur, dan target terukur."}
+  ],
+  "work": {
+   "style": "Kamu bekerja terbaik ketika bisa berkreasi, bergerak, dan menyelaraskan pekerjaan dengan nilaimu. Kamu membawa sentuhan estetika ke apa pun yang kamu kerjakan.",
+   "ideal": ["Ruang berkreasi", "Lingkungan yang damai dan suportif", "Fleksibilitas waktu", "Pekerjaan yang sesuai nilai pribadi"],
+   "avoid": ["Kompetisi agresif", "Aturan kaku tanpa ruang ekspresi", "Kritik yang kasar"]
+  },
+  "careers": [
+   {"title": "Desainer (grafis, interior, fashion)", "why": "Selera estetikamu menghasilkan karya yang indah."},
+   {"title": "Fotografer atau videografer", "why": "Kamu menangkap momen dengan perasaan."},
+   {"title": "Musisi atau seniman", "why": "Kamu mengekspresikan jiwa lewat karya."},
+   {"title": "Perawat atau terapis", "why": "Kelembutanmu menenangkan orang yang sedang sulit."},
+   {"title": "Chef atau pastry artist", "why": "Kamu memadukan rasa dan tampilan dengan indah."},
+   {"title": "Dokter hewan", "why": "Kepedulianmu meluas ke semua makhluk hidup."},
+   {"title": "Arsitek lanskap atau perencana taman", "why": "Kamu mencintai alam dan keindahan."},
+   {"title": "Tattoo artist atau ilustrator", "why": "Kamu menuangkan seni dengan detail dan perasaan."}
+  ],
+  "famous": [
+   {"name": "Michael Jackson", "kind": "nyata", "why": "Seniman yang mengekspresikan jiwanya lewat musik dan tarian."},
+   {"name": "Frida Kahlo", "kind": "nyata", "why": "Melukis perasaannya dengan jujur dan berani."},
+   {"name": "Lana Del Rey", "kind": "nyata", "why": "Estetika unik dan ekspresi emosional yang autentik."},
+   {"name": "Bob Dylan", "kind": "nyata", "why": "Musisi yang setia pada suara hatinya sendiri."},
+   {"name": "David Beckham", "kind": "nyata", "why": "Atlet berbakat dengan selera gaya yang khas."},
+   {"name": "Harry Potter", "kind": "fiksi", "why": "Rendah hati, setia pada nilainya, dan berani saat dibutuhkan."},
+   {"name": "Zenitsu Agatsuma", "kind": "anime", "why": "Penakut di luar, tetapi bersinar luar biasa saat melindungi orang lain."},
+   {"name": "Jiraiya", "kind": "anime", "why": "Jiwa bebas, penulis, dan guru yang mengikuti hatinya."},
+   {"name": "Rapunzel", "kind": "fiksi", "why": "Kreatif, penuh rasa ingin tahu, dan berjiwa bebas."},
+   {"name": "Luke Skywalker", "kind": "fiksi", "why": "Mengikuti hatinya dan percaya pada kebaikan."}
+  ],
+  "love": "Kamu pasangan yang lembut, romantis, dan setia. Kamu menunjukkan cinta lewat tindakan kecil yang penuh makna dan pengalaman bersama.",
+  "friendship": "Kamu teman yang menerima siapa saja apa adanya, enak diajak jalan-jalan santai, dan selalu tulus.",
+  "compatible": [
+   {"type": "ENFJ", "why": "Mereka menguatkan rasa percaya dirimu."},
+   {"type": "ESFJ", "why": "Kehangatan mereka membuatmu merasa dihargai."},
+   {"type": "ESTJ", "why": "Struktur mereka membantu mimpimu terwujud."}
+  ],
+  "blindspots": [
+   {"title": "Menghindari konflik", "tip": "Menyampaikan perasaanmu dengan jujur justru menjaga hubungan."},
+   {"title": "Kurang perencanaan", "tip": "Buat rencana sederhana untuk tujuan penting."},
+   {"title": "Terlalu sensitif pada kritik", "tip": "Kritik pada karya bukan kritik pada jiwamu."},
+   {"title": "Meremehkan diri sendiri", "tip": "Tunjukkan karyamu; dunia perlu melihatnya."}
+  ],
+  "stress": "Saat tertekan, kamu bisa menjadi sangat kritis, kaku, dan merasa tidak kompeten. Kembali ke alam, seni, atau hal yang menenangkan hatimu.",
+  "growth": ["Tetapkan tujuan jangka panjang yang sederhana", "Berani menunjukkan karya", "Latih komunikasi asertif", "Kelola keuangan dengan rencana kecil"],
+  "funfacts": ["ISFP sering memiliki bakat seni yang tersembunyi.", "ISFP lebih suka menunjukkan perasaan lewat tindakan daripada kata-kata.", "ISFP cenderung menyayangi hewan dan alam."]
+ },
+ "ESTP": {
+  "nickname": "Sang Pengusaha", "group": "penjelajah", "icon": "Zap", "accent": ["#c23b2a", "#ff8a7a"], "population": 4.3,
+  "tagline": "Penuh aksi, berani, dan selalu jadi orang pertama yang mengambil kesempatan.",
+  "hero": "Kamu hidup di garis depan aksi. Saat orang lain masih menimbang-nimbang, kamu sudah bergerak, mencoba, dan menang. Kamu membaca situasi dengan cepat, berani mengambil risiko, dan punya karisma yang membuat orang ingin ikut dalam petualanganmu. Energimu menular, keberanianmu menginspirasi. Kamu tidak hanya membicarakan kehidupan; kamu menjalaninya sepenuhnya.",
+  "motto": "Kesempatan tidak datang dua kali; ambil sekarang.",
+  "superpowers": [
+   {"title": "Berani bertindak", "desc": "Kamu mengambil keputusan cepat dan tidak takut risiko."},
+   {"title": "Membaca situasi", "desc": "Kamu menangkap peluang dan bahaya lebih cepat dari orang lain."},
+   {"title": "Karisma dan persuasi", "desc": "Kamu pandai meyakinkan dan memikat orang."},
+   {"title": "Pemecah masalah langsung", "desc": "Kamu menyelesaikan masalah di tempat, tidak menunda."},
+   {"title": "Energi tinggi", "desc": "Semangatmu membuat suasana hidup."}
+  ],
+  "traits": {"visi": 45, "empati": 50, "logika": 75, "ketelitian": 40, "kepemimpinan": 80, "kreativitas": 65, "spontanitas": 95, "sosial": 90},
+  "functions": [
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Mesin utamamu: hadir penuh di saat ini dan bereaksi cepat pada peluang."},
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Logika praktis untuk menganalisis situasi dengan cepat."},
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Membantumu membaca orang dan memikat mereka."},
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Sisi paling menantang: perencanaan jangka panjang dan makna tersembunyi."}
+  ],
+  "work": {
+   "style": "Kamu bersinar di lingkungan yang cepat, kompetitif, dan penuh aksi. Kamu hebat dalam negosiasi, penjualan, dan krisis.",
+   "ideal": ["Lingkungan dinamis dan cepat", "Hasil yang langsung terlihat", "Kebebasan bergerak", "Tantangan kompetitif"],
+   "avoid": ["Pekerjaan di belakang meja seharian", "Rapat teori tanpa aksi", "Aturan yang memperlambat"]
+  },
+  "careers": [
+   {"title": "Sales atau business development", "why": "Karisma dan keberanianmu menutup kesepakatan."},
+   {"title": "Wirausaha", "why": "Kamu berani mengambil peluang yang orang lain lewatkan."},
+   {"title": "Polisi atau tentara", "why": "Kamu sigap dan tangguh di lapangan."},
+   {"title": "Atlet profesional", "why": "Refleks dan semangat kompetitifmu luar biasa."},
+   {"title": "Paramedis atau dokter IGD", "why": "Kamu tenang dan cepat dalam keadaan darurat."},
+   {"title": "Negosiator atau broker", "why": "Kamu membaca lawan bicara dengan tajam."},
+   {"title": "Event dan travel organizer", "why": "Kamu menghidupkan pengalaman bagi banyak orang."},
+   {"title": "Jurnalis lapangan", "why": "Kamu berada di tempat kejadian saat semuanya terjadi."}
+  ],
+  "famous": [
+   {"name": "Ernest Hemingway", "kind": "nyata", "why": "Penulis petualang yang menjalani hidup penuh aksi."},
+   {"name": "Madonna", "kind": "nyata", "why": "Berani, provokatif, dan selalu menemukan cara baru untuk bersinar."},
+   {"name": "Muhammad Ali", "kind": "nyata", "why": "Juara karismatik yang berani di dalam dan di luar ring."},
+   {"name": "Theodore Roosevelt", "kind": "nyata", "why": "Presiden petualang yang penuh energi dan aksi."},
+   {"name": "Eddie Murphy", "kind": "nyata", "why": "Spontan, lucu, dan penuh energi di panggung."},
+   {"name": "Katsuki Bakugo", "kind": "anime", "why": "Kompetitif, berani, dan tidak pernah mundur."},
+   {"name": "Eren Yeager", "kind": "anime", "why": "Bergerak berdasarkan tekad dan keberanian membara."},
+   {"name": "Gintoki Sakata", "kind": "anime", "why": "Santai, spontan, tetapi sangat tangguh saat dibutuhkan."},
+   {"name": "Han Solo", "kind": "fiksi", "why": "Pemberani yang selalu menemukan jalan keluar di detik terakhir."},
+   {"name": "Thor", "kind": "fiksi", "why": "Penuh energi, berani, dan suka terjun langsung ke medan laga."}
+  ],
+  "love": "Kamu pasangan yang seru, spontan, dan penuh kejutan. Kamu menunjukkan cinta lewat pengalaman bersama dan perlindungan.",
+  "friendship": "Kamu teman yang selalu mengajak petualangan, menghidupkan pesta, dan membela temanmu tanpa ragu.",
+  "compatible": [
+   {"type": "ISFJ", "why": "Kehangatan dan kestabilan mereka menjadi tempatmu pulang."},
+   {"type": "ISTJ", "why": "Mereka menjaga detail yang sering kamu lewatkan."},
+   {"type": "ESFP", "why": "Sama-sama penuh energi dan cinta petualangan."}
+  ],
+  "blindspots": [
+   {"title": "Terburu-buru", "tip": "Ambil jeda lima detik sebelum keputusan besar."},
+   {"title": "Mengabaikan rencana jangka panjang", "tip": "Tetapkan satu tujuan besar untuk tahun ini."},
+   {"title": "Kurang sabar", "tip": "Beberapa hal berharga butuh waktu untuk tumbuh."},
+   {"title": "Kurang peka pada perasaan", "tip": "Tanyakan kabar orang lain sebelum langsung ke urusan."}
+  ],
+  "stress": "Saat tertekan, kamu bisa terlalu memikirkan makna hidup atau firasat buruk. Kembali ke aktivitas fisik dan orang-orang terdekat.",
+  "growth": ["Buat rencana keuangan dan karier jangka panjang", "Pertimbangkan konsekuensi sebelum bertindak", "Latih kesabaran", "Dengarkan sebelum bereaksi"],
+  "funfacts": ["ESTP sering menjadi pusat perhatian di pesta.", "ESTP belajar paling baik lewat praktik langsung.", "Banyak pengusaha dan atlet sukses dikaitkan dengan tipe ESTP."]
+ },
+ "ESFP": {
+  "nickname": "Sang Penghibur", "group": "penjelajah", "icon": "PartyPopper", "accent": ["#c2296b", "#ff7fb4"], "population": 8.5,
+  "tagline": "Bintang yang membuat setiap hari terasa seperti perayaan.",
+  "hero": "Kamu membawa cahaya ke mana pun kamu pergi. Tawamu menular, energimu menghidupkan ruangan, dan kamu punya bakat langka untuk membuat orang lupa pada masalahnya. Kamu menikmati hidup dengan sepenuh hati, dan kamu mengajak semua orang ikut merasakannya. Di balik keceriaanmu ada kepedulian yang tulus; kamu orang pertama yang menghibur teman yang sedang sedih. Hidup bersamamu tidak pernah membosankan.",
+  "motto": "Hidup hanya sekali; buat setiap momennya berarti.",
+  "superpowers": [
+   {"title": "Penghibur alami", "desc": "Kamu membuat orang tertawa dan merasa bahagia."},
+   {"title": "Hidup sepenuhnya", "desc": "Kamu menikmati setiap momen dengan antusiasme penuh."},
+   {"title": "Peka pada orang lain", "desc": "Kamu tahu kapan temanmu butuh dihibur."},
+   {"title": "Spontan dan adaptif", "desc": "Kamu bisa menikmati situasi apa pun yang datang."},
+   {"title": "Murah hati", "desc": "Kamu senang berbagi waktu, tawa, dan rezeki."}
+  ],
+  "traits": {"visi": 40, "empati": 80, "logika": 45, "ketelitian": 35, "kepemimpinan": 60, "kreativitas": 80, "spontanitas": 98, "sosial": 98},
+  "functions": [
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Mesin utamamu: menikmati dan menghidupkan momen saat ini."},
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Nilai pribadi yang tulus dan kepedulian yang dalam."},
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Membantumu mengatur hal praktis ketika dibutuhkan."},
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Sisi paling menantang: perencanaan jangka panjang dan refleksi mendalam."}
+  ],
+  "work": {
+   "style": "Kamu bersinar dalam pekerjaan yang melibatkan orang, aksi, dan kreativitas. Kamu menghidupkan tim dan membuat pelanggan senang.",
+   "ideal": ["Banyak interaksi dengan orang", "Lingkungan yang menyenangkan", "Variasi kegiatan", "Hasil yang langsung terlihat"],
+   "avoid": ["Pekerjaan sendirian dan monoton", "Analisis teori yang panjang", "Suasana kerja yang kaku"]
+  },
+  "careers": [
+   {"title": "Entertainer, aktor, atau penyanyi", "why": "Kamu terlahir untuk panggung."},
+   {"title": "MC atau presenter", "why": "Kamu menghidupkan acara dengan energi dan spontanitas."},
+   {"title": "Event planner", "why": "Kamu menciptakan pengalaman yang menyenangkan."},
+   {"title": "Sales atau customer relations", "why": "Kamu ramah dan mudah disukai."},
+   {"title": "Pemandu wisata", "why": "Kamu membuat setiap perjalanan seru dan berkesan."},
+   {"title": "Guru TK atau pendidik anak", "why": "Kamu membuat belajar terasa seperti bermain."},
+   {"title": "Content creator", "why": "Kepribadianmu yang ceria menarik banyak penonton."},
+   {"title": "Fashion stylist atau makeup artist", "why": "Kamu punya selera gaya dan membuat orang tampil percaya diri."}
+  ],
+  "famous": [
+   {"name": "Marilyn Monroe", "kind": "nyata", "why": "Bintang yang memancarkan pesona di setiap penampilan."},
+   {"name": "Elvis Presley", "kind": "nyata", "why": "Sang Raja Rock and Roll yang menghidupkan panggung."},
+   {"name": "Freddie Mercury", "kind": "nyata", "why": "Penampil legendaris dengan energi panggung tak tertandingi."},
+   {"name": "Jamie Oliver", "kind": "nyata", "why": "Koki ceria yang membuat memasak terasa menyenangkan."},
+   {"name": "Adele", "kind": "nyata", "why": "Hangat, lucu, dan tulus dalam setiap penampilan."},
+   {"name": "Monkey D. Luffy", "kind": "anime", "why": "Ceria, bebas, dan rela melakukan apa pun demi teman-temannya."},
+   {"name": "Son Goku", "kind": "anime", "why": "Polos, penuh semangat, dan selalu menikmati tantangan."},
+   {"name": "Gon Freecss", "kind": "anime", "why": "Ceria, tulus, dan bertindak mengikuti hatinya."},
+   {"name": "Natsu Dragneel", "kind": "anime", "why": "Penuh semangat dan sangat setia pada guild-nya."},
+   {"name": "Olaf (Frozen)", "kind": "fiksi", "why": "Ceria, polos, dan membuat semua orang tersenyum."}
+  ],
+  "love": "Kamu pasangan yang hangat, romantis, dan penuh kejutan menyenangkan. Kamu menunjukkan cinta lewat waktu berkualitas dan pengalaman seru bersama.",
+  "friendship": "Kamu teman yang membuat setiap pertemuan seru, selalu mengajak jalan-jalan, dan menghibur saat temanmu sedih.",
+  "compatible": [
+   {"type": "ISTJ", "why": "Kestabilan mereka menjadi jangkar bagi energimu."},
+   {"type": "ISFJ", "why": "Kehangatan mereka membuatmu merasa aman."},
+   {"type": "ESTP", "why": "Sama-sama penuh aksi dan cinta petualangan."}
+  ],
+  "blindspots": [
+   {"title": "Menghindari masalah serius", "tip": "Hadapi masalah sejak kecil sebelum membesar."},
+   {"title": "Kurang perencanaan", "tip": "Sisihkan sedikit waktu setiap minggu untuk merencanakan."},
+   {"title": "Mudah bosan", "tip": "Cari cara membuat tugas rutin lebih menyenangkan."},
+   {"title": "Impulsif soal uang", "tip": "Tunggu 24 jam sebelum membeli barang yang tidak direncanakan."}
+  ],
+  "stress": "Saat tertekan, kamu bisa merasa masa depan suram dan semua terasa tidak berarti. Kembali bersama orang-orang yang kamu sayangi dan lakukan hal yang membuatmu bahagia.",
+  "growth": ["Buat tujuan jangka panjang yang konkret", "Kelola keuangan dengan anggaran sederhana", "Hadapi konflik dengan jujur", "Luangkan waktu untuk refleksi"],
+  "funfacts": ["ESFP sering menjadi \"badut kelas\" yang disukai semua orang.", "ESFP belajar paling baik lewat pengalaman langsung.", "Banyak penghibur terkenal dikaitkan dengan tipe ESFP."]
+ }
+}

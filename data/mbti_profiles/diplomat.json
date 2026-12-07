@@ -1,0 +1,254 @@
+{
+ "INFJ": {
+  "nickname": "Sang Advokat", "group": "diplomat", "icon": "Feather", "accent": ["#13785c", "#4fd1a5"], "population": 1.5,
+  "tagline": "Jiwa tenang yang melihat jauh ke depan, dan diam-diam mengubah dunia.",
+  "hero": "Kamu termasuk tipe paling langka di dunia, dan itu terasa. Kamu bisa membaca suasana sebelum orang lain sadar ada yang berubah, memahami luka seseorang tanpa perlu diceritakan, dan melihat ke mana sebuah keputusan akan bermuara bertahun-tahun kemudian. Kamu tidak mengejar sorotan. Yang kamu kejar adalah makna. Ketika kamu percaya pada sesuatu, kamu rela menanggung beban paling berat agar orang lain bisa hidup lebih baik. Dunia butuh lebih banyak orang sepertimu.",
+  "motto": "Aku tidak perlu dipahami semua orang, asal aku tahu untuk apa aku berjuang.",
+  "superpowers": [
+   {"title": "Membaca isi hati", "desc": "Kamu menangkap emosi, niat, dan kebutuhan yang tidak diucapkan. Orang sering heran bagaimana kamu bisa tahu."},
+   {"title": "Visi jangka panjang", "desc": "Kamu melihat pola dan konsekuensi jauh sebelum terjadi. Firasatmu sering kali terbukti benar."},
+   {"title": "Rela berkorban demi tujuan besar", "desc": "Kamu sanggup menahan ego, rasa sakit, bahkan disalahpahami, demi kebaikan yang lebih luas."},
+   {"title": "Penasihat yang dalam", "desc": "Nasihatmu tidak dangkal. Kamu menyentuh akar masalah dan memberi arah yang mengubah hidup orang."},
+   {"title": "Teguh pada prinsip", "desc": "Kamu lembut di luar tetapi sangat kokoh di dalam. Kalau sudah menyangkut nilai, kamu tidak bisa dibeli."}
+  ],
+  "traits": {"visi": 95, "empati": 95, "logika": 70, "ketelitian": 65, "kepemimpinan": 70, "kreativitas": 85, "spontanitas": 30, "sosial": 55},
+  "functions": [
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Mesin utamamu: merangkai potongan informasi menjadi gambaran besar dan menangkap arah masa depan."},
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Kepekaan pada harmoni dan kebutuhan orang lain; kamu menimbang dampak keputusan pada semua pihak."},
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Logika batin yang menguji apakah idemu masuk akal dan konsisten."},
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Sisi yang paling sulit: hadir penuh di saat ini dan menikmati hal-hal fisik. Saat stres, kadang muncul sebagai pelarian berlebihan."}
+  ],
+  "work": {
+   "style": "Kamu bekerja paling baik ketika pekerjaanmu punya makna. Kamu teliti merencanakan, peka pada dinamika tim, dan sering menjadi orang yang diam-diam menjaga semangat semua orang.",
+   "ideal": ["Misi organisasi yang jelas dan bernilai", "Ruang untuk berpikir tenang dan fokus", "Atasan yang menghargai ide, bukan sekadar kecepatan", "Kesempatan membantu orang secara nyata"],
+   "avoid": ["Budaya kerja penuh politik dan kepura-puraan", "Target angka tanpa tujuan yang jelas", "Lingkungan bising yang menuntut basa-basi terus-menerus"]
+  },
+  "careers": [
+   {"title": "Psikolog atau konselor", "why": "Kemampuanmu memahami luka batin dan memberi arah membuat orang merasa benar-benar didengar."},
+   {"title": "Penulis atau editor", "why": "Kamu bisa menyampaikan gagasan yang dalam dengan kata-kata yang menyentuh."},
+   {"title": "Guru atau dosen", "why": "Kamu melihat potensi murid yang belum terlihat orang lain dan sabar menumbuhkannya."},
+   {"title": "Pekerja sosial atau aktivis LSM", "why": "Dorongan untuk memperbaiki ketidakadilan adalah bahan bakar terbesarmu."},
+   {"title": "Analis kebijakan publik (ASN)", "why": "Visi jangka panjang dan empati membuatmu merancang kebijakan yang adil dan berdampak."},
+   {"title": "HR atau pengembangan SDM", "why": "Kamu tahu siapa cocok di mana, dan bagaimana membuat orang tumbuh."},
+   {"title": "Desainer UX atau peneliti pengguna", "why": "Kamu memahami kebutuhan tersembunyi pengguna lebih baik daripada mereka sendiri."},
+   {"title": "Dokter atau tenaga kesehatan", "why": "Ketelitian dan kepedulianmu sangat berarti bagi pasien yang sedang rapuh."}
+  ],
+  "famous": [
+   {"name": "Nelson Mandela", "kind": "nyata", "why": "27 tahun dipenjara, lalu memilih memaafkan demi persatuan bangsanya."},
+   {"name": "Martin Luther King Jr.", "kind": "nyata", "why": "Visi tentang kesetaraan yang ia perjuangkan dengan damai hingga akhir hayat."},
+   {"name": "Mahatma Gandhi", "kind": "nyata", "why": "Mengubah sejarah dengan keteguhan prinsip dan pengorbanan diri."},
+   {"name": "R.A. Kartini", "kind": "nyata", "why": "Melihat masa depan perempuan Indonesia jauh sebelum zamannya, lewat tulisan yang dalam."},
+   {"name": "Carl Jung", "kind": "nyata", "why": "Menyelami jiwa manusia dan melahirkan teori tipe kepribadian itu sendiri."},
+   {"name": "Morgan Freeman", "kind": "nyata", "why": "Tenang, bijak, dan karismatik tanpa perlu berisik."},
+   {"name": "Uchiha Itachi", "kind": "anime", "why": "Menanggung kebencian dunia dan adiknya sendiri demi melindungi desa dan orang yang ia cintai."},
+   {"name": "Aragorn", "kind": "fiksi", "why": "Pemimpin rendah hati yang memikul takdir besar demi orang lain."},
+   {"name": "Albus Dumbledore", "kind": "fiksi", "why": "Melihat rencana bertahun-tahun ke depan dan percaya pada kebaikan dalam diri orang."},
+   {"name": "Atticus Finch", "kind": "fiksi", "why": "Membela kebenaran walau seluruh kota menentangnya."}
+  ],
+  "love": "Dalam cinta kamu mencari kedalaman, bukan sekadar kesenangan. Kamu setia, penuh perhatian, dan mengingat hal-hal kecil yang membuat pasanganmu merasa istimewa. Kamu butuh pasangan yang mau bicara dari hati ke hati.",
+  "friendship": "Lingkar pertemananmu kecil tetapi sangat dalam. Teman-temanmu tahu bahwa kamu adalah tempat paling aman untuk bercerita.",
+  "compatible": [
+   {"type": "ENFP", "why": "Antusiasme mereka menghidupkan sisi ceriamu, dan kamu memberi mereka arah."},
+   {"type": "ENTP", "why": "Diskusi ide tanpa ujung yang membuatmu merasa tertantang dan dipahami."},
+   {"type": "INFP", "why": "Sama-sama idealis; saling memahami tanpa banyak kata."}
+  ],
+  "blindspots": [
+   {"title": "Memendam terlalu lama", "tip": "Ceritakan kegelisahanmu sebelum menumpuk. Orang terdekat ingin membantumu juga."},
+   {"title": "Perfeksionis soal makna", "tip": "Tidak semua hal harus sempurna dan bermakna besar. Langkah kecil tetap berarti."},
+   {"title": "Menutup pintu tiba-tiba", "tip": "Sebelum memutus hubungan, coba sampaikan apa yang menyakitimu."},
+   {"title": "Lupa merawat diri", "tip": "Kamu sibuk menolong orang lain. Jadwalkan waktu untuk dirimu sendiri tanpa rasa bersalah."}
+  ],
+  "stress": "Saat kelelahan, kamu bisa menarik diri total atau tiba-tiba melampiaskan lewat makan, belanja, atau tontonan berlebihan. Itu tanda kamu butuh istirahat, bukan tanda kamu lemah.",
+  "growth": ["Latih diri mengatakan \"tidak\" tanpa rasa bersalah", "Ubah visi besarmu menjadi langkah konkret minggu ini", "Nikmati hal-hal sederhana: olahraga, alam, makanan enak", "Terima bahwa tidak semua orang harus memahamimu"],
+  "funfacts": ["INFJ sering disebut tipe paling langka, sekitar 1–2% populasi.", "Banyak INFJ mengaku sering \"tahu\" sesuatu akan terjadi tanpa bisa menjelaskan alasannya.", "INFJ dikenal sebagai introvert yang bisa tampak sangat hangat dan ramah, sampai baterai sosialnya habis."]
+ },
+ "INFP": {
+  "nickname": "Sang Mediator", "group": "diplomat", "icon": "Flower2", "accent": ["#287a35", "#7dd88a"], "population": 4.4,
+  "tagline": "Hati yang paling tulus, dengan dunia batin seluas semesta.",
+  "hero": "Kamu punya sesuatu yang langka di zaman serba cepat ini: hati yang benar-benar tulus. Kamu bisa melihat keindahan di tempat yang dilewatkan orang lain, merasakan cerita di balik wajah orang asing, dan memegang nilai-nilaimu dengan setia walau tidak ada yang melihat. Dunia batinmu kaya dengan imajinasi, mimpi, dan kepekaan. Ketika kamu menemukan sesuatu yang kamu cintai, kamu akan mencurahkan seluruh jiwamu ke sana, dan hasilnya sering menyentuh banyak orang.",
+  "motto": "Jadilah dirimu sendiri; dunia sudah punya terlalu banyak salinan.",
+  "superpowers": [
+   {"title": "Empati yang tulus", "desc": "Kamu memahami perasaan orang tanpa menghakimi. Di dekatmu, orang merasa boleh menjadi diri sendiri."},
+   {"title": "Imajinasi tanpa batas", "desc": "Kamu bisa menciptakan dunia, cerita, dan ide yang tidak terpikirkan orang lain."},
+   {"title": "Kompas moral kuat", "desc": "Kamu tahu apa yang benar bagimu, dan tetap setia pada itu meski harus berjalan sendirian."},
+   {"title": "Bakat kata dan seni", "desc": "Kamu mampu mengubah perasaan menjadi tulisan, musik, atau karya yang menyentuh hati."},
+   {"title": "Melihat kebaikan dalam diri orang", "desc": "Kamu percaya setiap orang punya sisi baik, dan kepercayaan itu sering membuat mereka berubah."}
+  ],
+  "traits": {"visi": 80, "empati": 95, "logika": 55, "ketelitian": 45, "kepemimpinan": 45, "kreativitas": 95, "spontanitas": 65, "sosial": 45},
+  "functions": [
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Inti dirimu: sistem nilai pribadi yang dalam dan autentik, yang menjadi kompas setiap keputusan."},
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Membuka kemungkinan baru, menghubungkan ide-ide, dan membuatmu penuh inspirasi."},
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Menyimpan kenangan dan pengalaman yang berharga; kamu cenderung sentimental."},
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Sisi yang paling menantang: mengatur, menetapkan target, dan memutuskan dengan dingin. Bisa dilatih seiring waktu."}
+  ],
+  "work": {
+   "style": "Kamu bekerja dengan sepenuh hati ketika pekerjaan itu sejalan dengan nilaimu. Kamu kreatif, setia pada kualitas, dan membawa kemanusiaan ke tempat kerja.",
+   "ideal": ["Pekerjaan yang punya makna pribadi", "Kebebasan berkreasi", "Tim yang suportif dan tidak saling menjatuhkan", "Jadwal yang cukup fleksibel"],
+   "avoid": ["Pekerjaan yang bertentangan dengan nilai moralmu", "Kompetisi keras dan saling sikut", "Rutinitas kaku tanpa ruang ide"]
+  },
+  "careers": [
+   {"title": "Penulis, penyair, atau penulis skenario", "why": "Dunia batinmu yang kaya adalah tambang cerita yang tidak ada habisnya."},
+   {"title": "Desainer grafis atau ilustrator", "why": "Kamu menerjemahkan perasaan menjadi visual yang punya jiwa."},
+   {"title": "Psikolog atau konselor", "why": "Empati tulusmu membuat orang berani membuka diri."},
+   {"title": "Guru seni atau bahasa", "why": "Kamu menyalakan imajinasi murid dan menghargai keunikan tiap anak."},
+   {"title": "Penerjemah", "why": "Kepekaanmu pada makna dan nuansa kata sangat berharga."},
+   {"title": "Musisi atau komposer", "why": "Kamu mengekspresikan hal yang tidak bisa diucapkan lewat nada."},
+   {"title": "Pekerja kemanusiaan", "why": "Kamu ingin hidupmu meninggalkan dunia sedikit lebih baik."},
+   {"title": "Content creator atau penulis konten", "why": "Kamu punya suara yang autentik, dan audiens bisa merasakannya."}
+  ],
+  "famous": [
+   {"name": "William Shakespeare", "kind": "nyata", "why": "Menulis tentang jiwa manusia dengan kedalaman yang masih dibaca 400 tahun kemudian."},
+   {"name": "J.R.R. Tolkien", "kind": "nyata", "why": "Menciptakan satu dunia lengkap dari imajinasinya."},
+   {"name": "Vincent van Gogh", "kind": "nyata", "why": "Melukis dengan seluruh perasaannya, dan kini dikagumi dunia."},
+   {"name": "Audrey Hepburn", "kind": "nyata", "why": "Ikon keanggunan yang mengabdikan diri untuk anak-anak lewat UNICEF."},
+   {"name": "Chairil Anwar", "kind": "nyata", "why": "Penyair yang hidup sepenuhnya menurut nilainya sendiri."},
+   {"name": "Johnny Depp", "kind": "nyata", "why": "Selalu memilih peran yang unik dan berbeda dari arus utama."},
+   {"name": "Frodo Baggins", "kind": "fiksi", "why": "Hobbit kecil yang memikul beban terbesar karena hatinya paling murni."},
+   {"name": "Luna Lovegood", "kind": "fiksi", "why": "Tetap menjadi diri sendiri walau dianggap aneh oleh semua orang."},
+   {"name": "Armin Arlert", "kind": "anime", "why": "Lembut, penuh empati, dan percaya pada dialog daripada kekerasan."},
+   {"name": "Shinji Ikari", "kind": "anime", "why": "Rapuh dan sangat perasa, namun akhirnya berani menghadapi dunia."}
+  ],
+  "love": "Kamu mencintai dengan sepenuh jiwa dan idealis. Kamu mencari pasangan yang menerima dirimu apa adanya dan mau tumbuh bersama. Bagimu, cinta adalah tentang kesetiaan dan keintiman batin.",
+  "friendship": "Kamu teman yang penuh pengertian dan tidak menghakimi. Teman-temanmu tahu kamu akan selalu ada, dan kamu mengingat hal-hal yang berarti bagi mereka.",
+  "compatible": [
+   {"type": "ENFJ", "why": "Kehangatan dan arah mereka membantu mimpimu menjadi nyata."},
+   {"type": "ENTJ", "why": "Mereka mengubah idemu menjadi rencana; kamu melembutkan sisi keras mereka."},
+   {"type": "INFJ", "why": "Sama-sama dalam dan idealis, saling memahami tanpa perlu banyak menjelaskan."}
+  ],
+  "blindspots": [
+   {"title": "Terlalu keras pada diri sendiri", "tip": "Perlakukan dirimu selembut caramu memperlakukan orang lain."},
+   {"title": "Menunda karena menunggu mood", "tip": "Mulai saja 10 menit. Inspirasi sering datang setelah mulai, bukan sebelumnya."},
+   {"title": "Menghindari konflik", "tip": "Menyampaikan ketidaksetujuan dengan jujur adalah bentuk kepedulian juga."},
+   {"title": "Idealisme yang menjauh dari realita", "tip": "Pecah mimpi besarmu menjadi target kecil yang bisa dicentang."}
+  ],
+  "stress": "Saat tertekan, kamu bisa menjadi sangat kritis, dingin, atau terobsesi membereskan hal-hal kecil secara kaku. Ambil jeda, menulis jurnal, atau bicara dengan orang yang kamu percaya.",
+  "growth": ["Buat sistem sederhana untuk menyelesaikan tugas", "Rayakan karya yang selesai, bukan hanya yang sempurna", "Berani tunjukkan karyamu ke orang lain", "Jaga lingkaran pertemanan yang menguatkanmu"],
+  "funfacts": ["Banyak penulis dan seniman besar dunia sering dikaitkan dengan tipe INFP.", "INFP sering punya \"dunia rahasia\" di kepalanya sejak kecil.", "Walau tampak tenang, INFP bisa sangat keras kepala bila nilai mereka diinjak."]
+ },
+ "ENFJ": {
+  "nickname": "Sang Protagonis", "group": "diplomat", "icon": "Sun", "accent": ["#0c7676", "#4fd3d3"], "population": 2.5,
+  "tagline": "Pemimpin hangat yang membuat setiap orang merasa bisa jadi versi terbaiknya.",
+  "hero": "Kamu adalah orang yang membuat orang lain percaya pada dirinya sendiri. Begitu kamu masuk ruangan, suasana berubah: lebih hangat, lebih bersemangat, lebih berani. Kamu melihat potensi dalam diri setiap orang dan tidak bisa diam sebelum membantu mereka mencapainya. Kata-katamu menggerakkan, kehadiranmu menyatukan. Banyak pemimpin besar dunia memiliki apa yang kamu miliki: karisma yang lahir dari kepedulian yang tulus.",
+  "motto": "Kita naik bersama, atau tidak sama sekali.",
+  "superpowers": [
+   {"title": "Karisma alami", "desc": "Orang mau mendengarkan dan mengikutimu karena mereka merasa kamu benar-benar peduli."},
+   {"title": "Menumbuhkan orang lain", "desc": "Kamu melihat potensi tersembunyi dan tahu cara menyalakannya."},
+   {"title": "Komunikator ulung", "desc": "Kamu tahu kata yang tepat untuk menghibur, memotivasi, atau menyatukan kelompok."},
+   {"title": "Perekat tim", "desc": "Kamu membaca dinamika kelompok dan membuat semua orang merasa dilibatkan."},
+   {"title": "Penggerak perubahan", "desc": "Kamu mengubah ide baik menjadi gerakan nyata yang diikuti banyak orang."}
+  ],
+  "traits": {"visi": 85, "empati": 95, "logika": 60, "ketelitian": 65, "kepemimpinan": 95, "kreativitas": 75, "spontanitas": 45, "sosial": 95},
+  "functions": [
+   {"code": "Fe", "name": "Perasaan ekstrovert", "desc": "Kekuatan utamamu: merasakan dan mengarahkan emosi kelompok menuju harmoni dan tujuan bersama."},
+   {"code": "Ni", "name": "Intuisi introvert", "desc": "Memberimu visi tentang siapa seseorang bisa menjadi dan ke mana kelompok harus melangkah."},
+   {"code": "Se", "name": "Sensasi ekstrovert", "desc": "Membuatmu hadir, responsif, dan menikmati momen bersama orang lain."},
+   {"code": "Ti", "name": "Berpikir introvert", "desc": "Sisi paling lemah: analisis dingin yang tidak memedulikan perasaan. Saat stres bisa muncul sebagai kritik tajam pada diri sendiri."}
+  ],
+  "work": {
+   "style": "Kamu pemimpin alami yang memimpin dengan teladan dan empati. Kamu suka membangun tim, membimbing orang, dan mengubah visi menjadi aksi bersama.",
+   "ideal": ["Peran yang melibatkan banyak orang", "Organisasi dengan misi sosial", "Kesempatan memimpin atau membimbing", "Budaya kerja yang menghargai kerja sama"],
+   "avoid": ["Pekerjaan sendirian dan terisolasi", "Lingkungan sinis dan saling menjatuhkan", "Tugas tanpa dampak bagi manusia"]
+  },
+  "careers": [
+   {"title": "Guru, dosen, atau trainer", "why": "Kamu tidak hanya mengajar, tetapi juga menyalakan semangat belajar."},
+   {"title": "Manajer SDM atau people development", "why": "Kamu tahu cara membuat orang berkembang dan bertahan."},
+   {"title": "Pemimpin organisasi atau politisi", "why": "Kamu mampu menyatukan orang dengan berbagai latar di bawah satu visi."},
+   {"title": "Coach atau motivator", "why": "Kamu membuat orang percaya bahwa mereka bisa lebih."},
+   {"title": "Humas atau komunikasi publik", "why": "Kamu tahu cara membangun hubungan dan kepercayaan."},
+   {"title": "Konselor atau psikolog", "why": "Empatimu dipadukan dengan kemampuan mengarahkan solusi."},
+   {"title": "Event organizer", "why": "Kamu menghidupkan acara dan membuat semua orang merasa terlibat."},
+   {"title": "Penyuluh atau pendamping masyarakat (ASN)", "why": "Kamu mampu menggerakkan warga untuk berubah ke arah yang lebih baik."}
+  ],
+  "famous": [
+   {"name": "Barack Obama", "kind": "nyata", "why": "Orator yang menyatukan dan menginspirasi jutaan orang."},
+   {"name": "Oprah Winfrey", "kind": "nyata", "why": "Membuat jutaan orang merasa didengar dan berani bermimpi."},
+   {"name": "Soekarno", "kind": "nyata", "why": "Pidatonya membakar semangat dan menyatukan bangsa yang beragam."},
+   {"name": "Ki Hajar Dewantara", "kind": "nyata", "why": "\"Ing ngarsa sung tuladha\": memimpin dengan teladan dan mendidik dengan hati."},
+   {"name": "Malala Yousafzai", "kind": "nyata", "why": "Berani bersuara demi pendidikan anak perempuan di seluruh dunia."},
+   {"name": "All Might", "kind": "anime", "why": "Simbol harapan yang membuat semua orang merasa aman dan berani."},
+   {"name": "Kyojuro Rengoku", "kind": "anime", "why": "\"Kobarkan hatimu\": menyalakan semangat juniornya sampai akhir."},
+   {"name": "Tanjiro Kamado", "kind": "anime", "why": "Empati luar biasa bahkan pada musuhnya, dan selalu menguatkan teman-temannya."},
+   {"name": "Professor X", "kind": "fiksi", "why": "Membimbing mereka yang dianggap berbeda menjadi pahlawan."},
+   {"name": "Mufasa", "kind": "fiksi", "why": "Raja bijak yang mengajarkan tanggung jawab dan lingkaran kehidupan."}
+  ],
+  "love": "Kamu pasangan yang hangat, setia, dan suportif. Kamu sangat peduli pada kebahagiaan pasanganmu, kadang sampai lupa pada kebutuhanmu sendiri. Kamu butuh pasangan yang juga menunjukkan apresiasi.",
+  "friendship": "Kamu teman yang selalu ingat ulang tahun, selalu datang saat dibutuhkan, dan selalu mendorong temanmu maju.",
+  "compatible": [
+   {"type": "INFP", "why": "Kamu membantu mimpi mereka terwujud; mereka mengingatkanmu pada keaslian diri."},
+   {"type": "ISFP", "why": "Ketulusan mereka menenangkanmu, dan kamu memberi mereka keberanian."},
+   {"type": "INTJ", "why": "Visi strategis mereka melengkapi kemampuanmu menggerakkan orang."}
+  ],
+  "blindspots": [
+   {"title": "Terlalu ingin menyenangkan semua orang", "tip": "Kamu tidak harus disukai semua orang untuk menjadi pemimpin yang baik."},
+   {"title": "Lupa kebutuhan sendiri", "tip": "Isi gelasmu sendiri dulu; kamu tidak bisa menuang dari gelas kosong."},
+   {"title": "Sensitif pada kritik", "tip": "Pisahkan kritik pada pekerjaan dari penilaian pada dirimu."},
+   {"title": "Terlalu ikut campur", "tip": "Kadang cara terbaik membantu adalah membiarkan orang belajar sendiri."}
+  ],
+  "stress": "Saat tertekan, kamu bisa menjadi sangat kritis pada diri sendiri dan menganalisis setiap kesalahan berulang-ulang. Ingat: nilaimu tidak ditentukan oleh satu kegagalan.",
+  "growth": ["Sisihkan waktu sendiri tanpa merasa bersalah", "Latih keputusan berdasarkan data, bukan hanya perasaan kelompok", "Terima bahwa konflik kadang perlu untuk tumbuh", "Delegasikan, dan percayai orang lain"],
+  "funfacts": ["ENFJ sering disebut tipe dengan bakat memimpin paling alami di antara Diplomat.", "Banyak guru favorit sepanjang masa digambarkan memiliki ciri ENFJ.", "ENFJ sering merasakan emosi orang lain seolah-olah emosi mereka sendiri."]
+ },
+ "ENFP": {
+  "nickname": "Sang Juru Kampanye", "group": "diplomat", "icon": "Sparkles", "accent": ["#4d7f12", "#a7dc5c"], "population": 8.1,
+  "tagline": "Energi penuh warna yang membuat hidup terasa seperti petualangan.",
+  "hero": "Kamu adalah percikan api di setiap ruangan. Antusiasmemu menular, idemu tidak ada habisnya, dan kamu punya bakat langka untuk membuat orang asing merasa seperti teman lama. Kamu melihat kemungkinan di mana orang lain melihat jalan buntu. Lebih dari itu, di balik semua keceriaanmu ada hati yang dalam dan tulus yang benar-benar peduli. Kamu tidak sekadar menjalani hidup; kamu merayakannya, dan mengajak semua orang ikut serta.",
+  "motto": "Hidup terlalu singkat untuk dijalani dengan biasa-biasa saja.",
+  "superpowers": [
+   {"title": "Antusiasme menular", "desc": "Semangatmu bisa menghidupkan tim yang paling lesu sekalipun."},
+   {"title": "Pabrik ide", "desc": "Kamu menghubungkan hal-hal yang tampak tidak berhubungan menjadi ide segar."},
+   {"title": "Mudah terhubung dengan siapa saja", "desc": "Kamu membuat orang merasa dilihat dan disukai dalam hitungan menit."},
+   {"title": "Optimisme yang tangguh", "desc": "Kamu bangkit dari kegagalan dan selalu menemukan sisi baiknya."},
+   {"title": "Hati yang tulus", "desc": "Di balik keceriaanmu ada empati dan nilai yang dalam."}
+  ],
+  "traits": {"visi": 85, "empati": 85, "logika": 55, "ketelitian": 35, "kepemimpinan": 70, "kreativitas": 95, "spontanitas": 90, "sosial": 95},
+  "functions": [
+   {"code": "Ne", "name": "Intuisi ekstrovert", "desc": "Mesin utamamu: melihat kemungkinan tak terbatas dan menghubungkan ide dengan cepat."},
+   {"code": "Fi", "name": "Perasaan introvert", "desc": "Nilai pribadi yang dalam; membuatmu autentik dan setia pada apa yang kamu yakini."},
+   {"code": "Te", "name": "Berpikir ekstrovert", "desc": "Membantumu mengatur ide menjadi rencana dan tindakan."},
+   {"code": "Si", "name": "Sensasi introvert", "desc": "Sisi paling sulit: rutinitas, detail, dan konsistensi. Bisa dilatih dengan sistem sederhana."}
+  ],
+  "work": {
+   "style": "Kamu bersinar di lingkungan yang dinamis dan kreatif. Kamu hebat dalam memulai, mengajak orang, dan menemukan pendekatan baru.",
+   "ideal": ["Variasi tugas dan proyek baru", "Kebebasan bereksperimen", "Banyak interaksi dengan orang", "Tim yang menghargai ide"],
+   "avoid": ["Rutinitas monoton dan birokrasi berlebihan", "Atasan yang mengatur setiap detail", "Pekerjaan tanpa interaksi manusia"]
+  },
+  "careers": [
+   {"title": "Marketing atau brand strategist", "why": "Kamu tahu cara membuat orang jatuh cinta pada sebuah ide."},
+   {"title": "Jurnalis atau presenter", "why": "Rasa ingin tahu dan kemampuanmu berkomunikasi membuat cerita hidup."},
+   {"title": "Founder startup atau wirausaha", "why": "Kamu berani memulai dan mengajak orang percaya pada visimu."},
+   {"title": "Content creator", "why": "Kepribadianmu yang autentik dan energik menarik audiens."},
+   {"title": "Konselor karier atau coach", "why": "Kamu membantu orang melihat kemungkinan baru dalam hidup mereka."},
+   {"title": "Desainer kreatif atau art director", "why": "Imajinasimu menghasilkan konsep yang segar."},
+   {"title": "Aktor, penyiar, atau MC", "why": "Kamu menghidupkan panggung dan membuat penonton terlibat."},
+   {"title": "Hubungan masyarakat", "why": "Kamu membangun jejaring dengan alami dan tulus."}
+  ],
+  "famous": [
+   {"name": "Robin Williams", "kind": "nyata", "why": "Energi dan humornya membuat dunia tertawa, dengan hati yang sangat lembut."},
+   {"name": "Walt Disney", "kind": "nyata", "why": "Mengubah imajinasi menjadi kerajaan hiburan dunia."},
+   {"name": "Will Smith", "kind": "nyata", "why": "Karisma, humor, dan energi yang tidak pernah padam."},
+   {"name": "Robert Downey Jr.", "kind": "nyata", "why": "Karisma unik dan kisah bangkit dari keterpurukan."},
+   {"name": "Gus Dur", "kind": "nyata", "why": "Humoris, terbuka pada semua golongan, dan berani dengan gagasan besar."},
+   {"name": "Naruto Uzumaki", "kind": "anime", "why": "Tidak pernah menyerah dan mampu mengubah musuh menjadi teman."},
+   {"name": "Yuji Itadori", "kind": "anime", "why": "Ceria, tulus, dan selalu memikirkan orang lain."},
+   {"name": "Willy Wonka", "kind": "fiksi", "why": "Imajinasi tanpa batas yang mengubah dunia menjadi ajaib."},
+   {"name": "Peter Pan", "kind": "fiksi", "why": "Jiwa petualang yang menolak kehilangan rasa takjub."},
+   {"name": "Anne Shirley", "kind": "fiksi", "why": "Imajinatif, penuh semangat, dan mencintai hidup."}
+  ],
+  "love": "Kamu romantis, penuh kejutan, dan suka menjelajahi hal baru bersama pasangan. Kamu butuh hubungan yang mendalam dan penuh kebebasan, bukan yang mengekang.",
+  "friendship": "Kamu teman yang selalu punya ide seru, membuat obrolan jadi hidup, dan menyemangati teman untuk mengejar mimpi.",
+  "compatible": [
+   {"type": "INFJ", "why": "Kedalaman mereka memberimu arah; kamu memberi mereka warna."},
+   {"type": "INTJ", "why": "Struktur mereka membantu idemu menjadi kenyataan."},
+   {"type": "ENFJ", "why": "Sama-sama hangat dan bersemangat untuk orang lain."}
+  ],
+  "blindspots": [
+   {"title": "Banyak mulai, sedikit selesai", "tip": "Pilih satu proyek utama dan beri tenggat yang jelas."},
+   {"title": "Mudah terdistraksi", "tip": "Pakai daftar tugas dan teknik fokus 25 menit."},
+   {"title": "Terlalu memikirkan pendapat orang", "tip": "Ingat: keunikanmu adalah kekuatan, bukan kekurangan."},
+   {"title": "Mengabaikan detail", "tip": "Minta bantuan teman yang teliti untuk memeriksa ulang."}
+  ],
+  "stress": "Saat tertekan, kamu bisa terobsesi pada detail kecil, menarik diri, atau merasa semua ide hebatmu tidak berarti. Kembali ke hal yang membuatmu bersemangat, dan istirahatlah.",
+  "growth": ["Bangun kebiasaan kecil yang konsisten", "Selesaikan sebelum memulai yang baru", "Luangkan waktu sendiri untuk mengisi ulang energi", "Ubah ide menjadi rencana tertulis"],
+  "funfacts": ["ENFP sering disebut \"anak anjing golden retriever\" di antara tipe kepribadian karena ramahnya.", "Walau ekstrovert, ENFP butuh waktu sendiri untuk merenung.", "ENFP sering punya banyak hobi yang berganti-ganti."]
+ }
+}

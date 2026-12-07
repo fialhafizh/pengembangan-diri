@@ -1,6 +1,7 @@
 """Validasi hasil ekspor data untuk versi web (GitHub Pages)."""
 import filecmp
 import json
+import re
 import os
 import subprocess
 import sys
@@ -135,3 +136,38 @@ def test_tkp_materi_cards(out):
     cards = json.loads((out / "cpns/materi.json").read_text(encoding="utf-8"))["cards"]
     tkp = [c for c in cards if c["section"] == "TKP"]
     assert len(tkp) == 6 and all(c["points"] and c["keywords"] for c in tkp)
+
+
+MBTI_TYPES = [a + b + c + d for a in "IE" for b in "SN" for c in "TF" for d in "JP"]
+TRAITS = {"visi", "empati", "logika", "ketelitian", "kepemimpinan", "kreativitas", "spontanitas", "sosial"}
+HEX = re.compile(r"^#[0-9a-f]{6}$")
+
+
+def _lum(h):
+    c = [int(h[i:i + 2], 16) / 255 for i in (1, 3, 5)]
+    c = [x / 12.92 if x <= 0.03928 else ((x + 0.055) / 1.055) ** 2.4 for x in c]
+    return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]
+
+
+def _contrast(a, b):
+    x, y = sorted((_lum(a), _lum(b)), reverse=True)
+    return (x + 0.05) / (y + 0.05)
+
+
+def test_mbti_profiles(out):
+    index = json.loads((out / "personality/mbti/index.json").read_text(encoding="utf-8"))
+    assert sorted(index["types"]) == sorted(MBTI_TYPES)
+    assert set(index["groups"]) == {"analis", "diplomat", "penjaga", "penjelajah"}
+    for t in MBTI_TYPES:
+        p = json.loads((out / f"personality/mbti/{t}.json").read_text(encoding="utf-8"))
+        assert p["type"] == t and p["title"] and p["nickname"], t
+        assert len(p["superpowers"]) == 5 and len(p["functions"]) == 4, t
+        assert set(p["traits"]) == TRAITS and all(0 <= v <= 100 for v in p["traits"].values()), t
+        assert len(p["careers"]) >= 8 and all(c["why"] for c in p["careers"]), t
+        assert len(p["famous"]) >= 10 and {f["kind"] for f in p["famous"]} <= {"nyata", "fiksi", "anime"}, t
+        assert all(c["type"] in MBTI_TYPES for c in p["compatible"]), t
+        light, dark = p["accent"]
+        assert HEX.match(light) and HEX.match(dark), t
+        assert _contrast(light, "#ffffff") >= 4.5, (t, "aksen terang kurang kontras")
+        assert _contrast(dark, "#172042") >= 4.5, (t, "aksen gelap kurang kontras")
+        assert index["types"][t]["nickname"] == p["nickname"]

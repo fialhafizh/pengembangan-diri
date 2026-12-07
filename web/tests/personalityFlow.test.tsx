@@ -4,9 +4,14 @@ import { _resetCache } from "../src/lib/data";
 import disc from "../public/data/personality/disc.json";
 import mbti from "../public/data/personality/mbti.json";
 
+const profiles = import.meta.glob("../public/data/personality/mbti/*.json", { eager: true, import: "default" });
+
 beforeEach(() => {
   localStorage.clear(); _resetCache();
-  vi.stubGlobal("fetch", vi.fn(async (url: string) => ({ ok: true, json: async () => (url.includes("mbti") ? mbti : disc) })));
+  vi.stubGlobal("fetch", vi.fn(async (url: string) => {
+    const m = url.match(/personality\/mbti\/(\w+)\.json$/);
+    return { ok: true, json: async () => (m ? profiles[`../public/data/personality/mbti/${m[1]}.json`] : url.includes("mbti") ? mbti : disc) };
+  }));
 });
 afterEach(cleanup);
 

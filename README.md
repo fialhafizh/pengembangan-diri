@@ -8,11 +8,13 @@ Website latihan statis (GitHub Pages) yang bisa dibuka di HP maupun laptop, tanp
 - **Latihan per bidang** (30 soal, mudah sampai sulit, pembahasan setelah tiap jawaban): verbal, numerik, figural, memori, Sejarah & PKN, pengetahuan umum (termasuk tebak bendera), IPA.
 - **Tes IQ** gaya TIU: 35 soal (verbal 12, numerik 12, figural 11) dengan peta kekuatan per domain.
 - **Latihan CPNS (SKD)**:
-  - Simulasi gaya CAT: SKD lengkap (TWK 30 + TIU 35, 60 menit), TWK saja (30 menit), TIU saja (35 menit).
+  - Simulasi gaya CAT: SKD lengkap (TWK 30 + TIU 35 + TKP 45, 100 menit), TWK saja (30 menit), TIU saja (35 menit), TKP saja (40 menit).
   - Pindah nomor bebas, tanda ragu-ragu, dan timer yang tetap berjalan walau halaman dimuat ulang.
-  - Skor benar ×5, dengan ambang batas TWK 65 dan TIU 80.
+  - TWK/TIU: benar ×5; TKP: tiap opsi berbobot 1–5. Ambang batas TWK 65, TIU 80, TKP 166.
+  - Bank TKP ±1.190 soal di enam aspek (pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, anti radikalisme): 36 soal susunan sendiri dengan alasan per opsi, sisanya dari arsip latihan yang bobotnya dibaca dari kunci dan dicek kewajarannya (`tools/cpns_import/build_tkp.py`).
   - Latihan per topik (15 soal) dengan pembahasan yang langsung terbuka.
   - Pembahasan per opsi, langkah penyelesaian, cara mengingat, kartu materi, dan peta kekuatan per topik.
+- **Perkembangan**: semua hasil latihan tercatat di perangkat; grafik skor TWK/TIU/TKP dari waktu ke waktu dengan garis ambang, topik terlemah beserta trennya (tombol "Latih" langsung membuka latihan topik itu), daftar riwayat, serta unduh/impor cadangan untuk pindah perangkat.
 - **Tes kepribadian**: DISC (20 pertanyaan) dan MBTI (60 pertanyaan).
 
 ## Struktur

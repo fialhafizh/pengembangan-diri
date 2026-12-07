@@ -21,7 +21,8 @@ const L = "ABCDE";
  * mengingat, dan kartu materi. Soal yang benar terlipat. */
 export function Pembahasan({ q, no, answer, ragu, cards }: Props) {
   const correct = answer === q.answer;
-  const status = answer == null ? "Kosong" : correct ? "Benar" : "Salah";
+  const tkp = !!q.scores;
+  const status = answer == null ? "Kosong" : tkp ? `Skor ${q.scores![answer]}` : correct ? "Benar" : "Salah";
   const notes = q.explanation.analisis;
   const textOptions = !q.optionsImage && !q.optionImages;
   return (
@@ -31,7 +32,7 @@ export function Pembahasan({ q, no, answer, ragu, cards }: Props) {
           correct ? "bg-good-soft text-good" : answer == null ? "bg-surface-2 text-graphite-2" : "bg-bad-soft text-bad")}>{no}</span>
         <span className="min-w-0 flex-1">
           <span className="mb-1 flex flex-wrap gap-1.5">
-            <Badge tone={correct ? "good" : answer == null ? "neutral" : "bad"}>{status}</Badge>
+            <Badge tone={correct ? "good" : answer == null ? "neutral" : tkp && q.scores![answer] >= 3 ? "doubt" : "bad"}>{status}</Badge>
             {ragu && <Badge tone="doubt">Ragu-ragu</Badge>}
             <Badge>{subLabel(q.subcategory)}</Badge>
           </span>
@@ -61,7 +62,12 @@ export function Pembahasan({ q, no, answer, ragu, cards }: Props) {
                     ) : (
                       <p className="text-graphite">{textOptions ? <><b>{L[i]}.</b> {opt}</> : <b>Opsi {L[i]}</b>}</p>
                     )}
-                    {isMine && !isKey && <p className="mt-0.5 text-xs font-semibold text-bad">Jawabanmu</p>}
+                    {(tkp || (isMine && !isKey)) && (
+                      <p className="mt-1 flex flex-wrap gap-1.5 text-xs font-semibold">
+                        {tkp && <span className={cx("rounded-full px-2 py-0.5", isKey ? "bg-good text-white" : "bg-surface-2 text-graphite-2")}>Skor {q.scores![i]}</span>}
+                        {isMine && !isKey && <span className="py-0.5 text-bad">Jawabanmu</span>}
+                      </p>
+                    )}
                     {notes?.[i] && <p className="mt-1 text-sm leading-relaxed text-graphite-2">{notes[i]}</p>}
                   </div>
                 </div>

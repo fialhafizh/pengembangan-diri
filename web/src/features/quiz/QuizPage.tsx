@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { attemptFromQuiz, history } from "../../lib/history";
 import { useParams } from "react-router-dom";
 import { Clock3, ListChecks, MessageSquareText } from "lucide-react";
 import type { Question } from "../../types";
@@ -32,7 +33,10 @@ export function QuizPage({ mode }: { mode: "category" | "iq" }) {
 
   const update = (s: QuizSession) => {
     setSession(s);
-    if (s.phase === "done") clearSession(); else saveSession(s);
+    if (s.phase === "done") {
+      clearSession();
+      history.record(attemptFromQuiz(s));
+    } else saveSession(s);
   };
   const start = () => {
     if (!data) return;

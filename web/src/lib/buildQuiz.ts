@@ -16,6 +16,7 @@ export function prepare(q: Question, rand: Rand = Math.random): Question {
   } else {
     out.options = order.map((i) => q.options[i]);
   }
+  if (q.scores) out.scores = order.map((i) => q.scores![i]);
   if (q.explanation.analisis) out.explanation.analisis = order.map((i) => q.explanation.analisis![i]);
   return out;
 }

@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useState } from "react";
+import { attemptFromExam, history } from "../../lib/history";
 import { Navigate, useNavigate } from "react-router-dom";
 import { ChevronLeft, ChevronRight, Flag, Grid3x3 } from "lucide-react";
 import { examStore, type ExamSession } from "../../lib/buildCpns";
@@ -38,7 +39,9 @@ export function ExamPlayer() {
     const cur = examStore.load();
     if (!cur || cur.finished) return;
     seen.add(cur.questions.map((q) => q.id));
-    examStore.save({ ...cur, finished: true });
+    const done = { ...cur, finished: true };
+    examStore.save(done);
+    history.record(attemptFromExam(done));
     navigate("/cpns/hasil", { replace: true });
   }, [navigate]);
 

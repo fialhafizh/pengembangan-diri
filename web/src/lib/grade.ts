@@ -9,7 +9,11 @@ export interface QuizResult {
   perSub: Record<string, { correct: number; total: number }>;
 }
 
+/** Benar = memilih kunci (untuk TKP: opsi berbobot 5). */
 export const isCorrect = (q: Question, a: number | null | undefined) => a != null && a === q.answer;
+/** Poin satu soal SKD: TWK/TIU 5 bila benar; TKP = bobot opsi terpilih. */
+export const pointsOf = (q: Question, a: number | null | undefined) =>
+  a == null ? 0 : q.scores ? (q.scores[a] ?? 0) : a === q.answer ? 5 : 0;
 
 export function gradeQuiz(qs: Question[], answers: Answers): QuizResult {
   const perSub: QuizResult["perSub"] = {};
@@ -42,39 +46,52 @@ export function iqDomainMatrix(qs: Question[], answers: Answers) {
 
 // ---------- SKD CPNS ----------
 export interface SectionScore { benar: number; total: number; skor: number; maks: number; ambang: number; lulus: boolean }
-export interface SubScore { section: "TWK" | "TIU"; subcategory: string; correct: number; total: number; percent: number }
+export type SkdSection = "TWK" | "TIU" | "TKP";
+export interface SubScore {
+  section: SkdSection; subcategory: string; correct: number; total: number;
+  /** Poin diperoleh & maksimum (TKP memakai bobot 1–5). */
+  points: number; max: number; percent: number;
+}
 
-const PASSING = { TWK: 65, TIU: 80 } as const;
-const FULL = { TWK: 30, TIU: 35 } as const;
+/** Nilai ambang batas resmi untuk jumlah soal penuh. */
+const PASSING: Record<SkdSection, number> = { TWK: 65, TIU: 80, TKP: 166 };
+const FULL: Record<SkdSection, number> = { TWK: 30, TIU: 35, TKP: 45 };
 const POINT = 5;
 
-export const sectionOf = (q: Question): "TWK" | "TIU" => (q.category.toLowerCase() === "tiu" ? "TIU" : "TWK");
+export const sectionOf = (q: Question): SkdSection => {
+  const c = q.category.toLowerCase();
+  return c === "tiu" ? "TIU" : c === "tkp" ? "TKP" : "TWK";
+};
 
-/** Skor SKD: benar ×5; ambang diskalakan dengan jumlah soal yang dikerjakan. */
+/** Skor SKD: TWK/TIU benar ×5, TKP bobot opsi; ambang diskalakan dengan jumlah soal. */
 export function gradeSkd(qs: Question[], answers: Answers) {
-  const sec = { TWK: { benar: 0, total: 0 }, TIU: { benar: 0, total: 0 } };
+  const blank = () => ({ benar: 0, total: 0, skor: 0 });
+  const sec: Record<SkdSection, { benar: number; total: number; skor: number }> = { TWK: blank(), TIU: blank(), TKP: blank() };
   const subs = new Map<string, SubScore>();
   qs.forEach((q, i) => {
     const s = sectionOf(q);
     const ok = isCorrect(q, answers[i]);
+    const pts = pointsOf(q, answers[i]);
     sec[s].total += 1;
     sec[s].benar += Number(ok);
+    sec[s].skor += pts;
     const key = `${s}:${q.subcategory}`;
-    const sub = subs.get(key) ?? { section: s, subcategory: q.subcategory, correct: 0, total: 0, percent: 0 };
+    const sub = subs.get(key) ?? { section: s, subcategory: q.subcategory, correct: 0, total: 0, points: 0, max: 0, percent: 0 };
     sub.total += 1;
     sub.correct += Number(ok);
+    sub.points += pts;
+    sub.max += POINT;
     subs.set(key, sub);
   });
-  const score = (s: "TWK" | "TIU"): SectionScore => {
-    const { benar, total } = sec[s];
+  const score = (s: SkdSection): SectionScore => {
+    const { benar, total, skor } = sec[s];
     const ambang = Math.round((PASSING[s] * total) / FULL[s]);
-    const skor = benar * POINT;
     return { benar, total, skor, maks: total * POINT, ambang, lulus: total > 0 && skor >= ambang };
   };
   const perSub = [...subs.values()]
-    .map((x) => ({ ...x, percent: Math.round((x.correct / x.total) * 100) }))
+    .map((x) => ({ ...x, percent: Math.round((x.points / x.max) * 100) }))
     .sort((a, b) => a.percent - b.percent);
-  return { TWK: score("TWK"), TIU: score("TIU"), perSub };
+  return { TWK: score("TWK"), TIU: score("TIU"), TKP: score("TKP"), perSub };
 }
 
 /** Maksimal 2 kartu materi untuk satu soal, hanya dari section yang sama. */

@@ -51,6 +51,7 @@ def test_counts(out):
     assert n["bank/figural.json"] == 450
     assert n["cpns/twk.json"] >= 1235  # 1245 dikurangi duplikat lintas sumber
     assert n["cpns/tiu.json"] >= 960 + 1200  # statis dikurangi duplikat + generator
+    assert n["cpns/tkp.json"] >= 1100  # arsip berbobot + susunan sendiri
     manifest = json.loads((out / "manifest.json").read_text(encoding="utf-8"))
     assert manifest["counts"]["bank/gk.json"] == n["bank/gk.json"]
 
@@ -65,7 +66,7 @@ def test_images_exist(out):
 
 def test_materi_and_personality(out):
     cards = json.loads((out / "cpns/materi.json").read_text(encoding="utf-8"))["cards"]
-    assert len(cards) >= 20 and all(c["section"] in ("TWK", "TIU") for c in cards)
+    assert len(cards) >= 20 and all(c["section"] in ("TWK", "TIU", "TKP") for c in cards)
     assert (out / "personality/disc.json").is_file() and (out / "personality/mbti.json").is_file()
 
 
@@ -91,6 +92,8 @@ def test_letter_references_keep_fixed_order(out):
 
 def test_no_tkp_leftovers(out):
     for name, qs in _question_files(out):
+        if name == "cpns/tkp.json":
+            continue
         for q in qs:
             s = json.dumps(q, ensure_ascii=False)
             assert "[TKP]" not in s and "Tes Karakteristik Pribadi" not in s and "Rasionalisasi Indikator TKP" not in s, (name, q["id"])
@@ -107,3 +110,28 @@ def test_no_answer_key_headings_in_explanations(out):
         for q in qs:
             inti = q["explanation"].get("inti", "")
             assert "Kunci Jawaban" not in inti and not inti.rstrip().endswith("Kunci"), (name, q["id"])
+
+
+ASPECTS = {"pelayanan_publik", "jejaring_kerja", "sosial_budaya", "tik", "profesionalisme", "anti_radikalisme"}
+
+
+def test_tkp_scores(out):
+    qs = json.loads((out / "cpns/tkp.json").read_text(encoding="utf-8"))["questions"]
+    seen_aspects = set()
+    for q in qs:
+        s = q["scores"]
+        assert q["category"] == "tkp" and q["subcategory"] in ASPECTS, q["id"]
+        assert len(s) == len(q["options"]) == 5 and all(1 <= x <= 5 for x in s), q["id"]
+        assert s[q["answer"]] == 5 and s.count(5) == 1, q["id"]
+        assert not q.get("fixedOrder"), q["id"]  # pembahasan tidak menyebut huruf opsi
+        assert len(q["explanation"]["inti"]) >= 15, q["id"]
+        seen_aspects.add(q["subcategory"])
+    assert seen_aspects == ASPECTS
+    authored = [q for q in qs if q["id"].startswith("tkp:au-")]
+    assert len(authored) >= 36 and all(len(q["explanation"]["analisis"]) == 5 for q in authored)
+
+
+def test_tkp_materi_cards(out):
+    cards = json.loads((out / "cpns/materi.json").read_text(encoding="utf-8"))["cards"]
+    tkp = [c for c in cards if c["section"] == "TKP"]
+    assert len(tkp) == 6 and all(c["points"] and c["keywords"] for c in tkp)

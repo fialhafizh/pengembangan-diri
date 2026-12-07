@@ -65,6 +65,7 @@ export function Summary({ s, onRestart, onRetryWrong }: Props) {
       <div className="grid gap-2 sm:grid-cols-3">
         {wrong > 0 && <Button size="lg" onClick={onRetryWrong}>Ulangi {wrong} soal yang salah</Button>}
         <Button size="lg" variant="secondary" onClick={onRestart}>Latihan lagi (soal baru)</Button>
+        <ButtonLink to="/perkembangan" size="lg" variant="ghost">Lihat perkembangan</ButtonLink>
         <ButtonLink to="/" size="lg" variant="ghost">Pilih bidang lain</ButtonLink>
       </div>
     </div>

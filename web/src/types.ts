@@ -23,6 +23,8 @@ export interface Question {
   /** Pembahasan menyebut huruf opsi: urutan opsi tidak boleh diacak. */
   fixedOrder?: boolean;
   optionImages?: string[];
+  /** TKP: bobot 1–5 per opsi (sejajar dengan options). */
+  scores?: number[];
   study?: { content: string; seconds: number };
   explanation: Explanation;
   source?: "authored" | "imported" | "legacy" | "generated";
@@ -30,7 +32,7 @@ export interface Question {
 
 export interface MateriCard {
   id: string;
-  section: "TWK" | "TIU";
+  section: "TWK" | "TIU" | "TKP";
   title: string;
   keywords: string[];
   points: string[];

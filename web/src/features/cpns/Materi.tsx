@@ -5,7 +5,9 @@ import { useData } from "../../lib/data";
 import { ErrorState, Loading } from "../../ui/States";
 import { MateriCardView } from "./MateriCardView";
 
-/** Ringkasan materi TWK & TIU dengan pencarian teks. */
+const SECTION_TITLE = { TWK: "Tes Wawasan Kebangsaan", TIU: "Tes Intelegensia Umum", TKP: "Tes Karakteristik Pribadi" } as const;
+
+/** Ringkasan materi TWK, TIU & TKP dengan pencarian teks. */
 export function Materi() {
   const { data, error, retry } = useData<{ cards: MateriCard[] }>("cpns/materi.json");
   const [q, setQ] = useState("");
@@ -19,7 +21,7 @@ export function Materi() {
     <div className="mx-auto max-w-3xl space-y-6">
       <header>
         <h1 className="text-3xl font-extrabold tracking-tight">Ringkasan materi</h1>
-        <p className="mt-2 text-graphite-2">Poin penting dan jebakan yang sering muncul di TWK dan TIU.</p>
+        <p className="mt-2 text-graphite-2">Poin penting dan jebakan yang sering muncul di TWK, TIU, dan TKP.</p>
       </header>
       <label className="relative block">
         <span className="sr-only">Cari materi</span>
@@ -27,12 +29,12 @@ export function Materi() {
         <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Cari, misalnya: gratifikasi, amandemen, deret"
           className="h-12 w-full rounded-xl border border-line bg-surface pl-11 pr-4 text-base outline-none focus:border-blue" />
       </label>
-      {(["TWK", "TIU"] as const).map((sec) => {
+      {(["TWK", "TIU", "TKP"] as const).map((sec) => {
         const list = found.filter((c) => c.section === sec);
         if (!list.length) return null;
         return (
           <section key={sec} aria-labelledby={`m-${sec}`} className="space-y-2">
-            <h2 id={`m-${sec}`} className="text-lg font-bold">{sec === "TWK" ? "Tes Wawasan Kebangsaan" : "Tes Intelegensia Umum"} <span className="text-graphite-2">({list.length})</span></h2>
+            <h2 id={`m-${sec}`} className="text-lg font-bold">{SECTION_TITLE[sec]} <span className="text-graphite-2">({list.length})</span></h2>
             {list.map((c) => <MateriCardView key={c.id} card={c} defaultOpen={!!term} />)}
           </section>
         );

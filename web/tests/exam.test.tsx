@@ -30,6 +30,9 @@ test("tenggat lewat saat dibuka: ujian selesai, ke hasil, jawaban tetap terhitun
   await waitFor(() => expect(window.location.hash).toBe("#/cpns/hasil"), { timeout: 5000 });
   expect(stored().finished).toBe(true);
   expect(stored().answers).toEqual([0, 1, null, null, null]);
+  const hist = JSON.parse(localStorage.getItem("pd.history")!).attempts;
+  expect(hist).toHaveLength(1);
+  expect(hist[0]).toMatchObject({ kind: "cpns", mode: "twk", correct: 1, total: 5 });
 });
 
 test("ujian dilanjutkan setelah reload dengan jawaban, ragu, nomor, dan tenggat yang sama", async () => {

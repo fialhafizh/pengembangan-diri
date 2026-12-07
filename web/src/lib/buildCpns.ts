@@ -4,12 +4,15 @@ import { shuffle, type Rand } from "./rng";
 import { seen } from "./seen";
 import { sessionStore } from "./sessionStore";
 
-export type Section = "TWK" | "TIU";
-export type ExamMode = "skd" | "twk" | "tiu" | "topik";
+export type Section = "TWK" | "TIU" | "TKP";
+export type ExamMode = "skd" | "twk" | "tiu" | "tkp" | "topik";
 
 export const TWK_BLUEPRINT = { sejarah: 9, pilar_negara: 7, integritas: 4, nasionalisme: 4, bela_negara: 3, bahasa_negara: 3 };
 export const TIU_BLUEPRINT = { analogi: 5, silogisme: 5, analitis: 5, deret: 6, numerik: 7, perbandingan_kuantitatif: 2, figural: 5 };
-export const DURATION_MIN: Record<Exclude<ExamMode, "topik">, number> = { skd: 60, twk: 30, tiu: 35 };
+export const TKP_BLUEPRINT = { pelayanan_publik: 9, jejaring_kerja: 7, sosial_budaya: 7, tik: 7, profesionalisme: 8, anti_radikalisme: 7 };
+export const BLUEPRINTS: Record<Section, Record<string, number>> = { TWK: TWK_BLUEPRINT, TIU: TIU_BLUEPRINT, TKP: TKP_BLUEPRINT };
+/** SKD resmi: 110 soal dalam 100 menit. */
+export const DURATION_MIN: Record<Exclude<ExamMode, "topik">, number> = { skd: 100, twk: 30, tiu: 35, tkp: 40 };
 /** Porsi soal susunan sendiri (authored) yang didahulukan per subtopik. */
 const AUTHORED_SHARE = 0.4;
 
@@ -26,7 +29,7 @@ export interface ExamSession {
   finished: boolean;
 }
 
-export interface CpnsBanks { twk: Question[]; tiu: Question[]; figural: Question[] }
+export interface CpnsBanks { twk: Question[]; tiu: Question[]; figural: Question[]; tkp: Question[] }
 
 const norm = (s: string) => s.replace(/\s+/g, " ").trim().toLowerCase();
 
@@ -55,7 +58,7 @@ function pickSub(pool: Question[], n: number, rand: Rand, ids: Set<string>, prom
 }
 
 export function buildSection(section: Section, bank: Question[], figural: Question[], rand: Rand = Math.random): Question[] {
-  const bp: Record<string, number> = section === "TWK" ? TWK_BLUEPRINT : TIU_BLUEPRINT;
+  const bp = BLUEPRINTS[section];
   const ids = new Set<string>();
   const prompts = new Set<string>();
   const out: Question[] = [];
@@ -78,10 +81,12 @@ export function buildTopic(section: Section, subcategory: string, bank: Question
 
 export function topicPool(section: Section, subcategory: string, banks: CpnsBanks): Question[] {
   if (section === "TIU" && subcategory === "figural") return banks.figural.map((q) => ({ ...q, category: "tiu", subcategory: "figural" }));
-  return section === "TWK" ? banks.twk : banks.tiu;
+  return section === "TWK" ? banks.twk : section === "TKP" ? banks.tkp : banks.tiu;
 }
 
-const TITLES: Record<Exclude<ExamMode, "topik">, string> = { skd: "Simulasi SKD (TWK + TIU)", twk: "Simulasi TWK", tiu: "Simulasi TIU" };
+const TITLES: Record<Exclude<ExamMode, "topik">, string> = {
+  skd: "Simulasi SKD (TWK + TIU + TKP)", twk: "Simulasi TWK", tiu: "Simulasi TIU", tkp: "Simulasi TKP",
+};
 
 export function startExam(
   mode: ExamMode,
@@ -97,8 +102,9 @@ export function startExam(
     questions = buildTopic(section, sub, topicPool(section, sub, banks), 15, rand);
   } else {
     questions = [
-      ...(mode !== "tiu" ? buildSection("TWK", banks.twk, [], rand) : []),
-      ...(mode !== "twk" ? buildSection("TIU", banks.tiu, banks.figural, rand) : []),
+      ...(mode === "skd" || mode === "twk" ? buildSection("TWK", banks.twk, [], rand) : []),
+      ...(mode === "skd" || mode === "tiu" ? buildSection("TIU", banks.tiu, banks.figural, rand) : []),
+      ...(mode === "skd" || mode === "tkp" ? buildSection("TKP", banks.tkp ?? [], [], rand) : []),
     ];
   }
   const blank = <T,>(v: T) => questions.map(() => v);

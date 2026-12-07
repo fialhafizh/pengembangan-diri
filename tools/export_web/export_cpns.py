@@ -1,9 +1,10 @@
 """Ekspor bank CPNS (TWK, TIU, kartu materi) memakai loader bot/cpns_bank,
 ditambah soal hasil generator TIU (generators/tiu_cpns)."""
+import json
 import os
 import re
 
-from schema import fingerprint, make_question, seed_for, write_json
+from schema import ROOT, fingerprint, make_question, seed_for, write_json
 
 from bot import cpns_bank
 from generators import tiu_cpns
@@ -66,6 +67,39 @@ def _section(items, prefix):
     return out, seen
 
 
+def _load(name):
+    with open(os.path.join(ROOT, "data", "cpns", name), encoding="utf-8") as f:
+        return json.load(f)
+
+
+def _tkp_question(qid, raw, explanation, source):
+    scores = list(raw["scores"])
+    return make_question(
+        id=qid, kind="text", category="tkp", subcategory=raw["subcategory"],
+        difficulty=raw.get("difficulty", "sedang"), prompt=raw["question"], options=list(raw["options"]),
+        answer=scores.index(5), explanation=explanation, source=source, scores=scores,
+    )
+
+
+def export_tkp():
+    """Soal TKP: susunan sendiri (dengan analisis per opsi) + arsip berbobot."""
+    authored = _load("tkp_authored.json")
+    out, seen = [], set()
+    for raw in authored["questions"]:
+        expl = {"inti": raw["inti"], "analisis": list(raw["analisis"])}
+        if raw.get("kunci_ingat"):
+            expl["kunciIngat"] = raw["kunci_ingat"]
+        out.append(_tkp_question(f"tkp:au-{raw['id']}", raw, expl, "authored"))
+    for raw in _load("imported_tkp.json")["questions"]:
+        out.append(_tkp_question(f"tkp:{raw['id']}", raw, {"inti": raw["pembahasan"]["inti"]}, "imported"))
+    uniq = []
+    for q in out:
+        if fingerprint(q) not in seen and q["scores"].count(5) == 1:
+            seen.add(fingerprint(q))
+            uniq.append(q)
+    return uniq, authored["cards"]
+
+
 def export_cpns(out_dir):
     seed_for("cpns")
     bank = cpns_bank._bank()
@@ -82,5 +116,7 @@ def export_cpns(out_dir):
     tiu += gen
     write_json(os.path.join(out_dir, "cpns", "twk.json"), {"questions": twk})
     write_json(os.path.join(out_dir, "cpns", "tiu.json"), {"questions": tiu})
-    write_json(os.path.join(out_dir, "cpns", "materi.json"), {"cards": list(bank["cards"].values())})
-    return {"cpns/twk.json": len(twk), "cpns/tiu.json": len(tiu)}
+    tkp, tkp_cards = export_tkp()
+    write_json(os.path.join(out_dir, "cpns", "tkp.json"), {"questions": tkp})
+    write_json(os.path.join(out_dir, "cpns", "materi.json"), {"cards": list(bank["cards"].values()) + tkp_cards})
+    return {"cpns/twk.json": len(twk), "cpns/tiu.json": len(tiu), "cpns/tkp.json": len(tkp)}

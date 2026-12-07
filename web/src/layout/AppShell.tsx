@@ -1,5 +1,5 @@
 import { NavLink, Outlet, useLocation } from "react-router-dom";
-import { Home, Landmark, Sparkles } from "lucide-react";
+import { Home, Landmark, LineChart, Sparkles } from "lucide-react";
 import { useEffect } from "react";
 import { ThemeToggle } from "../ui/ThemeToggle";
 import { cx } from "../ui/cx";
@@ -7,6 +7,7 @@ import { cx } from "../ui/cx";
 const NAV = [
   { to: "/", label: "Beranda", icon: Home, end: true },
   { to: "/cpns", label: "CPNS", icon: Landmark, end: false },
+  { to: "/perkembangan", label: "Perkembangan", icon: LineChart, end: false },
   { to: "/kepribadian", label: "Kepribadian", icon: Sparkles, end: false },
 ];
 
@@ -46,7 +47,7 @@ export function AppShell() {
       </main>
       {!inExam && (
         <nav aria-label="Menu utama" className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur-md md:hidden">
-          <div className="mx-auto grid max-w-md grid-cols-3">
+          <div className="mx-auto grid max-w-md grid-cols-4">
             {NAV.map(({ to, label, icon: Icon, end }) => (
               <NavLink key={to} to={to} end={end}
                 className={({ isActive }) => cx("flex flex-col items-center gap-0.5 py-2.5 text-[0.72rem] font-semibold",

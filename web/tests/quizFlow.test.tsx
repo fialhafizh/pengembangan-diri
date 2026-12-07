@@ -40,6 +40,9 @@ test("alur kuis: mulai, jawab, pembahasan, sampai ringkasan", async () => {
   await answerCurrent(true);
   fireEvent.click(screen.getByRole("button", { name: /Lihat hasil/ }));
   expect(await screen.findByText("2/3")).toBeInTheDocument();
+  const hist = JSON.parse(localStorage.getItem("pd.history")!).attempts;
+  expect(hist).toHaveLength(1);
+  expect(hist[0]).toMatchObject({ kind: "quiz", mode: "verbal", correct: 2, total: 3, percent: 67 });
 });
 
 test("sesi dilanjutkan setelah halaman dimuat ulang", async () => {

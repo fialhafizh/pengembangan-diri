@@ -1,6 +1,7 @@
 import { mulberry32 } from "../src/lib/rng";
 import { seen, _resetSeenCache } from "../src/lib/seen";
-import { buildSection, buildTopic, startExam, TIU_BLUEPRINT, TWK_BLUEPRINT } from "../src/lib/buildCpns";
+import { buildSection, buildTopic, startExam, TIU_BLUEPRINT, TKP_BLUEPRINT, TWK_BLUEPRINT } from "../src/lib/buildCpns";
+import { prepare } from "../src/lib/buildQuiz";
 import type { Question } from "../src/types";
 import { makeBank } from "./helpers";
 
@@ -58,16 +59,38 @@ test("buildTopic: 15 soal dari satu subtopik", () => {
   expect(qs.every((q) => q.subcategory === "integritas")).toBe(true);
 });
 
+const tkpBank = () => bankFor(TKP_BLUEPRINT, "tkp").map((q) => ({ ...q, options: ["a", "b", "c", "d", "e"], scores: [5, 1, 2, 3, 4], answer: 0 }));
+
+test("TKP: blueprint 45 soal, enam aspek", () => {
+  expect(Object.values(TKP_BLUEPRINT).reduce((a, b) => a + b, 0)).toBe(45);
+  const qs = buildSection("TKP", tkpBank(), [], mulberry32(7));
+  expect(qs).toHaveLength(45);
+  expect(count(qs)).toEqual(TKP_BLUEPRINT);
+});
+
+test("prepare: bobot skor TKP ikut teracak bersama opsi", () => {
+  const [q] = tkpBank();
+  for (let s = 1; s <= 5; s++) {
+    const p = prepare(q, mulberry32(s));
+    p.options.forEach((o, i) => expect(p.scores![i]).toBe(q.scores![q.options.indexOf(o)]));
+    expect(p.scores![p.answer]).toBe(5);
+  }
+});
+
 test("startExam: durasi per mode", () => {
-  const banks = { twk: bankFor(TWK_BLUEPRINT, "twk"), tiu: bankFor(TIU_BLUEPRINT, "tiu", 40, ["figural"]), figural: makeBank(30, "figural") };
+  const banks = { twk: bankFor(TWK_BLUEPRINT, "twk"), tiu: bankFor(TIU_BLUEPRINT, "tiu", 40, ["figural"]), figural: makeBank(30, "figural"), tkp: tkpBank() };
   const now = 1_000_000;
   const skd = startExam("skd", banks, { now });
-  expect(skd.questions).toHaveLength(65);
-  expect(skd.deadline).toBe(now + 60 * 60_000);
+  expect(skd.questions).toHaveLength(110);
+  expect(skd.deadline).toBe(now + 100 * 60_000);
   expect(startExam("twk", banks, { now }).deadline).toBe(now + 30 * 60_000);
   expect(startExam("tiu", banks, { now }).deadline).toBe(now + 35 * 60_000);
-  const topik = startExam("topik", banks, { now, section: "TWK", subcategory: "sejarah" });
+  const tkp = startExam("tkp", banks, { now });
+  expect(tkp.questions).toHaveLength(45);
+  expect(tkp.deadline).toBe(now + 40 * 60_000);
+  const topik = startExam("topik", banks, { now, section: "TKP", subcategory: "tik" });
   expect(topik.deadline).toBeNull();
   expect(topik.questions).toHaveLength(15);
-  expect(skd.answers.every((a) => a === null) && skd.ragu.length === 65 && !skd.finished).toBe(true);
+  expect(topik.questions.every((q) => q.subcategory === "tik" && q.category === "tkp")).toBe(true);
+  expect(skd.answers.every((a) => a === null) && skd.ragu.length === 110 && !skd.finished).toBe(true);
 });

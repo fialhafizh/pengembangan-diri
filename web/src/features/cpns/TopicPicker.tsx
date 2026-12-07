@@ -1,15 +1,25 @@
-import { useNavigate } from "react-router-dom";
+import { useEffect } from "react";
+import { useNavigate, useSearchParams } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
-import { examStore, startExam, TIU_BLUEPRINT, topicPool, TWK_BLUEPRINT, type Section } from "../../lib/buildCpns";
+import { BLUEPRINTS, examStore, startExam, TIU_BLUEPRINT, TKP_BLUEPRINT, topicPool, TWK_BLUEPRINT, type Section } from "../../lib/buildCpns";
 import { subLabel } from "../../lib/labels";
 import { Card } from "../../ui/Card";
 import { ErrorState, Loading } from "../../ui/States";
 import { useCpnsBanks } from "./useCpnsBanks";
 
-/** Pilih satu subtopik TWK/TIU untuk latihan 15 soal dengan pembahasan langsung. */
+/** Pilih satu subtopik TWK/TIU/TKP untuk latihan 15 soal dengan pembahasan langsung. */
 export function TopicPicker() {
   const navigate = useNavigate();
   const { banks, error, retry } = useCpnsBanks();
+  const [params] = useSearchParams();
+  // Tautan "Latih" dari halaman Perkembangan: ?s=TWK&t=sejarah langsung memulai topiknya.
+  const autoSec = params.get("s") as Section | null;
+  const autoSub = params.get("t");
+  useEffect(() => {
+    if (!banks || !autoSec || !autoSub || !(autoSec in BLUEPRINTS) || !(autoSub in BLUEPRINTS[autoSec])) return;
+    examStore.save(startExam("topik", banks, { section: autoSec, subcategory: autoSub, title: `${autoSec}: ${subLabel(autoSub)}` }));
+    navigate("/cpns/ujian", { replace: true });
+  }, [banks, autoSec, autoSub, navigate]);
   if (error) return <ErrorState onRetry={retry} />;
   if (!banks) return <Loading />;
 
@@ -20,6 +30,7 @@ export function TopicPicker() {
   const sections: [Section, string, string[]][] = [
     ["TWK", "Tes Wawasan Kebangsaan", Object.keys(TWK_BLUEPRINT)],
     ["TIU", "Tes Intelegensia Umum", Object.keys(TIU_BLUEPRINT)],
+    ["TKP", "Tes Karakteristik Pribadi", Object.keys(TKP_BLUEPRINT)],
   ];
   return (
     <div className="mx-auto max-w-4xl space-y-6">

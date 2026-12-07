@@ -16,6 +16,7 @@ const TopicPicker = named(() => import("./features/cpns/TopicPicker"), "TopicPic
 const ExamPlayer = named(() => import("./features/cpns/ExamPlayer"), "ExamPlayer");
 const Result = named(() => import("./features/cpns/Result"), "Result");
 const Materi = named(() => import("./features/cpns/Materi"), "Materi");
+const ProgressPage = named(() => import("./features/progress/ProgressPage"), "ProgressPage");
 const PersonalityHub = named(() => import("./features/personality/PersonalityHub"), "PersonalityHub");
 const DiscPage = named(() => import("./features/personality/DiscPage"), "DiscPage");
 const MbtiPage = named(() => import("./features/personality/MbtiPage"), "MbtiPage");
@@ -34,6 +35,7 @@ export function AppRoutes() {
         <Route path="cpns/ujian" element={page(<ExamPlayer />)} />
         <Route path="cpns/hasil" element={page(<Result />)} />
         <Route path="cpns/materi" element={page(<Materi />)} />
+        <Route path="perkembangan" element={page(<ProgressPage />)} />
         <Route path="kepribadian" element={page(<PersonalityHub />)} />
         <Route path="disc" element={page(<DiscPage />)} />
         <Route path="mbti" element={page(<MbtiPage />)} />

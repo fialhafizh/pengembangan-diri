@@ -32,7 +32,23 @@ test("perSub diurutkan dari yang terlemah", () => {
   const qs = makeBank(6, "twk");
   const r = gradeSkd(qs, [0, 1, 1, 0, 0, 1]);
   expect(r.perSub.map((p) => p.percent)).toEqual([0, 50, 100]);
-  expect(r.perSub[0]).toMatchObject({ section: "TWK", subcategory: "sub2" });
+  expect(r.perSub[0]).toMatchObject({ section: "TWK", subcategory: "sub2", points: 0, max: 10 });
+});
+
+const tkpQs = (n: number) => makeBank(n, "tkp").map((q) => ({ ...q, options: ["a", "b", "c", "d", "e"], scores: [5, 4, 3, 2, 1], answer: 0 }));
+
+test("TKP: poin = bobot opsi terpilih, kosong 0, ambang 166 dari 45 soal", () => {
+  const qs = tkpQs(45);
+  const answers = qs.map((_, i) => (i < 30 ? 0 : i < 40 ? 1 : null)); // 30x5 + 10x4 = 190
+  const r = gradeSkd(qs, answers);
+  expect(r.TKP).toEqual({ benar: 30, total: 45, skor: 190, maks: 225, ambang: 166, lulus: true });
+  expect(gradeSkd(qs, qs.map(() => 2)).TKP).toMatchObject({ skor: 135, lulus: false });
+});
+
+test("TKP: perSub memakai persentase poin", () => {
+  const qs = tkpQs(3).map((q) => ({ ...q, subcategory: "tik" }));
+  const r = gradeSkd(qs, [0, 1, null]); // 5 + 4 + 0 = 9 dari 15
+  expect(r.perSub).toEqual([{ section: "TKP", subcategory: "tik", correct: 1, total: 3, points: 9, max: 15, percent: 60 }]);
 });
 
 const card = (id: string, section: "TWK" | "TIU", keywords: string[]): MateriCard => ({ id, section, title: id, keywords, points: [], jebakan: [] });

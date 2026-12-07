@@ -9,9 +9,10 @@ import { ErrorState, Loading } from "../../ui/States";
 import { useCpnsBanks } from "./useCpnsBanks";
 
 const MODES: { mode: Exclude<ExamMode, "topik">; title: string; detail: string; minutes: number; main?: boolean }[] = [
-  { mode: "skd", title: "Simulasi SKD lengkap", detail: "30 soal TWK + 35 soal TIU", minutes: 60, main: true },
+  { mode: "skd", title: "Simulasi SKD lengkap", detail: "110 soal: 30 TWK + 35 TIU + 45 TKP, seperti ujian sungguhan", minutes: 100, main: true },
   { mode: "twk", title: "TWK saja", detail: "30 soal wawasan kebangsaan", minutes: 30 },
   { mode: "tiu", title: "TIU saja", detail: "35 soal intelegensia umum", minutes: 35 },
+  { mode: "tkp", title: "TKP saja", detail: "45 soal karakteristik pribadi, bobot 1–5", minutes: 40 },
 ];
 
 /** Beranda CPNS: pilih mode ujian, latihan per topik, lanjutkan sesi. */
@@ -34,7 +35,7 @@ export function CpnsHome() {
         <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">Latihan CPNS</h1>
         <p className="mt-2 max-w-2xl leading-relaxed text-graphite-2">
           Format seperti ujian CAT: satu soal per layar, pindah nomor bebas, tandai ragu-ragu, dan waktu berjalan terus walau halaman dimuat ulang.
-          Nilai benar 5, salah atau kosong 0.
+          TWK dan TIU: benar 5, salah atau kosong 0. TKP: setiap opsi bernilai 1–5, kosong 0.
         </p>
       </header>
 
@@ -56,11 +57,11 @@ export function CpnsHome() {
 
       {error ? <ErrorState onRetry={retry} /> : !banks ? <Loading /> : (
         <>
-          <section aria-labelledby="mode-ujian" className="grid gap-3 md:grid-cols-3">
+          <section aria-labelledby="mode-ujian" className="grid gap-3 sm:grid-cols-3">
             <h2 id="mode-ujian" className="sr-only">Mode ujian</h2>
             {MODES.map((m) => (
-              <Card key={m.mode} className={`flex flex-col p-5 ${m.main ? "border-l-4 border-l-ink md:col-span-3 md:flex-row md:items-center md:justify-between" : ""}`}>
-                <div>
+              <Card key={m.mode} className={`flex flex-col p-5 ${m.main ? "border-l-4 border-l-ink sm:col-span-3 md:flex-row md:items-center md:justify-between" : ""}`}>
+                <div className={m.main ? undefined : "flex-1"}>
                   <h3 className={m.main ? "text-xl font-extrabold" : "text-lg font-bold"}>{m.title}</h3>
                   <p className="mt-1 text-graphite-2">{m.detail}</p>
                   <p className="mt-2 flex items-center gap-1.5 text-sm text-graphite-2"><Clock3 className="size-4" aria-hidden="true" />{m.minutes} menit</p>

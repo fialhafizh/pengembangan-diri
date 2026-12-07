@@ -3,7 +3,7 @@ import type { ExamSession } from "../../lib/buildCpns";
 import { Button } from "../../ui/Button";
 import { Sheet } from "../../ui/Sheet";
 
-interface Props { s: ExamSession; open: boolean; onClose: () => void; onConfirm: () => void }
+interface Props { s: ExamSession; open: boolean; onClose: () => void; onConfirm: () => void; onJump?: (i: number) => void }
 
 function fmtLeft(ms: number) {
   const t = Math.max(0, Math.floor(ms / 1000));
@@ -11,7 +11,7 @@ function fmtLeft(ms: number) {
 }
 
 /** Ringkasan sebelum menyelesaikan ujian. */
-export function ConfirmFinish({ s, open, onClose, onConfirm }: Props) {
+export function ConfirmFinish({ s, open, onClose, onConfirm, onJump }: Props) {
   const [now, setNow] = useState(Date.now());
   useEffect(() => {
     if (!open) return;
@@ -35,6 +35,12 @@ export function ConfirmFinish({ s, open, onClose, onConfirm }: Props) {
           </div>
         ))}
       </dl>
+      {onJump && (empty > 0 || ragu > 0) && (
+        <div className="mt-3 flex flex-wrap gap-2">
+          {empty > 0 && <Button variant="secondary" onClick={() => onJump(s.answers.findIndex((a) => a == null))}>Ke soal kosong pertama</Button>}
+          {ragu > 0 && <Button variant="secondary" onClick={() => onJump(s.ragu.findIndex(Boolean))}>Ke soal ragu pertama</Button>}
+        </div>
+      )}
       {s.deadline && <p className="mt-4 text-sm text-graphite-2">Sisa waktu: {fmtLeft(s.deadline - now)}</p>}
       <p className="mt-2 text-sm leading-relaxed text-graphite-2">
         {empty ? "Soal kosong dihitung 0. " : ""}Setelah selesai, jawaban tidak bisa diubah lagi.

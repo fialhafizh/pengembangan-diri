@@ -33,10 +33,16 @@ export function newSession(scope: string, title: string, questions: Question[]):
   };
 }
 
+/** Satu sesi tersimpan per bidang, jadi membuka bidang lain tidak menimpa sesi ini.
+ * Sesi lama (kunci tunggal "quiz") tetap terbaca untuk bidangnya. */
 export function loadSession(scope: string): QuizSession | null {
-  const s = sessionStore.load<QuizSession>("quiz");
+  const s = sessionStore.load<QuizSession>(`quiz:${scope}`) ?? sessionStore.load<QuizSession>("quiz");
   return s && s.scope === scope && s.phase !== "done" ? s : null;
 }
 
-export const saveSession = (s: QuizSession) => sessionStore.save("quiz", s);
-export const clearSession = () => sessionStore.clear("quiz");
+export const saveSession = (s: QuizSession) => sessionStore.save(`quiz:${s.scope}`, s);
+export const clearSession = (scope: string) => {
+  sessionStore.clear(`quiz:${scope}`);
+  const legacy = sessionStore.load<QuizSession>("quiz");
+  if (legacy?.scope === scope) sessionStore.clear("quiz");
+};

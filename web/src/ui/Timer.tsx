@@ -9,6 +9,8 @@ interface Props {
   onExpire: () => void;
   variant?: "clock" | "bar";
   warnAt?: number;
+  /** Panjang penuh hitung mundur (detik). Perlu saat sesi dilanjutkan supaya bilah tidak mulai penuh lagi. */
+  totalSeconds?: number;
 }
 
 function fmt(s: number) {
@@ -18,9 +20,9 @@ function fmt(s: number) {
 }
 
 /** Timer hitung mundur; memanggil onExpire tepat sekali. */
-export function Timer({ deadline, seconds, onExpire, variant = "clock", warnAt = 300 }: Props) {
+export function Timer({ deadline, seconds, onExpire, variant = "clock", warnAt = 300, totalSeconds }: Props) {
   const end = useRef(deadline ?? Date.now() + (seconds ?? 0) * 1000);
-  const total = useRef(Math.max(1, Math.round((end.current - Date.now()) / 1000)));
+  const total = useRef(Math.max(1, totalSeconds ?? Math.round((end.current - Date.now()) / 1000)));
   const fired = useRef(false);
   const cb = useRef(onExpire);
   cb.current = onExpire;
@@ -42,7 +44,7 @@ export function Timer({ deadline, seconds, onExpire, variant = "clock", warnAt =
   }, []);
 
   if (variant === "bar") {
-    const pct = (remain / total.current) * 100;
+    const pct = Math.min(100, (remain / total.current) * 100);
     return (
       <div className="h-1.5 w-full overflow-hidden rounded-full bg-surface-2" role="timer" aria-label={`Sisa waktu ${remain} detik`}>
         <div

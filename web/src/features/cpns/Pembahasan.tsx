@@ -6,27 +6,31 @@ import { Badge } from "../../ui/Badge";
 import { cx } from "../../ui/cx";
 import { ExplanationBox } from "../common/ExplanationBox";
 import { MateriCardView } from "./MateriCardView";
+import { BookmarkButton } from "./BookmarkButton";
 
 interface Props {
   q: Question;
   no: number;
+  /** Tanpa jawaban (mis. daftar favorit): kunci dan pembahasan saja. */
   answer: number | null;
   ragu: boolean;
   cards: MateriCard[];
+  /** Tampilan baca ulang (favorit): tanpa status benar/salah. */
+  plain?: boolean;
 }
 
 const L = "ABCDE";
 
 /** Pembahasan satu soal: opsi bertanda ✓/✗ dengan alasan, langkah, cara
  * mengingat, dan kartu materi. Soal yang benar terlipat. */
-export function Pembahasan({ q, no, answer, ragu, cards }: Props) {
-  const correct = answer === q.answer;
+export function Pembahasan({ q, no, answer, ragu, cards, plain }: Props) {
+  const correct = !plain && answer === q.answer;
   const tkp = !!q.scores;
-  const status = answer == null ? "Kosong" : tkp ? `Skor ${q.scores![answer]}` : correct ? "Benar" : "Salah";
+  const status = plain ? "Kunci & pembahasan" : answer == null ? "Kosong" : tkp ? `Skor ${q.scores![answer]}` : correct ? "Benar" : "Salah";
   const notes = q.explanation.analisis;
   const textOptions = !q.optionsImage && !q.optionImages;
   return (
-    <details open={!correct} className="group rounded-2xl border border-line bg-surface shadow-paper">
+    <details open={!correct && !plain} className="group rounded-2xl border border-line bg-surface shadow-paper">
       <summary className="flex cursor-pointer list-none items-start gap-3 p-4 sm:p-5 [&::-webkit-details-marker]:hidden">
         <span className={cx("grid size-9 shrink-0 place-items-center rounded-full text-sm font-bold tabular-nums",
           correct ? "bg-good-soft text-good" : answer == null ? "bg-surface-2 text-graphite-2" : "bg-bad-soft text-bad")}>{no}</span>
@@ -38,6 +42,7 @@ export function Pembahasan({ q, no, answer, ragu, cards }: Props) {
           </span>
           <span className="line-clamp-2 text-graphite group-open:line-clamp-none">{q.prompt}</span>
         </span>
+        <BookmarkButton q={q} compact />
         <ChevronDown className="mt-1 size-5 shrink-0 text-muted transition-transform group-open:rotate-180" aria-hidden="true" />
       </summary>
 

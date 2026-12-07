@@ -1,8 +1,10 @@
 import { useCallback, useEffect, useState } from "react";
 import { attemptFromExam, history } from "../../lib/history";
 import { Navigate, useNavigate } from "react-router-dom";
-import { ChevronLeft, ChevronRight, Flag, Grid3x3 } from "lucide-react";
-import { examStore, type ExamSession } from "../../lib/buildCpns";
+import { AArrowDown, AArrowUp, AlarmClock, ChevronLeft, ChevronRight, Flag, Grid3x3 } from "lucide-react";
+import { examStore, isPractice, type ExamSession } from "../../lib/buildCpns";
+import { review } from "../../lib/review";
+import { readJson, writeJson } from "../../lib/store";
 import { subLabel } from "../../lib/labels";
 import { seen } from "../../lib/seen";
 import { Badge } from "../../ui/Badge";
@@ -16,6 +18,10 @@ import { QuestionView } from "../common/QuestionView";
 import { ExplanationBox } from "../common/ExplanationBox";
 import { ConfirmFinish } from "./ConfirmFinish";
 import { NavGrid } from "./NavGrid";
+import { BookmarkButton } from "./BookmarkButton";
+import { useTimeWarning } from "./useTimeWarning";
+
+const ZOOMS = [0.9, 1, 1.15, 1.3];
 
 /** Layar ujian bergaya CAT. Sesi disimpan tiap perubahan, jadi refresh atau
  * HP terkunci tidak menghapus jawaban; tenggat bersifat absolut. */
@@ -24,6 +30,13 @@ export function ExamPlayer() {
   const [s, setS] = useState<ExamSession | null>(() => examStore.load());
   const [gridOpen, setGridOpen] = useState(false);
   const [confirmOpen, setConfirmOpen] = useState(false);
+  const [zoom, setZoom] = useState(() => readJson<number>("pd.zoom", 1));
+  const warning = useTimeWarning(s?.finished ? null : s?.deadline ?? null);
+  const changeZoom = (d: number) => {
+    const next = ZOOMS[Math.max(0, Math.min(ZOOMS.length - 1, ZOOMS.indexOf(zoom) + d))] ?? 1;
+    setZoom(next);
+    writeJson("pd.zoom", next);
+  };
 
   /** Ubah sesi berdasarkan keadaan terbaru (aman untuk klik beruntun). */
   const mutate = useCallback((fn: (cur: ExamSession) => ExamSession) => {
@@ -42,6 +55,7 @@ export function ExamPlayer() {
     const done = { ...cur, finished: true };
     examStore.save(done);
     history.record(attemptFromExam(done));
+    review.recordSession(done);
     navigate("/cpns/hasil", { replace: true });
   }, [navigate]);
 
@@ -61,11 +75,11 @@ export function ExamPlayer() {
   const go = (i: number) => mutate((c) => ({ ...c, current: Math.max(0, Math.min(c.questions.length - 1, i)) }));
 
   const choose = (i: number) => mutate((c) => {
-    if (c.mode === "topik" && c.revealed[c.current]) return c;
+    if (isPractice(c.mode) && c.revealed[c.current]) return c;
     const answers = c.answers.slice();
     answers[c.current] = i;
     const revealed = c.revealed.slice();
-    if (c.mode === "topik") revealed[c.current] = true;
+    if (isPractice(c.mode)) revealed[c.current] = true;
     return { ...c, answers, revealed };
   });
 
@@ -90,7 +104,13 @@ export function ExamPlayer() {
   const total = s.questions.length;
   const isLast = s.current === total - 1;
   const chosen = s.answers[s.current];
-  const revealed = s.mode === "topik" && s.revealed[s.current];
+  const revealed = isPractice(s.mode) && s.revealed[s.current];
+  const sectionsProgress = s.mode === "skd"
+    ? (["twk", "tiu", "tkp"] as const).map((c) => {
+      const idx = s.questions.map((q, i) => (q.category === c ? i : -1)).filter((i) => i >= 0);
+      return { c: c.toUpperCase(), done: idx.filter((i) => s.answers[i] != null).length, total: idx.length };
+    })
+    : null;
 
   const stateOf = (i: number): OptionState => {
     if (revealed) return i === q.answer ? "correct" : i === chosen ? "wrong" : "dim";
@@ -110,13 +130,24 @@ export function ExamPlayer() {
           <div className="min-w-0">
             <p className="truncate text-sm font-semibold text-graphite-2">{s.title}</p>
             <p className="text-lg font-extrabold tabular-nums">Soal {s.current + 1} dari {total}</p>
+            {sectionsProgress && (
+              <p className="hidden text-xs text-graphite-2 sm:block" aria-label="Terjawab per bagian">
+                {sectionsProgress.map((x) => <span key={x.c} className="mr-3 tabular-nums"><b className="text-graphite">{x.c}</b> {x.done}/{x.total}</span>)}
+              </p>
+            )}
           </div>
           <div className="flex shrink-0 items-center gap-2">
             {s.deadline ? <Timer variant="clock" deadline={s.deadline} onExpire={finish} /> : <Badge tone="blue">Mode belajar</Badge>}
-            <div className="hidden sm:block"><Button variant="ink" onClick={() => setConfirmOpen(true)}>Selesai ujian</Button></div>
+            <div className="hidden sm:block"><Button variant="ink" onClick={() => setConfirmOpen(true)}>{isPractice(s.mode) ? "Selesai latihan" : "Selesai ujian"}</Button></div>
           </div>
         </div>
       </div>
+
+      {warning && (
+        <div role="alert" className="mb-4 flex items-center gap-2 rounded-2xl border border-bad bg-bad-soft p-3 text-sm font-semibold text-bad">
+          <AlarmClock className="size-5 shrink-0" aria-hidden="true" />{warning}
+        </div>
+      )}
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_17rem]">
         <div className="min-w-0">
@@ -125,8 +156,17 @@ export function ExamPlayer() {
               <Badge tone="ink">{q.category.toUpperCase()}</Badge>
               <Badge>{subLabel(q.subcategory)}</Badge>
               {s.ragu[s.current] && <Badge tone="doubt">Ragu-ragu</Badge>}
+              <span className="ml-auto flex items-center gap-1">
+                <button type="button" onClick={() => changeZoom(-1)} disabled={zoom === ZOOMS[0]} aria-label="Perkecil huruf"
+                  className="grid size-9 place-items-center rounded-full text-graphite-2 hover:bg-surface-2 disabled:opacity-40"><AArrowDown className="size-4" aria-hidden="true" /></button>
+                <button type="button" onClick={() => changeZoom(1)} disabled={zoom === ZOOMS[ZOOMS.length - 1]} aria-label="Perbesar huruf"
+                  className="grid size-9 place-items-center rounded-full text-graphite-2 hover:bg-surface-2 disabled:opacity-40"><AArrowUp className="size-4" aria-hidden="true" /></button>
+                <BookmarkButton q={q} compact />
+              </span>
             </div>
-            <QuestionView q={q} stateOf={stateOf} onSelect={choose} disabled={revealed} />
+            <div style={zoom !== 1 ? { zoom } : undefined}>
+              <QuestionView q={q} stateOf={stateOf} onSelect={choose} disabled={revealed} />
+            </div>
           </Card>
 
           {revealed && (
@@ -175,7 +215,8 @@ export function ExamPlayer() {
       <Sheet open={gridOpen} title="Nomor soal" onClose={() => setGridOpen(false)}>
         <NavGrid s={s} onJump={(i) => { go(i); setGridOpen(false); }} />
       </Sheet>
-      <ConfirmFinish s={s} open={confirmOpen} onClose={() => setConfirmOpen(false)} onConfirm={finish} />
+      <ConfirmFinish s={s} open={confirmOpen} onClose={() => setConfirmOpen(false)} onConfirm={finish}
+        onJump={(i) => { go(i); setConfirmOpen(false); }} />
     </div>
   );
 }

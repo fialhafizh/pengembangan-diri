@@ -63,7 +63,7 @@ test("impor cadangan dari berkas", async () => {
   const file = new File([JSON.stringify({ app: "pengembangan-diri", version: 1, attempts: [attempt(1, 50)] })], "cadangan.json", { type: "application/json" });
   Object.defineProperty(file, "text", { value: async () => JSON.stringify({ app: "pengembangan-diri", version: 1, attempts: [attempt(1, 50)] }) });
   fireEvent.change(await screen.findByLabelText(/Impor cadangan/), { target: { files: [file] } });
-  expect(await screen.findByText(/1 hasil latihan ditambahkan/)).toBeInTheDocument();
+  expect(await screen.findByText(/Ditambahkan dari cadangan: 1 hasil latihan/)).toBeInTheDocument();
 });
 
 test("tautan Latih langsung memulai latihan topik TKP", async () => {

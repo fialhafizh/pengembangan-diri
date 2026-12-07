@@ -31,7 +31,10 @@ export function MbtiTypePage() {
       <header>
         <h1 className="text-3xl font-extrabold tracking-tight sm:text-4xl">16 tipe kepribadian</h1>
         <p className="mt-2 max-w-2xl text-graphite-2">Kenali kekuatan, cara berpikir, karier yang cocok, dan tokoh-tokoh dari setiap tipe. Belum tahu tipemu?</p>
-        <ButtonLink to="/mbti" className="mt-3">Ikuti tes MBTI</ButtonLink>
+        <div className="mt-3 flex flex-wrap gap-2">
+          <ButtonLink to="/mbti">Ikuti tes MBTI</ButtonLink>
+          <ButtonLink to="/mbti/cocok" variant="secondary">Cek kecocokan dua tipe</ButtonLink>
+        </div>
       </header>
       <TypeGrid index={index} />
     </div>

@@ -54,9 +54,9 @@ export interface SubScore {
 }
 
 /** Nilai ambang batas resmi untuk jumlah soal penuh. */
-const PASSING: Record<SkdSection, number> = { TWK: 65, TIU: 80, TKP: 166 };
-const FULL: Record<SkdSection, number> = { TWK: 30, TIU: 35, TKP: 45 };
-const POINT = 5;
+export const PASSING: Record<SkdSection, number> = { TWK: 65, TIU: 80, TKP: 166 };
+export const FULL: Record<SkdSection, number> = { TWK: 30, TIU: 35, TKP: 45 };
+export const POINT = 5;
 
 export const sectionOf = (q: Question): SkdSection => {
   const c = q.category.toLowerCase();

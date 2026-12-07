@@ -1,13 +1,16 @@
 /** Simpan & lanjutkan sesi yang sedang berjalan (bertahan saat refresh). */
-type Key = "quiz" | "cpns" | "disc" | "mbti";
+/** quiz:<bidang> = satu sesi kuis per bidang, supaya bidang lain tidak menimpa. */
+type Key = "quiz" | `quiz:${string}` | "cpns" | "disc" | "mbti";
 const k = (key: Key) => `pd.session.${key}`;
 
 export const sessionStore = {
-  save(key: Key, value: unknown) {
+  /** false bila penyimpanan penuh (sesi tetap jalan, hanya tidak bisa dilanjutkan). */
+  save(key: Key, value: unknown): boolean {
     try {
       localStorage.setItem(k(key), JSON.stringify(value));
+      return true;
     } catch {
-      /* penyimpanan penuh: sesi tetap jalan, hanya tidak bisa dilanjutkan */
+      return false;
     }
   },
   load<T>(key: Key): T | null {

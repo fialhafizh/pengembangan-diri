@@ -14,7 +14,10 @@ Website latihan statis (GitHub Pages) yang bisa dibuka di HP maupun laptop, tanp
   - Bank TKP ±1.190 soal di enam aspek (pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, anti radikalisme): 36 soal susunan sendiri dengan alasan per opsi, sisanya dari arsip latihan yang bobotnya dibaca dari kunci dan dicek kewajarannya (`tools/cpns_import/build_tkp.py`).
   - Latihan per topik (15 soal) dengan pembahasan yang langsung terbuka.
   - Pembahasan per opsi, langkah penyelesaian, cara mengingat, kartu materi, dan peta kekuatan per topik.
-- **Perkembangan**: semua hasil latihan tercatat di perangkat; grafik skor TWK/TIU/TKP dari waktu ke waktu dengan garis ambang, topik terlemah beserta trennya (tombol "Latih" langsung membuka latihan topik itu), daftar riwayat, serta unduh/impor cadangan untuk pindah perangkat.
+- **Perkembangan**: semua hasil latihan tercatat di perangkat; grafik skor TWK/TIU/TKP dari waktu ke waktu dengan garis ambang, topik terlemah beserta trennya (tombol "Latih" langsung membuka latihan topik itu), daftar riwayat, target soal harian dengan runtunan dan kalender belajar, prediksi skor & peluang lolos SKD, serta pindah perangkat lewat kode QR beranimasi atau berkas cadangan.
+- **Latihan pintar**: antrean ulang soal salah/ragu (sistem kotak: muncul lagi 1, 3, 7 hari; benar 3 kali = dikuasai), paket "latih kelemahanku" dari 3 subtopik terlemah, dan soal favorit beserta pembahasannya.
+- **Mode ujian CAT**: kisi nomor soal, ragu-ragu, peringatan sisa waktu 10/5/1 menit, progres per bagian, ukuran huruf, dan lompat ke soal kosong/ragu sebelum selesai.
+- **Kepribadian**: profil MBTI 16 tipe dan DISC lengkap dengan tema warna sendiri, radar, kartu hasil siap dibagikan (1080×1350), dan cek kecocokan dua tipe MBTI.
 - **Tes kepribadian**: DISC (20 pertanyaan) dan MBTI (60 pertanyaan).
 
 ## Struktur

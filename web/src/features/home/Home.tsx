@@ -1,3 +1,4 @@
+import { useState } from "react";
 import { Link } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { CATEGORIES, SPECIAL } from "../../lib/catalog";
@@ -7,6 +8,8 @@ import { ButtonLink } from "../../ui/Button";
 import { Card } from "../../ui/Card";
 import { ErrorState } from "../../ui/States";
 import { LjkSheet } from "./LjkSheet";
+import { history } from "../../lib/history";
+import { DailyGoal } from "../progress/DailyGoal";
 
 const fmt = (n: number) => n.toLocaleString("id-ID");
 
@@ -14,8 +17,10 @@ export function Home() {
   const { data: manifest, error, retry } = useData<Manifest>("manifest.json");
   const counts = manifest?.counts ?? {};
   const total = Object.values(counts).reduce((a, b) => a + b, 0);
+  const [list] = useState(() => history.list());
   const twk = counts["cpns/twk.json"];
   const tiu = counts["cpns/tiu.json"];
+  const tkp = counts["cpns/tkp.json"];
 
   return (
     <div className="space-y-12 sm:space-y-16">
@@ -42,6 +47,8 @@ export function Home() {
 
       {error && <ErrorState onRetry={retry} />}
 
+      {list.length > 0 && <section aria-label="Target harian"><DailyGoal list={list} compact /></section>}
+
       <section aria-labelledby="skd-title">
         <Card className="relative overflow-hidden border-ink/40 p-6 sm:p-8">
           <div className="absolute inset-y-0 left-0 w-1.5 bg-ink" aria-hidden="true" />
@@ -49,13 +56,14 @@ export function Home() {
             <div>
               <h2 id="skd-title" className="text-2xl font-extrabold tracking-tight sm:text-3xl">Simulasi SKD CPNS</h2>
               <p className="mt-2 max-w-2xl leading-relaxed text-graphite-2">
-                TWK 30 soal dan TIU 35 soal dalam 60 menit, dengan tampilan seperti ujian CAT: pindah nomor bebas dan tandai ragu-ragu.
+                110 soal (30 TWK, 35 TIU, 45 TKP) dalam 100 menit, dengan tampilan seperti ujian CAT: pindah nomor bebas, tandai ragu-ragu, dan peringatan sisa waktu.
                 Setelah selesai, setiap opsi dibahas: kenapa benar, kenapa salah, dan cara mengingatnya.
               </p>
               <dl className="mt-5 flex flex-wrap gap-x-8 gap-y-3">
                 <div><dt className="text-sm text-muted">Bank soal TWK</dt><dd className="text-xl font-bold tabular-nums">{twk ? fmt(twk) : "–"}</dd></div>
                 <div><dt className="text-sm text-muted">Bank soal TIU</dt><dd className="text-xl font-bold tabular-nums">{tiu ? fmt(tiu) : "–"}</dd></div>
-                <div><dt className="text-sm text-muted">Ambang batas</dt><dd className="text-xl font-bold">TWK 65, TIU 80</dd></div>
+                <div><dt className="text-sm text-muted">Bank soal TKP</dt><dd className="text-xl font-bold tabular-nums">{tkp ? fmt(tkp) : "–"}</dd></div>
+                <div><dt className="text-sm text-muted">Ambang batas</dt><dd className="text-xl font-bold">TWK 65 · TIU 80 · TKP 166</dd></div>
               </dl>
             </div>
             <div className="flex flex-col gap-2 sm:flex-row md:flex-col">

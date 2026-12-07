@@ -8,7 +8,19 @@ import { Hero } from "./Hero";
 import { RadarSection } from "./Radars";
 import { Famous, FunFacts, Functions, Growth, Relations, Superpowers, Work } from "./Sections";
 import { TypeGrid } from "./TypeGrid";
-import { accentVars, type MbtiFullProfile, type MbtiIndex } from "./types";
+import { accentVars, TRAIT_LABEL, type MbtiFullProfile, type MbtiIndex, type TraitKey } from "./types";
+import { ShareCardButton } from "../../share/ShareCardButton";
+
+const SITE = "fialhafizh.github.io/pengembangan-diri";
+function Card({ p, mine }: { p: MbtiFullProfile; mine: boolean }) {
+  return (
+    <ShareCardButton fileName={`mbti-${p.type}`} card={{
+      kicker: mine ? "Tipe kepribadianku" : "Tipe kepribadian", big: p.type, title: p.nickname, tagline: p.tagline, accent: p.accent[0],
+      axes: (Object.keys(TRAIT_LABEL) as TraitKey[]).map((k) => ({ label: TRAIT_LABEL[k], value: p.traits[k] })),
+      bullets: p.superpowers.slice(0, 4).map((s) => s.title), footer: SITE,
+    }} />
+  );
+}
 
 const NAV = [["kekuatan", "Kekuatan"], ["radar", "Radar"], ["fungsi", "Cara berpikir"], ["karier", "Karier"], ["tokoh", "Tokoh"], ["relasi", "Relasi"], ["tumbuh", "Tumbuh"]] as const;
 
@@ -46,7 +58,7 @@ export function ProfileView({ p, index, user }: { p: MbtiFullProfile; index?: Mb
                 {label}
               </button>
             ))}
-            <span className="ml-auto hidden shrink-0 sm:block"><ShareButton p={p} /></span>
+            <span className="ml-auto hidden shrink-0 gap-2 sm:flex"><Card p={p} mine={!!user} /><ShareButton p={p} /></span>
           </div>
         </nav>
 
@@ -56,10 +68,15 @@ export function ProfileView({ p, index, user }: { p: MbtiFullProfile; index?: Mb
         <Work p={p} disclaimer={user?.result.career_disclaimer} />
         <Famous p={p} disclaimer={user?.result.famous_examples_disclaimer} />
         <Relations p={p} index={index} />
+        <Link to={`/mbti/cocok?a=${p.type}&b=${p.compatible[0]?.type ?? "ENFP"}`}
+          className="flex items-center justify-between gap-3 rounded-2xl border border-[var(--acc-line)] bg-[var(--acc-soft)] p-5 transition-transform hover:-translate-y-0.5">
+          <span><b className="block text-lg">Cek kecocokan {p.type} dengan tipe lain</b><span className="text-sm text-graphite-2">Teman, pasangan, atau rekan kerja: lihat skor, radar berdampingan, dan tipsnya.</span></span>
+          <span className="text-2xl font-black text-[var(--acc)]" aria-hidden="true">→</span>
+        </Link>
         <Growth p={p} />
         <FunFacts p={p} />
 
-        <div className="flex flex-wrap gap-2 sm:hidden"><ShareButton p={p} /></div>
+        <div className="flex flex-wrap gap-2 sm:hidden"><Card p={p} mine={!!user} /><ShareButton p={p} /></div>
 
         {user && <p className="rounded-xl border border-dashed border-line p-4 text-sm leading-relaxed text-graphite-2">{user.result.note}</p>}
 

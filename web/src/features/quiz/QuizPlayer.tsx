@@ -7,6 +7,7 @@ import { Badge } from "../../ui/Badge";
 import { Button } from "../../ui/Button";
 import { Card } from "../../ui/Card";
 import { Timer } from "../../ui/Timer";
+import { TIME_LIMITS } from "../../lib/labels";
 import type { OptionState } from "../../ui/OptionButton";
 import { QuestionView } from "../common/QuestionView";
 import { ExplanationBox } from "../common/ExplanationBox";
@@ -93,7 +94,7 @@ export function QuizPlayer({ s, onChange, exitTo }: Props) {
             <Badge tone={q.difficulty === "sulit" ? "ink" : q.difficulty === "sedang" ? "blue" : "neutral"}>{DIFF_LABEL[q.difficulty]}</Badge>
           </div>
           {s.phase === "answer" && s.deadline && (
-            <div className="mb-4"><Timer key={`t-${s.index}`} variant="bar" deadline={s.deadline} onExpire={() => answer(null, true)} /></div>
+            <div className="mb-4"><Timer key={`t-${s.index}`} variant="bar" deadline={s.deadline} totalSeconds={q.kind === "study" ? 45 : TIME_LIMITS[q.difficulty]} onExpire={() => answer(null, true)} /></div>
           )}
           <QuestionView q={q} stateOf={stateOf} onSelect={(i) => answer(i)} disabled={s.phase !== "answer"} />
         </Card>

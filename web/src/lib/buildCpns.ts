@@ -5,14 +5,19 @@ import { seen } from "./seen";
 import { sessionStore } from "./sessionStore";
 
 export type Section = "TWK" | "TIU" | "TKP";
-export type ExamMode = "skd" | "twk" | "tiu" | "tkp" | "topik";
+export type TimedMode = "skd" | "twk" | "tiu" | "tkp";
+/** topik = satu subtopik; ulang = antrean soal salah; fokus = 3 topik terlemah; favorit = soal bertanda. */
+export type PracticeMode = "topik" | "ulang" | "fokus" | "favorit";
+export type ExamMode = TimedMode | PracticeMode;
+/** Mode latihan: tanpa batas waktu, pembahasan langsung terbuka. */
+export const isPractice = (m: string): m is PracticeMode => m === "topik" || m === "ulang" || m === "fokus" || m === "favorit";
 
 export const TWK_BLUEPRINT = { sejarah: 9, pilar_negara: 7, integritas: 4, nasionalisme: 4, bela_negara: 3, bahasa_negara: 3 };
 export const TIU_BLUEPRINT = { analogi: 5, silogisme: 5, analitis: 5, deret: 6, numerik: 7, perbandingan_kuantitatif: 2, figural: 5 };
 export const TKP_BLUEPRINT = { pelayanan_publik: 9, jejaring_kerja: 7, sosial_budaya: 7, tik: 7, profesionalisme: 8, anti_radikalisme: 7 };
 export const BLUEPRINTS: Record<Section, Record<string, number>> = { TWK: TWK_BLUEPRINT, TIU: TIU_BLUEPRINT, TKP: TKP_BLUEPRINT };
 /** SKD resmi: 110 soal dalam 100 menit. */
-export const DURATION_MIN: Record<Exclude<ExamMode, "topik">, number> = { skd: 100, twk: 30, tiu: 35, tkp: 40 };
+export const DURATION_MIN: Record<TimedMode, number> = { skd: 100, twk: 30, tiu: 35, tkp: 40 };
 /** Porsi soal susunan sendiri (authored) yang didahulukan per subtopik. */
 const AUTHORED_SHARE = 0.4;
 
@@ -48,7 +53,7 @@ function takeUnique(cands: Question[], n: number, ids: Set<string>, prompts: Set
 }
 
 /** n soal dari satu subtopik: authored-baru dulu (±40%), lalu baru, lalu lama. */
-function pickSub(pool: Question[], n: number, rand: Rand, ids: Set<string>, prompts: Set<string>): Question[] {
+export function pickSub(pool: Question[], n: number, rand: Rand, ids: Set<string>, prompts: Set<string>): Question[] {
   const fresh = shuffle(pool.filter((q) => !seen.has(q.id)), rand);
   const old = shuffle(pool.filter((q) => seen.has(q.id)), rand);
   const authoredFresh = fresh.filter((q) => q.source === "authored");
@@ -84,7 +89,7 @@ export function topicPool(section: Section, subcategory: string, banks: CpnsBank
   return section === "TWK" ? banks.twk : section === "TKP" ? banks.tkp : banks.tiu;
 }
 
-const TITLES: Record<Exclude<ExamMode, "topik">, string> = {
+const TITLES: Record<TimedMode, string> = {
   skd: "Simulasi SKD (TWK + TIU + TKP)", twk: "Simulasi TWK", tiu: "Simulasi TIU", tkp: "Simulasi TKP",
 };
 
@@ -96,6 +101,7 @@ export function startExam(
   const rand = opts.rand ?? Math.random;
   const now = opts.now ?? Date.now();
   let questions: Question[];
+  if (mode === "ulang" || mode === "fokus" || mode === "favorit") throw new Error("pakai startPractice");
   if (mode === "topik") {
     const section = opts.section ?? "TWK";
     const sub = opts.subcategory ?? "sejarah";
@@ -116,8 +122,38 @@ export function startExam(
   };
 }
 
+/** Sesi latihan dari daftar soal yang sudah dipilih (ulang/fokus/favorit). */
+export function startPractice(mode: PracticeMode, questions: Question[], title: string, opts: { rand?: Rand; now?: number } = {}): ExamSession {
+  const rand = opts.rand ?? Math.random;
+  const qs = questions.map((q) => prepare(q, rand));
+  const blank = <T,>(v: T) => qs.map(() => v);
+  return {
+    mode, title, questions: qs, answers: blank<number | null>(null), ragu: blank(false), revealed: blank(false),
+    startedAt: opts.now ?? Date.now(), deadline: null, current: 0, finished: false,
+  };
+}
+
+/** Semua soal CPNS per id (figural memakai kategori TIU). */
+export function questionIndex(banks: CpnsBanks): Map<string, Question> {
+  const m = new Map<string, Question>();
+  for (const q of [...banks.twk, ...banks.tiu, ...(banks.tkp ?? [])]) m.set(q.id, q);
+  for (const q of banks.figural) m.set(q.id, { ...q, category: "tiu", subcategory: "figural" });
+  return m;
+}
+
+/** Paket "latih kelemahanku": n soal dari tiap subtopik terlemah. */
+export function buildFocus(subs: { section: Section; sub: string }[], banks: CpnsBanks, perSub = 5, rand: Rand = Math.random): Question[] {
+  const ids = new Set<string>();
+  const prompts = new Set<string>();
+  return subs.flatMap(({ section, sub }) => {
+    const pool = topicPool(section, sub, banks).filter((q) => q.subcategory === sub);
+    return pickSub(pool, perSub, rand, ids, prompts);
+  });
+}
+
 export const examStore = {
   load: () => sessionStore.load<ExamSession>("cpns"),
+  /** false bila penyimpanan perangkat penuh. */
   save: (s: ExamSession) => sessionStore.save("cpns", s),
   clear: () => sessionStore.clear("cpns"),
 };

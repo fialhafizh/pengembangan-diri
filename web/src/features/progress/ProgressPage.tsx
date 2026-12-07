@@ -1,4 +1,12 @@
-import { useMemo, useRef, useState, type ChangeEvent } from "react";
+import { lazy, Suspense, useMemo, useRef, useState, type ChangeEvent } from "react";
+import { isPractice } from "../../lib/buildCpns";
+import { applyBundle, collectBundle } from "../../lib/transfer";
+import { ActivityCalendar } from "./ActivityCalendar";
+import { DailyGoal } from "./DailyGoal";
+import { Prediction } from "./Prediction";
+
+// pustaka QR (pembuat & pemindai) hanya dimuat saat halaman ini dibuka
+const TransferCard = lazy(() => import("./TransferCard"));
 import { Link } from "react-router-dom";
 import { ArrowDownRight, ArrowUpRight, Download, Minus, Trash2, Upload } from "lucide-react";
 import { history, trendOf, weakSubs, type Attempt, type WeakSub } from "../../lib/history";
@@ -45,10 +53,10 @@ export function ProgressPage() {
   const [group, setGroup] = useState<string | null>(null);
   const active = group && groups.includes(group) ? group : groups[0];
   const weak = useMemo(() => (active ? weakSubs(list, active) : []), [list, active]);
-  const exams = useMemo(() => list.filter((a) => a.kind === "cpns" && a.mode !== "topik"), [list]);
+  const exams = useMemo(() => list.filter((a) => a.kind === "cpns" && !isPractice(a.mode)), [list]);
 
   const exportFile = () => {
-    const blob = new Blob([history.exportJson()], { type: "application/json" });
+    const blob = new Blob([JSON.stringify(collectBundle())], { type: "application/json" });
     const url = URL.createObjectURL(blob);
     const link = document.createElement("a");
     link.href = url;
@@ -60,9 +68,10 @@ export function ProgressPage() {
     const f = e.target.files?.[0];
     if (!f) return;
     try {
-      const added = history.importJson(await f.text());
+      const r = applyBundle(await f.text());
       setList(history.list());
-      setMsg(added ? `${added} hasil latihan ditambahkan dari cadangan.` : "Semua isi cadangan sudah ada di perangkat ini.");
+      const parts = [r.attempts && `${r.attempts} hasil latihan`, r.review && `${r.review} soal antrean ulang`, r.bookmarks && `${r.bookmarks} favorit`].filter(Boolean);
+      setMsg(parts.length ? `Ditambahkan dari cadangan: ${parts.join(", ")}.` : "Semua isi cadangan sudah ada di perangkat ini.");
     } catch {
       setMsg("Berkas itu bukan cadangan riwayat dari aplikasi ini.");
     }
@@ -72,7 +81,7 @@ export function ProgressPage() {
   const backup = (
     <Card className="space-y-3 p-5">
       <h2 className="font-bold">Cadangan riwayat</h2>
-      <p className="text-sm text-graphite-2">Riwayat hanya tersimpan di browser perangkat ini. Unduh cadangan untuk dipindahkan ke HP atau laptop lain.</p>
+      <p className="text-sm text-graphite-2">Riwayat, antrean ulang, dan favorit hanya tersimpan di browser perangkat ini. Unduh cadangan sebagai berkas untuk disimpan atau dipindahkan.</p>
       <div className="flex flex-wrap gap-2">
         <Button variant="secondary" onClick={exportFile} disabled={!list.length}><Download className="size-4" aria-hidden="true" />Unduh cadangan</Button>
         <label className={cx("inline-flex min-h-11 cursor-pointer items-center gap-2 rounded-xl border border-line bg-surface px-4 text-sm font-semibold hover:bg-surface-2 focus-within:ring-2 focus-within:ring-blue")}>
@@ -93,6 +102,11 @@ export function ProgressPage() {
       {msg && <p role="status" className="text-sm font-semibold text-graphite">{msg}</p>}
     </Card>
   );
+  const transfer = (
+    <Suspense fallback={null}>
+      <TransferCard onImported={() => setList(history.list())} />
+    </Suspense>
+  );
 
   if (!list.length) {
     return (
@@ -102,6 +116,8 @@ export function ProgressPage() {
         </header>
         <EmptyState title="Belum ada hasil latihan" body="Setiap latihan yang kamu selesaikan akan tercatat di sini, lengkap dengan topik yang masih lemah."
           action={<ButtonLink to="/cpns">Mulai latihan CPNS</ButtonLink>} />
+        <DailyGoal list={list} />
+        {transfer}
         {backup}
       </div>
     );
@@ -127,6 +143,11 @@ export function ProgressPage() {
         ))}
       </div>
 
+      <div className="grid gap-3 lg:grid-cols-[minmax(0,1fr)_auto]">
+        <DailyGoal list={list} />
+        <ActivityCalendar list={list} />
+      </div>
+
       {charts.length > 0 && (
         <section aria-labelledby="tren" className="space-y-3">
           <div>
@@ -138,6 +159,8 @@ export function ProgressPage() {
           </div>
         </section>
       )}
+
+      <Prediction exams={exams} />
 
       {groups.length > 0 && (
         <section aria-labelledby="lemah" className="space-y-3">
@@ -207,6 +230,7 @@ export function ProgressPage() {
         </Card>
       </section>
 
+      {transfer}
       {backup}
     </div>
   );

@@ -34,7 +34,7 @@ export function QuizPage({ mode }: { mode: "category" | "iq" }) {
   const update = (s: QuizSession) => {
     setSession(s);
     if (s.phase === "done") {
-      clearSession();
+      clearSession(scope);
       history.record(attemptFromQuiz(s));
     } else saveSession(s);
   };
@@ -72,20 +72,19 @@ export function QuizPage({ mode }: { mode: "category" | "iq" }) {
           <li className="flex gap-3"><Clock3 className="size-5 shrink-0 text-ink" aria-hidden="true" />Waktu per soal 30 detik (mudah), 45 detik (sedang), 60 detik (sulit)</li>
           <li className="flex gap-3"><MessageSquareText className="size-5 shrink-0 text-ink" aria-hidden="true" />Pembahasan muncul setelah setiap jawaban</li>
         </ul>
-        {!data ? (
-          <Loading />
-        ) : (
-          <div className="mt-7 flex flex-col gap-2 sm:flex-row">
-            {saved && (
-              <Button size="lg" onClick={() => setSession(saved)}>
-                Lanjutkan (soal {saved.index + 1} dari {saved.questions.length})
-              </Button>
-            )}
+        {/* sesi tersimpan sudah berisi soalnya: "Lanjutkan" tidak perlu menunggu bank soal dimuat */}
+        <div className="mt-7 flex flex-col gap-2 sm:flex-row">
+          {saved && (
+            <Button size="lg" onClick={() => setSession(saved)}>
+              Lanjutkan (soal {saved.index + 1} dari {saved.questions.length})
+            </Button>
+          )}
+          {data ? (
             <Button size="lg" variant={saved ? "secondary" : "primary"} onClick={start}>
               {saved ? "Mulai baru" : "Mulai latihan"}
             </Button>
-          </div>
-        )}
+          ) : !saved && <Loading />}
+        </div>
         <p className="mt-4 text-sm text-muted">Tekan huruf A–E di keyboard untuk menjawab, Enter untuk lanjut.</p>
       </Card>
     </div>

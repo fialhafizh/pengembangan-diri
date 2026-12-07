@@ -1,4 +1,4 @@
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { useNavigate, useSearchParams } from "react-router-dom";
 import { ChevronRight } from "lucide-react";
 import { BLUEPRINTS, examStore, startExam, TIU_BLUEPRINT, TKP_BLUEPRINT, topicPool, TWK_BLUEPRINT, type Section } from "../../lib/buildCpns";
@@ -12,6 +12,7 @@ export function TopicPicker() {
   const navigate = useNavigate();
   const { banks, error, retry } = useCpnsBanks();
   const [params] = useSearchParams();
+  const [full, setFull] = useState(false);
   // Tautan "Latih" dari halaman Perkembangan: ?s=TWK&t=sejarah langsung memulai topiknya.
   const autoSec = params.get("s") as Section | null;
   const autoSub = params.get("t");
@@ -24,7 +25,10 @@ export function TopicPicker() {
   if (!banks) return <Loading />;
 
   const begin = (section: Section, sub: string) => {
-    examStore.save(startExam("topik", banks, { section, subcategory: sub, title: `${section}: ${subLabel(sub)}` }));
+    if (!examStore.save(startExam("topik", banks, { section, subcategory: sub, title: `${section}: ${subLabel(sub)}` }))) {
+      setFull(true);
+      return;
+    }
     navigate("/cpns/ujian");
   };
   const sections: [Section, string, string[]][] = [
@@ -38,6 +42,7 @@ export function TopicPicker() {
         <h1 className="text-3xl font-extrabold tracking-tight">Latihan per topik</h1>
         <p className="mt-2 text-graphite-2">15 soal, tanpa batas waktu. Pembahasan terbuka begitu kamu menjawab.</p>
       </header>
+      {full && <p role="alert" className="rounded-xl bg-bad-soft p-3 text-sm font-semibold text-bad">Penyimpanan perangkat penuh, sesi tidak bisa dimulai. Hapus riwayat soal di halaman Latihan CPNS lalu coba lagi.</p>}
       {sections.map(([sec, title, subs]) => (
         <section key={sec} aria-labelledby={`sec-${sec}`}>
           <h2 id={`sec-${sec}`} className="mb-3 text-lg font-bold">{title}</h2>

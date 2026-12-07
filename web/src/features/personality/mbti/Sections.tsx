@@ -23,7 +23,7 @@ export function Section({ id, icon: Icon, title, sub, children }: { id: string; 
   );
 }
 
-export function Superpowers({ p }: { p: MbtiFullProfile }) {
+export function Superpowers({ p }: { p: Pick<MbtiFullProfile, "type" | "superpowers"> }) {
   return (
     <Section id="kekuatan" icon={Gem} title="Kekuatan supermu" sub={`Hal-hal yang membuat seorang ${p.type} istimewa`}>
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
@@ -62,7 +62,7 @@ export function Functions({ p }: { p: MbtiFullProfile }) {
   );
 }
 
-export function Work({ p, disclaimer }: { p: MbtiFullProfile; disclaimer?: string }) {
+export function Work({ p, disclaimer }: { p: Pick<MbtiFullProfile, "work" | "careers">; disclaimer?: string }) {
   return (
     <Section id="karier" icon={Briefcase} title="Karier yang cocok untukmu" sub="Beserta alasan mengapa kamu bisa bersinar di sana">
       <p className="mb-4 max-w-3xl leading-relaxed text-graphite">{p.work.style}</p>
@@ -94,7 +94,7 @@ type KindFilter = "semua" | keyof typeof KIND_LABEL;
 
 const initials = (name: string) => name.replace(/\(.*?\)/g, "").split(/\s+/).filter(Boolean).map((w) => w[0]).slice(0, 2).join("").toUpperCase();
 
-export function Famous({ p, disclaimer }: { p: MbtiFullProfile; disclaimer?: string }) {
+export function Famous({ p, disclaimer }: { p: Pick<MbtiFullProfile, "type" | "famous">; disclaimer?: string }) {
   const [f, setF] = useState<KindFilter>("semua");
   const kinds = (Object.keys(KIND_LABEL) as (keyof typeof KIND_LABEL)[]).filter((k) => p.famous.some((x) => x.kind === k));
   const shown = p.famous.filter((x) => f === "semua" || x.kind === f);
@@ -153,7 +153,7 @@ export function Relations({ p, index }: { p: MbtiFullProfile; index?: MbtiIndex 
   );
 }
 
-export function Growth({ p }: { p: MbtiFullProfile }) {
+export function Growth({ p }: { p: Pick<MbtiFullProfile, "blindspots" | "stress" | "growth"> }) {
   const [done, setDone] = useState<Set<number>>(new Set());
   const toggle = (i: number) => setDone((d) => { const n = new Set(d); if (n.has(i)) n.delete(i); else n.add(i); return n; });
   return (
@@ -184,7 +184,7 @@ export function Growth({ p }: { p: MbtiFullProfile }) {
   );
 }
 
-export function FunFacts({ p }: { p: MbtiFullProfile }) {
+export function FunFacts({ p }: { p: Pick<MbtiFullProfile, "funfacts"> }) {
   return (
     <div className="grid gap-3 sm:grid-cols-3">
       {p.funfacts.map((f, i) => (

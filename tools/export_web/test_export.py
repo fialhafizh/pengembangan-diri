@@ -171,3 +171,15 @@ def test_mbti_profiles(out):
         assert _contrast(light, "#ffffff") >= 4.5, (t, "aksen terang kurang kontras")
         assert _contrast(dark, "#172042") >= 4.5, (t, "aksen gelap kurang kontras")
         assert index["types"][t]["nickname"] == p["nickname"]
+
+
+def test_disc_profiles(out):
+    d = json.loads((out / "personality/disc_profiles.json").read_text(encoding="utf-8"))
+    assert set(d["styles"]) == {"D", "I", "S", "C"}
+    assert set(d["blends"]) == {"DI", "DS", "DC", "IS", "IC", "SC"}
+    for k, p in d["styles"].items():
+        assert len(p["superpowers"]) == 5 and len(p["careers"]) >= 8 and len(p["famous"]) >= 8, k
+        assert all(c["why"] for c in p["careers"]) and {f["kind"] for f in p["famous"]} <= {"nyata", "fiksi", "anime"}, k
+        assert len(p["communicate"]["do"]) >= 3 and len(p["blindspots"]) >= 3 and p["team"] and p["pressure"], k
+        light, dark = p["accent"]
+        assert _contrast(light, "#ffffff") >= 4.5 and _contrast(dark, "#172042") >= 4.5, k

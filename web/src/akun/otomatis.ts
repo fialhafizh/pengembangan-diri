@@ -23,6 +23,8 @@ export async function sinkronSekarang(): Promise<number> {
   try {
     const r = await mesinPd.mulai();
     umumkan({ keadaan: "diam", terakhir: Date.now() });
+    // Grup keluarga (opsional): ringkasan kecil, paling sering 6 jam sekali.
+    void import("./keluarga").then((m) => m.kirimRingkasanKeluarga());
     return r.berubah;
   } catch {
     umumkan({ keadaan: "gagal" });

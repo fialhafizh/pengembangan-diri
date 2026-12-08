@@ -4,6 +4,7 @@ import * as Ad from './admin.js';
 import { sinkron } from './data.js';
 import { buatTautan, kirimOtpPulih, pulihKode, pulihOtp, putusTelegram } from './pulih.js';
 import * as Pu from '../push/push.js';
+import * as K from './keluarga.js';
 
 const json = (isi, status = 200) => new Response(JSON.stringify(isi), { status, headers: { 'content-type': 'application/json' } });
 
@@ -30,6 +31,14 @@ const DENGAN_SESI = {
   'POST /akun/push/langganan': (env, s, b) => Pu.langganan(env, s.akun, b),
   'POST /akun/push/jadwal': (env, s, b) => Pu.simpanJadwal(env, s.akun, b),
   'POST /akun/push/henti': (env, s, b) => Pu.berhenti(env, s.akun, b),
+  'GET /akun/keluarga': (env, s) => K.lihatKeluarga(env, s.akun),
+  'POST /akun/keluarga/buat': (env, s, b) => K.buatKeluarga(env, s.akun, b),
+  'POST /akun/keluarga/gabung': (env, s, b) => K.gabungKeluarga(env, s.akun, b),
+  'POST /akun/keluarga/atur': (env, s, b) => K.aturKeluarga(env, s.akun, b),
+  'POST /akun/keluarga/ringkasan': (env, s, b) => K.kirimRingkasan(env, s.akun, b),
+  'POST /akun/keluarga/keluar': (env, s) => K.keluarKeluarga(env, s.akun.id),
+  'POST /akun/keluarga/keluarkan': (env, s, b) => K.keluarkanAnggota(env, s.akun, b),
+  'POST /akun/keluarga/kode-baru': (env, s) => K.kodeKeluargaGanti(env, s.akun),
   'POST /akun/admin/kirim-otp': (env, s) => (Ad.wajibAdmin(env, s.akun), Ad.kirimOtpAdmin(env, s.akun)),
   'POST /akun/admin/masuk': (env, s, b) => (Ad.wajibAdmin(env, s.akun), Ad.masukAdmin(env, s.akun, b)),
 };

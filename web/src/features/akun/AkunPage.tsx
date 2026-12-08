@@ -8,6 +8,7 @@ import { Button, ButtonLink } from "../../ui/Button";
 import { Card } from "../../ui/Card";
 import { IklanIbadah } from "../common/IklanIbadah";
 import { Kontak } from "./Kontak";
+import { KartuKeluarga } from "./KartuKeluarga";
 import { TautTelegram } from "./TautTelegram";
 import { Bidang, PesanGalat, PesanOk } from "./ui";
 
@@ -124,6 +125,8 @@ export function AkunPage() {
           Memakai HP/laptop orang lain? Keluar &amp; hapus data dari perangkat ini (data tetap aman di akun).
         </button>
       </Card>
+
+      <KartuKeluarga />
 
       <IklanIbadah />
       <Kontak />

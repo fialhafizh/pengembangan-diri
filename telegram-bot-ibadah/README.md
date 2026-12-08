@@ -68,7 +68,7 @@ Endpoint (semua `POST` kecuali disebut): `daftar`, `masuk`, `pulih/kode`, `pulih
 
 ### Cadangan
 
-D1 punya Time Travel (pemulihan ke titik waktu 30 hari terakhir). Cadangan berkas tambahan:
+D1 punya Time Travel (pemulihan ke titik waktu: 7 hari terakhir di paket gratis, 30 hari di paket berbayar). Cadangan berkas tambahan:
 
 ```bash
 npx wrangler d1 export ibadah-bot --remote --output cadangan.sql

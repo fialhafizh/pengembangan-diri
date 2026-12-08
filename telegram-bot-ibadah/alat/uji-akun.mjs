@@ -35,6 +35,8 @@ assert.deepEqual(r.tolak, ['pd.history']); lihat('dasar usang ditolak', r.tolak)
 r = await api('/akun/sinkron', { situs: 'pd', sejak: r.versi, tulis: [{ kunci: 'pd.history', isi: null, dasar: vHist }] }, token);
 assert.equal(r.catatan[0].isi, null); lihat('hapus tersinkron', r.catatan);
 assert.equal((await api('/akun/sinkron', { situs: 'ibadah', sejak: 0 }, token)).catatan.length, 0); lihat('situs terpisah');
+r = await api('/akun/sinkron', { situs: 'ibadah', sejak: 0, tulis: [{ kunci: 'besar', isi: 'x'.repeat(1_100_000), dasar: 0 }, { kunci: 'kecil', isi: 1, dasar: 0 }] }, token);
+assert.equal(r.status, 200); assert.deepEqual(r.besar, ['besar']); assert.deepEqual(r.diterima.map((d) => d.kunci), ['kecil']); lihat('catatan terlalu besar dilewati, sisanya tetap masuk');
 
 // Salah sandi 5x → 429 untuk IP itu, IP lain tetap bisa
 for (let i = 0; i < 5; i++) assert.equal((await api('/akun/masuk', { username: u, pra: pra('salah') })).status, 401);

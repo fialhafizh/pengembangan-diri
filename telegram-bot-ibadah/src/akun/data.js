@@ -6,19 +6,25 @@ import { kunciData } from './sandi.js';
 
 export const MAKS_TULIS = 60;
 const MAKS_TARIK = 200;
-const MAKS_ISI = 600_000; // karakter JSON per catatan (batas baris D1 ±2 MB setelah enkripsi)
+const MAKS_ISI = 1_000_000; // karakter JSON per catatan (batas baris D1 2 MB setelah enkripsi + base64)
 const SITUS = new Set(['pd', 'ibadah']);
 
 const potong = (xs, n) => Array.from({ length: Math.ceil(xs.length / n) }, (_, i) => xs.slice(i * n, i * n + n));
 
 export async function sinkron(env, akun, { situs, sejak, tulis }) {
   if (!SITUS.has(situs)) throw galat(400, 'Situs tidak dikenal');
-  const daftar = Array.isArray(tulis) ? tulis : [];
-  if (daftar.length > MAKS_TULIS) throw galat(400, `Maksimal ${MAKS_TULIS} catatan per kiriman`);
-  for (const t of daftar) {
+  const semua = Array.isArray(tulis) ? tulis : [];
+  if (semua.length > MAKS_TULIS) throw galat(400, `Maksimal ${MAKS_TULIS} catatan per kiriman`);
+  for (const t of semua) {
     if (typeof t?.kunci !== 'string' || !t.kunci || t.kunci.length > 200) throw galat(400, 'Kunci catatan tidak sah');
-    if (t.isi !== null && JSON.stringify(t.isi ?? null).length > MAKS_ISI) throw galat(400, `Data "${t.kunci}" terlalu besar`);
   }
+  // Catatan yang terlalu besar dilewati (dilaporkan di "besar"), supaya catatan lain tetap tersimpan.
+  const besar = [];
+  const daftar = semua.filter((t) => {
+    const lewat = t.isi !== null && JSON.stringify(t.isi ?? null).length > MAKS_ISI;
+    if (lewat) besar.push(t.kunci);
+    return !lewat;
+  });
   const k = await kunciData(env, akun.id, akun.garam);
   const tolak = [];
   const diterima = [];
@@ -59,7 +65,7 @@ export async function sinkron(env, akun, { situs, sejak, tulis }) {
   const catatan = [];
   for (const r of results) catatan.push({ kunci: r.kunci, isi: r.isi === null ? null : await buka(k, r.isi), versi: r.versi });
   const versi = results.length ? results[results.length - 1].versi : awal;
-  return { versi, catatan, tolak, diterima, lagi: results.length === MAKS_TARIK };
+  return { versi, catatan, tolak, diterima, besar, lagi: results.length === MAKS_TARIK };
 }
 
 /** Ukuran kira-kira data akun (byte terenkripsi), untuk halaman admin. */

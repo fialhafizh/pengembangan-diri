@@ -11,6 +11,7 @@ import * as S from './shalat.js';
 import * as I from './ibadah.js';
 import * as G from './grafik.js';
 import * as A from './atur.js';
+import { tautkanTelegram } from '../akun/pulih.js';
 
 const KIRIM_LOKASI = {
   keyboard: [[{ text: '📍 Kirim lokasi', request_location: true }], [{ text: 'Lewati' }]],
@@ -72,6 +73,17 @@ Aku asisten <b>Ibadah & Produktif</b>. Semua bisa dari sini, tanpa buka web:
 export async function pesanMasuk(env, m) {
   const chat = m.chat?.id;
   if (!chat || m.chat.type !== 'private') return;
+
+  // Menautkan akun situs untuk pemulihan kata sandi: /start akun_<token>. Tidak membuat profil bot.
+  const tautAkun = /^\/start\s+akun_([a-f0-9]{24})$/i.exec((m.text ?? '').trim());
+  if (tautAkun) {
+    const nama = await tautkanTelegram(env, tautAkun[1].toLowerCase(), chat);
+    return kirim(env, chat, nama
+      ? `✅ Telegram terhubung ke akun <b>${esc(nama)}</b>.
+Kalau lupa kata sandi, kode pemulihan akan dikirim ke sini. Kembali ke situs untuk melanjutkan.`
+      : 'Tautan sudah kedaluwarsa atau sudah dipakai. Buka lagi halaman Akun di situs lalu tekan <b>Hubungkan Telegram</b>.');
+  }
+
   const P = await muatAtauBuat(env, chat);
 
   if (m.location) return aturLokasi(env, P, dariKoordinat(m.location.latitude, m.location.longitude));

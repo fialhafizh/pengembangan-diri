@@ -31,6 +31,7 @@ const Lupa = named(() => import("./features/akun/Lupa"), "Lupa");
 const AkunPage = named(() => import("./features/akun/AkunPage"), "AkunPage");
 const KodePemulihan = named(() => import("./features/akun/KodePemulihan"), "KodePemulihan");
 const GantiSandi = named(() => import("./features/akun/GantiSandi"), "GantiSandi");
+const AdminPage = named(() => import("./features/akun/AdminPage"), "AdminPage");
 
 const page = (el: ReactNode) => <PageBoundary><Suspense fallback={<Loading />}>{el}</Suspense></PageBoundary>;
 
@@ -63,6 +64,7 @@ export function AppRoutes() {
           <Route path="akun" element={page(<AkunPage />)} />
           <Route path="akun/kode" element={page(<KodePemulihan />)} />
           <Route path="akun/ganti-sandi" element={page(<GantiSandi />)} />
+          <Route path="akun/admin" element={page(<AdminPage />)} />
         </Route>
         <Route path="*" element={<ComingSoon title="Halaman tidak ditemukan" />} />
       </Route>

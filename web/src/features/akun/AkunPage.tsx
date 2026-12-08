@@ -67,6 +67,8 @@ export function AkunPage() {
       <PesanOk pesan={state?.pesan ?? null} />
       <PesanGalat pesan={galat} />
 
+      <Link to="/akun/rapor" className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4 font-semibold hover:bg-surface-2"><span>📊 Rapor &amp; Perkembangan gabungan<span className="block text-sm font-normal text-graphite-2">Ibadah, belajar &amp; keuangan pekan ini dibanding pekan lalu</span></span><span aria-hidden="true">›</span></Link>
+
       <Card className="space-y-3 p-5">
         <h2 className="flex items-center gap-2 font-bold"><RefreshCw className="size-4" aria-hidden="true" /> Sinkron data</h2>
         <p className="text-sm text-graphite-2">

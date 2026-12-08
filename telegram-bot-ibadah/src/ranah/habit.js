@@ -1,6 +1,6 @@
 // Habit tracker: model sama dengan versi web (item + log per hari) supaya bisa disinkronkan.
 // Dokumen: 'habit' = { items }, 'log:YYYY-MM' = { 'YYYY-MM-DD': { idItem: nilai } }.
-import BAWAAN from '../data/habit-default.json';
+import BAWAAN from '../data/habit-default.json' with { type: 'json' };
 import { dok, dokBanyak, simpanDok, tambahOps } from '../inti/db.js';
 import { geserHari, kunciBulan, kunciHari } from '../inti/waktu.js';
 import { jadwal } from './shalat.js';

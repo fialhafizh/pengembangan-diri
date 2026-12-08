@@ -2,7 +2,7 @@
 // Fungsi di sini murni (tanpa DB) supaya mudah diuji.
 import J from '../data/jumat.json' with { type: 'json' };
 import { esc } from '../inti/tg.js';
-import { hariDalamMinggu, tanggalPanjang } from '../inti/waktu.js';
+import { epochLokal, hariDalamMinggu, tanggalPanjang } from '../inti/waktu.js';
 import { WAJIB } from './shalat.js';
 import { pelitaHari } from './pelita.js';
 
@@ -15,7 +15,7 @@ const MENIT = 60_000;
  * @param pakaiBot true bila pengingat shalat dibuat bot (bukan dari situs)
  * @returns [w, isi][]
  */
-export function pengingatTambahan(a, hari, j, pakaiBot) {
+export function pengingatTambahan(a, hari, j, pakaiBot, tz = 7) {
   const b = [];
   const dow = hariDalamMinggu(hari);
   if (a.sebelum && pakaiBot) for (const [k, n] of WAJIB) b.push([j[k] - 15 * MENIT, { t: 'sebelum', k, n }]);
@@ -26,6 +26,7 @@ export function pengingatTambahan(a, hari, j, pakaiBot) {
     b.push([j.dzuhur - 60 * MENIT, { t: 'jumat', k: 'dzuhur' }]);
     b.push([j.maghrib - 60 * MENIT, { t: 'jumat', k: 'mustajab' }]);
   }
+  if (a.rapor && dow === 0) b.push([epochLokal(tz, hari, 20, 0), { t: 'rapor' }]);
   return b;
 }
 
@@ -58,7 +59,17 @@ export function pesanPagi({ jumat, pelita }, hari, situs = '') {
   let teks = '';
   const tombol = [];
   if (jumat) {
-    teks += `<b>🕌 Jumat Mubarak — ${tanggalPanjang(hari)}</b>\n${dalilSingkat(J.keutamaan[0])}\n\n<b>Sunnah hari ini:</b>\n`;
+    teks += hariDalamMinggu(hari) === 5
+      ? `<b>🕌 Jumat Mubarak — ${tanggalPanjang(hari)}</b>
+${dalilSingkat(J.keutamaan[0])}
+
+<b>Sunnah hari ini:</b>
+`
+      : `<b>🕌 Sunnah Hari Jumat</b>
+${dalilSingkat(J.keutamaan[0])}
+
+<b>Amalan pada hari Jumat:</b>
+`;
     teks += J.sunnah.map((s) => `${s.ikon} ${esc(s.judul)} <i>(${esc(s.dalil[0].rujukan.split(';')[0])})</i>`).join('\n');
     teks += '\n';
     if (situs) tombol.push([['✅ Checklist Jumat', { url: `${situs}/jumat` }], ['📖 Al-Kahfi', { url: `${situs}/quran/kahfi` }]]);

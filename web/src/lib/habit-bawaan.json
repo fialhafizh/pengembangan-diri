@@ -1,0 +1,116 @@
+{
+ "catatan": "Salinan rekomendasi habit awal situs Ibadah (ibadah-web/src/data/checklist-default.json), dipakai rapor bila pengguna belum mengubah daftar.",
+ "item": [
+  {
+   "id": "tahajud",
+   "judul": "Shalat Tahajud",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "qabliyah-subuh",
+   "judul": "Qabliyah Subuh",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "dzikir-pagi",
+   "judul": "Dzikir Pagi",
+   "jenis": "centang"
+  },
+  {
+   "id": "peregangan-pagi",
+   "judul": "Peregangan Pagi",
+   "jenis": "centang"
+  },
+  {
+   "id": "dhuha",
+   "judul": "Shalat Dhuha",
+   "jenis": "centang"
+  },
+  {
+   "id": "qabliyah-dzuhur",
+   "judul": "Qabliyah Dzuhur",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "badiyah-dzuhur",
+   "judul": "Badiyah Dzuhur",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "qabliyah-ashar",
+   "judul": "Qabliyah Ashar",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "dzikir-petang",
+   "judul": "Dzikir Petang",
+   "jenis": "centang"
+  },
+  {
+   "id": "qabliyah-maghrib",
+   "judul": "Qabliyah Maghrib",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "badiyah-maghrib",
+   "judul": "Badiyah Maghrib",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "qabliyah-isya",
+   "judul": "Qabliyah Isya",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "badiyah-isya",
+   "judul": "Badiyah Isya",
+   "jenis": "rakaat"
+  },
+  {
+   "id": "witir",
+   "judul": "Shalat Witir",
+   "jenis": "centang"
+  },
+  {
+   "id": "baca-buku",
+   "judul": "Baca Buku",
+   "jenis": "hitung",
+   "target": 20
+  },
+  {
+   "id": "ngaji",
+   "judul": "Ngaji",
+   "jenis": "hitung",
+   "target": 2
+  },
+  {
+   "id": "minum-air",
+   "judul": "Minum Air Putih",
+   "jenis": "hitung",
+   "target": 3000
+  },
+  {
+   "id": "push-up",
+   "judul": "Push Up",
+   "jenis": "hitung",
+   "target": 25
+  },
+  {
+   "id": "sit-up",
+   "judul": "Sit Up",
+   "jenis": "hitung",
+   "target": 25
+  },
+  {
+   "id": "squat",
+   "judul": "Squat",
+   "jenis": "hitung",
+   "target": 25
+  },
+  {
+   "id": "vitamin",
+   "judul": "Minum Vitamin",
+   "jenis": "centang"
+  }
+ ]
+}

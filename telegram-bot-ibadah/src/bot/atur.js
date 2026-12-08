@@ -14,6 +14,7 @@ ${on(a.sebelum)} Pengingat 15 menit sebelum shalat
 ${on(a.jumat)} Pengingat Hari Jumat (Kamis Maghrib, pagi, sebelum Dzuhur, sebelum Maghrib)
 ${on(a.pelita)} Pelita pagi (ayat, hadits, sunnah kecil)
 ${on(a.kalender)} Pengingat hari ibadah (H-1)
+${on(a.rapor)} Rapor mingguan (Ahad 20.00)
 ${on(a.habit)} Pengingat habit (saat waktunya tiba)
 ${on(!!a.malam)} Ringkasan malam${a.malam ? ` jam ${a.malam}` : ''}
 🌙 Koreksi tanggal hijriah: ${a.hijriah > 0 ? '+' : ''}${a.hijriah} hari
@@ -25,7 +26,7 @@ ${P.profil.sumberJadwal === 'web' ? '\n🌐 Pengingat shalat & habit saat ini di
       [['📍 Ubah lokasi', 'a:lok']],
       [[`${on(a.shalat)} Shalat`, 'a:sh'], [`${on(a.sebelum)} 15 mnt sebelum`, 'a:sb']],
       [[`${on(a.jumat)} Jumat`, 'a:jm'], [`${on(a.pelita)} Pelita pagi`, 'a:pl'], [`${on(a.habit)} Habit`, 'a:hb']],
-      [[`${on(a.kalender)} Hari ibadah (H-1)`, 'a:kl']],
+      [[`${on(a.kalender)} Hari ibadah (H-1)`, 'a:kl'], [`${on(a.rapor)} Rapor Ahad`, 'a:rp']],
       [[`${on(!!a.malam)} Ringkasan malam`, 'a:ml'], ['🕘 Jam ringkasan', 'a:mj']],
       [['🌙 −1', 'a:hj:-1'], ['Hijriah 0', 'a:hj:0'], ['🌙 +1', 'a:hj:1']],
       [['🔒 Privasi', 'a:pv'], ['📖 Bantuan', 'a:bt']],

@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 const LOG = process.argv[2];
 const RAHASIA = readFileSync('.dev.vars', 'utf8').match(/WEBHOOK_SECRET=(\S+)/)[1];
-const CHAT = 999001;
+const CHAT = Number(process.env.CHAT ?? 999001);
 let baris = readFileSync(process.argv[2], 'utf8').trim().split('\n').filter(Boolean).length;
 const tunggu = (ms) => new Promise((r) => setTimeout(r, ms));
 let msgId = 50;

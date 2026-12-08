@@ -32,6 +32,7 @@ const AkunPage = named(() => import("./features/akun/AkunPage"), "AkunPage");
 const KodePemulihan = named(() => import("./features/akun/KodePemulihan"), "KodePemulihan");
 const GantiSandi = named(() => import("./features/akun/GantiSandi"), "GantiSandi");
 const AdminPage = named(() => import("./features/akun/AdminPage"), "AdminPage");
+const RaporPage = named(() => import("./features/akun/RaporPage"), "RaporPage");
 
 const page = (el: ReactNode) => <PageBoundary><Suspense fallback={<Loading />}>{el}</Suspense></PageBoundary>;
 
@@ -55,6 +56,7 @@ export function AppRoutes() {
           <Route path="cpns/materi" element={page(<Materi />)} />
           <Route path="cpns/favorit" element={page(<Favorit />)} />
           <Route path="perkembangan" element={page(<ProgressPage />)} />
+          <Route path="akun/rapor" element={page(<RaporPage />)} />
           <Route path="kepribadian" element={page(<PersonalityHub />)} />
           <Route path="disc" element={page(<DiscPage />)} />
           <Route path="mbti" element={page(<MbtiPage />)} />

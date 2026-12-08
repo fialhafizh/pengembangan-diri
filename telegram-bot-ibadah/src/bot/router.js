@@ -3,7 +3,7 @@ import { hapusSemua, muatAtauBuat, simpanProfil } from '../inti/db.js';
 import { esc, jawabTombol, kirim, MENU_UTAMA, papan, tg, ubah } from '../inti/tg.js';
 import { cariKota, dariIndeks, dariKoordinat, namaKab } from '../ranah/lokasi.js';
 import { ambilItem, simpanNilai } from '../ranah/habit.js';
-import { buatJadwalBot } from '../pengingat.js';
+import { buatJadwalBot, raporPengguna } from '../pengingat.js';
 import { pesanPagi } from '../ranah/jumat.js';
 import { kunciHari } from '../inti/waktu.js';
 import { teksBantuan, TEKS_PRIVASI } from './umum.js';
@@ -110,7 +110,7 @@ Kalau lupa kata sandi, kode pemulihan akan dikirim ke sini. Kembali ke situs unt
     '💸 keuangan': 'uang', '/uang': 'uang', '/keuangan': 'uang',
     '🕌 shalat': 'shalat', '/shalat': 'shalat', '/jadwal': 'shalat',
     '📿 ibadah': 'ibadah', '/ibadah': 'ibadah',
-    '/pelita': 'pelita', '/jumat': 'jumat',
+    '/pelita': 'pelita', '/jumat': 'jumat', '/rapor': 'rapor',
     '📊 grafik': 'grafik', '/grafik': 'grafik',
     '⚙️ pengaturan': 'atur', '/atur': 'atur', '/pengaturan': 'atur',
     '/bantuan': 'bantuan', '/help': 'bantuan', '/privasi': 'privasi', '/hapusdata': 'hapus', '/stop': 'stop', 'lewati': 'lewati',
@@ -127,6 +127,10 @@ Kalau lupa kata sandi, kode pemulihan akan dikirim ke sini. Kembali ke situs unt
       case 'uang': return tampil(env, P, await U.layarKeuangan(env, P));
       case 'shalat': return tampil(env, P, S.layarShalat(P, 0, env.ALAMAT_SITUS));
       case 'ibadah': return tampil(env, P, I.layarMenuIbadah());
+      case 'rapor': {
+        const r = await raporPengguna(env, P);
+        return kirim(env, chat, r.teks, { reply_markup: r.papan });
+      }
       case 'pelita': {
         const r = pesanPagi({ jumat: false, pelita: true }, kunciHari(P.profil.lokasi?.tz ?? 7), env.ALAMAT_SITUS);
         return kirim(env, chat, r.teks, { reply_markup: papan(r.tombol) });
@@ -142,7 +146,7 @@ Kalau lupa kata sandi, kode pemulihan akan dikirim ke sini. Kembali ke situs unt
       case 'hapus': return tampil(env, P, A.layarKonfirmasiHapus());
       case 'lewati': return kirim(env, chat, 'Oke. Lokasi bisa diatur nanti di ⚙️ Pengaturan.', { reply_markup: MENU_UTAMA });
       case 'stop':
-        P.profil.atur = { ...P.profil.atur, shalat: false, habit: false, malam: '', sebelum: false, jumat: false, pelita: false, kalender: false };
+        P.profil.atur = { ...P.profil.atur, shalat: false, habit: false, malam: '', sebelum: false, jumat: false, pelita: false, kalender: false, rapor: false };
         await simpanProfil(env, P);
         await buatJadwalBot(env, P);
         return kirim(env, chat, '🔕 Semua pengingat dimatikan. Nyalakan lagi di ⚙️ Pengaturan. Untuk menghapus semua data: /hapusdata');
@@ -311,6 +315,7 @@ export async function tombolDitekan(env, q) {
       else if (aksi === 'jm') (at.jumat = !at.jumat), (ulangJadwal = true);
       else if (aksi === 'pl') (at.pelita = !at.pelita), (ulangJadwal = true);
       else if (aksi === 'kl') (at.kalender = !at.kalender), (ulangJadwal = true);
+      else if (aksi === 'rp') (at.rapor = !at.rapor), (ulangJadwal = true);
       else if (aksi === 'ml') (at.malam = at.malam ? '' : '21:00'), (ulangJadwal = true);
       else if (aksi === 'mj') layar = A.layarJamMalam();
       else if (aksi === 'mjs') (at.malam = `${a[0]}:${a[1]}`), (ulangJadwal = true);
@@ -323,7 +328,7 @@ export async function tombolDitekan(env, q) {
         await jawabTombol(env, q.id, 'Semua data dihapus');
         return ubah(env, chat, q.message.message_id, '🗑 Semua datamu sudah dihapus dari server bot.\nKetik /start bila ingin mulai lagi.');
       }
-      if (!layar && ['sh', 'hb', 'sb', 'jm', 'pl', 'kl', 'ml', 'mjs', 'hj'].includes(aksi)) {
+      if (!layar && ['sh', 'hb', 'sb', 'jm', 'pl', 'kl', 'rp', 'ml', 'mjs', 'hj'].includes(aksi)) {
         await simpanProfil(env, P);
         if (ulangJadwal) await buatJadwalBot(env, P);
         layar = A.layarAtur(P, env);

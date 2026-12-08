@@ -133,6 +133,7 @@ export function ProgressPage() {
         <h1 className="text-3xl font-extrabold tracking-tight">Perkembangan</h1>
         <p className="mt-2 text-graphite-2">Semua hasil latihan di perangkat ini: apakah skormu naik, dan topik mana yang perlu dilatih lagi.</p>
       </header>
+      <Link to="/akun/rapor" className="flex items-center justify-between gap-3 rounded-2xl border border-line bg-surface p-4 font-semibold hover:bg-surface-2"><span>📊 Rapor &amp; Perkembangan gabungan<span className="block text-sm font-normal text-graphite-2">Ibadah, belajar &amp; keuangan pekan ini dibanding pekan lalu</span></span><span aria-hidden="true">›</span></Link>
 
       <div className="grid grid-cols-3 gap-3">
         {[["Latihan selesai", list.length.toLocaleString("id-ID")], ["Simulasi CPNS", exams.length.toLocaleString("id-ID")], ["Total waktu", `${totalMin.toLocaleString("id-ID")} mnt`]].map(([k, v]) => (

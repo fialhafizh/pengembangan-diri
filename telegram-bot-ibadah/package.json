@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "deploy": "wrangler deploy",
-    "test": "node --test test/logika.test.js test/ranah.test.js test/akun.test.js test/jumat.test.js test/push.test.js"
+    "test": "node --test test/logika.test.js test/ranah.test.js test/akun.test.js test/jumat.test.js test/push.test.js test/rapor.test.js"
   },
   "devDependencies": {
     "@expo-google-fonts/inter": "^0.4.2",

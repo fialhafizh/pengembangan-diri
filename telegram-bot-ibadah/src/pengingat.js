@@ -2,13 +2,14 @@
 import { buka, kunci, kunciPengguna } from './inti/kripto.js';
 import { muatPengguna, setJadwalSampai } from './inti/db.js';
 import { esc, kirim, papan, tg } from './inti/tg.js';
-import { epochLokal, geserHari, jamMenit, kunciHari } from './inti/waktu.js';
+import { epochLokal, geserHari, hariDalamMinggu, jamMenit, kunciHari } from './inti/waktu.js';
 import { jadwal, WAJIB } from './ranah/shalat.js';
 import { ambilItem, ambilLog, ringkasHari, selesai } from './ranah/habit.js';
 import { ambilKeu, ringkasBulan, rupiah, trxBulan } from './ranah/uang.js';
 import { ambilIbadah, saranMurajaah, sunnahPada, surah } from './ranah/ibadah.js';
 import { bilah } from './bot/umum.js';
 import { pengingatTambahan, pesanJumat, pesanPagi } from './ranah/jumat.js';
+import { hitungRapor, pesanRapor } from './ranah/rapor.js';
 
 const MENIT = 60_000;
 const SAMPAI_JAUH = 9e15;
@@ -37,7 +38,8 @@ export async function buatJadwalBot(env, P) {
   for (const d of [0, 1]) {
     const hari = geserHari(hariIni, d);
     const j = lok ? jadwal(lok, hari, P.profil.metode) : null;
-    if (j) baris.push(...pengingatTambahan(a, hari, j, pakaiBot));
+    if (j) baris.push(...pengingatTambahan(a, hari, j, pakaiBot, tz));
+    else if (a.rapor && hariDalamMinggu(hari) === 0) baris.push([epochLokal(tz, hari, 20, 0), { t: 'rapor' }]);
     if (lok && pakaiBot) {
       const jb = jadwal(lok, geserHari(hari, 1), P.profil.metode);
       if (a.shalat) for (const [k, n] of WAJIB) baris.push([j[k], { j: `🕌 Waktu ${n}`, i: `${n} ${jamMenit(tz, j[k])} · ${lok.nama}`, s: k }]);
@@ -107,6 +109,16 @@ export async function ringkasanMalam(env, P) {
   return { teks, papan: papan([...tombol, [['✅ Buka habit', 'h:l:0:0'], ['📊 Grafik', 'g:h7']]]) };
 }
 
+/** Rapor pekan yang berakhir hari ini (lokal). */
+export async function raporPengguna(env, P) {
+  const tz = P.profil.lokasi?.tz ?? 7;
+  const akhir = kunciHari(tz);
+  const bulan = [...new Set([0, 13].map((n) => geserHari(akhir, -n).slice(0, 7)))];
+  const [items, log, keu, ...trx] = await Promise.all([ambilItem(env, P), ambilLog(env, P, akhir, 14), ambilKeu(env, P), ...bulan.map((b) => trxBulan(env, P, b))]);
+  const teks = pesanRapor(hitungRapor(items, log, trx.flat(), keu, akhir), { sembunyi: P.profil.atur.sembunyi });
+  return { teks, papan: papan([[['📊 Grafik habit', 'g:h7'], ['✅ Habit', 'h:l:0:0']]]) };
+}
+
 // ---------- Cron ----------
 
 async function kirimSatu(env, P, isi, sumber) {
@@ -116,6 +128,10 @@ async function kirimSatu(env, P, isi, sumber) {
     return kirim(env, P.chat, `<b>⏳ 15 menit lagi ${esc(isi.n)}</b>
 Bersiap: wudhu, rapikan pakaian, dan tinggalkan pekerjaan sejenak.${P.profil.lokasi ? `
 📍 ${esc(P.profil.lokasi.nama)} · ${jamMenit(tz, Date.now() + 15 * MENIT)}` : ''}`, { reply_markup: papan([[['🕌 Jadwal', 's:h:0']]]) });
+  }
+  if (isi.t === 'rapor') {
+    const r = await raporPengguna(env, P);
+    return kirim(env, P.chat, r.teks, { reply_markup: r.papan });
   }
   if (isi.t === 'jumat') {
     const r = pesanJumat(isi.k, situs);

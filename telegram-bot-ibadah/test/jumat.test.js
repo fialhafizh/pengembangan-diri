@@ -69,3 +69,10 @@ test('isi pesan: Kamis memuat hadits Al-Kahfi dengan rujukan; pagi Jumat memuat 
   assert.match(p.teks, /Bukhari 881/);
   assert.ok(p.teks.length < 4096, 'muat dalam satu pesan Telegram');
 });
+
+test('/jumat di luar hari Jumat tidak menyebut "Jumat Mubarak"', () => {
+  const t = pesanPagi({ jumat: true, pelita: false }, '2026-12-08', 'https://x').teks;
+  assert.doesNotMatch(t, /Jumat Mubarak/);
+  assert.match(t, /Sunnah Hari Jumat/);
+  assert.match(pesanPagi({ jumat: true, pelita: false }, '2026-12-11', 'https://x').teks, /Jumat Mubarak/);
+});

@@ -17,3 +17,4 @@ ibadah-web/expo-env.d.ts
 telegram-bot-ibadah/node_modules/
 telegram-bot-ibadah/.wrangler/
 telegram-bot-ibadah/.dev.vars
+.superpowers/

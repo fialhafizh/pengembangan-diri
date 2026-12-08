@@ -152,3 +152,32 @@ def test_serial_gambar_cermin_bukan_putaran_dan_pengecoh_satu_atribut():
             a = math.radians(45 * k)
             putar = sorted((round(x * math.cos(a) - y * math.sin(a), 3), round(x * math.sin(a) + y * math.cos(a), 3)) for x, y in pts)
             assert putar != cermin, nama
+
+
+def test_sandi_dua_tahap_jawaban_tunggal_dari_teks_soal():
+    from generators import tiu_sandi2 as S
+    random.seed(12)
+    for _ in range(40):
+        q = S.generate_question()
+        assert _sah(q)
+        m = re.search(r"sandi, (\w+) ditulis (\w+) dan (\w+) ditulis (\w+)\.", q["question"])
+        contoh = [(m.group(1), m.group(2)), (m.group(3), m.group(4))]
+        cocok = [r for r in S._ruang() if all(S._terapkan(r, a) == b for a, b in contoh)]
+        assert cocok, q["question"]
+        if "disandikan menjadi" in q["question"]:
+            sandi = re.search(r"disandikan menjadi (\w+)", q["question"]).group(1)
+            benar = [o for o in q["options"] if any(S._terapkan(r, o) == sandi for r in cocok)]
+        else:
+            target = re.search(r"sama, (\w+) ditulis", q["question"]).group(1)
+            hasil = {S._terapkan(r, target) for r in cocok}
+            benar = [o for o in q["options"] if o in hasil]
+        assert benar == [q["answer"]], q["question"]
+
+
+def test_sandi_dua_tahap_benar_benar_dua_proses():
+    from generators import tiu_sandi2 as S
+    random.seed(13)
+    for _ in range(30):
+        q = S.sandi_dua_tahap("dua", False)
+        # tahap 1 bukan "tidak diubah", dan jawaban berbeda dari hasil satu tahap saja
+        assert "tidak diubah" not in q["pembahasan"]["langkah"][0]

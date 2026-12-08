@@ -51,7 +51,7 @@ def sub_selang(k1, k2):
 
 def sub_naik(awal, beda):
     return ("naik", (awal, beda)), (lambda w: "".join(geser(c, awal + beda * i) for i, c in enumerate(w))), \
-        f"huruf ke-1 digeser {_tanda(awal)}, lalu geserannya bertambah {beda} setiap huruf"
+        f"huruf ke-1 digeser {_tanda(awal)}, lalu geserannya {'bertambah' if beda > 0 else 'berkurang'} {abs(beda)} setiap huruf"
 
 
 def sub_cermin():
@@ -139,7 +139,7 @@ def _pengecoh(perm, s, target, benar):
         geser1 = tuple(x + 1 for x in par)
         alt = {"tetap": sub_tetap, "selang": sub_selang, "naik": lambda a, b: sub_naik(a + 1, b - 1) if b > 1 else sub_naik(a, b + 1), "kunci3": sub_kunci3}[jenis]
         cand.append(alt(*geser1)[1](pf(target)) if jenis != "naik" else alt(*par)[1](pf(target)))
-    out, seen = [], {benar}
+    out, seen = [], {benar, target}  # kata asli bukan pengecoh (terlalu mudah dicoret)
     random.shuffle(cand[3:])
     for c in cand:
         if c not in seen:
@@ -147,7 +147,7 @@ def _pengecoh(perm, s, target, benar):
             seen.add(c)
     while len(out) < 4:
         c = "".join(geser(ch, random.randint(1, 25)) for ch in benar)
-        if c not in seen:
+        if c not in seen:  # pengisi cadangan
             out.append(c)
             seen.add(c)
     return out[:4]
@@ -157,6 +157,8 @@ def _langkah(perm, s, w):
     pf, pu = PERMUTASI[perm]
     _, sf, su = s
     t1 = pf(w)
+    if perm == "tetap":
+        return f"{w} → {sf(t1)}", "temukan kunci dari selisih tiap huruf contoh (urutan huruf tidak diubah)", su
     return f"{w} → (tahap 1) {t1} → (tahap 2) {sf(t1)}", pu, su
 
 

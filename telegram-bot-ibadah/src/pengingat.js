@@ -8,6 +8,7 @@ import { ambilItem, ambilLog, ringkasHari, selesai } from './ranah/habit.js';
 import { ambilKeu, ringkasBulan, rupiah, trxBulan } from './ranah/uang.js';
 import { ambilIbadah, saranMurajaah, sunnahPada, surah } from './ranah/ibadah.js';
 import { bilah } from './bot/umum.js';
+import { pengingatTambahan, pesanJumat, pesanPagi } from './ranah/jumat.js';
 
 const MENIT = 60_000;
 const SAMPAI_JAUH = 9e15;
@@ -35,8 +36,9 @@ export async function buatJadwalBot(env, P) {
 
   for (const d of [0, 1]) {
     const hari = geserHari(hariIni, d);
+    const j = lok ? jadwal(lok, hari, P.profil.metode) : null;
+    if (j) baris.push(...pengingatTambahan(a, hari, j, pakaiBot));
     if (lok && pakaiBot) {
-      const j = jadwal(lok, hari, P.profil.metode);
       const jb = jadwal(lok, geserHari(hari, 1), P.profil.metode);
       if (a.shalat) for (const [k, n] of WAJIB) baris.push([j[k], { j: `🕌 Waktu ${n}`, i: `${n} ${jamMenit(tz, j[k])} · ${lok.nama}`, s: k }]);
       if (a.habit) {
@@ -108,6 +110,22 @@ export async function ringkasanMalam(env, P) {
 // ---------- Cron ----------
 
 async function kirimSatu(env, P, isi, sumber) {
+  const situs = env.ALAMAT_SITUS ?? '';
+  if (isi.t === 'sebelum') {
+    const tz = P.profil.lokasi?.tz ?? 7;
+    return kirim(env, P.chat, `<b>⏳ 15 menit lagi ${esc(isi.n)}</b>
+Bersiap: wudhu, rapikan pakaian, dan tinggalkan pekerjaan sejenak.${P.profil.lokasi ? `
+📍 ${esc(P.profil.lokasi.nama)} · ${jamMenit(tz, Date.now() + 15 * MENIT)}` : ''}`, { reply_markup: papan([[['🕌 Jadwal', 's:h:0']]]) });
+  }
+  if (isi.t === 'jumat') {
+    const r = pesanJumat(isi.k, situs);
+    return kirim(env, P.chat, r.teks, r.tombol.length ? { reply_markup: papan(r.tombol) } : {});
+  }
+  if (isi.t === 'pagi') {
+    const r = pesanPagi(isi, kunciHari(P.profil.lokasi?.tz ?? 7), situs);
+    if (!r.teks) return { ok: true };
+    return kirim(env, P.chat, r.teks, r.tombol.length ? { reply_markup: papan(r.tombol) } : {});
+  }
   if (isi.t === 'malam') {
     const r = await ringkasanMalam(env, P);
     return kirim(env, P.chat, r.teks, { reply_markup: r.papan });

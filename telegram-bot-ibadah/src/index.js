@@ -50,6 +50,8 @@ const PERINTAH = [
   ['uang', 'Keuangan: saldo & ringkasan'],
   ['shalat', 'Jadwal shalat'],
   ['ibadah', 'Dzikir, doa, puasa, murajaah'],
+  ['pelita', 'Ayat, hadits & sunnah kecil hari ini'],
+  ['jumat', 'Sunnah hari Jumat'],
   ['grafik', 'Grafik habit & keuangan'],
   ['atur', 'Pengaturan & lokasi'],
   ['bantuan', 'Cara pakai'],

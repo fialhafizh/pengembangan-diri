@@ -24,7 +24,8 @@ export function layarShalat(P, geser = 0, alamatSitus = '') {
   for (const [k, n] of WAKTU) {
     const aktif = geser === 0 && b.kunci === k && b.j.hari === hari;
     const lewat = geser === 0 && j[k] < w;
-    teks += `${aktif ? '▶️' : lewat ? '▫️' : '🔹'} ${aktif ? '<b>' : ''}${n} — ${jamMenit(lok.tz, j[k])}${aktif ? '</b>' : ''}\n`;
+    const akhir = k === 'dhuhaMulai' ? ` s.d. ${jamMenit(lok.tz, j.dhuhaAkhir)}` : '';
+    teks += `${aktif ? '▶️' : lewat ? '▫️' : '🔹'} ${aktif ? '<b>' : ''}${n} — ${jamMenit(lok.tz, j[k])}${akhir}${aktif ? '</b>' : ''}\n`;
   }
   if (geser === 0) teks += `${garis}\n⏳ <b>${b.nama}</b> ${jamMenit(lok.tz, b.w)}, <b>${durasi(b.w - w)}</b> lagi`;
   teks += `\n☀️ Siang ${durasi(j.maghrib - j.terbit)} · 🍽 Puasa ${durasi(j.maghrib - j.imsak)}`;

@@ -5,7 +5,7 @@ export const PROFIL_AWAL = () => ({
   lokasi: null, // { nama, lat, lng, prov, tz }
   metode: 'sihat-indonesia',
   langkah: null, // percakapan yang sedang berjalan, misal { jenis: 'nominal', ... }
-  atur: { shalat: true, habit: true, malam: '21:00', hijriah: 0, sembunyi: false },
+  atur: { shalat: true, habit: true, malam: '21:00', hijriah: 0, sembunyi: false, sebelum: true, jumat: true, pelita: true, kalender: true },
   sumberJadwal: 'bot', // 'web' bila pengingat dikirim situs
   sudahMulai: false,
 });

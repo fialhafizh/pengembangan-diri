@@ -74,6 +74,7 @@ export default function Layout() {
         <Stack.Screen name="dalil" options={{ title: 'Jelajah Dalil' }} />
         <Stack.Screen name="jumat" options={{ title: 'Sunnah Hari Jumat' }} />
         <Stack.Screen name="pelita" options={{ title: 'Pelita Hari Ini' }} />
+        <Stack.Screen name="kalender-ibadah" options={{ title: 'Kalender Ibadah' }} />
         <Stack.Screen name="quran/kahfi" options={{ title: 'Surat Al-Kahfi' }} />
         <Stack.Screen name="siklus/index" options={{ headerShown: false }} />
         <Stack.Screen name="siklus/onboarding" options={{ headerShown: false, gestureEnabled: false }} />

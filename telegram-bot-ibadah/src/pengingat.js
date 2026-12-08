@@ -10,6 +10,7 @@ import { ambilIbadah, saranMurajaah, sunnahPada, surah } from './ranah/ibadah.js
 import { bilah } from './bot/umum.js';
 import { pengingatTambahan, pesanJumat, pesanPagi } from './ranah/jumat.js';
 import { hitungRapor, pesanRapor } from './ranah/rapor.js';
+import { kalenderBesok, pesanKalender } from './ranah/kalender.js';
 
 const MENIT = 60_000;
 const SAMPAI_JAUH = 9e15;
@@ -40,6 +41,8 @@ export async function buatJadwalBot(env, P) {
     const j = lok ? jadwal(lok, hari, P.profil.metode) : null;
     if (j) baris.push(...pengingatTambahan(a, hari, j, pakaiBot, tz));
     else if (a.rapor && hariDalamMinggu(hari) === 0) baris.push([epochLokal(tz, hari, 20, 0), { t: 'rapor' }]);
+    // Kalender ibadah H-1: 20 menit setelah Maghrib (awal hari hijriah berikutnya), atau 18.30 tanpa lokasi.
+    if (a.kalender) for (const e of kalenderBesok(hari, a.hijriah ?? 0)) baris.push([j ? j.maghrib + 20 * MENIT : epochLokal(tz, hari, 18, 30), { t: 'kalender', id: e.id }]);
     if (lok && pakaiBot) {
       const jb = jadwal(lok, geserHari(hari, 1), P.profil.metode);
       if (a.shalat) for (const [k, n] of WAJIB) baris.push([j[k], { j: `🕌 Waktu ${n}`, i: `${n} ${jamMenit(tz, j[k])} · ${lok.nama}`, s: k }]);
@@ -128,6 +131,12 @@ async function kirimSatu(env, P, isi, sumber) {
     return kirim(env, P.chat, `<b>⏳ 15 menit lagi ${esc(isi.n)}</b>
 Bersiap: wudhu, rapikan pakaian, dan tinggalkan pekerjaan sejenak.${P.profil.lokasi ? `
 📍 ${esc(P.profil.lokasi.nama)} · ${jamMenit(tz, Date.now() + 15 * MENIT)}` : ''}`, { reply_markup: papan([[['🕌 Jadwal', 's:h:0']]]) });
+  }
+  if (isi.t === 'kalender') {
+    const e = kalenderBesok(kunciHari(P.profil.lokasi?.tz ?? 7), P.profil.atur.hijriah ?? 0).find((x) => x.id === isi.id);
+    if (!e) return { ok: true };
+    const r = pesanKalender(e, env.ALAMAT_SITUS);
+    return kirim(env, P.chat, r.teks, { reply_markup: papan(r.tombol) });
   }
   if (isi.t === 'rapor') {
     const r = await raporPengguna(env, P);

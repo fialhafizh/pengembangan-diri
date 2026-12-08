@@ -13,13 +13,16 @@ export type ExamMode = TimedMode | PracticeMode;
 export const isPractice = (m: string): m is PracticeMode => m === "topik" || m === "ulang" || m === "fokus" || m === "favorit";
 
 export const TWK_BLUEPRINT = { sejarah: 9, pilar_negara: 7, integritas: 4, nasionalisme: 4, bela_negara: 3, bahasa_negara: 3 };
-export const TIU_BLUEPRINT = { analogi: 5, silogisme: 5, analitis: 5, deret: 6, numerik: 7, perbandingan_kuantitatif: 2, figural: 5 };
+/** TIU 35 soal; sandi & kecukupan data menambah porsi penalaran tingkat tinggi. */
+export const TIU_BLUEPRINT = { analogi: 5, silogisme: 4, analitis: 4, sandi: 2, deret: 5, numerik: 6, perbandingan_kuantitatif: 2, kecukupan_data: 2, figural: 5 };
 export const TKP_BLUEPRINT = { pelayanan_publik: 9, jejaring_kerja: 7, sosial_budaya: 7, tik: 7, profesionalisme: 8, anti_radikalisme: 7 };
 export const BLUEPRINTS: Record<Section, Record<string, number>> = { TWK: TWK_BLUEPRINT, TIU: TIU_BLUEPRINT, TKP: TKP_BLUEPRINT };
 /** SKD resmi: 110 soal dalam 100 menit. */
 export const DURATION_MIN: Record<TimedMode, number> = { skd: 100, twk: 30, tiu: 35, tkp: 40 };
 /** Porsi soal susunan sendiri (authored) yang didahulukan per subtopik. */
 const AUTHORED_SHARE = 0.4;
+/** TIU: porsi soal sulit yang didahulukan per subtopik (standar di atas rata-rata peserta). */
+const SULIT_SHARE = 0.6;
 
 export interface ExamSession {
   mode: ExamMode;
@@ -53,11 +56,12 @@ function takeUnique(cands: Question[], n: number, ids: Set<string>, prompts: Set
 }
 
 /** n soal dari satu subtopik: authored-baru dulu (±40%), lalu baru, lalu lama. */
-export function pickSub(pool: Question[], n: number, rand: Rand, ids: Set<string>, prompts: Set<string>): Question[] {
+export function pickSub(pool: Question[], n: number, rand: Rand, ids: Set<string>, prompts: Set<string>, sulitShare = 0): Question[] {
   const fresh = shuffle(pool.filter((q) => !seen.has(q.id)), rand);
   const old = shuffle(pool.filter((q) => seen.has(q.id)), rand);
+  const got = sulitShare > 0 ? takeUnique([...fresh, ...old].filter((q) => q.difficulty === "sulit"), Math.ceil(n * sulitShare), ids, prompts) : [];
   const authoredFresh = fresh.filter((q) => q.source === "authored");
-  const got = takeUnique(authoredFresh, Math.ceil(n * AUTHORED_SHARE), ids, prompts);
+  got.push(...takeUnique(authoredFresh, Math.ceil(n * AUTHORED_SHARE) - got.filter((q) => q.source === "authored").length, ids, prompts));
   got.push(...takeUnique([...fresh, ...old], n - got.length, ids, prompts));
   return got;
 }
@@ -69,10 +73,10 @@ export function buildSection(section: Section, bank: Question[], figural: Questi
   const out: Question[] = [];
   for (const [sub, n] of Object.entries(bp)) {
     if (section === "TIU" && sub === "figural") {
-      const figs = pickSub(figural, n, rand, ids, prompts).map((q) => ({ ...q, category: "tiu", subcategory: "figural" }));
+      const figs = pickSub(figural, n, rand, ids, prompts, SULIT_SHARE).map((q) => ({ ...q, category: "tiu", subcategory: "figural" }));
       out.push(...figs);
     } else {
-      out.push(...pickSub(bank.filter((q) => q.subcategory === sub), n, rand, ids, prompts));
+      out.push(...pickSub(bank.filter((q) => q.subcategory === sub), n, rand, ids, prompts, section === "TIU" ? SULIT_SHARE : 0));
     }
   }
   // urutan seperti CAT: dikelompokkan per subtopik sesuai blueprint

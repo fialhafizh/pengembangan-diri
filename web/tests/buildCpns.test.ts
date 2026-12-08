@@ -15,7 +15,8 @@ const count = (qs: Question[]) => qs.reduce<Record<string, number>>((a, q) => ((
 
 test("blueprint sesuai ketentuan", () => {
   expect(TWK_BLUEPRINT).toEqual({ sejarah: 9, pilar_negara: 7, integritas: 4, nasionalisme: 4, bela_negara: 3, bahasa_negara: 3 });
-  expect(TIU_BLUEPRINT).toEqual({ analogi: 5, silogisme: 5, analitis: 5, deret: 6, numerik: 7, perbandingan_kuantitatif: 2, figural: 5 });
+  expect(TIU_BLUEPRINT).toEqual({ analogi: 5, silogisme: 4, analitis: 4, sandi: 2, deret: 5, numerik: 6, perbandingan_kuantitatif: 2, kecukupan_data: 2, figural: 5 });
+  expect(Object.values(TIU_BLUEPRINT).reduce((a, b) => a + b, 0)).toBe(35);
 });
 
 test("TWK: 30 soal persis sesuai blueprint", () => {
@@ -30,6 +31,23 @@ test("TIU: 35 soal termasuk 5 figural dari bank figural", () => {
   expect(qs).toHaveLength(35);
   expect(count(qs)).toEqual(TIU_BLUEPRINT);
   expect(qs.filter((q) => q.subcategory === "figural").every((q) => q.id.startsWith("figural-"))).toBe(true);
+});
+
+test("TIU: soal sulit didahulukan (±60% per subtopik) selama stoknya ada", () => {
+  const bank = bankFor(TIU_BLUEPRINT, "tiu", 40, ["figural"]).map((q, i) => ({ ...q, difficulty: (i % 4 === 0 ? "sulit" : "sedang") as Question["difficulty"] }));
+  const fig = makeBank(40, "figural", { subcategory: "seri_gambar" }).map((q, i) => ({ ...q, difficulty: (i % 4 === 0 ? "sulit" : "mudah") as Question["difficulty"] }));
+  for (let s = 1; s <= 5; s++) {
+    const qs = buildSection("TIU", bank, fig, mulberry32(s));
+    const numerik = qs.filter((q) => q.subcategory === "numerik");
+    expect(numerik.filter((q) => q.difficulty === "sulit").length).toBeGreaterThanOrEqual(4);
+    expect(qs.filter((q) => q.subcategory === "figural" && q.difficulty === "sulit").length).toBeGreaterThanOrEqual(3);
+  }
+});
+
+test("TWK tidak terkena prioritas soal sulit", () => {
+  const bank = bankFor(TWK_BLUEPRINT, "twk", 40).map((q, i) => ({ ...q, difficulty: (i % 10 === 0 ? "sulit" : "mudah") as Question["difficulty"] }));
+  const sulit = [1, 2, 3, 4, 5, 6].map((s) => buildSection("TWK", bank, [], mulberry32(s)).filter((q) => q.difficulty === "sulit").length);
+  expect(Math.max(...sulit)).toBeLessThan(10);
 });
 
 test("tidak ada teks soal kembar dalam satu paket", () => {

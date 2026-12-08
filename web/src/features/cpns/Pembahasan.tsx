@@ -48,7 +48,7 @@ export function Pembahasan({ q, no, answer, ragu, cards, plain }: Props) {
 
       <div className="space-y-4 border-t border-line p-4 sm:p-5">
         {q.promptImage && <img src={dataUrl(q.promptImage)} alt="Gambar soal" className="max-h-56 rounded-xl border border-line bg-white p-2" />}
-        {q.optionsImage && <img src={dataUrl(q.optionsImage)} alt="Pilihan jawaban A sampai D" className="w-full max-w-2xl rounded-xl border border-line bg-white p-2" />}
+        {q.optionsImage && <img src={dataUrl(q.optionsImage)} alt={`Pilihan jawaban A sampai ${"ABCDE"[q.options.length - 1]}`} className="w-full max-w-2xl rounded-xl border border-line bg-white p-2" />}
         <ul className="space-y-2">
           {q.options.map((opt, i) => {
             const isKey = i === q.answer;

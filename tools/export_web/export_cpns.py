@@ -7,9 +7,11 @@ import re
 from schema import ROOT, fingerprint, make_question, seed_for, write_json
 
 from bot import cpns_bank
-from generators import tiu_cpns
+from generators import tiu_cpns, tiu_kecukupan, tiu_logika, tiu_sandi
 
 TIU_GENERATED = 1200
+# Soal TIU tingkat sulit (standar di atas rata-rata): jumlah per generator.
+TIU_SULIT = {"tiu:kd": (tiu_kecukupan, 240), "tiu:sd": (tiu_sandi, 300), "tiu:lg": (tiu_logika, 360)}
 
 # Sisa judul bagian TKP yang ikut terbawa parser ke pembahasan soal terakhir TIU.
 TKP_TAIL = re.compile(
@@ -100,6 +102,22 @@ def export_tkp():
     return uniq, authored["cards"]
 
 
+def _generate_hard(mod, target, prefix, seen):
+    """Soal sulit dari generator; pilihan berbentuk A–E tetap (kecukupan data) tidak diacak di web."""
+    out, attempts = [], 0
+    while len(out) < target and attempts < target * 30:
+        attempts += 1
+        raw = mod.generate_question()
+        q = _convert(cpns_bank._norm(raw, "TIU", "generated"), f"{prefix}-{len(out):04d}")
+        if not q or fingerprint(q) in seen:
+            continue
+        if raw.get("fixed_order"):
+            q["fixedOrder"] = True
+        seen.add(fingerprint(q))
+        out.append(q)
+    return out
+
+
 def export_cpns(out_dir):
     seed_for("cpns")
     bank = cpns_bank._bank()
@@ -114,6 +132,8 @@ def export_cpns(out_dir):
             seen.add(fingerprint(q))
             gen.append(q)
     tiu += gen
+    for prefix, (mod, target) in TIU_SULIT.items():
+        tiu += _generate_hard(mod, target, prefix, seen)
     write_json(os.path.join(out_dir, "cpns", "twk.json"), {"questions": twk})
     write_json(os.path.join(out_dir, "cpns", "tiu.json"), {"questions": tiu})
     tkp, tkp_cards = export_tkp()

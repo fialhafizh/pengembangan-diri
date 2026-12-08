@@ -17,16 +17,16 @@ export function QuestionView({ q, stateOf, onSelect, disabled }: Props) {
     <div>
       {q.promptImage && (
         <img src={dataUrl(q.promptImage)} alt="Gambar soal"
-          className="mb-4 max-h-56 w-auto max-w-full rounded-xl border border-line bg-white p-2 sm:max-h-64" />
+          className="mb-4 max-h-64 w-auto max-w-full rounded-xl border border-line bg-white p-2 sm:max-h-80" />
       )}
       <p data-testid="prompt" className="whitespace-pre-line text-[1.05rem] leading-relaxed font-medium text-graphite sm:text-lg">
         {q.prompt}
       </p>
       {q.optionsImage && (
-        <img src={dataUrl(q.optionsImage)} alt="Pilihan jawaban A sampai D"
+        <img src={dataUrl(q.optionsImage)} alt={`Pilihan jawaban A sampai ${"ABCDE"[q.options.length - 1]}`}
           className="mt-4 w-full max-w-2xl rounded-xl border border-line bg-white p-2" />
       )}
-      <div className={cx("mt-5 grid gap-2.5", imageOptions || q.optionsImage ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-1")}>
+      <div className={cx("mt-5 grid gap-2.5", q.optionsImage && q.options.length === 5 ? "grid-cols-5" : imageOptions || q.optionsImage ? "grid-cols-2 sm:grid-cols-4" : "grid-cols-1")}>
         {q.options.map((opt, i) => (
           <OptionButton
             key={i}

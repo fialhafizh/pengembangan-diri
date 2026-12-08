@@ -6,9 +6,10 @@ import os
 from PIL import Image
 from schema import DIFFICULTIES, make_question, seed_for, write_json
 
-from generators import figural
+from generators import figural, figural_sulit
 
 TARGET = 450
+TARGET_SULIT = 360  # 90 per jenis figural sulit (5 opsi A–E)
 LABELS = ["A", "B", "C", "D"]
 
 
@@ -45,5 +46,31 @@ def export_figural(out_dir):
                 explanation={"inti": raw["explanation"]}, source="generated", **extra,
             ))
             got += 1
+    qs += _export_sulit(img_dir, out_dir, seen)
     write_json(os.path.join(out_dir, "bank", "figural.json"), {"questions": qs})
     return {"bank/figural.json": len(qs)}
+
+
+def _export_sulit(img_dir, out_dir, seen):
+    subs = list(figural_sulit.GENERATORS)
+    out, attempts = [], 0
+    while len(out) < TARGET_SULIT and attempts < TARGET_SULIT * 20:
+        attempts += 1
+        raw = figural_sulit.generate_question(subs[len(out) % len(subs)])
+        key = hashlib.sha1((raw.get("prompt_image") or b"") + raw["options_image"]).hexdigest()
+        if key in seen:
+            continue
+        seen.add(key)
+        qid = f"figs-{len(out):04d}"
+        extra = {"optionsImage": f"img/figural/{qid}-o.webp", "fixedOrder": True}
+        _save_webp(raw["options_image"], os.path.join(out_dir, extra["optionsImage"]))
+        if raw.get("prompt_image"):
+            extra["promptImage"] = f"img/figural/{qid}-p.webp"
+            _save_webp(raw["prompt_image"], os.path.join(out_dir, extra["promptImage"]))
+        out.append(make_question(
+            id=qid, kind="image", category="figural", subcategory=raw["subcategory"], difficulty="sulit",
+            prompt=raw["question"], options=raw["labels"], answer=raw["answer_index"],
+            explanation={"inti": raw["explanation"], "langkah": raw["langkah"], "materi": ["figural_sulit"]},
+            source="generated", **extra,
+        ))
+    return out

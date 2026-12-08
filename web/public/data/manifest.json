@@ -6,11 +6,11 @@
   "bank/math.json": 929,
   "bank/sejarah_pkn.json": 398,
   "bank/memori.json": 600,
-  "bank/figural.json": 450,
+  "bank/figural.json": 810,
   "cpns/twk.json": 1241,
-  "cpns/tiu.json": 2164,
+  "cpns/tiu.json": 3064,
   "cpns/tkp.json": 1191
  },
- "generatedAt": "2026-12-07",
- "version": "2026-12-07"
+ "generatedAt": "2026-12-08",
+ "version": "2026-12-08"
 }

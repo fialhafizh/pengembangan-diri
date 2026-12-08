@@ -1,0 +1,71 @@
+{
+  "cards": [
+    {
+      "id": "sandi",
+      "section": "TIU",
+      "title": "Persandian (Sandi Huruf & Angka)",
+      "keywords": ["sandi", "ditulis", "disandikan", "kode", "kata kunci", "A=1"],
+      "points": [
+        "Tulis nilai huruf A=1 … Z=26 (hafalkan patokan: E=5, J=10, O=15, T=20, Y=25). Hitung selisih huruf asli dan huruf sandi satu per satu.",
+        "Jika selisihnya tidak sama, cek pola posisi: berselang-seling (ganjil/genap), bertambah (1, 2, 3, …), atau mengikuti huruf kata kunci (Vigenère).",
+        "Jika huruf pertama sandi justru cocok dengan huruf TERAKHIR kata asli, urutannya dibalik. Jika pasangan huruf tertukar (1↔2, 3↔4), itu sandi tukar pasangan.",
+        "Sandi cermin: A↔Z, B↔Y, … (nilai huruf + nilai sandi = 27). Lewat Z kembali ke A (geseran dihitung modulo 26).",
+        "Soal 'kata aslinya adalah…': sandikan setiap pilihan dengan aturan yang ditemukan, lalu cocokkan. Biasanya lebih cepat daripada membalik aturan."
+      ],
+      "jebakan": [
+        "Menganggap geseran tetap padahal berubah per posisi; pengecoh dibuat dari geseran huruf pertama saja.",
+        "Arah geseran terbalik saat mengembalikan sandi ke kata asli."
+      ]
+    },
+    {
+      "id": "kecukupan_data",
+      "section": "TIU",
+      "title": "Kecukupan Data",
+      "keywords": ["pernyataan (1)", "pernyataan (2)", "cukup untuk menjawab", "pertanyaan utama", "kecukupan"],
+      "points": [
+        "Arti pilihan: A = hanya (1) cukup; B = hanya (2) cukup; C = harus digabung; D = (1) saja cukup DAN (2) saja cukup; E = digabung pun tidak cukup.",
+        "Urutan cek: uji (1) sendiri, uji (2) sendiri, baru digabung. Jangan langsung menggabung.",
+        "Cukup berarti tersisa SATU nilai jawaban. Untuk pertanyaan ya/tidak, cukup berarti jawabannya pasti 'ya' atau pasti 'tidak'.",
+        "Tidak perlu menghitung sampai selesai: cukup pastikan nilainya tunggal."
+      ],
+      "jebakan": [
+        "x² = k memberi dua nilai (±√k). Perbandingan saja tidak menentukan jumlah. Batas 'kurang dari'/'lebih dari' biasanya masih menyisakan banyak kemungkinan.",
+        "Bilangan negatif: x² > y² tidak berarti x > y, dan membagi dengan bilangan negatif membalik tanda ketidaksamaan."
+      ]
+    },
+    {
+      "id": "logika_matematika",
+      "section": "TIU",
+      "title": "Logika Matematika Sulit",
+      "keywords": ["angka satuan", "didefinisikan", "hari lagi", "habis dibagi", "sedikitnya", "keran", "kadar", "f(g("],
+      "points": [
+        "Angka satuan pangkat berulang dengan siklus paling panjang 4: 2→2,4,8,6; 3→3,9,7,1; 7→7,9,3,1; 8→8,4,2,6; 4→4,6; 9→9,1.",
+        "Hari ke-n: hitung n mod 7. Inklusi-eksklusi: |A∪B| = |A| + |B| − |A∩B|, dengan |A∩B| memakai KPK.",
+        "Syarat 'sedikitnya satu': semua cara dikurangi cara yang tidak memenuhi. Pipa pembuang bernilai negatif saat menjumlah laju.",
+        "Campuran: zat terlarut sebelum = sesudah (v1·p1 + v2·p2 = (v1+v2)·p). Persentase berantai dikalikan, bukan dijumlah.",
+        "Operasi buatan (a ⊗ b) umumnya tidak komutatif; kerjakan kurung terdalam dulu."
+      ],
+      "jebakan": [
+        "Menjumlahkan persentase (naik 20% lalu turun 20% ≠ harga semula).",
+        "Menghitung f(g(x)) sebagai g(f(x))."
+      ]
+    },
+    {
+      "id": "figural_sulit",
+      "section": "TIU",
+      "title": "Figural Sulit (Seri, Matriks, Analogi, Cermin)",
+      "keywords": ["gambar", "matriks", "tanda tanya", "berbeda sendiri", "aturan yang sama", "atribut"],
+      "points": [
+        "Pecah gambar menjadi atribut: posisi, bentuk, arah/rotasi, arsiran, jumlah. Tentukan aturan tiap atribut terpisah, lalu cari opsi yang memenuhi SEMUA.",
+        "Opsi pengecoh biasanya hanya salah di SATU atribut: coret opsi satu per satu per atribut.",
+        "Matriks 3×3: tiap atribut bisa tetap per baris, tetap per kolom, atau muncul sekali di setiap baris dan kolom (persegi latin).",
+        "Putaran tidak mengubah 'kidal/kanan' sebuah gambar; pencerminan mengubahnya. Gambar cermin tidak bisa dikembalikan hanya dengan memutar.",
+        "Analogi: lacak 2–3 kotak hitam yang khas dari gambar pertama ke kedua; cek juga apakah warna dibalik (hitam ↔ putih)."
+      ],
+      "jebakan": [
+        "Memilih opsi yang 'terlihat mirip' tanpa mengecek setiap atribut.",
+        "Tertukar antara putar 90° searah dan berlawanan jarum jam."
+      ]
+    }
+  ]
+}

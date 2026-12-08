@@ -8,6 +8,8 @@ const SUB_LABELS: Record<string, string> = {
   nasionalisme: "Nasionalisme", bela_negara: "Bela negara", bahasa_negara: "Bahasa negara",
   analogi: "Analogi & verbal", silogisme: "Silogisme", analitis: "Penalaran analitis", deret: "Deret",
   numerik: "Berhitung & soal cerita", perbandingan_kuantitatif: "Perbandingan kuantitatif", figural: "Figural",
+  sandi: "Persandian", kecukupan_data: "Kecukupan data",
+  seri_gambar: "Seri gambar (sulit)", matriks_gambar: "Matriks gambar (sulit)", analogi_gambar: "Analogi gambar (sulit)", cermin_gambar: "Gambar cermin (sulit)",
   // TKP
   pelayanan_publik: "Pelayanan publik", jejaring_kerja: "Jejaring kerja", sosial_budaya: "Sosial budaya",
   tik: "Teknologi informasi & komunikasi", profesionalisme: "Profesionalisme", anti_radikalisme: "Anti radikalisme",

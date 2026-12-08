@@ -11,6 +11,7 @@ Website latihan statis (GitHub Pages) yang bisa dibuka di HP maupun laptop, tanp
   - Simulasi gaya CAT: SKD lengkap (TWK 30 + TIU 35 + TKP 45, 100 menit), TWK saja (30 menit), TIU saja (35 menit), TKP saja (40 menit).
   - Pindah nomor bebas, tanda ragu-ragu, dan timer yang tetap berjalan walau halaman dimuat ulang.
   - TWK/TIU: benar ×5; TKP: tiap opsi berbobot 1–5. Ambang batas TWK 65, TIU 80, TKP 166.
+  - TIU berstandar tinggi: ±60% soal tiap subtopik TIU diambil dari tingkat sulit. Ada 900 soal sulit hasil generator (`generators/tiu_kecukupan.py`, `tiu_sandi.py`, `tiu_logika.py`) dengan kunci yang dihitung otomatis, terdiri dari kecukupan data A–E, persandian bertingkat (selang-seling, geseran bertambah, dibalik, tukar pasangan, cermin, kata kunci, sandi angka; dicek tidak ambigu), dan logika matematika (angka satuan, operasi buatan, inklusi-eksklusi, kombinasi bersyarat, keran, campuran, fungsi komposisi, posisi duduk). Ada juga 360 soal figural sangat sulit dengan 5 opsi (`generators/figural_sulit.py`): seri 4 atribut, matriks 3×3, analogi transformasi, dan gambar cermin.
   - Bank TKP ±1.190 soal di enam aspek (pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, anti radikalisme): 36 soal susunan sendiri dengan alasan per opsi, sisanya dari arsip latihan yang bobotnya dibaca dari kunci dan dicek kewajarannya (`tools/cpns_import/build_tkp.py`).
   - Latihan per topik (15 soal) dengan pembahasan yang langsung terbuka.
   - Pembahasan per opsi, langkah penyelesaian, cara mengingat, kartu materi, dan peta kekuatan per topik.

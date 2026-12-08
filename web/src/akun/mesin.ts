@@ -39,6 +39,7 @@ export function dasarMemori(): PenyimpanDasar {
 
 /** Dasar disimpan di IndexedDB (kuota jauh lebih besar dari localStorage). */
 export function dasarIndexedDb(): PenyimpanDasar {
+  if (typeof indexedDB === "undefined") return dasarMemori();
   let db: Promise<IDBDatabase> | null = null;
   const buka = () =>
     (db ??= new Promise((ok, gagal) => {
@@ -140,16 +141,27 @@ export function buatMesin(adaptor: Adaptor, opsi: { dasar?: PenyimpanDasar } = {
 
   /** Dipanggil sekali setelah daftar/masuk di perangkat ini. */
   async function pertamaMasuk(username: string): Promise<void> {
-    const { pemilik } = bacaAkun();
+    const pemilik = bacaAkun().pemilik[adaptor.situs];
     if (pemilik && pemilik !== username) {
       // Data di perangkat milik akun lain (sudah tersimpan di akunnya): jangan dicampur, kosongkan dulu.
       const lokal = (await adaptor.baca()).filter((c) => adaptor.aturan(c.kunci));
       if (lokal.length) await adaptor.tulis(lokal.map((c) => ({ kunci: c.kunci, isi: null })));
     }
     if (pemilik !== username) await simpanan.hapus(adaptor.situs);
-    tulisAkun({ pemilik: username });
+    tulisAkun({ pemilik: { ...bacaAkun().pemilik, [adaptor.situs]: username } });
     await sinkron();
   }
 
-  return { sinkron, pertamaMasuk };
+  /** Saat situs dibuka: situs ini belum pernah disinkron untuk akun yang masuk → pertamaMasuk, selain itu sinkron biasa. */
+  async function mulai(): Promise<{ berubah: number }> {
+    const a = bacaAkun();
+    if (!a.token || !a.username) return { berubah: 0 };
+    if (a.pemilik[adaptor.situs] !== a.username) {
+      await pertamaMasuk(a.username);
+      return { berubah: 1 };
+    }
+    return sinkron();
+  }
+
+  return { sinkron, pertamaMasuk, mulai };
 }

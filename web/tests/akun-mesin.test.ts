@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
-import { tulisAkun } from "../src/akun/klien";
+import { bacaAkun, tulisAkun } from "../src/akun/klien";
 import { buatMesin, dasarMemori, type Adaptor, type Catatan } from "../src/akun/mesin";
 
 /** Server tiruan dengan aturan sama seperti /akun/sinkron (versi per catatan, tolak dasar usang). */
@@ -33,12 +33,12 @@ function adaptorMemori(awal: Record<string, unknown>): Adaptor & { isi: Record<s
 }
 
 describe("mesin sinkron", () => {
-  beforeEach(() => localStorage.clear());
+  beforeEach(() => { localStorage.clear(); localStorage.removeItem("akun.v1"); });
 
   it("pengguna lama daftar: semua data lokal terunggah, preferensi perangkat tidak", async () => {
     const srv = serverTiruan();
     vi.stubGlobal("fetch", srv.fetchTiruan);
-    tulisAkun({ token: "a".repeat(64), username: "ani", pemilik: null });
+    tulisAkun({ token: "a".repeat(64), username: "ani", pemilik: {} });
     const ad = adaptorMemori({ "pd.history": { app: "pd", attempts: [{ id: "1" }] }, "pd.goal": 20, "pd.theme": "dark" });
     await buatMesin(ad, { dasar: dasarMemori() }).pertamaMasuk("ani");
     expect(srv.data.get("pd.history")?.isi).toEqual({ app: "pd", attempts: [{ id: "1" }] });
@@ -49,7 +49,7 @@ describe("mesin sinkron", () => {
   it("perangkat kedua menerima data; hapus di satu perangkat terhapus di yang lain", async () => {
     const srv = serverTiruan();
     vi.stubGlobal("fetch", srv.fetchTiruan);
-    tulisAkun({ token: "a".repeat(64), username: "ani", pemilik: null });
+    tulisAkun({ token: "a".repeat(64), username: "ani", pemilik: {} });
     const hp = adaptorMemori({ "pd.bookmarks": { items: [{ id: "q1" }, { id: "q2" }] } });
     const mHp = buatMesin(hp, { dasar: dasarMemori() });
     await mHp.pertamaMasuk("ani");
@@ -68,11 +68,25 @@ describe("mesin sinkron", () => {
   it("akun lain masuk di perangkat yang sama: data lama tidak tercampur", async () => {
     const srv = serverTiruan();
     vi.stubGlobal("fetch", srv.fetchTiruan);
-    tulisAkun({ token: "b".repeat(64), username: "budi", pemilik: "ani" });
+    tulisAkun({ token: "b".repeat(64), username: "budi", pemilik: { pd: "ani", ibadah: "ani" } });
     const ad = adaptorMemori({ "pd.history": { app: "pd", attempts: [{ id: "milik-ani" }] } });
     await buatMesin(ad, { dasar: dasarMemori() }).pertamaMasuk("budi");
     expect(srv.data.size).toBe(0);
     expect(ad.isi["pd.history"]).toBeUndefined();
+    // Situs lain di perangkat ini belum disinkron untuk budi: penandanya tetap milik ani sampai situs itu dibuka.
+    expect(bacaAkun().pemilik).toEqual({ pd: "budi", ibadah: "ani" });
+  });
+
+  it("mulai(): pemilik situs beda dari username → pertamaMasuk; sama → sinkron biasa", async () => {
+    const srv = serverTiruan();
+    vi.stubGlobal("fetch", srv.fetchTiruan);
+    tulisAkun({ token: "a".repeat(64), username: "ani", pemilik: { pd: "ani" } });
+    const ad = adaptorMemori({ "pd.goal": 5 });
+    (ad as { situs: string }).situs = "ibadah";
+    ad.aturan = () => "terbaru";
+    await buatMesin(ad, { dasar: dasarMemori() }).mulai();
+    expect(srv.data.get("pd.goal")?.isi).toBe(5);
+    expect(bacaAkun().pemilik).toEqual({ pd: "ani", ibadah: "ani" });
   });
 
   it("tanpa token: sinkron diam, tidak memanggil server", async () => {

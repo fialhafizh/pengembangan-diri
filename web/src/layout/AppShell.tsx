@@ -1,8 +1,10 @@
 import { NavLink, Outlet, useLocation } from "react-router-dom";
-import { Home, Landmark, LineChart, Sparkles } from "lucide-react";
+import { Home, Landmark, LineChart, Sparkles, UserRound } from "lucide-react";
 import { useEffect } from "react";
 import { ThemeToggle } from "../ui/ThemeToggle";
 import { cx } from "../ui/cx";
+import { useAkun } from "../akun/useAkun";
+import { useSinkronOtomatis } from "../akun/otomatis";
 
 const NAV = [
   { to: "/", label: "Beranda", icon: Home, end: true },
@@ -25,6 +27,8 @@ export function AppShell() {
   const { pathname } = useLocation();
   const inExam = pathname.startsWith("/cpns/ujian") || pathname.startsWith("/latihan/") || pathname === "/iq";
   useEffect(() => { window.scrollTo(0, 0); }, [pathname]);
+  const { token, username } = useAkun();
+  useSinkronOtomatis(inExam, token);
   return (
     <div className="min-h-dvh">
       <header className="sticky top-0 z-40 border-b border-line bg-paper/85 backdrop-blur-md">
@@ -39,7 +43,15 @@ export function AppShell() {
               </NavLink>
             ))}
           </nav>
-          <ThemeToggle />
+          <div className="flex items-center gap-1">
+            {token && (
+              <NavLink to="/akun" aria-label={`Akun @${username ?? ""}`} title={`Akun @${username ?? ""}`}
+                className={({ isActive }) => cx("flex size-10 items-center justify-center rounded-full transition-colors", isActive ? "bg-ink-soft text-ink" : "text-graphite-2 hover:bg-surface-2")}>
+                <UserRound className="size-5" aria-hidden="true" />
+              </NavLink>
+            )}
+            <ThemeToggle />
+          </div>
         </div>
       </header>
       <main className={cx("mx-auto max-w-6xl px-4 pt-5 sm:px-6 sm:pt-8", inExam ? "pb-10" : "pb-28 md:pb-16")}>

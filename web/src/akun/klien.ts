@@ -5,19 +5,22 @@ import { API_AKUN } from "./konfig";
 export type SimpananAkun = {
   token: string | null;
   username: string | null;
-  /** Username pemilik data yang ada di perangkat ini (null = data belum milik akun mana pun). */
-  pemilik: string | null;
+  /** Per situs ('pd' | 'ibadah'): username pemilik data di perangkat ini. Tidak ada = data belum milik akun mana pun. */
+  pemilik: Record<string, string>;
+  /** Owner mereset sandi: pengguna wajib membuat kata sandi baru sebelum memakai situs. */
+  wajibGanti?: boolean;
 };
 
 const KUNCI = "akun.v1";
-const KOSONG: SimpananAkun = { token: null, username: null, pemilik: null };
+const KOSONG: SimpananAkun = { token: null, username: null, pemilik: {} };
 
 export function bacaAkun(): SimpananAkun {
   try {
     const raw = localStorage.getItem(KUNCI);
-    return raw ? { ...KOSONG, ...(JSON.parse(raw) as Partial<SimpananAkun>) } : { ...KOSONG };
+    const s = raw ? { ...KOSONG, ...(JSON.parse(raw) as Partial<SimpananAkun>) } : { ...KOSONG };
+    return { ...s, pemilik: typeof s.pemilik === "object" && s.pemilik ? { ...s.pemilik } : {} };
   } catch {
-    return { ...KOSONG };
+    return { ...KOSONG, pemilik: {} };
   }
 }
 

@@ -17,8 +17,8 @@ export default function Layout() {
   // Font Al-Qur'an dimuat di latar. Layar tetap tampil; teks Arab memakai font sistem sampai font siap.
   useFonts({ AmiriQuran_400Regular });
 
-  // Versi web: pasang mode offline, lalu setiap situs dibuka/kembali dilihat, terapkan tombol "✅ Sudah"
-  // yang ditekan di Telegram dan kirim jadwal pengingat terbaru.
+  // Versi web: pasang mode offline, lalu setiap situs dibuka/kembali dilihat, sinkron dua arah dengan bot
+  // Telegram (habit & keuangan) dan kirim jadwal pengingat terbaru.
   useEffect(() => {
     daftarkanServiceWorker();
     const segarkan = async () => {
@@ -27,8 +27,21 @@ export default function Layout() {
       jadwalkanPengingat();
     };
     segarkan();
+    // Perubahan lokal (centang habit, transaksi) dikirim ke bot beberapa detik setelah berhenti mengubah.
+    let tunda: ReturnType<typeof setTimeout> | undefined;
+    const kirimNanti = () => {
+      clearTimeout(tunda);
+      tunda = setTimeout(async () => {
+        if ((await tarikSelesai()) > 0) window.dispatchEvent(new Event('checklist-berubah'));
+      }, 4000);
+    };
     document.addEventListener('visibilitychange', segarkan);
-    return () => document.removeEventListener('visibilitychange', segarkan);
+    window.addEventListener('antrean-bot', kirimNanti);
+    return () => {
+      clearTimeout(tunda);
+      document.removeEventListener('visibilitychange', segarkan);
+      window.removeEventListener('antrean-bot', kirimNanti);
+    };
   }, []);
 
   return (

@@ -86,7 +86,7 @@ export function KartuTelegram() {
       )}
 
       <Text style={[gaya.label, { lineHeight: 18 }]}>
-        Privasi: jadwal dihitung di perangkat ini. Yang dikirim ke server hanya jam, judul, dan isi pengingat beberapa hari ke depan. Lokasi, isi checklist, catatan keuangan, dan data siklus tidak dikirim. Pesan Telegram tidak terenkripsi ujung-ke-ujung. Tiap perangkat menghubungkan sendiri.
+        Privasi: setelah terhubung, checklist habit dan catatan keuangan disinkronkan dengan bot supaya bisa dicentang, dicatat, dan dilihat grafiknya langsung dari Telegram. Di server bot data itu disimpan terenkripsi dengan kunci khusus per pengguna, dan bisa dihapus kapan saja dengan /hapusdata. Lokasi dan data siklus tidak dikirim. Pesan Telegram sendiri tidak terenkripsi ujung-ke-ujung. Tiap perangkat menghubungkan sendiri.
       </Text>
     </View>
   );

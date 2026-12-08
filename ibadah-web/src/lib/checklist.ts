@@ -1,5 +1,7 @@
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
+import { catatPerubahan } from '../web/kotak-keluar';
+
 import defaultJson from '../data/checklist-default.json';
 import { jadwalHari, METODE_DEFAULT, type JadwalHari, type Lokasi, type MethodId } from './prayer';
 
@@ -56,6 +58,7 @@ export async function ambilItem(): Promise<Item[]> {
 }
 
 export async function simpanItem(items: Item[]): Promise<void> {
+  catatPerubahan({ t: 'item', items });
   try {
     await AsyncStorage.setItem(KUNCI_ITEM, JSON.stringify(items));
   } catch {
@@ -84,6 +87,7 @@ export async function ambilLog(): Promise<Log> {
 
 export async function simpanNilai(hari: string, itemId: string, nilai: Nilai): Promise<Log> {
   const log = await ambilLog();
+  catatPerubahan({ t: 'nilai', hari, id: itemId, nilai });
   const harian = { ...(log[hari] ?? {}), [itemId]: nilai };
   const next: Log = { ...log, [hari]: harian };
 
@@ -188,4 +192,28 @@ export function statusJendela(
 
   const lewat = instansi.filter((x) => x.selesai <= sekarang).sort((a, b) => b.selesai.getTime() - a.selesai.getTime());
   return { tipe: 'lewat', mulai: lewat[0].mulai, selesai: lewat[0].selesai };
+}
+
+/** Gabungkan log dari bot Telegram (sinkron): nilai yang sudah ada di perangkat tidak ditimpa nilai kosong. */
+export async function gabungLog(dari: Log): Promise<number> {
+  const log = await ambilLog();
+  let n = 0;
+  for (const [hari, isi] of Object.entries(dari)) {
+    for (const [id, v] of Object.entries(isi ?? {})) {
+      const ada = log[hari]?.[id];
+      if (v !== false && v !== 0 && ada !== v && (ada === undefined || ada === false || ada === 0)) {
+        log[hari] = { ...(log[hari] ?? {}), [id]: v };
+        n++;
+      }
+    }
+  }
+  if (!n) return 0;
+  const dipangkas: Log = {};
+  for (const h of Object.keys(log).sort().slice(-SIMPAN_HARI)) dipangkas[h] = log[h];
+  try {
+    await AsyncStorage.setItem(KUNCI_LOG, JSON.stringify(dipangkas));
+  } catch {
+    // diabaikan
+  }
+  return n;
 }

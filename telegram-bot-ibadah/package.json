@@ -4,9 +4,14 @@
   "type": "module",
   "scripts": {
     "deploy": "wrangler deploy",
-    "test": "node --test test/logika.test.js"
+    "test": "node --test test/logika.test.js test/ranah.test.js"
   },
   "devDependencies": {
+    "@expo-google-fonts/inter": "^0.4.2",
     "wrangler": "^4.0.0"
+  },
+  "dependencies": {
+    "@resvg/resvg-wasm": "^2.6.2",
+    "adhan": "^4.4.6"
   }
 }

@@ -1,0 +1,15 @@
+import { readFileSync, writeFileSync } from 'node:fs';
+import { initWasm, Resvg } from '@resvg/resvg-wasm';
+import * as G from '../src/grafik/svg.js';
+const keluar = process.argv[2];
+await initWasm(readFileSync('node_modules/@resvg/resvg-wasm/index_bg.wasm'));
+const f = [readFileSync('src/aset/inter-400Regular.ttf'), readFileSync('src/aset/inter-700Bold.ttf')];
+const simpan = (nama, svg) => writeFileSync(`${keluar}/${nama}.png`, new Resvg(svg, { font: { fontBuffers: f, loadSystemFonts: false, defaultFontFamily: 'Inter' } }).render().asPng());
+const rb = (v) => (v === 0 ? "0" : v >= 1e6 ? `${(v / 1e6).toFixed(1)} jt` : `${Math.round(v / 1e3)} rb`);
+simpan('1-habit7', G.batangTegak({ judul: 'Habit 7 hari terakhir', sub: 'Rata-rata 64% · runtunan 2 hari ≥80%', data: ['Rab','Kam','Jum','Sab','Min','Sen','Hari ini'].map((l, i) => ({ label: l, nilai: [45, 70, 85, 30, 90, 62, 38][i], sorot: i === 6 })), format: (v) => `${Math.round(v)}%`, maks: 100, garisTarget: 80, labelTarget: 'target konsisten 80%' }));
+const hari = Array.from({ length: 84 }, (_, i) => { const d = new Date(Date.UTC(2026, 8, 16 + i)); return { hari: d.toISOString().slice(0, 10), persen: Math.round(Math.random() * 100), tercatat: i > 5 }; });
+simpan('2-kalender', G.kalenderPanas({ judul: 'Kalender habit 12 minggu', sub: '61 hari tercatat · 14 hari sempurna', hari, hariPendek: (h) => ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'][+h.slice(5, 7) - 1] }));
+simpan('3-kategori', G.batangDatar({ judul: 'Pengeluaran Desember 2026', sub: 'Total Rp3.245.000 · 42 transaksi', data: [['🍜 Makanan & Minuman', 1250000], ['Transportasi', 640000], ['Tagihan & Pulsa', 520000], ['Belanja', 410000], ['Sedekah & Zakat', 250000], ['Lainnya', 175000]].map(([l, n]) => ({ label: l, nilai: n, ket: `${Math.round((n / 3245000) * 100)}%` })), format: rb }));
+simpan('4-aruskas', G.batangBerpasangan({ judul: 'Arus kas 6 bulan', sub: 'Pemasukan vs pengeluaran', seri: ['Pemasukan', 'Pengeluaran'], kelompok: ['Jul','Agu','Sep','Okt','Nov','Des'].map((l, i) => ({ label: l, nilai: [5e6 + i * 1e5, 3.2e6 + i * 2e5], sorot: i === 5 })), format: rb }));
+simpan('5-harian', G.batangTegak({ judul: 'Pengeluaran harian Desember', sub: 'Rata-rata Rp405 rb per hari', data: Array.from({ length: 31 }, (_, i) => ({ label: String(i + 1), nilai: i < 8 ? Math.round(Math.random() * 6e5) : 0, sorot: i === 7 })), format: rb, labelSetiap: 5, garisTarget: 405000, labelTarget: 'rata-rata' }));
+console.log('ok');

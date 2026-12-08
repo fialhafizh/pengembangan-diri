@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import * as idb from './idb';
+import { catatPerubahan } from '../../web/kotak-keluar';
 
 import { ID_PENYESUAIAN, dompetBaru, kategoriBawaan, pengaturanBawaan } from './bawaan';
 import { idBaru, keHari, keWaktu } from './format';
@@ -47,6 +48,8 @@ function umumkan(ubah: Partial<DataKeuangan>) {
   if (!data) return;
   data = { ...data, ...ubah, versi: data.versi + 1 };
   for (const p of pendengar) p(data);
+  // Sinkron ke bot Telegram: dompet & kategori dikirim utuh setiap berubah.
+  if (ubah.dompet || ubah.kategori) catatPerubahan({ t: 'keu', dompet: data.dompet, kategori: data.kategori });
 }
 
 export function useKeuangan(): DataKeuangan | null {
@@ -92,6 +95,7 @@ export async function simpanTransaksi(t: Transaksi): Promise<string[]> {
   const sebelum = cekAnggaran(d);
   const baru = { ...t, diubah: keWaktu(new Date()) };
   await tulis('transaksi', baru.id, baru, baru.waktu);
+  catatPerubahan({ t: 'trx', x: baru });
   umumkan({ transaksi: urutWaktu([baru, ...d.transaksi.filter((x) => x.id !== t.id)]) });
   const sesudah = cekAnggaran(data!);
   return sesudah.filter((s) => {
@@ -115,6 +119,7 @@ export async function hapusTransaksi(id: string): Promise<Transaksi | null> {
   const d = await muatKeuangan();
   const t = d.transaksi.find((x) => x.id === id) ?? null;
   await hapusBaris('transaksi', id);
+  catatPerubahan({ t: 'hapus-trx', id });
   umumkan({ transaksi: d.transaksi.filter((x) => x.id !== id) });
   return t;
 }
@@ -122,6 +127,7 @@ export async function hapusTransaksi(id: string): Promise<Transaksi | null> {
 export async function pulihkanTransaksi(t: Transaksi) {
   const d = await muatKeuangan();
   await tulis('transaksi', t.id, t, t.waktu);
+  catatPerubahan({ t: 'trx', x: t });
   umumkan({ transaksi: urutWaktu([t, ...d.transaksi.filter((x) => x.id !== t.id)]) });
 }
 

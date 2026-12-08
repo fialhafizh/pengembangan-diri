@@ -10,6 +10,9 @@ Bot di **Cloudflare Workers + D1 (paket gratis)**. Semua bisa dari Telegram tanp
 - 📿 **Ibadah**: dzikir pagi-petang per bacaan, doa harian, puasa sunnah 30 hari, hafalan & murajaah Juz 'Amma, hadits lemah. Semua teks dari data terverifikasi di situs (`alat/siapkan-data.mjs`).
 - ⏰ **Pengingat**: waktu shalat, amalan habit saat jendelanya tiba (digabung satu pesan + tombol ✅), ringkasan malam (opsional).
 - 🔄 **Sinkron dengan situs** (opsional): habit & keuangan dua arah lewat `/sinkron`.
+- ⏳ **15 menit sebelum shalat**, 🕌 **rangkaian Jumat** (Kamis Maghrib + Al-Kahfi, Jumat pagi, sebelum Dzuhur, waktu mustajab), 🪔 **Pelita pagi** (`/pelita`: ayat, hadits, sunnah kecil), 📊 **rapor Ahad 20.00** (`/rapor`), 🗓 **kalender ibadah H-1** (hanya hari berdalil). Semua bisa dimatikan di ⚙️ Pengaturan.
+- 🔔 **Notifikasi web** untuk situs (Web Push, VAPID; isi diambil service worker lewat `/akun/push/ambil`).
+- 👨‍👩‍👧 **Grup keluarga** (opsional, API `/akun/keluarga/*`): hanya ringkasan habit, Al-Kahfi, latihan yang dipilih anggota.
 
 ## Privasi
 
@@ -40,13 +43,18 @@ Lalu buka sekali `https://<worker>.workers.dev/siapkan?rahasia=<WEBHOOK_SECRET>`
   `npx wrangler dev --var BOT_TOKEN:palsu --var TG_BASIS:http://127.0.0.1:8790`, lalu
   `node alat/uji-alur.mjs <log.jsonl> '[["t","/start"],["t","25rb makan"],["b","g:h7",true]]'`.
   Grafik yang "terkirim" disimpan sebagai PNG di sebelah berkas log. Rute `/__uji_cron?w=<epoch ms>` hanya aktif bila `TG_BASIS` diisi.
+  Variabel `CHAT=<angka>` memilih chat uji lain (data uji lama terenkripsi kunci berbeda).
+- Uji akun/push/keluarga ujung-ke-ujung (worker lokal di 127.0.0.1:8788): `node alat/uji-akun.mjs <log>`, `node alat/uji-push.mjs <log>` (tg-palsu berperan sebagai layanan push), `node alat/uji-keluarga.mjs`.
+- Rahasia `VAPID_JWK` di `.dev.vars` disimpan sebagai base64 dari JSON (parser `.dev.vars` merusak JSON mentah); di produksi boleh JSON langsung.
 
 ## Struktur
 
 ```
 src/index.js        webhook, API situs (/status /jadwal /selesai /putus /uji /sinkron), cron
 src/bot/            layar & tombol per menu, router.js
-src/ranah/          logika: habit, uang, shalat, ibadah, lokasi
+src/ranah/          logika: habit, uang, shalat, ibadah, lokasi, jumat, pelita, rapor, kalender
+src/push/           Web Push (VAPID) untuk situs
+src/akun/           akun, sinkron, pemulihan, admin, keluarga
 src/grafik/         SVG → PNG (resvg-wasm + encoder PNG sendiri, cukup untuk batas CPU gratis)
 src/inti/           D1, enkripsi, API Telegram, waktu
 src/pengingat.js    jadwal pengingat & ringkasan malam

@@ -25,7 +25,7 @@ export const CATEGORIES: CategoryMeta[] = [
 export const SPECIAL = {
   cpns: { label: "Latihan CPNS", icon: Landmark },
   iq: { label: "Tes IQ", desc: "35 soal verbal, numerik, dan figural seperti TIU. Hasilnya berupa peta kekuatan per bidang.", icon: BookOpenText },
-  disc: { label: "Tes DISC", desc: "20 pertanyaan tentang gaya kerjamu. Tidak ada jawaban benar atau salah.", icon: Compass },
+  disc: { label: "Tes DISC", desc: "32 kelompok pernyataan paling/kurang mirip tentang gaya kerjamu, termasuk saat tertekan. Tidak ada jawaban benar atau salah.", icon: Compass },
   mbti: { label: "Tes MBTI", desc: "60 pertanyaan untuk menemukan tipe kepribadian 4 huruf dan saran karier.", icon: Fingerprint },
 };
 

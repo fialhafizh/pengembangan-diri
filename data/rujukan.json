@@ -1,0 +1,312 @@
+{
+ "jenis_urut": [
+  "Teori asli",
+  "Penelitian ilmiah",
+  "Materi penerbit tes",
+  "Artikel praktisi & ensiklopedia"
+ ],
+ "disc": [
+  {
+   "id": "marston1928",
+   "penulis": "Marston, W. M.",
+   "tahun": "1928",
+   "judul": "Emotions of Normal People",
+   "terbit": "Kegan Paul / Harcourt (ringkasan sejarah oleh Wiley)",
+   "url": "https://www.discprofile.com/media/doc/ed/manual/History-of-DiSC-Excerpt.pdf",
+   "jenis": "Teori asli",
+   "dipakai": "Dasar empat gaya dan dua sumbu: aktif–pasif serta lingkungan yang dirasa mendukung–menekan."
+  },
+  {
+   "id": "brown2012",
+   "penulis": "Brown, A. & Maydeu-Olivares, A.",
+   "tahun": "2012",
+   "judul": "Fitting a Thurstonian IRT model to forced-choice data using Mplus",
+   "terbit": "Behavior Research Methods, 44(4), 1135–1147",
+   "url": "https://www.doi.org/10.3758/S13428-012-0217-X",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Pilihan dalam satu kelompok dibuat setara tingkat 'enak didengarnya' agar sulit dipalsukan."
+  },
+  {
+   "id": "burkner2019",
+   "penulis": "Bürkner, P.-C., Schulte, N. & Holling, H.",
+   "tahun": "2019",
+   "judul": "On the statistical and practical limitations of Thurstonian IRT models",
+   "terbit": "Educational and Psychological Measurement",
+   "url": "https://www.uni-muenster.de/imperia/md/content/psychologie_institut_4/ae_holling/buerknerschulteholling_2019_limitations_of_tirt.pdf",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Keterbatasan skor paksa-pilih (ipsatif): hasil hanya membandingkan gaya di dalam diri sendiri, bukan antarorang."
+  },
+  {
+   "id": "discus",
+   "penulis": "Studi validasi DISCUS",
+   "tahun": "t.t.",
+   "judul": "Validation of an ipsative personality measure (DISCUS)",
+   "terbit": "ResearchGate",
+   "url": "https://www.researchgate.net/publication/11585707_Validation_of_an_ipsative_personality_measure_DISCUS",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Bukti keandalan dan batas validitas alat ukur DISC berformat paksa-pilih."
+  },
+  {
+   "id": "furnham_dark",
+   "penulis": "Furnham, A.",
+   "tahun": "t.t.",
+   "judul": "The dark side of personality at work",
+   "terbit": "University College London (repositori)",
+   "url": "https://discovery-pp.ucl.ac.uk/id/eprint/1571968/1/Furnham_Dark%20Side.pdf",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Sisi gelap: kekuatan yang dipakai berlebihan menjadi penghambat saat tertekan."
+  },
+  {
+   "id": "hogan_hds",
+   "penulis": "Hogan Assessments",
+   "tahun": "2009",
+   "judul": "Hogan Development Survey (11 skala penghambat)",
+   "terbit": "Hogan Assessments",
+   "url": "https://www.hoganassessments.com/assessment/hogan-development-survey",
+   "jenis": "Materi penerbit tes",
+   "dipakai": "Pemetaan sisi gelap tiap gaya ke skala Bold, Excitable, Colorful, Dutiful, Leisurely, Cautious, dll."
+  },
+  {
+   "id": "ed_how",
+   "penulis": "Wiley",
+   "tahun": "t.t.",
+   "judul": "How DiSC works (model melingkar)",
+   "terbit": "Everything DiSC",
+   "url": "https://everythingdisc.com/how-disc-works",
+   "jenis": "Materi penerbit tes",
+   "dipakai": "Peta melingkar: posisi titik menunjukkan gaya dan seberapa kuat condongnya."
+  },
+  {
+   "id": "ed_12",
+   "penulis": "DISC Profiles Europe",
+   "tahun": "t.t.",
+   "judul": "The 12 Everything DiSC styles explained",
+   "terbit": "discprofiles.eu",
+   "url": "https://discprofiles.eu/?p=25527",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Dua belas gaya (D, Di, iD, i, iS, Si, S, SC, CS, C, CD, DC)."
+  },
+  {
+   "id": "ed_priorities",
+   "penulis": "Wiley",
+   "tahun": "t.t.",
+   "judul": "DiSC graph & priorities (dot and priority shading)",
+   "terbit": "discprofile.com",
+   "url": "https://www.discprofile.com/CMS/media/doc/ed/research/graph-dot.pdf",
+   "jenis": "Materi penerbit tes",
+   "dipakai": "Delapan prioritas: Hasil, Aksi, Antusiasme, Kolaborasi, Dukungan, Stabilitas, Ketelitian, Tantangan."
+  },
+  {
+   "id": "ed_workplace",
+   "penulis": "Wiley",
+   "tahun": "t.t.",
+   "judul": "Everything DiSC Workplace Profile (contoh laporan)",
+   "terbit": "discprofile.com",
+   "url": "https://www.discprofile.com/CMS/media/doc/ed/workplace/workplace-profile.pdf?ext=.pdf",
+   "jenis": "Materi penerbit tes",
+   "dipakai": "Tiga prioritas utama per gaya dan cara bekerja dengan gaya lain."
+  },
+  {
+   "id": "peoplekeys",
+   "penulis": "PeopleKeys",
+   "tahun": "t.t.",
+   "judul": "10 important things to know when interpreting DISC graphs",
+   "terbit": "PeopleKeys",
+   "url": "https://blog.peoplekeys.com/10-important-things-to-know-when-interpreting-disc-graphs",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Grafik I (paling = perilaku ditampilkan), Grafik II (kurang = gaya alami/saat tertekan), Grafik III (gabungan)."
+  },
+  {
+   "id": "actioncoach",
+   "penulis": "ActionCOACH",
+   "tahun": "2018",
+   "judul": "Understanding graphs: natural and adaptive",
+   "terbit": "ActionCOACH UK",
+   "url": "https://actioncoach.co.uk/wp-content/uploads/2018/10/Understanding-Graphs-natural-and-adaptive.pdf",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Membaca selisih gaya alami dan gaya adaptasi."
+  },
+  {
+   "id": "disc_form",
+   "penulis": "DiSC Classic",
+   "tahun": "t.t.",
+   "judul": "DISC form: Most/Least tally",
+   "terbit": "Scribd",
+   "url": "https://www.scribd.com/document/319517921/DISC-Form-pdf",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Cara menghitung skor paling (M), kurang (L), dan selisihnya."
+  },
+  {
+   "id": "disc_stress",
+   "penulis": "DiSC Profile",
+   "tahun": "t.t.",
+   "judul": "DiSC styles and stress",
+   "terbit": "discprofile.com",
+   "url": "https://discprofile.com/blog/workplace-culture/disc-styles-and-stress",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Pemicu stres tiap gaya."
+  },
+  {
+   "id": "msu_crisis",
+   "penulis": "Michigan State University HR",
+   "tahun": "t.t.",
+   "judul": "DiSC in crisis",
+   "terbit": "MSU Human Resources",
+   "url": "https://hr.msu.edu/ua/professional-development/DiSC%20in%20Crisis.html",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Ketakutan utama tiap gaya dan perilaku saat stres berkepanjangan."
+  },
+  {
+   "id": "tti_pressure",
+   "penulis": "TTI Success Insights",
+   "tahun": "2020",
+   "judul": "Normal, moderate, extreme: each DISC type under pressure",
+   "terbit": "TTI Success Insights",
+   "url": "https://www.ttisi.com/blog/normal-moderate-extreme-each-disc-type-under-pressure/",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Tiga tingkat tanda tekanan: normal, sedang, ekstrem."
+  },
+  {
+   "id": "tti_12df",
+   "penulis": "TTI Success Insights",
+   "tahun": "t.t.",
+   "judul": "The 12 Driving Forces",
+   "terbit": "TTI Success Insights",
+   "url": "https://www.ttisi.com/12-driving-forces",
+   "jenis": "Materi penerbit tes",
+   "dipakai": "DISC mengukur 'bagaimana', bukan 'mengapa'; motivasi perlu alat ukur lain."
+  },
+  {
+   "id": "wiki_disc",
+   "penulis": "Wikipedia",
+   "tahun": "t.t.",
+   "judul": "DISC assessment",
+   "terbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/DISC_assessment",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Sejarah singkat, keandalan uji ulang, dan kritik validitas."
+  },
+  {
+   "id": "ere_dissect",
+   "penulis": "ERE",
+   "tahun": "t.t.",
+   "judul": "Dissecting the DISC",
+   "terbit": "ERE.net",
+   "url": "https://www.ere.net/dissecting-the-disc/",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Kritik: belum terbukti meramalkan kinerja kerja, jadi tidak dipakai untuk menyaring pelamar."
+  },
+  {
+   "id": "disc_vs_mbti",
+   "penulis": "DiSC Profile",
+   "tahun": "t.t.",
+   "judul": "DiSC vs. MBTI",
+   "terbit": "discprofile.com",
+   "url": "https://www.discprofile.com/blog/disc-vs-mbti",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Perbedaan tujuan: DISC = perilaku yang terlihat; MBTI = preferensi cara berpikir."
+  },
+  {
+   "id": "kitalulus",
+   "penulis": "KitaLulus",
+   "tahun": "t.t.",
+   "judul": "Tes DISC adalah…",
+   "terbit": "KitaLulus",
+   "url": "https://www.kitalulus.com/blog/seputar-kerja/disc-test-adalah/",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Format tes DISC P/K (paling/kurang) yang lazim di psikotes Indonesia."
+  }
+ ],
+ "mbti": [
+  {
+   "id": "jung1921",
+   "penulis": "Jung, C. G.",
+   "tahun": "1921",
+   "judul": "Psychologische Typen (Psychological Types)",
+   "terbit": "Rascher Verlag; terjemahan Inggris 1923",
+   "url": "https://en.wikipedia.org/wiki/Psychological_Types",
+   "jenis": "Teori asli",
+   "dipakai": "Dasar teori fungsi psikologis dan sikap ekstrovert–introvert."
+  },
+  {
+   "id": "mccrae1989",
+   "penulis": "McCrae, R. R. & Costa, P. T.",
+   "tahun": "1989",
+   "judul": "Reinterpreting the Myers-Briggs Type Indicator from the perspective of the five-factor model of personality",
+   "terbit": "Journal of Personality, 57(1), 17–40",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/2709300/",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Keempat dikotomi lebih tepat dibaca sebagai skala bertingkat; karena itu tes ini memakai 5 pilihan berjenjang dan menampilkan persentase tiap kutub."
+  },
+  {
+   "id": "pittenger2005",
+   "penulis": "Pittenger, D. J.",
+   "tahun": "2005",
+   "judul": "Cautionary comments regarding the Myers-Briggs Type Indicator",
+   "terbit": "Consulting Psychology Journal: Practice and Research, 57(3), 210–221",
+   "url": "https://doi.org/10.1037/1065-9293.57.3.210",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Peringatan: tipe bisa berubah saat diulang, terutama bila skor dekat 50%; hasil dipakai untuk refleksi, bukan vonis."
+  },
+  {
+   "id": "capraro2002",
+   "penulis": "Capraro, R. M. & Capraro, M. M.",
+   "tahun": "2002",
+   "judul": "Myers-Briggs Type Indicator score reliability across studies: a meta-analytic reliability generalization study",
+   "terbit": "Educational and Psychological Measurement, 62, 590–602",
+   "url": "https://doi.org/10.1177/0013164402062004004",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Keandalan skor MBTI umumnya baik, dengan variasi antarpenelitian."
+  },
+  {
+   "id": "randall2017",
+   "penulis": "Randall, K. dkk.",
+   "tahun": "2017",
+   "judul": "Validity and reliability of the Myers-Briggs personality type indicator: a systematic review and meta-analysis",
+   "terbit": "Journal of Best Practices in Health Professions Diversity",
+   "url": "https://www.Gwern.net/doc/psychology/personality/2017-randall.pdf",
+   "jenis": "Penelitian ilmiah",
+   "dipakai": "Ringkasan sistematis keandalan dan validitas; dimensi Thinking–Feeling paling lemah."
+  },
+  {
+   "id": "myersbriggs_validity",
+   "penulis": "The Myers & Briggs Foundation",
+   "tahun": "t.t.",
+   "judul": "Validity and reliability",
+   "terbit": "myersbriggs.org",
+   "url": "https://myersbriggs.org/research-and-library/validity-reliability/",
+   "jenis": "Materi penerbit tes",
+   "dipakai": "Klaim penerbit tentang keandalan dan validitas MBTI resmi."
+  },
+  {
+   "id": "mbti_criticisms",
+   "penulis": "The Myers-Briggs Company",
+   "tahun": "t.t.",
+   "judul": "MBTI facts & common criticisms",
+   "terbit": "themyersbriggs.com",
+   "url": "https://www.themyersbriggs.com/en-US/Access-Resources/Articles/mbti-facts-common-criticisms",
+   "jenis": "Materi penerbit tes",
+   "dipakai": "Tanggapan penerbit atas kritik umum."
+  },
+  {
+   "id": "wiki_mbti",
+   "penulis": "Wikipedia",
+   "tahun": "t.t.",
+   "judul": "Myers–Briggs Type Indicator",
+   "terbit": "Wikipedia",
+   "url": "https://en.wikipedia.org/wiki/Myers%E2%80%93Briggs_Type_Indicator",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Sejarah (Briggs & Myers menambah dikotomi Judging–Perceiving) dan ringkasan kritik."
+  },
+  {
+   "id": "disc_vs_mbti",
+   "penulis": "DiSC Profile",
+   "tahun": "t.t.",
+   "judul": "DiSC vs. MBTI",
+   "terbit": "discprofile.com",
+   "url": "https://www.discprofile.com/blog/disc-vs-mbti",
+   "jenis": "Artikel praktisi & ensiklopedia",
+   "dipakai": "Perbedaan tujuan MBTI dan DISC."
+  }
+ ]
+}

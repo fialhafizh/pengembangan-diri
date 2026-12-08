@@ -1,6 +1,6 @@
 /** Simpan & lanjutkan sesi yang sedang berjalan (bertahan saat refresh). */
 /** quiz:<bidang> = satu sesi kuis per bidang, supaya bidang lain tidak menimpa. */
-type Key = "quiz" | `quiz:${string}` | "cpns" | "disc" | "mbti";
+type Key = "quiz" | `quiz:${string}` | "cpns" | "disc" | "disc2" | "mbti";
 const k = (key: Key) => `pd.session.${key}`;
 
 export const sessionStore = {

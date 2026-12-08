@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, type ReactNode } from "react";
 import { MotionConfig } from "framer-motion";
 import { Flame, HandHeart, MessageCircle, Megaphone, Microscope, Quote, Radar as RadarIcon, ThumbsDown, ThumbsUp, Users2, type LucideIcon } from "lucide-react";
 import { TRAITS, type DiscResult, type Trait } from "../../../lib/personality";
@@ -40,9 +40,19 @@ export function rankStyles(r: DiscResult): Trait[] {
 }
 export const blendKey = (a: Trait, b: Trait) => [a, b].sort((x, y) => TRAITS.indexOf(x) - TRAITS.indexOf(y)).join("");
 
-export function DiscProfileView({ r, prof, note }: { r: DiscResult; prof: DiscProfiles; note: string }) {
-  const [first, second] = rankStyles(r);
-  const hasSecond = r.percentages[second] > 0 && r.percentages[first] - r.percentages[second] <= 25;
+interface Props {
+  r: DiscResult; prof: DiscProfiles; note: string;
+  /** Gaya utama & kedua dari peta 12 gaya (DISC v2); tanpa ini dihitung dari persentase. */
+  kode?: [Trait, Trait | null];
+  /** Bagian tambahan setelah hero dan sebelum catatan akhir. */
+  sisip?: ReactNode; akhir?: ReactNode;
+}
+
+export function DiscProfileView({ r, prof, note, kode, sisip, akhir }: Props) {
+  const [r1, r2] = rankStyles(r);
+  const first = kode ? kode[0] : r1;
+  const second = kode ? (kode[1] ?? r2) : r2;
+  const hasSecond = kode ? kode[1] !== null : r.percentages[second] > 0 && r.percentages[first] - r.percentages[second] <= 25;
   const p = prof.styles[first];
   const blend = hasSecond ? prof.blends[blendKey(first, second)] : null;
   const Icon = ICONS[p.icon] ?? Flame;
@@ -83,6 +93,8 @@ export function DiscProfileView({ r, prof, note }: { r: DiscResult; prof: DiscPr
             </div>
           </div>
         </header>
+
+        {sisip}
 
         <Section id="radar" icon={RadarIcon} title="Peta gaya kerjamu" sub="Seberapa kuat keempat gaya muncul dalam jawabanmu">
           <div className="grid items-center gap-4 rounded-2xl border border-line bg-surface p-4 shadow-paper sm:p-6 lg:grid-cols-2">
@@ -153,6 +165,7 @@ export function DiscProfileView({ r, prof, note }: { r: DiscResult; prof: DiscPr
         </section>
 
         <p className="rounded-xl border border-dashed border-line p-4 text-sm leading-relaxed text-graphite-2">{note}</p>
+        {akhir}
       </div>
     </MotionConfig>
   );

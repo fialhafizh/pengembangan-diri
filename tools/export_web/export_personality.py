@@ -65,6 +65,8 @@ def _mbti_profiles(out_dir):
 def export_personality(out_dir):
     write_json(os.path.join(out_dir, "personality", "disc.json"), load_data("personality.json"))
     write_json(os.path.join(out_dir, "personality", "mbti.json"), load_data("mbti.json"))
+    write_json(os.path.join(out_dir, "personality", "disc2.json"), load_data("disc2.json"))  # DISC paling/kurang (web)
+    write_json(os.path.join(out_dir, "personality", "rujukan.json"), load_data("rujukan.json"))
     _mbti_profiles(out_dir)
     with open(os.path.join(ROOT, "data", "disc_profiles.json"), encoding="utf-8") as f:
         write_json(os.path.join(out_dir, "personality", "disc_profiles.json"), json.load(f))

@@ -183,3 +183,30 @@ def test_disc_profiles(out):
         assert len(p["communicate"]["do"]) >= 3 and len(p["blindspots"]) >= 3 and p["team"] and p["pressure"], k
         light, dark = p["accent"]
         assert _contrast(light, "#ffffff") >= 4.5 and _contrast(dark, "#172042") >= 4.5, k
+
+
+def test_disc2_dan_rujukan(out):
+    d = json.loads((out / "personality/disc2.json").read_text(encoding="utf-8"))
+    items = d["items"]
+    assert len(items) == 32
+    jenis = {}
+    for it in items:
+        jenis[it["jenis"]] = jenis.get(it["jenis"], 0) + 1
+        assert len(it["options"]) == 4
+        if it["jenis"] == "prioritas":
+            assert len({o["prioritas"] for o in it["options"]}) == 4
+        else:
+            assert sorted(o["trait"] for o in it["options"]) == ["C", "D", "I", "S"]
+    assert jenis == {"kerja": 10, "sifat": 6, "tekanan": 8, "prioritas": 6, "ulangan": 2}
+    hitung = {}
+    for it in items:
+        for o in it["options"]:
+            if "prioritas" in o:
+                hitung[o["prioritas"]] = hitung.get(o["prioritas"], 0) + 1
+    assert hitung == {p: 3 for p in d["prioritas"]} and len(hitung) == 8
+    ids = {it["id"] for it in items}
+    assert all(it["ulangan_dari"] in ids for it in items if it["jenis"] == "ulangan")
+    assert set(d["tekanan"]) == set("DISC") and len(d["gaya12"]) == 12
+    r = json.loads((out / "personality/rujukan.json").read_text(encoding="utf-8"))
+    for kunci in ("disc", "mbti"):
+        assert r[kunci] and all(x["url"].startswith("https://") and x["jenis"] in r["jenis_urut"] for x in r[kunci])

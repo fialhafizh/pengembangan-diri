@@ -1,3 +1,4 @@
+import { RefTag, Rujukan } from "../Rujukan";
 import { useState } from "react";
 import { Link } from "react-router-dom";
 import { MotionConfig } from "framer-motion";
@@ -78,7 +79,15 @@ export function ProfileView({ p, index, user }: { p: MbtiFullProfile; index?: Mb
 
         <div className="flex flex-wrap gap-2 sm:hidden"><Card p={p} mine={!!user} /><ShareButton p={p} /></div>
 
-        {user && <p className="rounded-xl border border-dashed border-line p-4 text-sm leading-relaxed text-graphite-2">{user.result.note}</p>}
+        {user && (
+          <>
+            <p className="rounded-xl border border-dashed border-line p-4 text-sm leading-relaxed text-graphite-2">
+              {user.result.note} Keempat dikotomi dibaca sebagai skala bertingkat; bila skor sebuah dikotomi dekat 50%, huruf itu bisa berubah saat tes diulang.
+              <RefTag kunci="mbti" ids={["jung1921", "mccrae1989", "pittenger2005", "capraro2002"]} />
+            </p>
+            <Rujukan kunci="mbti" />
+          </>
+        )}
 
         {index && (
           <section aria-labelledby="jelajah-h" className="space-y-3">

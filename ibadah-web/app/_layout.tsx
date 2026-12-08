@@ -51,6 +51,7 @@ export default function Layout() {
         <Stack.Screen name="kiblat" options={{ title: 'Arah Kiblat' }} />
         <Stack.Screen name="pengaturan" options={{ title: 'Pengaturan & Tentang' }} />
         <Stack.Screen name="agama/index" options={{ title: 'Agama' }} />
+        <Stack.Screen name="dalil" options={{ title: 'Jelajah Dalil' }} />
         <Stack.Screen name="siklus/index" options={{ headerShown: false }} />
         <Stack.Screen name="siklus/onboarding" options={{ headerShown: false, gestureEnabled: false }} />
         <Stack.Screen name="siklus/catat" options={{ title: 'Catat' }} />

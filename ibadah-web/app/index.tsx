@@ -4,48 +4,82 @@ import { useFocusEffect, useRouter } from 'expo-router';
 
 import { ambilLokasi, ambilMetode } from '../src/lib/storage';
 import { jadwalkanPengingat } from '../src/lib/notifikasi';
-import { jadwalHari, METODE_DEFAULT, type JadwalHari, type Lokasi } from '../src/lib/prayer';
+import { jadwalHari, METODE_DEFAULT, type JadwalHari, type Lokasi, type MethodId } from '../src/lib/prayer';
 import { gaya, warna } from '../src/ui';
 import { formatHijriah, keHijriah } from '../src/lib/hijriah';
 import { usePuasa } from '../src/lib/puasa';
+import { muatBeranda, type DataBeranda } from '../src/lib/beranda';
+import { KartuHariIni, useDetik } from '../src/components/shalat/HariIni';
+import { KartuHabit, KartuHadits, KartuHafalan, KartuPuasa, KartuSedangBuka } from '../src/components/beranda/Kartu';
+import { useLebar } from '../src/components/viz/dasar';
 
-const LABEL = [
-  ['subuh', 'Subuh'],
-  ['terbit', 'Terbit'],
-  ['dzuhur', 'Dzuhur'],
-  ['ashar', 'Ashar'],
-  ['maghrib', 'Maghrib'],
-  ['isya', 'Isya'],
-] as const;
-
-const jam = (d: Date) => d.toLocaleTimeString('id-ID', { hour: '2-digit', minute: '2-digit', hour12: false });
+function sapaan(d: Date) {
+  const h = d.getHours();
+  if (h < 4) return 'Selamat malam';
+  if (h < 11) return 'Selamat pagi';
+  if (h < 15) return 'Selamat siang';
+  if (h < 18) return 'Selamat sore';
+  return 'Selamat malam';
+}
 
 export default function Beranda() {
   const router = useRouter();
   const puasa = usePuasa();
+  const sekarang = useDetik();
   const [lokasi, setLokasi] = useState<Lokasi | null>(null);
-  const [jadwal, setJadwal] = useState<JadwalHari | null>(null);
+  const [metode, setMetode] = useState<MethodId>(METODE_DEFAULT);
+  const [jadwal, setJadwal] = useState<{ hari: JadwalHari; besok: JadwalHari } | null>(null);
+  const [data, setData] = useState<DataBeranda | null>(null);
+  const [lebar, onLayout] = useLebar(360);
+  const lebarDua = lebar >= 700;
+
+  const muat = useCallback(async () => {
+    const l = await ambilLokasi();
+    const m = (await ambilMetode()) ?? METODE_DEFAULT;
+    setLokasi(l);
+    setMetode(m);
+    setJadwal(l ? { hari: jadwalHari(new Date(), l, m), besok: jadwalHari(new Date(Date.now() + 86400_000), l, m) } : null);
+    setData(await muatBeranda(l, m));
+  }, []);
 
   useFocusEffect(
     useCallback(() => {
-      (async () => {
-        const l = await ambilLokasi();
-        const m = (await ambilMetode()) ?? METODE_DEFAULT;
-        setLokasi(l);
-        setJadwal(l ? jadwalHari(new Date(), l, m) : null);
-        jadwalkanPengingat();
-      })();
-    }, [])
+      muat();
+      jadwalkanPengingat();
+    }, [muat])
   );
 
-  const sekarang = new Date();
-  const berikut = jadwal
-    ? LABEL.map(([k, nama]) => ({ nama, waktu: jadwal[k] })).find((x) => x.waktu > sekarang)
-    : undefined;
+  const kiri = (
+    <>
+      {jadwal && lokasi ? (
+        <TouchableOpacity activeOpacity={0.95} onPress={() => router.push('/shalat')}>
+          <KartuHariIni j={jadwal.hari} besok={jadwal.besok} judulLokasi={`${lokasi.kecamatan}, ${lokasi.kabupaten}`} />
+        </TouchableOpacity>
+      ) : (
+        <View style={[gaya.kartu, { gap: 8 }]}>
+          <Text style={gaya.judul}>Pilih lokasi dulu</Text>
+          <Text style={gaya.subjudul}>Jadwal shalat, hitung mundur, busur matahari, dan jendela waktu habit dihitung dari lokasimu. Lokasi tidak dikirim ke mana pun.</Text>
+          <TouchableOpacity style={gaya.tombol} onPress={() => router.push('/shalat/lokasi')}>
+            <Text style={gaya.tombolTeks}>Pilih Lokasi</Text>
+          </TouchableOpacity>
+        </View>
+      )}
+      {data && <KartuSedangBuka d={data} sekarang={sekarang} onUbah={() => { muat(); jadwalkanPengingat(); }} />}
+      {data && <KartuHabit d={data} />}
+    </>
+  );
+  const kanan = (
+    <>
+      {data && <KartuPuasa d={data} />}
+      {data && <KartuHafalan d={data} />}
+      {data && <KartuHadits d={data} />}
+    </>
+  );
 
   return (
     <ScrollView style={gaya.layar} contentContainerStyle={gaya.isi}>
-      <View style={gaya.kartu}>
+      <View onLayout={onLayout} style={{ paddingHorizontal: 4 }}>
+        <Text style={{ fontSize: 24, fontWeight: '800', color: warna.teks }}>{sapaan(sekarang)} 👋</Text>
         <Text style={gaya.label}>
           {sekarang.toLocaleDateString('id-ID', { weekday: 'long', day: 'numeric', month: 'long', year: 'numeric' })}
         </Text>
@@ -54,60 +88,35 @@ export default function Beranda() {
             {formatHijriah(keHijriah(sekarang, puasa?.pengaturan.koreksiHijriah ?? 0))} ›
           </Text>
         </TouchableOpacity>
-        {jadwal && berikut ? (
-          <>
-            <Text style={[gaya.judul, { marginTop: 6 }]}>Menuju {berikut.nama}</Text>
-            <Text style={{ fontSize: 32, fontWeight: '700', color: warna.utama, marginTop: 4 }}>{jam(berikut.waktu)}</Text>
-          </>
-        ) : (
-          <Text style={[gaya.subjudul, { marginTop: 6 }]}>
-            {lokasi ? 'Jadwal hari ini sudah lewat semua.' : 'Pilih lokasi untuk melihat jadwal shalat.'}
-          </Text>
-        )}
-        {!lokasi && (
-          <TouchableOpacity style={[gaya.tombol, { marginTop: 12 }]} onPress={() => router.push('/shalat/lokasi')}>
-            <Text style={gaya.tombolTeks}>Pilih Lokasi</Text>
-          </TouchableOpacity>
-        )}
       </View>
 
-      <MenuBesar
-        ikon="🕌"
-        judul="Agama"
-        sub="Rukun Islam, Juz 'Amma, dzikir, jadwal shalat, kiblat"
-        warna="#0F766E"
-        latar="#E6F2F0"
-        onPress={() => router.push('/agama')}
-      />
-      <MenuBesar
-        ikon="✅"
-        judul="Habit Tracker"
-        sub="Kebiasaan harian, laporan bulanan, dan capaian"
-        warna="#2563EB"
-        latar="#E8F0FE"
-        onPress={() => router.push('/checklist')}
-      />
-      <MenuBesar
-        ikon="💸"
-        judul="Catatan Keuangan"
-        sub="Pemasukan, pengeluaran, dompet & e-wallet, statistik"
-        warna="#0F766E"
-        latar="#DCFCE7"
-        onPress={() => router.push('/keuangan' as never)}
-      />
-      <MenuBesar
-        ikon="🌸"
-        judul="Siklus"
-        sub="Pelacak haid, gejala, dan kesehatan wanita"
-        warna="#F2577E"
-        latar="#FFE3EC"
-        onPress={() => router.push('/siklus')}
-      />
+      {lebarDua ? (
+        <View style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
+          <View style={{ flex: 1.15, gap: 12 }}>{kiri}</View>
+          <View style={{ flex: 1, gap: 12 }}>{kanan}</View>
+        </View>
+      ) : (
+        <>
+          {kiri}
+          {kanan}
+        </>
+      )}
 
-      <TouchableOpacity style={gaya.kartu} onPress={() => router.push('/pengaturan')}>
-        <Text style={gaya.judul}>Pengaturan & Tentang</Text>
-        <Text style={gaya.subjudul}>Jam pengingat, status notifikasi, sumber data</Text>
-      </TouchableOpacity>
+      <Text style={[gaya.label, { marginTop: 8, marginLeft: 4, fontWeight: '700' }]}>MENU</Text>
+      <View style={{ flexDirection: lebarDua ? 'row' : 'column', flexWrap: 'wrap', gap: 12 }}>
+        {[
+          { ikon: '🕌', judul: 'Agama', sub: "Rukun Islam, Juz 'Amma, dzikir, jadwal shalat, kiblat", warna: '#0F766E', latar: '#E6F2F0', rute: '/agama' },
+          { ikon: '✅', judul: 'Habit Tracker', sub: 'Kebiasaan harian, laporan bulanan, dan capaian', warna: '#2563EB', latar: '#E8F0FE', rute: '/checklist' },
+          { ikon: '📚', judul: 'Jelajah Dalil', sub: 'Cari ratusan ayat & hadits, lihat statistik sumbernya', warna: '#7C3AED', latar: '#EDE9FE', rute: '/dalil' },
+          { ikon: '💸', judul: 'Catatan Keuangan', sub: 'Pemasukan, pengeluaran, dompet & e-wallet, statistik', warna: '#0F766E', latar: '#DCFCE7', rute: '/keuangan' },
+          { ikon: '🌸', judul: 'Siklus', sub: 'Pelacak haid, gejala, dan kesehatan wanita', warna: '#F2577E', latar: '#FFE3EC', rute: '/siklus' },
+          { ikon: '⚙️', judul: 'Pengaturan & Tentang', sub: 'Pengingat Telegram, cadangan data, sumber', warna: '#475569', latar: '#F1F5F9', rute: '/pengaturan' },
+        ].map((m) => (
+          <View key={m.rute} style={{ flexBasis: lebarDua ? '48%' : 'auto', flexGrow: 1 }}>
+            <MenuBesar ikon={m.ikon} judul={m.judul} sub={m.sub} warna={m.warna} latar={m.latar} onPress={() => router.push(m.rute as never)} />
+          </View>
+        ))}
+      </View>
     </ScrollView>
   );
 }

@@ -14,6 +14,12 @@ import {
   type MethodId,
 } from '../../src/lib/prayer';
 import { gaya, warna } from '../../src/ui';
+import { usePuasa } from '../../src/lib/puasa';
+import { KartuHariIni, KartuJeda } from '../../src/components/shalat/HariIni';
+import { JadwalBulan, JadwalTahun } from '../../src/components/shalat/Periode';
+import { Chip, KartuViz } from '../../src/components/viz/dasar';
+
+type Tab = 'hari' | 'bulan' | 'tahun';
 
 const BARIS = [
   ['imsak', 'Imsak'],
@@ -36,6 +42,9 @@ export default function JadwalShalat() {
   const [jadwal, setJadwal] = useState<JadwalHari | null>(null);
   const [pilihMetode, setPilihMetode] = useState(false);
   const [teksElevasi, setTeksElevasi] = useState('');
+  const [tab, setTab] = useState<Tab>('hari');
+  const puasa = usePuasa();
+  const besok = lokasi ? jadwalHari(new Date(Date.now() + 86400_000), lokasi, metode) : null;
 
   useFocusEffect(
     useCallback(() => {
@@ -84,14 +93,39 @@ export default function JadwalShalat() {
 
       {lokasi && jadwal ? (
         <>
-          <View style={gaya.kartu}>
-            {BARIS.map(([k, nama]) => (
-              <View key={k} style={[gaya.baris, { paddingVertical: 8 }]}>
-                <Text style={{ fontSize: 16, color: warna.teks }}>{nama}</Text>
-                <Text style={{ fontSize: 18, fontWeight: '700', color: warna.utama }}>{jam(jadwal[k])}</Text>
-              </View>
-            ))}
+          <KartuHariIni j={jadwal} besok={besok} judulLokasi={`${lokasi.kecamatan}, ${lokasi.kabupaten}`} />
+
+          <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
+            <Chip teks="Hari ini" aktif={tab === 'hari'} onPress={() => setTab('hari')} />
+            <Chip teks="Sebulan" aktif={tab === 'bulan'} onPress={() => setTab('bulan')} />
+            <Chip teks="Pola setahun" aktif={tab === 'tahun'} onPress={() => setTab('tahun')} />
           </View>
+
+          {tab === 'hari' && (
+            <>
+              <KartuViz judul="Jadwal lengkap hari ini" ket="Termasuk imsak dan rentang waktu dhuha.">
+                {BARIS.map(([k, nama]) => (
+                  <View key={k} style={[gaya.baris, { paddingVertical: 6 }]}>
+                    <Text style={{ fontSize: 15, color: warna.teks }}>{nama}</Text>
+                    <Text style={{ fontSize: 16, fontWeight: '700', color: warna.utama, fontVariant: ['tabular-nums'] }}>{jam(jadwal[k])}</Text>
+                  </View>
+                ))}
+              </KartuViz>
+              <KartuViz judul="Jeda antarshalat" ket="Berapa lama dari satu shalat wajib ke shalat berikutnya.">
+                <KartuJeda j={jadwal} />
+              </KartuViz>
+            </>
+          )}
+          {tab === 'bulan' && (
+            <KartuViz judul="Jadwal sebulan" ket="Geser ke samping untuk melihat semua kolom.">
+              <JadwalBulan lokasi={lokasi} metode={metode} koreksiHijriah={puasa?.pengaturan.koreksiHijriah ?? 0} />
+            </KartuViz>
+          )}
+          {tab === 'tahun' && (
+            <KartuViz judul={`Pola setahun di ${lokasi.kecamatan}`} ket={`Dihitung untuk ${new Date().getFullYear()} dengan metode yang kamu pilih.`}>
+              <JadwalTahun lokasi={lokasi} metode={metode} />
+            </KartuViz>
+          )}
 
           <View style={gaya.kartu}>
             <Text style={gaya.label}>Ketinggian lokasi (meter di atas permukaan laut)</Text>

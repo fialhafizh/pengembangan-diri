@@ -102,3 +102,53 @@ def test_figural_semua_jenis_5_opsi():
             assert q["subcategory"] == sub and q["labels"] == ["A", "B", "C", "D", "E"]
             assert 0 <= q["answer_index"] < 5 and q["options_image"][:4] == b"\x89PNG"
             assert (q["prompt_image"] is None) == (sub == "cermin_gambar")
+
+
+def _kali(s):
+    p = 1
+    for n in re.findall(r"\d[\d.]*\d|\d", s):
+        p *= int(n.replace(".", ""))
+    return p
+
+
+def test_perkalian_hanya_satu_jawaban_benar():
+    from generators import tiu_perkalian as T
+    random.seed(9)
+    for fn, _ in T.GENERATORS:
+        for _ in range(60):
+            q = fn()
+            assert _sah(q)
+            o = q["options"]
+            if fn is T.pasangan_sama:
+                ok = [x for x in o if _kali(x.split(" sama dengan ")[0]) == _kali(x.split(" sama dengan ")[1])]
+            else:
+                teks = q["question"].split(" sama")[0] if fn is T.setara_tiga else q["question"].split("dengan ")[-1].split(",")[0]
+                p = _kali(teks)
+                ok = [x for x in o if (_kali(x) != p) == (fn is T.tidak_sama)]
+            assert ok == [q["answer"]], (fn.__name__, q["question"], o)
+
+
+def test_perkalian_pengecoh_angka_satuan_sama():
+    from generators import tiu_perkalian as T
+    random.seed(10)
+    for _ in range(40):
+        q = T.setara_dua()
+        p = _kali(q["question"].split("dengan ")[-1])
+        assert all(_kali(x) % 10 == p % 10 for x in q["options"])
+
+
+def test_serial_gambar_cermin_bukan_putaran_dan_pengecoh_satu_atribut():
+    from generators import figural_serial as F
+    random.seed(11)
+    for _ in range(30):
+        q = F.serial_gambar()
+        assert q["subcategory"] == "serial_gambar" and q["prompt_image"] and 0 <= q["answer_index"] < 5
+        assert re.search(r"kotak ke-[234]", q["question"])
+    # ikon kiral: bayangan cermin tidak sama dengan putaran mana pun
+    import math
+    for nama, pts in F.IKON.items():
+        cermin = sorted((round(-x, 3), round(y, 3)) for x, y in pts)
+        for k in range(8):
+            a = math.radians(45 * k)
+            putar = sorted((round(x * math.cos(a) - y * math.sin(a), 3), round(x * math.sin(a) + y * math.cos(a), 3)) for x, y in pts)
+            assert putar != cermin, nama

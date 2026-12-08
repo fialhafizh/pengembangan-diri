@@ -5,11 +5,12 @@ import { gaya, warna } from '../../ui';
 import { jadwalkanPengingat } from '../../lib/notifikasi';
 import { aktifkanPush, keadaanPush, matikanPush, ubahAturPush, usePush } from '../push';
 
-const BARIS: [keyof ReturnType<typeof usePush> & ('shalat' | 'sebelum' | 'jumat' | 'pelita'), string][] = [
+const BARIS: [keyof ReturnType<typeof usePush> & ('shalat' | 'sebelum' | 'jumat' | 'pelita' | 'kalender'), string][] = [
   ['shalat', 'Waktu shalat wajib'],
   ['sebelum', '15 menit sebelum shalat'],
   ['jumat', 'Hari Jumat (Kamis Maghrib, pagi, sebelum Dzuhur, menjelang Maghrib)'],
   ['pelita', 'Pelita pagi (sunnah kecil hari ini)'],
+  ['kalender', 'H-1 hari besar Kalender Ibadah (Ramadhan, Idul Fitri/Adha, 10 malam terakhir, Tasyriq)'],
 ];
 
 /** Notifikasi langsung dari situs, tanpa Telegram. Per perangkat. */
@@ -59,7 +60,7 @@ export function KartuPush() {
           {BARIS.map(([k, label]) => (
             <View key={k} style={{ flexDirection: 'row', alignItems: 'center', gap: 10 }}>
               <Text style={{ flex: 1, color: warna.teks }}>{label}</Text>
-              <Switch value={s[k]} onValueChange={(v) => { ubahAturPush({ [k]: v }); void jadwalkanPengingat(); }} />
+              <Switch value={s[k] !== false} onValueChange={(v) => { ubahAturPush({ [k]: v }); void jadwalkanPengingat(); }} />
             </View>
           ))}
           <TouchableOpacity style={gaya.tombolSekunder} onPress={() => void matikanPush().then(() => setPesan('Notifikasi dimatikan di perangkat ini.'))}>

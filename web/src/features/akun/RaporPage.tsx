@@ -75,6 +75,8 @@ export function RaporPage() {
           {r.terbaik && r.terbaik.hari > 0 && <li>💪 Paling konsisten: <b>{r.terbaik.judul}</b> ({r.terbaik.hari}/7 hari)</li>}
           {r.terlemah && r.terlemah.hari < 7 && <li>🎯 Fokus pekan depan: <b>{r.terlemah.judul}</b> ({r.terlemah.hari}/7 hari)</li>}
           <li>🕌 Sunnah Jumat dicentang: <b>{r.ini.jumat}</b> {r.lalu.jumat ? `(pekan lalu ${r.lalu.jumat})` : ""} · <a className="text-blue underline" href={`${SITUS_IBADAH}jumat`}>buka checklist Jumat</a></li>
+          <li>🌙 Puasa dicatat: <b>{r.ini.puasa.hari} hari</b>{r.ini.puasa.sunnah ? ` (sunnah ${r.ini.puasa.sunnah})` : ""} {r.lalu.puasa.hari ? `· pekan lalu ${r.lalu.puasa.hari}` : ""} · <a className="text-blue underline" href={`${SITUS_IBADAH}puasa/tracker`}>catat puasa</a></li>
+          <li>📖 Hafalan: <b>{r.ini.hafalan.baru} ayat baru</b>, murajaah <b>{r.ini.hafalan.murajaah} ayat</b> dalam {r.ini.hafalan.hariAktif}/7 hari {r.lalu.hafalan.hariAktif ? `(pekan lalu ${r.lalu.hafalan.hariAktif} hari)` : ""} · <a className="text-blue underline" href={`${SITUS_IBADAH}quran/murajaah`}>murajaah</a></li>
         </ul>
       </Card>
 

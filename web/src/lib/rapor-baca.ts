@@ -63,6 +63,8 @@ export async function bacaDataRapor(): Promise<DataRapor & { adaIbadah: boolean;
     dompetAbaikan: dompet.filter((d) => d.ikutStatistik === false).map((d) => d.id),
     attempts: history.list(),
     jumat: json<DataRapor["jumat"]>("jumat.v1", {}),
+    puasa: json<{ catatan?: DataRapor["puasa"] }>("puasa.v1", {}).catatan ?? {},
+    hafalan: json<{ harian?: DataRapor["hafalan"] }>("hafalan.v1", {}).harian ?? {},
     // Keuangan dikunci PIN atau angka disembunyikan di situs Ibadah: nominal tidak ditampilkan di sini.
     pinKeuangan: kv.some((b) => {
       if (b.id !== "pengaturan") return false;

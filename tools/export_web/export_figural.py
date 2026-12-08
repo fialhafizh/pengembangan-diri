@@ -6,10 +6,11 @@ import os
 from PIL import Image
 from schema import DIFFICULTIES, make_question, seed_for, write_json
 
-from generators import figural, figural_sulit
+from generators import figural, figural_serial, figural_sulit
 
 TARGET = 450
 TARGET_SULIT = 360  # 90 per jenis figural sulit (5 opsi A–E)
+TARGET_SERIAL = 150  # serial gambar gaya CAT, versi lebih sulit
 LABELS = ["A", "B", "C", "D"]
 
 
@@ -47,21 +48,23 @@ def export_figural(out_dir):
             ))
             got += 1
     qs += _export_sulit(img_dir, out_dir, seen)
+    qs += _export_sulit(img_dir, out_dir, seen, gens={"serial_gambar": figural_serial.serial_gambar}, target=TARGET_SERIAL, prefix="figc")
     write_json(os.path.join(out_dir, "bank", "figural.json"), {"questions": qs})
     return {"bank/figural.json": len(qs)}
 
 
-def _export_sulit(img_dir, out_dir, seen):
-    subs = list(figural_sulit.GENERATORS)
+def _export_sulit(img_dir, out_dir, seen, gens=None, target=TARGET_SULIT, prefix="figs"):
+    gens = gens or figural_sulit.GENERATORS
+    subs = list(gens)
     out, attempts = [], 0
-    while len(out) < TARGET_SULIT and attempts < TARGET_SULIT * 20:
+    while len(out) < target and attempts < target * 20:
         attempts += 1
-        raw = figural_sulit.generate_question(subs[len(out) % len(subs)])
+        raw = gens[subs[len(out) % len(subs)]]()
         key = hashlib.sha1((raw.get("prompt_image") or b"") + raw["options_image"]).hexdigest()
         if key in seen:
             continue
         seen.add(key)
-        qid = f"figs-{len(out):04d}"
+        qid = f"{prefix}-{len(out):04d}"
         extra = {"optionsImage": f"img/figural/{qid}-o.webp", "fixedOrder": True}
         _save_webp(raw["options_image"], os.path.join(out_dir, extra["optionsImage"]))
         if raw.get("prompt_image"):

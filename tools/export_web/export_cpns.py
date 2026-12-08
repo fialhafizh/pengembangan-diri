@@ -7,11 +7,11 @@ import re
 from schema import ROOT, fingerprint, make_question, seed_for, write_json
 
 from bot import cpns_bank
-from generators import tiu_cpns, tiu_kecukupan, tiu_logika, tiu_sandi
+from generators import tiu_cpns, tiu_kecukupan, tiu_logika, tiu_perkalian, tiu_sandi
 
 TIU_GENERATED = 1200
 # Soal TIU tingkat sulit (standar di atas rata-rata): jumlah per generator.
-TIU_SULIT = {"tiu:kd": (tiu_kecukupan, 240), "tiu:sd": (tiu_sandi, 300), "tiu:lg": (tiu_logika, 360)}
+TIU_SULIT = {"tiu:kd": (tiu_kecukupan, 240), "tiu:sd": (tiu_sandi, 300), "tiu:lg": (tiu_logika, 360), "tiu:pk": (tiu_perkalian, 240)}
 
 # Sisa judul bagian TKP yang ikut terbawa parser ke pembahasan soal terakhir TIU.
 TKP_TAIL = re.compile(

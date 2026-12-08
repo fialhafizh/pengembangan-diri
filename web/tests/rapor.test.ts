@@ -82,3 +82,33 @@ describe("rapor mingguan situs", () => {
     expect(t[0].habit).toBe(0);
   });
 });
+
+describe("rapor: puasa & hafalan", () => {
+  it("menghitung puasa (semua & sunnah) serta hafalan baru/murajaah dalam pekan", () => {
+    const d: DataRapor = {
+      ...data(),
+      puasa: {
+        "2026-12-07": { jenis: "sunnah", sunnah: ["senin-kamis"] },
+        "2026-12-10": { jenis: "sunnah" },
+        "2026-12-11": { jenis: "qadha" },
+        "2026-12-03": { jenis: "sunnah" }, // pekan lalu
+      },
+      hafalan: {
+        "2026-12-08": { baru: 5, murajaah: 20 },
+        "2026-12-12": { baru: 0, murajaah: 12 },
+        "2026-12-02": { baru: 3, murajaah: 4 },
+      },
+    };
+    const r = hitungRapor(d, AKHIR);
+    expect(r.ini.puasa).toEqual({ hari: 3, sunnah: 2 });
+    expect(r.ini.hafalan).toEqual({ baru: 5, murajaah: 32, hariAktif: 2 });
+    expect(r.lalu.puasa).toEqual({ hari: 1, sunnah: 1 });
+    expect(r.lalu.hafalan).toEqual({ baru: 3, murajaah: 4, hariAktif: 1 });
+  });
+
+  it("tanpa data puasa/hafalan: nol, tidak error", () => {
+    const r = hitungRapor(data(), AKHIR);
+    expect(r.ini.puasa).toEqual({ hari: 0, sunnah: 0 });
+    expect(r.ini.hafalan).toEqual({ baru: 0, murajaah: 0, hariAktif: 0 });
+  });
+});

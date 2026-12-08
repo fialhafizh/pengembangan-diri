@@ -8,7 +8,7 @@ import type { AturPush } from './push-rencana';
 
 type Simpanan = AturPush & { id: string | null; sidik: string | null };
 const KUNCI = 'push.v1'; // per perangkat, tidak ikut akun
-const AWAL: Simpanan = { id: null, sidik: null, shalat: true, sebelum: true, jumat: true, pelita: true };
+const AWAL: Simpanan = { id: null, sidik: null, shalat: true, sebelum: true, jumat: true, pelita: true, kalender: true };
 const pendengar = new Set<(s: Simpanan) => void>();
 
 export function bacaPush(): Simpanan {

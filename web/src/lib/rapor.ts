@@ -13,6 +13,10 @@ export interface DataRapor {
   attempts: { at: number; total: number; percent: number }[];
   /** jumat.v1: tanggal Jumat → id sunnah yang dicentang. */
   jumat: Record<string, string[]>;
+  /** puasa.v1 (situs Ibadah): tanggal → jenis puasa yang dicatat. */
+  puasa?: Record<string, { jenis: string; sunnah?: string[] }>;
+  /** hafalan.v1 (situs Ibadah): tanggal → jumlah ayat baru & ayat dimurajaah. */
+  hafalan?: Record<string, { baru?: number; murajaah?: number }>;
 }
 export interface HariRapor { tanggal: string; habit: number; soal: number; keluar: number }
 export interface Pekan {
@@ -24,6 +28,8 @@ export interface Pekan {
   masuk: number;
   latihan: { sesi: number; soal: number; rataSkor: number | null; hariAktif: number };
   jumat: number;
+  puasa: { hari: number; sunnah: number };
+  hafalan: { baru: number; murajaah: number; hariAktif: number };
 }
 export interface Rapor { ini: Pekan; lalu: Pekan; terbaik: { judul: string; hari: number } | null; terlemah: { judul: string; hari: number } | null }
 
@@ -88,6 +94,16 @@ function pekan(d: DataRapor, akhir: string): Pekan {
       hariAktif: soalPerHari.size,
     },
     jumat: jumatKunci ? (d.jumat[jumatKunci]?.length ?? 0) : 0,
+    puasa: {
+      hari: tanggal.filter((t) => d.puasa?.[t]).length,
+      sunnah: tanggal.filter((t) => d.puasa?.[t]?.jenis === "sunnah").length,
+    },
+    hafalan: tanggal.reduce((h, t) => {
+      const x = d.hafalan?.[t];
+      const baru = x?.baru ?? 0;
+      const mur = x?.murajaah ?? 0;
+      return { baru: h.baru + baru, murajaah: h.murajaah + mur, hariAktif: h.hariAktif + (baru + mur > 0 ? 1 : 0) };
+    }, { baru: 0, murajaah: 0, hariAktif: 0 }),
   };
 }
 

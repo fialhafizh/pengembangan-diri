@@ -1,7 +1,8 @@
 // Rencana notifikasi web tambahan (murni): waktu shalat, 15 menit sebelum, rangkaian Jumat, Pelita pagi.
-// Diuji di tests/push-rencana.test.ts. Bentuk keluaran = Pengingat bot ({w, j, i, u}).
+// Diuji di tests/push-rencana.test.ts & tests/push-kalender.test.ts. Bentuk keluaran = Pengingat bot ({w, j, i, u}).
+import { besokMulai, kunciTgl, type HariHijriah } from '../lib/kalender-waktu.ts';
 
-export type AturPush = { shalat: boolean; sebelum: boolean; jumat: boolean; pelita: boolean };
+export type AturPush = { shalat: boolean; sebelum: boolean; jumat: boolean; pelita: boolean; kalender?: boolean };
 export type JadwalRingkas = { subuh: Date; terbit: Date; dzuhur: Date; ashar: Date; maghrib: Date; isya: Date };
 export type PesanPush = { w: number; j: string; i: string; u?: string };
 
@@ -34,4 +35,28 @@ export function rencanaPushTambahan(
   }
   const t = kini.getTime();
   return out.filter((p) => p.w > t).sort((x, y) => x.w - y.w);
+}
+
+type HariKalender = HariHijriah & { jenis: string; ikon: string; judul: string; ringkas: string };
+
+/** H-1 hari besar di Kalender Ibadah (raya, Ramadhan, 10 malam terakhir, Tasyriq, awal bulan utama), Maghrib + 20 menit.
+ *  Hari berjenis 'puasa' (Arafah, Asyura, …) tidak diulang: sudah ada di pengingat puasa. */
+export function rencanaKalenderPush(
+  daftar: HariKalender[],
+  jadwal: (d: Date) => JadwalRingkas,
+  kini: Date,
+  hariKeDepan = 2,
+  koreksi = 0,
+): PesanPush[] {
+  const out: PesanPush[] = [];
+  const bukanPuasa = daftar.filter((x) => x.jenis !== 'puasa');
+  for (let n = 0; n <= hariKeDepan; n++) {
+    const d = new Date(kini.getFullYear(), kini.getMonth(), kini.getDate() + n, 12);
+    const w = jadwal(d).maghrib.getTime() + 20 * MENIT;
+    for (const e of besokMulai(bukanPuasa, kunciTgl(d), koreksi)) {
+      const isi = e.ringkas.length > 150 ? `${e.ringkas.slice(0, 147)}…` : e.ringkas;
+      out.push({ w, j: `${e.ikon} Besok: ${e.judul}`, i: isi, u: '/kalender-ibadah' });
+    }
+  }
+  return out.filter((p) => p.w > kini.getTime()).sort((x, y) => x.w - y.w);
 }

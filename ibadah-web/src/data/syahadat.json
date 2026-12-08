@@ -1,0 +1,2682 @@
+{
+ "versi": 1,
+ "catatanVerifikasi": "Matan Arab dari Al-Maktabah Asy-Syamilah, byenah.com, dan binbaz.org.sa; hadits & derajat dari sunnah.com (18 Okt 2026); ayat dari API equran.id (terjemah Kemenag). Terjemah matan dan hadits disusun sendiri; syarah diringkas dari Al-'Utsaimin, Ibnu Qasim, Ibnu Baz, dan Rumaysho.",
+ "kitab": [
+  {
+   "id": "tsalatsah",
+   "judul": "Tsalatsatul Ushul wa Adillatuha",
+   "arab": "ثلاثة الأصول وأدلتها",
+   "penulis": "Syaikh Muhammad bin 'Abdil Wahhab (w. 1206 H)",
+   "peran": "Rujukan utama",
+   "ket": "Tiga landasan yang wajib diketahui setiap muslim — mengenal Allah, agama Islam, dan Nabi Muhammad ﷺ — yang menjadi jawaban tiga pertanyaan kubur. Matan pertama yang diajarkan para ustadz sunnah."
+  },
+  {
+   "id": "sittah",
+   "judul": "Al-Ushul As-Sittah",
+   "arab": "الأصول الستة",
+   "penulis": "Syaikh Muhammad bin 'Abdil Wahhab",
+   "peran": "Rujukan utama",
+   "ket": "Enam landasan agama yang dijelaskan Al-Qur'an dengan terang: ikhlas, persatuan, taat kepada pemimpin, ilmu dan ulama, wali Allah, dan bantahan syubhat meninggalkan Al-Qur'an & Sunnah."
+  },
+  {
+   "id": "qawaid",
+   "judul": "Al-Qawa'id Al-Arba'",
+   "arab": "القواعد الأربع",
+   "penulis": "Syaikh Muhammad bin 'Abdil Wahhab",
+   "peran": "Pelengkap (satu jilid dengan Tsalatsatul Ushul)",
+   "ket": "Empat kaidah untuk membedakan tauhid dan syirik."
+  },
+  {
+   "id": "nawaqidh",
+   "judul": "Nawaqidhul Islam",
+   "arab": "نواقض الإسلام",
+   "penulis": "Syaikh Muhammad bin 'Abdil Wahhab; penjelasan Syaikh Ibnu Baz",
+   "peran": "Pelengkap",
+   "ket": "Sepuluh pembatal keislaman yang paling berbahaya dan paling sering terjadi."
+  },
+  {
+   "id": "pelengkap",
+   "judul": "Kitab-kitab akidah lain",
+   "arab": "كتب العقيدة",
+   "penulis": "Para ulama Ahlus Sunnah",
+   "peran": "Pelengkap",
+   "ket": "Syarat La ilaha illallah (Hafizh Al-Hakami), syirik besar dan kecil (Kitab At-Tauhid), keutamaan tauhid, dan tiga pertanyaan kubur."
+  }
+ ],
+ "dalil": {
+  "b8": {
+   "judul": "Islam dibangun di atas lima perkara",
+   "arab": "بُنِيَ الإِسْلاَمُ عَلَى خَمْسٍ شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، وَإِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالْحَجِّ، وَصَوْمِ رَمَضَانَ",
+   "arti": "Islam dibangun di atas lima perkara: persaksian bahwa tidak ada sesembahan yang berhak disembah selain Allah dan bahwa Muhammad adalah utusan Allah, menegakkan shalat, menunaikan zakat, haji, dan puasa Ramadhan.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 8; Muslim 16",
+   "derajat": "Shahih"
+  },
+  "m8": {
+   "judul": "Hadits Jibril: Islam, Iman, dan Ihsan",
+   "arab": "الإِسْلاَمُ أَنْ تَشْهَدَ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ وَتُقِيمَ الصَّلاَةَ وَتُؤْتِيَ الزَّكَاةَ وَتَصُومَ رَمَضَانَ وَتَحُجَّ الْبَيْتَ إِنِ اسْتَطَعْتَ إِلَيْهِ سَبِيلاً . قَالَ صَدَقْتَ . قَالَ فَعَجِبْنَا لَهُ يَسْأَلُهُ وَيُصَدِّقُهُ . قَالَ فَأَخْبِرْنِي عَنِ الإِيمَانِ . قَالَ أَنْ تُؤْمِنَ بِاللَّهِ وَمَلاَئِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخِرِ وَتُؤْمِنَ بِالْقَدَرِ خَيْرِهِ وَشَرِّهِ . قَالَ صَدَقْتَ . قَالَ فَأَخْبِرْنِي عَنِ الإِحْسَانِ . قَالَ أَنْ تَعْبُدَ اللَّهَ كَأَنَّكَ تَرَاهُ فَإِنْ لَمْ تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+   "arti": "(Jibril bertanya tentang Islam. Beliau menjawab:) Islam adalah engkau bersaksi bahwa tidak ada sesembahan yang berhak disembah selain Allah dan Muhammad adalah utusan Allah, menegakkan shalat, menunaikan zakat, berpuasa Ramadhan, dan berhaji ke Baitullah jika engkau mampu. Ia berkata: Engkau benar. Kami heran, ia bertanya lalu membenarkannya. Ia berkata: Kabarkan kepadaku tentang iman. Beliau menjawab: Engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan beriman kepada takdir yang baik maupun yang buruk. Ia berkata: Engkau benar. Kabarkan kepadaku tentang ihsan. Beliau menjawab: Engkau beribadah kepada Allah seakan-akan engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu. (Di akhir hadits: Itu adalah Jibril, datang untuk mengajarkan agama kalian.)",
+   "perawi": "'Umar bin Al-Khaththab",
+   "rujukan": "Shahih Muslim 8",
+   "derajat": "Shahih"
+  },
+  "m35": {
+   "judul": "Iman memiliki lebih dari tujuh puluh cabang",
+   "arab": "الإِيمَانُ بِضْعٌ وَسَبْعُونَ شُعْبَةً وَالْحَيَاءُ شُعْبَةٌ مِنَ الإِيمَانِ",
+   "arti": "Iman itu tujuh puluh sekian cabang, dan rasa malu adalah salah satu cabang iman. (Dalam riwayat lain di Muslim 35: yang paling tinggi ucapan La ilaha illallah dan yang paling rendah menyingkirkan gangguan dari jalan.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 35",
+   "derajat": "Shahih"
+  },
+  "m1978": {
+   "judul": "Laknat bagi yang menyembelih untuk selain Allah",
+   "arab": "لَعَنَ اللَّهُ مَنْ لَعَنَ وَالِدَهُ وَلَعَنَ اللَّهُ مَنْ ذَبَحَ لِغَيْرِ اللَّهِ وَلَعَنَ اللَّهُ مَنْ آوَى مُحْدِثًا وَلَعَنَ اللَّهُ مَنْ غَيَّرَ مَنَارَ الأَرْضِ",
+   "arti": "Allah melaknat orang yang melaknat orang tuanya, Allah melaknat orang yang menyembelih untuk selain Allah, Allah melaknat orang yang melindungi pelaku kejahatan (bid'ah), dan Allah melaknat orang yang mengubah tanda batas tanah.",
+   "perawi": "'Ali bin Abi Thalib",
+   "rujukan": "Shahih Muslim 1978",
+   "derajat": "Shahih"
+  },
+  "t2516": {
+   "judul": "Jika meminta pertolongan, mintalah kepada Allah",
+   "arab": "يَا غُلاَمُ إِنِّي أُعَلِّمُكَ كَلِمَاتٍ احْفَظِ اللَّهَ يَحْفَظْكَ احْفَظِ اللَّهَ تَجِدْهُ تُجَاهَكَ إِذَا سَأَلْتَ فَاسْأَلِ اللَّهَ وَإِذَا اسْتَعَنْتَ فَاسْتَعِنْ بِاللَّهِ وَاعْلَمْ أَنَّ الأُمَّةَ لَوِ اجْتَمَعَتْ عَلَى أَنْ يَنْفَعُوكَ بِشَيْءٍ لَمْ يَنْفَعُوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ لَكَ وَلَوِ اجْتَمَعُوا عَلَى أَنْ يَضُرُّوكَ بِشَيْءٍ لَمْ يَضُرُّوكَ إِلاَّ بِشَيْءٍ قَدْ كَتَبَهُ اللَّهُ عَلَيْكَ رُفِعَتِ الأَقْلاَمُ وَجَفَّتِ الصُّحُفُ",
+   "arti": "Wahai anak muda, aku ajarkan kepadamu beberapa kalimat: Jagalah Allah, niscaya Dia menjagamu. Jagalah Allah, niscaya engkau dapati Dia di hadapanmu. Jika engkau meminta, mintalah kepada Allah. Jika engkau memohon pertolongan, mohonlah pertolongan kepada Allah. Ketahuilah, seandainya seluruh umat berkumpul untuk memberimu manfaat, mereka tidak akan bisa kecuali dengan sesuatu yang telah Allah tetapkan untukmu; dan seandainya mereka berkumpul untuk mencelakakanmu, mereka tidak akan bisa kecuali dengan sesuatu yang telah Allah tetapkan atasmu. Pena telah diangkat dan lembaran telah kering.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Jami' At-Tirmidzi 2516",
+   "derajat": "Hasan (Darussalam); Shahih (Al-Albani)"
+  },
+  "t3371": {
+   "judul": "Doa adalah otak ibadah (lafaz yang dinukil matan — lemah)",
+   "arab": "الدُّعَاءُ مُخُّ الْعِبَادَةِ",
+   "arti": "Doa adalah inti (otak) ibadah.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Jami' At-Tirmidzi 3371",
+   "derajat": "Da'if (Darussalam). Lafaz ini dinukil dalam matan Tsalatsatul Ushul; yang shahih adalah lafaz 'Doa itulah ibadah' (Abu Dawud 1479)."
+  },
+  "d1479": {
+   "judul": "Doa itulah ibadah",
+   "arab": "الدُّعَاءُ هُوَ الْعِبَادَةُ { قَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ }",
+   "arti": "Doa itulah ibadah. (Lalu beliau membaca:) 'Dan Rabb kalian berfirman: Berdoalah kepada-Ku, niscaya Aku kabulkan untuk kalian.' (QS Ghafir: 60)",
+   "perawi": "An-Nu'man bin Basyir",
+   "rujukan": "Sunan Abi Dawud 1479",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "d2479": {
+   "judul": "Hijrah tidak terputus sampai taubat terputus",
+   "arab": "لاَ تَنْقَطِعُ الْهِجْرَةُ حَتَّى تَنْقَطِعَ التَّوْبَةُ وَلاَ تَنْقَطِعُ التَّوْبَةُ حَتَّى تَطْلُعَ الشَّمْسُ مِنْ مَغْرِبِهَا",
+   "arti": "Hijrah tidak terputus sampai taubat terputus, dan taubat tidak terputus sampai matahari terbit dari barat.",
+   "perawi": "Mu'awiyah bin Abi Sufyan",
+   "rujukan": "Sunan Abi Dawud 2479",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "t2616": {
+   "judul": "Pokok urusan adalah Islam, tiangnya shalat, puncaknya jihad",
+   "arab": "تَعْبُدُ اللَّهَ وَلاَ تُشْرِكُ بِهِ شَيْئًا وَتُقِيمُ الصَّلاَةَ وَتُؤْتِي الزَّكَاةَ وَتَصُومُ رَمَضَانَ وَتَحُجُّ الْبَيْتَ ... أَلاَ أُخْبِرُكَ بِرَأْسِ الأَمْرِ كُلِّهِ وَعَمُودِهِ وَذِرْوَةِ سَنَامِهِ . قُلْتُ بَلَى يَا رَسُولَ اللَّهِ . قَالَ رَأْسُ الأَمْرِ الإِسْلاَمُ وَعَمُودُهُ الصَّلاَةُ وَذِرْوَةُ سَنَامِهِ الْجِهَادُ",
+   "arti": "(Mu'adz bertanya tentang amalan yang memasukkan ke surga. Beliau bersabda:) Engkau menyembah Allah tanpa menyekutukan-Nya dengan sesuatu pun, menegakkan shalat, menunaikan zakat, berpuasa Ramadhan, dan berhaji ke Baitullah... Maukah aku kabarkan kepadamu pokok seluruh urusan, tiangnya, dan puncaknya? Pokok urusan adalah Islam, tiangnya shalat, dan puncaknya jihad.",
+   "perawi": "Mu'adz bin Jabal",
+   "rujukan": "Jami' At-Tirmidzi 2616",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b1369": {
+   "judul": "Mukmin di kubur bersaksi: tiada sesembahan selain Allah",
+   "arab": "إِذَا أُقْعِدَ الْمُؤْمِنُ فِي قَبْرِهِ أُتِيَ، ثُمَّ شَهِدَ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ، فَذَلِكَ قَوْلُهُ {يُثَبِّتُ اللَّهُ الَّذِينَ آمَنُوا بِالْقَوْلِ الثَّابِتِ}",
+   "arti": "Apabila seorang mukmin didudukkan di kuburnya, ia didatangi (dua malaikat), lalu ia bersaksi bahwa tidak ada sesembahan yang berhak disembah selain Allah dan Muhammad adalah utusan Allah. Itulah firman-Nya: 'Allah meneguhkan orang-orang yang beriman dengan ucapan yang teguh.'",
+   "perawi": "Al-Bara' bin 'Azib",
+   "rujukan": "Shahih Al-Bukhari 1369; Muslim 2871",
+   "derajat": "Shahih"
+  },
+  "t3120": {
+   "judul": "Tiga pertanyaan di dalam kubur",
+   "arab": "فِي الْقَبْرِ إِذَا قِيلَ لَهُ مَنْ رَبُّكَ وَمَا دِينُكَ وَمَنْ نَبِيُّكَ؟",
+   "arti": "(Tentang firman Allah 'Allah meneguhkan orang-orang beriman dengan ucapan yang teguh di kehidupan dunia dan di akhirat', beliau bersabda:) Di dalam kubur, ketika ditanyakan kepadanya: Siapa Rabbmu? Apa agamamu? Siapa nabimu?",
+   "perawi": "Al-Bara' bin 'Azib",
+   "rujukan": "Jami' At-Tirmidzi 3120",
+   "derajat": "Sahih (Darussalam)"
+  },
+  "d4753": {
+   "judul": "Hadits Al-Bara': jawaban mukmin di alam kubur",
+   "arab": "وَيَأْتِيهِ مَلَكَانِ فَيُجْلِسَانِهِ فَيَقُولاَنِ لَهُ : مَنْ رَبُّكَ فَيَقُولُ : رَبِّيَ اللَّهُ . فَيَقُولاَنِ لَهُ : مَا دِينُكَ فَيَقُولُ : دِينِي الإِسْلاَمُ . فَيَقُولاَنِ لَهُ : مَا هَذَا الرَّجُلُ الَّذِي بُعِثَ فِيكُمْ قَالَ فَيَقُولُ : هُوَ رَسُولُ اللَّهِ صلى الله عليه وسلم . فَيَقُولاَنِ : وَمَا يُدْرِيكَ فَيَقُولُ : قَرَأْتُ كِتَابَ اللَّهِ فَآمَنْتُ بِهِ وَصَدَّقْتُ",
+   "arti": "Dua malaikat mendatanginya, mendudukkannya, lalu bertanya: Siapa Rabbmu? Ia menjawab: Rabbku adalah Allah. Mereka bertanya: Apa agamamu? Ia menjawab: Agamaku Islam. Mereka bertanya: Siapa laki-laki yang diutus kepada kalian ini? Ia menjawab: Dia adalah Rasulullah ﷺ. Mereka bertanya: Dari mana engkau tahu? Ia menjawab: Aku membaca Kitabullah, lalu aku beriman kepadanya dan membenarkannya.",
+   "perawi": "Al-Bara' bin 'Azib",
+   "rujukan": "Sunan Abi Dawud 4753",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b1374": {
+   "judul": "Pertanyaan tentang Nabi ﷺ di alam kubur",
+   "arab": "إِنَّ الْعَبْدَ إِذَا وُضِعَ فِي قَبْرِهِ، وَتَوَلَّى عَنْهُ أَصْحَابُهُ، وَإِنَّهُ لَيَسْمَعُ قَرْعَ نِعَالِهِمْ، أَتَاهُ مَلَكَانِ فَيُقْعِدَانِهِ فَيَقُولاَنِ مَا كُنْتَ تَقُولُ فِي الرَّجُلِ لِمُحَمَّدٍ صلى الله عليه وسلم. فَأَمَّا الْمُؤْمِنُ فَيَقُولُ أَشْهَدُ أَنَّهُ عَبْدُ اللَّهِ وَرَسُولُهُ ... وَأَمَّا الْمُنَافِقُ وَالْكَافِرُ فَيُقَالُ لَهُ مَا كُنْتَ تَقُولُ فِي هَذَا الرَّجُلِ فَيَقُولُ لاَ أَدْرِي، كُنْتُ أَقُولُ مَا يَقُولُ النَّاسُ",
+   "arti": "Sesungguhnya seorang hamba apabila diletakkan di kuburnya dan para sahabatnya pergi — ia mendengar suara sandal mereka — dua malaikat mendatanginya, mendudukkannya, lalu bertanya: Apa yang dahulu engkau katakan tentang laki-laki ini, Muhammad ﷺ? Adapun mukmin, ia menjawab: Aku bersaksi bahwa ia hamba Allah dan utusan-Nya... Adapun orang munafik dan kafir, ia ditanya hal yang sama lalu menjawab: Aku tidak tahu, dahulu aku mengatakan apa yang dikatakan orang-orang. (Peringatan bagi yang beragama sekadar ikut-ikutan tanpa ilmu.)",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1374",
+   "derajat": "Shahih"
+  },
+  "m26": {
+   "judul": "Mati dalam keadaan mengetahui La ilaha illallah (syarat ilmu)",
+   "arab": "مَنْ مَاتَ وَهُوَ يَعْلَمُ أَنَّهُ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ",
+   "arti": "Siapa yang meninggal dalam keadaan mengetahui bahwa tidak ada sesembahan yang berhak disembah selain Allah, ia masuk surga.",
+   "perawi": "'Utsman bin 'Affan",
+   "rujukan": "Shahih Muslim 26",
+   "derajat": "Shahih"
+  },
+  "m27": {
+   "judul": "Bertemu Allah tanpa ragu terhadap dua kalimat syahadat (syarat yakin)",
+   "arab": "أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنِّي رَسُولُ اللَّهِ لاَ يَلْقَى اللَّهَ بِهِمَا عَبْدٌ غَيْرَ شَاكٍّ فِيهِمَا إِلاَّ دَخَلَ الْجَنَّةَ",
+   "arti": "Aku bersaksi bahwa tidak ada sesembahan yang berhak disembah selain Allah dan bahwa aku adalah utusan Allah. Tidaklah seorang hamba bertemu Allah dengan membawa keduanya tanpa ragu sedikit pun, melainkan ia masuk surga.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 27",
+   "derajat": "Shahih"
+  },
+  "b99": {
+   "judul": "Paling bahagia dengan syafaat Nabi: yang ikhlas mengucapkannya (syarat ikhlas)",
+   "arab": "أَسْعَدُ النَّاسِ بِشَفَاعَتِي يَوْمَ الْقِيَامَةِ مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ، خَالِصًا مِنْ قَلْبِهِ أَوْ نَفْسِهِ",
+   "arti": "Manusia yang paling bahagia dengan syafaatku pada hari kiamat adalah orang yang mengucapkan La ilaha illallah dengan ikhlas dari hatinya atau dari dirinya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 99",
+   "derajat": "Shahih"
+  },
+  "b128": {
+   "judul": "Jujur dari hati, diharamkan atas neraka (syarat shidq)",
+   "arab": "مَا مِنْ أَحَدٍ يَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَنَّ مُحَمَّدًا رَسُولُ اللَّهِ صِدْقًا مِنْ قَلْبِهِ إِلاَّ حَرَّمَهُ اللَّهُ عَلَى النَّارِ . قَالَ يَا رَسُولَ اللَّهِ، أَفَلاَ أُخْبِرُ بِهِ النَّاسَ فَيَسْتَبْشِرُوا قَالَ إِذًا يَتَّكِلُوا",
+   "arti": "Tidaklah seseorang bersaksi bahwa tidak ada sesembahan yang berhak disembah selain Allah dan Muhammad adalah utusan Allah, jujur dari hatinya, melainkan Allah mengharamkannya atas neraka. (Mu'adz bertanya: Bolehkah aku kabarkan kepada manusia agar mereka bergembira? Beliau menjawab: Nanti mereka bersandar (dan meninggalkan amal).)",
+   "perawi": "Anas bin Malik (kisah Mu'adz)",
+   "rujukan": "Shahih Al-Bukhari 128",
+   "derajat": "Shahih"
+  },
+  "b425": {
+   "judul": "Mengharap wajah Allah dengan La ilaha illallah",
+   "arab": "فَإِنَّ اللَّهَ قَدْ حَرَّمَ عَلَى النَّارِ مَنْ قَالَ لاَ إِلَهَ إِلاَّ اللَّهُ. يَبْتَغِي بِذَلِكَ وَجْهَ اللَّهِ",
+   "arti": "Sesungguhnya Allah telah mengharamkan atas neraka orang yang mengucapkan La ilaha illallah dengan mengharap wajah Allah.",
+   "perawi": "'Itban bin Malik",
+   "rujukan": "Shahih Al-Bukhari 425",
+   "derajat": "Shahih"
+  },
+  "t2639": {
+   "judul": "Hadits bithaqah: kartu La ilaha illallah memberatkan timbangan",
+   "arab": "إِنَّ اللَّهَ سَيُخَلِّصُ رَجُلاً مِنْ أُمَّتِي عَلَى رُءُوسِ الْخَلاَئِقِ يَوْمَ الْقِيَامَةِ فَيَنْشُرُ عَلَيْهِ تِسْعَةً وَتِسْعِينَ سِجِلاًّ كُلُّ سِجِلٍّ مِثْلُ مَدِّ الْبَصَرِ ... فَتَخْرُجُ بِطَاقَةٌ فِيهَا أَشْهَدُ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَشْهَدُ أَنَّ مُحَمَّدًا عَبْدُهُ وَرَسُولُهُ ... فَتُوضَعُ السِّجِلاَّتُ فِي كِفَّةٍ وَالْبِطَاقَةُ فِي كِفَّةٍ فَطَاشَتِ السِّجِلاَّتُ وَثَقُلَتِ الْبِطَاقَةُ",
+   "arti": "Sesungguhnya Allah akan memisahkan seorang laki-laki dari umatku di hadapan seluruh makhluk pada hari kiamat, lalu dibentangkan kepadanya 99 catatan (dosa), setiap catatan sejauh mata memandang... Lalu dikeluarkan sebuah kartu kecil bertuliskan: Asyhadu an la ilaha illallah wa asyhadu anna Muhammadan 'abduhu wa rasuluh... Catatan-catatan itu diletakkan di satu sisi timbangan dan kartu itu di sisi lain; catatan-catatan itu terangkat ringan dan kartu itu lebih berat. (Yaitu bagi yang mengucapkannya dengan ilmu, yakin, dan ikhlas.)",
+   "perawi": "'Abdullah bin 'Amr bin Al-'Ash",
+   "rujukan": "Jami' At-Tirmidzi 2639",
+   "derajat": "Sahih (Darussalam)"
+  },
+  "t3383": {
+   "judul": "Dzikir paling utama: La ilaha illallah",
+   "arab": "أَفْضَلُ الذِّكْرِ لاَ إِلَهَ إِلاَّ اللَّهُ وَأَفْضَلُ الدُّعَاءِ الْحَمْدُ لِلَّهِ",
+   "arti": "Dzikir yang paling utama adalah La ilaha illallah, dan doa yang paling utama adalah Alhamdulillah.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Jami' At-Tirmidzi 3383",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "d3116": {
+   "judul": "Akhir ucapan La ilaha illallah masuk surga",
+   "arab": "مَنْ كَانَ آخِرُ كَلاَمِهِ لاَ إِلَهَ إِلاَّ اللَّهُ دَخَلَ الْجَنَّةَ",
+   "arti": "Siapa yang akhir ucapannya La ilaha illallah, ia masuk surga.",
+   "perawi": "Mu'adz bin Jabal",
+   "rujukan": "Sunan Abi Dawud 3116",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "m2985": {
+   "judul": "Amal yang dicampuri syirik ditinggalkan Allah (riya')",
+   "arab": "قَالَ اللَّهُ تَبَارَكَ وَتَعَالَى أَنَا أَغْنَى الشُّرَكَاءِ عَنِ الشِّرْكِ مَنْ عَمِلَ عَمَلاً أَشْرَكَ فِيهِ مَعِي غَيْرِي تَرَكْتُهُ وَشِرْكَهُ",
+   "arti": "Allah Tabaraka wa Ta'ala berfirman: Aku adalah Dzat yang paling tidak membutuhkan sekutu. Siapa yang beramal dengan suatu amalan yang ia sekutukan Aku dengan selain-Ku di dalamnya, Aku tinggalkan dia dan sekutunya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 2985",
+   "derajat": "Shahih"
+  },
+  "t1535": {
+   "judul": "Bersumpah dengan selain Allah adalah syirik",
+   "arab": "مَنْ حَلَفَ بِغَيْرِ اللَّهِ فَقَدْ كَفَرَ أَوْ أَشْرَكَ",
+   "arti": "Siapa yang bersumpah dengan selain Allah, sungguh ia telah kafir atau berbuat syirik. (At-Tirmidzi: sebagian ulama memaknainya sebagai ancaman keras — termasuk syirik kecil.)",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Jami' At-Tirmidzi 1535",
+   "derajat": "Sahih (Darussalam)"
+  },
+  "d3883": {
+   "judul": "Ruqyah syirik, jimat, dan pelet adalah syirik",
+   "arab": "إِنَّ الرُّقَى وَالتَّمَائِمَ وَالتِّوَلَةَ شِرْكٌ",
+   "arti": "Sesungguhnya ruqyah (yang mengandung syirik), jimat, dan tiwalah (pelet/pengasih) adalah syirik. (Dalam lanjutan hadits, Ibnu Mas'ud mengajarkan doa ruqyah Nabi: Adzhibil ba'sa rabban nas, isyfi antasy syafi, la syifa-a illa syifa-uk, syifa-an la yughadiru saqama.)",
+   "perawi": "'Abdullah bin Mas'ud",
+   "rujukan": "Sunan Abi Dawud 3883",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "t2180": {
+   "judul": "Dzatu Anwath: mencari berkah dari pohon",
+   "arab": "سُبْحَانَ اللَّهِ هَذَا كَمَا قَالَ قَوْمُ مُوسَى : (اجْعَلْ لَنَا إِلَهًا كَمَا لَهُمْ آلِهَةٌ ) وَالَّذِي نَفْسِي بِيَدِهِ لَتَرْكَبُنَّ سُنَّةَ مَنْ كَانَ قَبْلَكُمْ",
+   "arti": "(Para sahabat yang baru masuk Islam berkata: Buatkan untuk kami Dzatu Anwath — pohon tempat menggantungkan senjata untuk mencari berkah — sebagaimana mereka punya Dzatu Anwath. Beliau bersabda:) Subhanallah! Ini seperti ucapan kaum Musa: 'Buatkan untuk kami sesembahan sebagaimana mereka punya sesembahan-sesembahan.' Demi Dzat yang jiwaku di tangan-Nya, sungguh kalian akan mengikuti jalan orang-orang sebelum kalian.",
+   "perawi": "Abu Waqid Al-Laitsi",
+   "rujukan": "Jami' At-Tirmidzi 2180",
+   "derajat": "Sahih (Darussalam)"
+  },
+  "b4497": {
+   "judul": "Mati dalam keadaan berdoa kepada tandingan selain Allah, masuk neraka",
+   "arab": "مَنْ مَاتَ وَهْوَ يَدْعُو مِنْ دُونِ اللَّهِ نِدًّا دَخَلَ النَّارَ",
+   "arti": "Siapa yang mati dalam keadaan berdoa kepada tandingan selain Allah, ia masuk neraka.",
+   "perawi": "'Abdullah bin Mas'ud",
+   "rujukan": "Shahih Al-Bukhari 4497",
+   "derajat": "Shahih"
+  },
+  "b4477": {
+   "judul": "Dosa paling besar: menjadikan tandingan bagi Allah",
+   "arab": "أَنْ تَجْعَلَ لِلَّهِ نِدًّا وَهْوَ خَلَقَكَ",
+   "arti": "(Ditanya dosa apa yang paling besar di sisi Allah, beliau menjawab:) Engkau menjadikan tandingan bagi Allah, padahal Dia yang menciptakanmu.",
+   "perawi": "'Abdullah bin Mas'ud",
+   "rujukan": "Shahih Al-Bukhari 4477; Muslim 86",
+   "derajat": "Shahih"
+  },
+  "b3445": {
+   "judul": "Jangan berlebihan memuji Nabi ﷺ",
+   "arab": "لاَ تُطْرُونِي كَمَا أَطْرَتِ النَّصَارَى ابْنَ مَرْيَمَ، فَإِنَّمَا أَنَا عَبْدُهُ، فَقُولُوا عَبْدُ اللَّهِ وَرَسُولُهُ",
+   "arti": "Janganlah kalian berlebihan memujiku sebagaimana orang Nasrani berlebihan memuji putra Maryam. Aku hanyalah hamba-Nya, maka katakanlah: hamba Allah dan Rasul-Nya.",
+   "perawi": "'Umar bin Al-Khaththab",
+   "rujukan": "Shahih Al-Bukhari 3445",
+   "derajat": "Shahih"
+  },
+  "b7280": {
+   "judul": "Semua umatku masuk surga kecuali yang enggan",
+   "arab": "كُلُّ أُمَّتِي يَدْخُلُونَ الْجَنَّةَ، إِلاَّ مَنْ أَبَى . قَالُوا يَا رَسُولَ اللَّهِ وَمَنْ يَأْبَى قَالَ مَنْ أَطَاعَنِي دَخَلَ الْجَنَّةَ، وَمَنْ عَصَانِي فَقَدْ أَبَى",
+   "arti": "Seluruh umatku masuk surga kecuali yang enggan. Mereka bertanya: Wahai Rasulullah, siapa yang enggan? Beliau menjawab: Siapa yang menaatiku masuk surga, dan siapa yang mendurhakaiku, sungguh ia telah enggan.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 7280",
+   "derajat": "Shahih"
+  },
+  "m1718": {
+   "judul": "Amalan yang tidak ada contohnya tertolak",
+   "arab": "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ",
+   "arti": "Siapa yang mengada-adakan dalam urusan (agama) kami ini sesuatu yang bukan darinya, maka ia tertolak. (Konsekuensi syahadat Muhammad Rasulullah: tidak beribadah kecuali dengan yang beliau syariatkan.)",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Muslim 1718; Al-Bukhari 2697",
+   "derajat": "Shahih"
+  },
+  "b3267": {
+   "judul": "Ancaman bagi yang berilmu tetapi tidak beramal",
+   "arab": "يُجَاءُ بِالرَّجُلِ يَوْمَ الْقِيَامَةِ فَيُلْقَى فِي النَّارِ، فَتَنْدَلِقُ أَقْتَابُهُ فِي النَّارِ، فَيَدُورُ كَمَا يَدُورُ الْحِمَارُ بِرَحَاهُ، فَيَجْتَمِعُ أَهْلُ النَّارِ عَلَيْهِ، فَيَقُولُونَ أَىْ فُلاَنُ، مَا شَأْنُكَ أَلَيْسَ كُنْتَ تَأْمُرُنَا بِالْمَعْرُوفِ وَتَنْهَى عَنِ الْمُنْكَرِ قَالَ كُنْتُ آمُرُكُمْ بِالْمَعْرُوفِ وَلاَ آتِيهِ، وَأَنْهَاكُمْ عَنِ الْمُنْكَرِ وَآتِيهِ",
+   "arti": "Seorang laki-laki didatangkan pada hari kiamat lalu dilemparkan ke neraka, ususnya terburai, lalu ia berputar-putar seperti keledai berputar mengelilingi penggilingan. Penghuni neraka berkumpul dan bertanya: Wahai fulan, ada apa denganmu? Bukankah dahulu engkau memerintahkan kebaikan dan melarang kemungkaran? Ia menjawab: Dahulu aku memerintahkan kebaikan tetapi aku tidak melakukannya, dan aku melarang kemungkaran tetapi aku melakukannya.",
+   "perawi": "Usamah bin Zaid",
+   "rujukan": "Shahih Al-Bukhari 3267; Muslim 2989",
+   "derajat": "Shahih"
+  },
+  "b2942": {
+   "judul": "Satu orang mendapat hidayah lewat dakwahmu lebih baik dari unta merah",
+   "arab": "ثُمَّ ادْعُهُمْ إِلَى الإِسْلاَمِ، وَأَخْبِرْهُمْ بِمَا يَجِبُ عَلَيْهِمْ، فَوَاللَّهِ لأَنْ يُهْدَى بِكَ رَجُلٌ وَاحِدٌ خَيْرٌ لَكَ مِنْ حُمْرِ النَّعَمِ",
+   "arti": "(Kepada 'Ali di Khaibar:) Ajaklah mereka kepada Islam dan kabarkan apa yang wajib atas mereka. Demi Allah, seandainya Allah memberi hidayah satu orang melalui perantaraanmu, itu lebih baik bagimu daripada unta-unta merah (harta paling berharga).",
+   "perawi": "Sahl bin Sa'd",
+   "rujukan": "Shahih Al-Bukhari 2942; Muslim 2406",
+   "derajat": "Shahih"
+  },
+  "m2722": {
+   "judul": "Berlindung dari ilmu yang tidak bermanfaat",
+   "arab": "اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عِلْمٍ لاَ يَنْفَعُ وَمِنْ قَلْبٍ لاَ يَخْشَعُ وَمِنْ نَفْسٍ لاَ تَشْبَعُ وَمِنْ دَعْوَةٍ لاَ يُسْتَجَابُ لَهَا",
+   "arti": "Ya Allah, aku berlindung kepada-Mu dari ilmu yang tidak bermanfaat, dari hati yang tidak khusyu', dari jiwa yang tidak pernah puas, dan dari doa yang tidak dikabulkan.",
+   "perawi": "Zaid bin Arqam",
+   "rujukan": "Shahih Muslim 2722",
+   "derajat": "Shahih",
+   "latin": "Allahumma inni a'udzu bika min 'ilmin la yanfa', wa min qalbin la yakhsya', wa min nafsin la tasyba', wa min da'watin la yustajabu laha"
+  },
+  "b71": {
+   "judul": "Allah memahamkan agama kepada orang yang Dia kehendaki kebaikan",
+   "arab": "مَنْ يُرِدِ اللَّهُ بِهِ خَيْرًا يُفَقِّهْهُ فِي الدِّينِ، وَإِنَّمَا أَنَا قَاسِمٌ وَاللَّهُ يُعْطِي، وَلَنْ تَزَالَ هَذِهِ الأُمَّةُ قَائِمَةً عَلَى أَمْرِ اللَّهِ لاَ يَضُرُّهُمْ مَنْ خَالَفَهُمْ حَتَّى يَأْتِيَ أَمْرُ اللَّهِ",
+   "arti": "Siapa yang Allah kehendaki kebaikan baginya, Allah pahamkan dia dalam agama. Aku hanyalah pembagi dan Allah-lah yang memberi. Umat ini akan senantiasa tegak di atas perintah Allah, tidak membahayakan mereka orang yang menyelisihi mereka, sampai datang ketetapan Allah.",
+   "perawi": "Mu'awiyah bin Abi Sufyan",
+   "rujukan": "Shahih Al-Bukhari 71; Muslim 1037",
+   "derajat": "Shahih"
+  },
+  "d3641": {
+   "judul": "Ulama adalah pewaris para nabi",
+   "arab": "مَنْ سَلَكَ طَرِيقًا يَطْلُبُ فِيهِ عِلْمًا سَلَكَ اللَّهُ بِهِ طَرِيقًا مِنْ طُرُقِ الْجَنَّةِ ... وَإِنَّ فَضْلَ الْعَالِمِ عَلَى الْعَابِدِ كَفَضْلِ الْقَمَرِ لَيْلَةَ الْبَدْرِ عَلَى سَائِرِ الْكَوَاكِبِ وَإِنَّ الْعُلَمَاءَ وَرَثَةُ الأَنْبِيَاءِ وَإِنَّ الأَنْبِيَاءَ لَمْ يُوَرِّثُوا دِينَارًا وَلاَ دِرْهَمًا وَرَّثُوا الْعِلْمَ فَمَنْ أَخَذَهُ أَخَذَ بِحَظٍّ وَافِرٍ",
+   "arti": "Siapa yang menempuh jalan untuk mencari ilmu, Allah tempuhkan baginya jalan menuju surga... Keutamaan orang berilmu atas ahli ibadah seperti keutamaan bulan purnama atas seluruh bintang. Sesungguhnya ulama adalah pewaris para nabi. Para nabi tidak mewariskan dinar dan dirham; mereka mewariskan ilmu. Siapa yang mengambilnya, ia telah mengambil bagian yang besar.",
+   "perawi": "Abu Ad-Darda'",
+   "rujukan": "Sunan Abi Dawud 3641",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b6502": {
+   "judul": "Wali Allah: mendekat dengan yang wajib lalu yang sunnah",
+   "arab": "إِنَّ اللَّهَ قَالَ مَنْ عَادَى لِي وَلِيًّا فَقَدْ آذَنْتُهُ بِالْحَرْبِ، وَمَا تَقَرَّبَ إِلَىَّ عَبْدِي بِشَىْءٍ أَحَبَّ إِلَىَّ مِمَّا افْتَرَضْتُ عَلَيْهِ، وَمَا يَزَالُ عَبْدِي يَتَقَرَّبُ إِلَىَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْتُ سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطُشُ بِهَا وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَإِنْ سَأَلَنِي لأُعْطِيَنَّهُ، وَلَئِنِ اسْتَعَاذَنِي لأُعِيذَنَّهُ",
+   "arti": "Allah berfirman: Siapa yang memusuhi wali-Ku, Aku umumkan perang kepadanya. Tidaklah hamba-Ku mendekatkan diri kepada-Ku dengan sesuatu yang lebih Aku cintai daripada apa yang Aku wajibkan atasnya. Hamba-Ku terus mendekatkan diri kepada-Ku dengan amalan sunnah sampai Aku mencintainya. Jika Aku telah mencintainya, Aku menjadi pendengarannya yang ia gunakan untuk mendengar, penglihatannya yang ia gunakan untuk melihat, tangannya yang ia gunakan untuk memegang, dan kakinya yang ia gunakan untuk berjalan (yakni Allah membimbing seluruh anggota badannya). Jika ia meminta kepada-Ku, pasti Aku beri; jika ia meminta perlindungan, pasti Aku lindungi.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 6502",
+   "derajat": "Shahih"
+  },
+  "d4597": {
+   "judul": "Umat terpecah menjadi 73 golongan, yang selamat adalah Al-Jama'ah",
+   "arab": "أَلاَ إِنَّ مَنْ قَبْلَكُمْ مِنْ أَهْلِ الْكِتَابِ افْتَرَقُوا عَلَى ثِنْتَيْنِ وَسَبْعِينَ مِلَّةً وَإِنَّ هَذِهِ الْمِلَّةَ سَتَفْتَرِقُ عَلَى ثَلاَثٍ وَسَبْعِينَ ثِنْتَانِ وَسَبْعُونَ فِي النَّارِ وَوَاحِدَةٌ فِي الْجَنَّةِ وَهِيَ الْجَمَاعَةُ",
+   "arti": "Ketahuilah, Ahli Kitab sebelum kalian berpecah menjadi 72 golongan, dan umat ini akan berpecah menjadi 73: tujuh puluh dua di neraka dan satu di surga, yaitu Al-Jama'ah.",
+   "perawi": "Mu'awiyah bin Abi Sufyan",
+   "rujukan": "Sunan Abi Dawud 4597",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "t2641": {
+   "judul": "Golongan yang selamat: yang mengikuti jalanku dan para sahabatku",
+   "arab": "وَتَفْتَرِقُ أُمَّتِي عَلَى ثَلاَثٍ وَسَبْعِينَ مِلَّةً كُلُّهُمْ فِي النَّارِ إِلاَّ مِلَّةً وَاحِدَةً قَالُوا وَمَنْ هِيَ يَا رَسُولَ اللَّهِ قَالَ مَا أَنَا عَلَيْهِ وَأَصْحَابِي",
+   "arti": "Umatku akan berpecah menjadi 73 golongan, semuanya di neraka kecuali satu golongan. Mereka bertanya: Siapa mereka, wahai Rasulullah? Beliau menjawab: (Yang berada di atas) apa yang aku dan para sahabatku berada di atasnya.",
+   "perawi": "'Abdullah bin 'Amr",
+   "rujukan": "Jami' At-Tirmidzi 2641",
+   "derajat": "Da'if sanadnya (Darussalam); Al-Albani menghasankannya karena syawahid. Makna 'Al-Jama'ah' dikuatkan Abu Dawud 4597 (hasan)."
+  },
+  "m1715": {
+   "judul": "Allah ridha kalian berpegang pada tali-Nya dan tidak berpecah",
+   "arab": "إِنَّ اللَّهَ يَرْضَى لَكُمْ ثَلاَثًا وَيَكْرَهُ لَكُمْ ثَلاَثًا فَيَرْضَى لَكُمْ أَنْ تَعْبُدُوهُ وَلاَ تُشْرِكُوا بِهِ شَيْئًا وَأَنْ تَعْتَصِمُوا بِحَبْلِ اللَّهِ جَمِيعًا وَلاَ تَفَرَّقُوا وَيَكْرَهُ لَكُمْ قِيلَ وَقَالَ وَكَثْرَةَ السُّؤَالِ وَإِضَاعَةَ الْمَالِ",
+   "arti": "Sesungguhnya Allah meridhai tiga perkara untuk kalian dan membenci tiga perkara. Dia ridha kalian menyembah-Nya tanpa menyekutukan-Nya dengan sesuatu pun, berpegang teguh dengan tali Allah semuanya dan tidak berpecah-belah. Dia membenci bagi kalian kabar burung (katanya-katanya), banyak bertanya, dan menyia-nyiakan harta.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1715",
+   "derajat": "Shahih"
+  },
+  "b7142": {
+   "judul": "Dengar dan taat kepada pemimpin walau budak Habasyi",
+   "arab": "اسْمَعُوا وَأَطِيعُوا وَإِنِ اسْتُعْمِلَ عَلَيْكُمْ عَبْدٌ حَبَشِيٌّ كَأَنَّ رَأْسَهُ زَبِيبَةٌ",
+   "arti": "Dengarlah dan taatlah, walaupun yang diangkat memimpin kalian seorang budak Habasyi yang kepalanya seperti kismis.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 7142",
+   "derajat": "Shahih"
+  },
+  "d4607": {
+   "judul": "Wasiat takwa, taat, berpegang pada sunnah, dan menjauhi bid'ah",
+   "arab": "أُوصِيكُمْ بِتَقْوَى اللَّهِ وَالسَّمْعِ وَالطَّاعَةِ وَإِنْ عَبْدًا حَبَشِيًّا فَإِنَّهُ مَنْ يَعِشْ مِنْكُمْ بَعْدِي فَسَيَرَى اخْتِلاَفًا كَثِيرًا فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الْمَهْدِيِّينَ الرَّاشِدِينَ تَمَسَّكُوا بِهَا وَعَضُّوا عَلَيْهَا بِالنَّوَاجِذِ وَإِيَّاكُمْ وَمُحْدَثَاتِ الأُمُورِ فَإِنَّ كُلَّ مُحْدَثَةٍ بِدْعَةٌ وَكُلَّ بِدْعَةٍ ضَلاَلَةٌ",
+   "arti": "Aku wasiatkan kalian untuk bertakwa kepada Allah, mendengar dan taat (kepada pemimpin) walaupun seorang budak Habasyi. Sesungguhnya siapa yang hidup di antara kalian sepeninggalku akan melihat perselisihan yang banyak. Maka wajib atas kalian berpegang pada sunnahku dan sunnah para khalifah yang mendapat petunjuk dan lurus. Peganglah erat-erat dan gigitlah dengan gigi geraham. Jauhilah perkara-perkara baru (dalam agama), karena setiap perkara baru adalah bid'ah dan setiap bid'ah adalah kesesatan.",
+   "perawi": "Al-'Irbadh bin Sariyah",
+   "rujukan": "Sunan Abi Dawud 4607",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b7084": {
+   "judul": "Tetaplah bersama jamaah kaum muslimin dan imam mereka",
+   "arab": "قُلْتُ فَمَا تَأْمُرُنِي إِنْ أَدْرَكَنِي ذَلِكَ قَالَ تَلْزَمُ جَمَاعَةَ الْمُسْلِمِينَ وَإِمَامَهُمْ . قُلْتُ فَإِنْ لَمْ يَكُنْ لَهُمْ جَمَاعَةٌ وَلاَ إِمَامٌ قَالَ فَاعْتَزِلْ تِلْكَ الْفِرَقَ كُلَّهَا، وَلَوْ أَنْ تَعَضَّ بِأَصْلِ شَجَرَةٍ، حَتَّى يُدْرِكَكَ الْمَوْتُ، وَأَنْتَ عَلَى ذَلِكَ",
+   "arti": "(Hudzaifah bertanya tentang datangnya penyeru-penyeru di pintu Jahannam:) Apa yang engkau perintahkan jika aku mendapatinya? Beliau bersabda: Tetaplah bersama jamaah kaum muslimin dan imam mereka. Aku bertanya: Jika mereka tidak punya jamaah dan imam? Beliau bersabda: Jauhilah semua golongan itu, walaupun engkau harus menggigit akar pohon sampai kematian menjemputmu dalam keadaan demikian.",
+   "perawi": "Hudzaifah bin Al-Yaman",
+   "rujukan": "Shahih Al-Bukhari 7084; Muslim 1847",
+   "derajat": "Shahih"
+  },
+  "q103_1": {
+   "judul": "Demi masa: semua manusia merugi kecuali empat golongan",
+   "arab": "وَالْعَصْرِۙ (1) اِنَّ الْاِنْسَانَ لَفِيْ خُسْرٍۙ (2) اِلَّا الَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَتَوَاصَوْا بِالْحَقِّ ەۙ وَتَوَاصَوْا بِالصَّبْرِ ࣖ (3)",
+   "arti": "(1) Demi masa, (2) sesungguhnya manusia benar-benar berada dalam kerugian, (3) kecuali orang-orang yang beriman dan beramal saleh serta saling menasihati untuk kebenaran dan kesabaran.",
+   "perawi": "",
+   "rujukan": "QS Al-'Asr [103]: 1–3",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q47_19": {
+   "judul": "Ketahuilah bahwa tidak ada sesembahan selain Allah",
+   "arab": "فَاعْلَمْ اَنَّهٗ لَآ اِلٰهَ اِلَّا اللّٰهُ وَاسْتَغْفِرْ لِذَنْۢبِكَ وَلِلْمُؤْمِنِيْنَ وَالْمُؤْمِنٰتِۚ وَاللّٰهُ يَعْلَمُ مُتَقَلَّبَكُمْ وَمَثْوٰىكُمْ ࣖ",
+   "arti": "Ketahuilah (Nabi Muhammad) bahwa tidak ada Tuhan (yang patut disembah) selain Allah serta mohonlah ampunan atas dosamu dan (dosa) orang-orang mukmin laki-laki dan perempuan. Allah mengetahui tempat kegiatan dan tempat istirahatmu.",
+   "perawi": "",
+   "rujukan": "QS Muhammad [47]: 19",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q73_15": {
+   "judul": "Allah mengutus Rasul sebagai saksi",
+   "arab": "اِنَّآ اَرْسَلْنَآ اِلَيْكُمْ رَسُوْلًا ەۙ شَاهِدًا عَلَيْكُمْ كَمَآ اَرْسَلْنَآ اِلٰى فِرْعَوْنَ رَسُوْلًا ۗ (15) فَعَصٰى فِرْعَوْنُ الرَّسُوْلَ فَاَخَذْنٰهُ اَخْذًا وَّبِيْلًاۚ (16)",
+   "arti": "(15) Sesungguhnya Kami telah mengutus seorang rasul (Nabi Muhammad) kepadamu sebagai saksi atasmu, sebagaimana Kami telah mengutus seorang rasul kepada Fir‘aun. (16) Namun, Fir‘aun mendurhakai rasul itu sehingga Kami siksa dia dengan siksaan yang berat.",
+   "perawi": "",
+   "rujukan": "QS Al-Muzzammil [73]: 15–16",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q72_18": {
+   "judul": "Masjid-masjid milik Allah, jangan berdoa kepada selain-Nya",
+   "arab": "وَّاَنَّ الْمَسٰجِدَ لِلّٰهِ فَلَا تَدْعُوْا مَعَ اللّٰهِ اَحَدًاۖ",
+   "arti": "Sesungguhnya masjid-masjid itu milik Allah. Maka, janganlah menyembah apa pun bersamaan dengan (menyembah) Allah.",
+   "perawi": "",
+   "rujukan": "QS Al-Jinn [72]: 18",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q58_22": {
+   "judul": "Tidak ada orang beriman yang berkasih sayang dengan penentang Allah",
+   "arab": "لَا تَجِدُ قَوْمًا يُّؤْمِنُوْنَ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ يُوَاۤدُّوْنَ مَنْ حَاۤدَّ اللّٰهَ وَرَسُوْلَهٗ وَلَوْ كَانُوْٓا اٰبَاۤءَهُمْ اَوْ اَبْنَاۤءَهُمْ اَوْ اِخْوَانَهُمْ اَوْ عَشِيْرَتَهُمْۗ  اُولٰۤىِٕكَ كَتَبَ فِيْ قُلُوْبِهِمُ الْاِيْمَانَ وَاَيَّدَهُمْ بِرُوْحٍ مِّنْهُ ۗوَيُدْخِلُهُمْ جَنّٰتٍ تَجْرِيْ مِنْ تَحْتِهَا الْاَنْهٰرُ خٰلِدِيْنَ فِيْهَاۗ رَضِيَ اللّٰهُ عَنْهُمْ وَرَضُوْا عَنْهُۗ  اُولٰۤىِٕكَ حِزْبُ اللّٰهِ ۗ اَلَآ اِنَّ حِزْبَ اللّٰهِ هُمُ الْمُفْلِحُوْنَ ࣖ ",
+   "arti": "Engkau (Nabi Muhammad) tidak akan mendapatkan suatu kaum yang beriman kepada Allah dan hari Akhir saling berkasih sayang dengan orang yang menentang Allah dan Rasul-Nya sekalipun mereka itu bapaknya, anaknya, saudaranya, atau kerabatnya. Mereka itulah orang-orang yang telah Allah tetapkan keimanan di dalam hatinya dan menguatkan mereka dengan pertolongan dari-Nya. Dia akan memasukkan mereka ke dalam surga yang mengalir di bawahnya sungai-sungai. Mereka kekal di dalamnya. Allah rida kepada mereka dan mereka pun rida kepada-Nya. Merekalah golongan Allah. Ingatlah, sesungguhnya golongan Allah itulah orang-orang yang beruntung.",
+   "perawi": "",
+   "rujukan": "QS Al-Mujadilah [58]: 22",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q51_56": {
+   "judul": "Jin dan manusia diciptakan untuk beribadah",
+   "arab": "وَمَا خَلَقْتُ الْجِنَّ وَالْاِنْسَ اِلَّا لِيَعْبُدُوْنِ",
+   "arti": "Tidaklah Aku menciptakan jin dan manusia kecuali untuk beribadah kepada-Ku.",
+   "perawi": "",
+   "rujukan": "QS Az-Zariyat [51]: 56",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_36": {
+   "judul": "Sembahlah Allah dan jangan menyekutukan-Nya",
+   "arab": "۞ وَاعْبُدُوا اللّٰهَ وَلَا تُشْرِكُوْا بِهٖ شَيْـًٔا وَّبِالْوَالِدَيْنِ اِحْسَانًا وَّبِذِى الْقُرْبٰى وَالْيَتٰمٰى وَالْمَسٰكِيْنِ وَالْجَارِ ذِى الْقُرْبٰى وَالْجَارِ الْجُنُبِ وَالصَّاحِبِ بِالْجَنْۢبِ وَابْنِ السَّبِيْلِۙ وَمَا مَلَكَتْ اَيْمَانُكُمْ ۗ اِنَّ اللّٰهَ لَا يُحِبُّ مَنْ كَانَ مُخْتَالًا فَخُوْرًاۙ",
+   "arti": "Sembahlah Allah dan janganlah kamu mempersekutukan-Nya dengan sesuatu apa pun. Berbuat baiklah kepada kedua orang tua, karib kerabat, anak-anak ya tim, orang-orang miskin, tetangga dekat dan tetangga jauh, teman sejawat, ibnusabil, serta hamba sahaya yang kamu miliki. Sesungguhnya Allah tidak menyukai orang yang sombong lagi sangat membanggakan diri.",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 36",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q1_2": {
+   "judul": "Segala puji bagi Allah, Rabb semesta alam",
+   "arab": "اَلْحَمْدُ لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ",
+   "arti": "Segala puji bagi Allah, Tuhan semesta alam",
+   "perawi": "",
+   "rujukan": "QS Al-Fatihah [1]: 2",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q41_37": {
+   "judul": "Jangan sujud kepada matahari dan bulan",
+   "arab": "وَمِنْ اٰيٰتِهِ الَّيْلُ وَالنَّهَارُ وَالشَّمْسُ وَالْقَمَرُۗ  لَا تَسْجُدُوْا لِلشَّمْسِ وَلَا لِلْقَمَرِ وَاسْجُدُوْا لِلّٰهِ الَّذِيْ خَلَقَهُنَّ اِنْ كُنْتُمْ اِيَّاهُ تَعْبُدُوْنَ  ",
+   "arti": "Sebagian dari tanda-tanda (kebesaran)-Nya adalah malam, siang, matahari, dan bulan. Janganlah bersujud pada matahari dan jangan (pula) pada bulan. Bersujudlah kepada Allah yang menciptakannya jika kamu hanya menyembah kepada-Nya.",
+   "perawi": "",
+   "rujukan": "QS Fussilat [41]: 37",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q7_54": {
+   "judul": "Rabb kalian yang menciptakan langit dan bumi lalu beristiwa' di atas 'Arsy",
+   "arab": "اِنَّ رَبَّكُمُ اللّٰهُ الَّذِيْ خَلَقَ السَّمٰوٰتِ وَالْاَرْضَ فِيْ سِتَّةِ اَيَّامٍ ثُمَّ اسْتَوٰى عَلَى الْعَرْشِۗ يُغْشِى الَّيْلَ النَّهَارَ يَطْلُبُهٗ حَثِيْثًاۙ وَّالشَّمْسَ وَالْقَمَرَ وَالنُّجُوْمَ مُسَخَّرٰتٍۢ بِاَمْرِهٖٓ  ۙاَلَا لَهُ الْخَلْقُ وَالْاَمْرُۗ تَبٰرَكَ اللّٰهُ رَبُّ الْعٰلَمِيْنَ ",
+   "arti": "Sesungguhnya Tuhanmu adalah Allah yang telah menciptakan langit dan bumi dalam enam masa, kemudian Dia bersemayam di atas ʻArasy. Dia menutupkan malam pada siang yang mengikutinya dengan cepat. (Dia ciptakan) matahari, bulan, dan bintang-bintang tunduk pada perintah-Nya. Ingatlah! Hanya milik-Nyalah segala penciptaan dan urusan. Maha Berlimpah anugerah Allah, Tuhan semesta alam.",
+   "perawi": "",
+   "rujukan": "QS Al-A'raf [7]: 54",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_21": {
+   "judul": "Sembahlah Rabb kalian, jangan adakan tandingan bagi Allah",
+   "arab": " يٰٓاَيُّهَا النَّاسُ اعْبُدُوْا رَبَّكُمُ الَّذِيْ خَلَقَكُمْ وَالَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَۙ (21)  الَّذِيْ جَعَلَ لَكُمُ الْاَرْضَ فِرَاشًا وَّالسَّمَاۤءَ بِنَاۤءً  ۖوَّاَنْزَلَ مِنَ السَّمَاۤءِ مَاۤءً فَاَخْرَجَ بِهٖ مِنَ الثَّمَرٰتِ رِزْقًا لَّكُمْ ۚ فَلَا تَجْعَلُوْا لِلّٰهِ اَنْدَادًا وَّاَنْتُمْ تَعْلَمُوْنَ  (22)",
+   "arti": "(21) Wahai manusia, sembahlah Tuhanmu yang telah menciptakan kamu dan orang-orang yang sebelum kamu agar kamu bertakwa. (22) (Dialah) yang menjadikan bagimu bumi (sebagai) hamparan dan langit sebagai atap, dan Dialah yang menurunkan air (hujan) dari langit, lalu Dia menghasilkan dengan (hujan) itu buah-buahan sebagai rezeki untuk kamu. Oleh karena itu, janganlah kamu mengadakan tandingan-tandingan bagi Allah, padahal kamu mengetahui.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 21–22",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q23_117": {
+   "judul": "Siapa menyeru sesembahan lain, ia tidak beruntung",
+   "arab": "وَمَنْ يَّدْعُ مَعَ اللّٰهِ اِلٰهًا اٰخَرَ لَا بُرْهَانَ لَهٗ بِهٖۙ فَاِنَّمَا حِسَابُهٗ عِنْدَ رَبِّهٖۗ اِنَّهٗ لَا يُفْلِحُ الْكٰفِرُوْنَ",
+   "arti": "Siapa yang menyembah tuhan yang lain bersama Allah, padahal tidak ada suatu bukti pun baginya (yang membenarkan) tentang itu, maka perhitungan (amal)-nya hanya pada Tuhannya. Sesungguhnya orang-orang kafir itu tidak akan beruntung.",
+   "perawi": "",
+   "rujukan": "QS Al-Mu'minun [23]: 117",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q40_60": {
+   "judul": "Berdoalah kepada-Ku, niscaya Aku kabulkan",
+   "arab": "وَقَالَ رَبُّكُمُ ادْعُوْنِيْٓ اَسْتَجِبْ لَكُمْ ۗاِنَّ الَّذِيْنَ يَسْتَكْبِرُوْنَ عَنْ عِبَادَتِيْ سَيَدْخُلُوْنَ جَهَنَّمَ دَاخِرِيْنَ ࣖ ",
+   "arti": "Tuhanmu berfirman, “Berdoalah kepada-Ku, niscaya akan Aku perkenankan bagimu (apa yang kamu harapkan). Sesungguhnya orang-orang yang menyombongkan diri tidak mau beribadah kepada-Ku akan masuk (neraka) Jahanam dalam keadaan hina dina.”",
+   "perawi": "",
+   "rujukan": "QS Ghafir [40]: 60",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_175": {
+   "judul": "Takutlah kepada-Ku jika kalian beriman",
+   "arab": "اِنَّمَا ذٰلِكُمُ الشَّيْطٰنُ يُخَوِّفُ اَوْلِيَاۤءَهٗۖ فَلَا تَخَافُوْهُمْ وَخَافُوْنِ اِنْ كُنْتُمْ مُّؤْمِنِيْنَ ",
+   "arti": "Sesungguhnya mereka hanyalah setan yang menakut-nakuti (kamu) dengan teman-teman setianya. Oleh karena itu, janganlah takut kepada mereka, tetapi takutlah kepada-Ku, jika kamu orang-orang mukmin.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 175",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q18_110": {
+   "judul": "Siapa mengharap perjumpaan dengan Rabbnya, beramallah saleh tanpa syirik",
+   "arab": "قُلْ اِنَّمَآ اَنَا۠ بَشَرٌ مِّثْلُكُمْ يُوْحٰٓى اِلَيَّ اَنَّمَآ اِلٰهُكُمْ اِلٰهٌ وَّاحِدٌۚ فَمَنْ كَانَ يَرْجُوْا لِقَاۤءَ رَبِّهٖ فَلْيَعْمَلْ عَمَلًا صَالِحًا وَّلَا يُشْرِكْ بِعِبَادَةِ رَبِّهٖٓ اَحَدًا ࣖ",
+   "arti": "Katakanlah (Nabi Muhammad), “Sesungguhnya aku ini hanya seorang manusia seperti kamu yang diwahyukan kepadaku bahwa Tuhan kamu adalah Tuhan Yang Maha Esa.” Siapa yang mengharapkan pertemuan dengan Tuhannya hendaklah melakukan amal saleh dan tidak menjadikan apa dan siapa pun sebagai sekutu dalam beribadah kepada Tuhannya.",
+   "perawi": "",
+   "rujukan": "QS Al-Kahf [18]: 110",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_23": {
+   "judul": "Hanya kepada Allah bertawakal",
+   "arab": "قَالَ رَجُلَانِ مِنَ الَّذِيْنَ يَخَافُوْنَ اَنْعَمَ اللّٰهُ عَلَيْهِمَا ادْخُلُوْا عَلَيْهِمُ الْبَابَۚ فَاِذَا دَخَلْتُمُوْهُ فَاِنَّكُمْ غٰلِبُوْنَ ەۙ وَعَلَى اللّٰهِ فَتَوَكَّلُوْٓا اِنْ كُنْتُمْ مُّؤْمِنِيْنَ",
+   "arti": "Berkatalah dua orang laki-laki di antara mereka yang bertakwa, yang keduanya telah diberi nikmat oleh Allah, “Masukilah pintu gerbang negeri itu untuk (menyerang) mereka (penduduk Baitulmaqdis). Jika kamu memasukinya, kamu pasti akan menang. Bertawakallah hanya kepada Allah, jika kamu orang-orang mukmin.”",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 23",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q65_3": {
+   "judul": "Siapa bertawakal kepada Allah, Dia mencukupinya",
+   "arab": "وَّيَرْزُقْهُ مِنْ حَيْثُ لَا يَحْتَسِبُۗ وَمَنْ يَّتَوَكَّلْ عَلَى اللّٰهِ فَهُوَ حَسْبُهٗ ۗاِنَّ اللّٰهَ بَالِغُ اَمْرِهٖۗ قَدْ جَعَلَ اللّٰهُ لِكُلِّ شَيْءٍ قَدْرًا ",
+   "arti": "dan menganugerahkan kepadanya rezeki dari arah yang tidak dia duga. Siapa yang bertawakal kepada Allah, niscaya Allah akan mencukupkan (keperluan)-nya. Sesungguhnya Allahlah yang menuntaskan urusan-Nya. Sungguh, Allah telah membuat ketentuan bagi setiap sesuatu.",
+   "perawi": "",
+   "rujukan": "QS At-Talaq [65]: 3",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q21_90": {
+   "judul": "Berdoa dengan penuh harap, cemas, dan khusyu'",
+   "arab": "فَاسْتَجَبْنَا لَهٗ  ۖوَوَهَبْنَا لَهٗ يَحْيٰى وَاَصْلَحْنَا لَهٗ زَوْجَهٗۗ اِنَّهُمْ كَانُوْا يُسٰرِعُوْنَ فِى الْخَيْرٰتِ وَيَدْعُوْنَنَا رَغَبًا وَّرَهَبًاۗ وَكَانُوْا لَنَا خٰشِعِيْنَ ",
+   "arti": "Maka, Kami mengabulkan (doa)-nya, menganugerahkan Yahya kepadanya, dan menjadikan istrinya (dapat mengandung). Sesungguhnya mereka selalu bersegera dalam (mengerjakan) kebaikan dan berdoa kepada Kami dengan penuh harap dan cemas. Mereka adalah orang-orang yang khusyuk kepada Kami.",
+   "perawi": "",
+   "rujukan": "QS Al-Anbiya' [21]: 90",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_150": {
+   "judul": "Jangan takut kepada mereka, takutlah kepada-Ku",
+   "arab": "وَمِنْ حَيْثُ خَرَجْتَ فَوَلِّ وَجْهَكَ شَطْرَ الْمَسْجِدِ الْحَرَامِ ۗ وَحَيْثُ مَا كُنْتُمْ فَوَلُّوْا وُجُوْهَكُمْ شَطْرَهٗ ۙ لِئَلَّا يَكُوْنَ لِلنَّاسِ عَلَيْكُمْ حُجَّةٌ اِلَّا الَّذِيْنَ ظَلَمُوْا مِنْهُمْ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِيْ وَلِاُتِمَّ نِعْمَتِيْ عَلَيْكُمْ وَلَعَلَّكُمْ تَهْتَدُوْنَۙ",
+   "arti": "Dari mana pun engkau (Nabi Muhammad) keluar, maka hadapkanlah wajahmu ke arah Masjidilharam. Di mana saja kamu berada, maka hadapkanlah wajahmu ke arahnya agar tidak ada alasan bagi manusia (untuk menentangmu), kecuali orang-orang yang zalim di antara mereka. Maka, janganlah kamu takut kepada mereka, tetapi takutlah kepada-Ku agar Aku sempurnakan nikmat-Ku kepadamu dan agar kamu mendapat petunjuk.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 150",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q39_54": {
+   "judul": "Kembalilah kepada Rabb kalian dan berserah dirilah",
+   "arab": "وَاَنِيْبُوْٓا اِلٰى رَبِّكُمْ وَاَسْلِمُوْا لَهٗ مِنْ قَبْلِ اَنْ يَّأْتِيَكُمُ الْعَذَابُ ثُمَّ لَا تُنْصَرُوْنَ",
+   "arti": "Kembalilah kepada Tuhanmu dan berserahdirilah kepada-Nya sebelum datang azab kepadamu, kemudian kamu tidak akan ditolong.",
+   "perawi": "",
+   "rujukan": "QS Az-Zumar [39]: 54",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q1_5": {
+   "judul": "Hanya kepada-Mu kami menyembah dan memohon pertolongan",
+   "arab": "اِيَّاكَ نَعْبُدُ وَاِيَّاكَ نَسْتَعِيْنُۗ",
+   "arti": "Hanya kepada Engkaulah kami menyembah dan hanya kepada Engkaulah kami memohon pertolongan.",
+   "perawi": "",
+   "rujukan": "QS Al-Fatihah [1]: 5",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q114_1": {
+   "judul": "Aku berlindung kepada Rabb manusia",
+   "arab": "قُلْ اَعُوْذُ بِرَبِّ النَّاسِۙ (1) مَلِكِ النَّاسِۙ (2) اِلٰهِ النَّاسِۙ (3)",
+   "arti": "(1) Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan manusia, (2) raja manusia, (3) sembahan manusia",
+   "perawi": "",
+   "rujukan": "QS An-Nas [114]: 1–3",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q113_1": {
+   "judul": "Aku berlindung kepada Rabb waktu subuh",
+   "arab": "قُلْ اَعُوْذُ بِرَبِّ الْفَلَقِۙ (1) مِنْ شَرِّ مَا خَلَقَۙ (2)",
+   "arti": "(1) Katakanlah (Nabi Muhammad), “Aku berlindung kepada Tuhan yang (menjaga) fajar (subuh) (2) dari kejahatan (makhluk yang) Dia ciptakan,",
+   "perawi": "",
+   "rujukan": "QS Al-Falaq [113]: 1–2",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q8_9": {
+   "judul": "Ketika kalian memohon pertolongan kepada Rabb kalian",
+   "arab": "اِذْ تَسْتَغِيْثُوْنَ رَبَّكُمْ فَاسْتَجَابَ لَكُمْ اَنِّيْ مُمِدُّكُمْ بِاَلْفٍ مِّنَ الْمَلٰۤىِٕكَةِ مُرْدِفِيْنَ",
+   "arti": "(Ingatlah) ketika kamu memohon pertolongan kepada Tuhanmu, lalu Dia mengabulkan(-nya) bagimu (seraya berfirman), “Sesungguhnya Aku akan mendatangkan bala bantuan kepadamu berupa seribu malaikat yang datang berturut-turut.”",
+   "perawi": "",
+   "rujukan": "QS Al-Anfal [8]: 9",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q6_162": {
+   "judul": "Shalatku, sembelihanku, hidup dan matiku untuk Allah",
+   "arab": "قُلْ اِنَّ صَلَاتِيْ وَنُسُكِيْ وَمَحْيَايَ وَمَمَاتِيْ لِلّٰهِ رَبِّ الْعٰلَمِيْنَۙ (162) لَا شَرِيْكَ لَهٗ ۚوَبِذٰلِكَ اُمِرْتُ وَاَنَا۠ اَوَّلُ الْمُسْلِمِيْنَ  (163)",
+   "arti": "(162) Katakanlah (Nabi Muhammad), “Sesungguhnya salatku, ibadahku, hidupku, dan matiku hanyalah untuk Allah, Tuhan semesta alam. (163) Tidak ada sekutu bagi-Nya. Itulah yang diperintahkan kepadaku. Aku adalah orang yang pertama dalam kelompok orang muslim.”",
+   "perawi": "",
+   "rujukan": "QS Al-An'am [6]: 162–163",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q76_7": {
+   "judul": "Mereka memenuhi nadzar",
+   "arab": "يُوْفُوْنَ بِالنَّذْرِ وَيَخَافُوْنَ يَوْمًا كَانَ شَرُّهٗ مُسْتَطِيْرًا ",
+   "arti": "Mereka memenuhi nazar dan takut akan suatu hari yang azabnya merata di mana-mana.",
+   "perawi": "",
+   "rujukan": "QS Al-Insan [76]: 7",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_18": {
+   "judul": "Allah bersaksi tidak ada sesembahan selain Dia",
+   "arab": "شَهِدَ اللّٰهُ اَنَّهٗ لَآ اِلٰهَ اِلَّا هُوَۙ وَالْمَلٰۤىِٕكَةُ وَاُولُوا الْعِلْمِ قَاۤىِٕمًاۢ بِالْقِسْطِۗ  لَآ اِلٰهَ اِلَّا هُوَ الْعَزِيْزُ الْحَكِيْمُ",
+   "arti": "Allah menyatakan bahwa tidak ada tuhan selain Dia, (Allah) yang menegakkan keadilan. (Demikian pula) para malaikat dan orang berilmu. Tidak ada tuhan selain Dia, Yang Maha Perkasa lagi Maha Bijaksana.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 18",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q43_26": {
+   "judul": "Ibrahim berlepas diri dari sesembahan kaumnya",
+   "arab": "وَاِذْ قَالَ اِبْرٰهِيْمُ لِاَبِيْهِ وَقَوْمِهٖٓ اِنَّنِيْ بَرَاۤءٌ مِّمَّا تَعْبُدُوْنَۙ (26) اِلَّا الَّذِيْ فَطَرَنِيْ فَاِنَّهٗ سَيَهْدِيْنِ  (27) وَجَعَلَهَا كَلِمَةً ۢ بَاقِيَةً فِيْ عَقِبِهٖ لَعَلَّهُمْ يَرْجِعُوْنَۗ  (28)",
+   "arti": "(26) (Ingatlah) ketika Ibrahim berkata kepada ayahnya dan kaumnya, “Sesungguhnya aku berlepas diri dari apa yang kamu sembah, (27) kecuali (kamu menyembah) Allah yang menciptakanku. Sesungguhnya Dia akan memberi petunjuk kepadaku.” (28) Dia (Ibrahim) menjadikannya (kalimat tauhid) perkataan yang kekal pada keturunannya agar mereka kembali (kepadanya).",
+   "perawi": "",
+   "rujukan": "QS Az-Zukhruf [43]: 26–28",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_64": {
+   "judul": "Kalimat yang sama: tidak menyembah selain Allah",
+   "arab": "قُلْ يٰٓاَهْلَ الْكِتٰبِ تَعَالَوْا اِلٰى كَلِمَةٍ سَوَاۤءٍۢ بَيْنَنَا وَبَيْنَكُمْ اَلَّا نَعْبُدَ اِلَّا اللّٰهَ وَلَا نُشْرِكَ بِهٖ شَيْـًٔا وَّلَا يَتَّخِذَ بَعْضُنَا بَعْضًا اَرْبَابًا مِّنْ دُوْنِ اللّٰهِ ۗ فَاِنْ تَوَلَّوْا فَقُوْلُوا اشْهَدُوْا بِاَنَّا مُسْلِمُوْنَ",
+   "arti": "Katakanlah (Nabi Muhammad), “Wahai Ahlulkitab, marilah (kita) menuju pada satu kalimat (pegangan) yang sama antara kami dan kamu, (yakni) kita tidak menyembah selain Allah, kita tidak mempersekutukan-Nya dengan sesuatu apa pun, dan tidak (pula) sebagian kita menjadikan sebagian yang lain sebagai tuhan-tuhan selain Allah.” Jika mereka berpaling, katakanlah (kepada mereka), “Saksikanlah bahwa sesungguhnya kami adalah orang-orang muslim.”",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 64",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q9_128": {
+   "judul": "Telah datang kepada kalian seorang Rasul dari kalangan kalian",
+   "arab": "لَقَدْ جَاۤءَكُمْ رَسُوْلٌ مِّنْ اَنْفُسِكُمْ عَزِيْزٌ عَلَيْهِ مَا عَنِتُّمْ حَرِيْصٌ عَلَيْكُمْ بِالْمُؤْمِنِيْنَ رَءُوْفٌ رَّحِيْمٌ ",
+   "arti": "Sungguh, benar-benar telah datang kepadamu seorang rasul dari kaummu sendiri. Berat terasa olehnya penderitaan yang kamu alami, sangat menginginkan (keimanan dan keselamatan) bagimu, dan (bersikap) penyantun dan penyayang terhadap orang-orang mukmin.",
+   "perawi": "",
+   "rujukan": "QS At-Taubah [9]: 128",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q98_5": {
+   "judul": "Diperintah beribadah dengan ikhlas, menegakkan shalat dan zakat",
+   "arab": "وَمَآ اُمِرُوْٓا اِلَّا لِيَعْبُدُوا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ ەۙ حُنَفَاۤءَ وَيُقِيْمُوا الصَّلٰوةَ وَيُؤْتُوا الزَّكٰوةَ وَذٰلِكَ دِيْنُ الْقَيِّمَةِۗ",
+   "arti": "Mereka tidak diperintah, kecuali untuk menyembah Allah dengan mengikhlaskan ketaatan kepada-Nya lagi hanif (istikamah), melaksanakan salat, dan menunaikan zakat. Itulah agama yang lurus (benar).",
+   "perawi": "",
+   "rujukan": "QS Al-Bayyinah [98]: 5",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_183": {
+   "judul": "Diwajibkan atas kalian berpuasa",
+   "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا كُتِبَ عَلَيْكُمُ الصِّيَامُ كَمَا كُتِبَ عَلَى الَّذِيْنَ مِنْ قَبْلِكُمْ لَعَلَّكُمْ تَتَّقُوْنَۙ",
+   "arti": "Wahai orang-orang yang beriman, diwajibkan atas kamu berpuasa sebagaimana diwajibkan atas orang-orang sebelum kamu agar kamu bertakwa.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 183",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_97": {
+   "judul": "Kewajiban haji bagi yang mampu",
+   "arab": "فِيْهِ اٰيٰتٌۢ بَيِّنٰتٌ مَّقَامُ اِبْرٰهِيْمَ ەۚ وَمَنْ دَخَلَهٗ كَانَ اٰمِنًا ۗ وَلِلّٰهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ اِلَيْهِ سَبِيْلًا ۗ وَمَنْ كَفَرَ فَاِنَّ اللّٰهَ غَنِيٌّ عَنِ الْعٰلَمِيْنَ",
+   "arti": "Di dalamnya terdapat tanda-tanda yang jelas, (di antaranya) Maqam Ibrahim. Siapa yang memasukinya (Baitullah), maka amanlah dia. (Di antara) kewajiban manusia terhadap Allah adalah melaksanakan ibadah haji ke Baitullah, (yaitu bagi) orang yang mampu mengadakan perjalanan ke sana. Siapa yang mengingkari (kewajiban haji), maka sesungguhnya Allah Maha Kaya (tidak memerlukan sesuatu pun) dari seluruh alam.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 97",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_177": {
+   "judul": "Kebajikan adalah iman kepada Allah, hari akhir, malaikat, kitab, nabi",
+   "arab": "۞ لَيْسَ الْبِرَّاَنْ تُوَلُّوْا وُجُوْهَكُمْ قِبَلَ الْمَشْرِقِ وَالْمَغْرِبِ وَلٰكِنَّ الْبِرَّ مَنْ اٰمَنَ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ وَالْمَلٰۤىِٕكَةِ وَالْكِتٰبِ وَالنَّبِيّٖنَ ۚ وَاٰتَى الْمَالَ عَلٰى حُبِّهٖ ذَوِى الْقُرْبٰى وَالْيَتٰمٰى وَالْمَسٰكِيْنَ وَابْنَ السَّبِيْلِۙ وَالسَّاۤىِٕلِيْنَ وَفىِ الرِّقَابِۚ وَاَقَامَ الصَّلٰوةَ وَاٰتَى الزَّكٰوةَ ۚ وَالْمُوْفُوْنَ بِعَهْدِهِمْ اِذَا عَاهَدُوْا ۚ وَالصّٰبِرِيْنَ فِى الْبَأْسَاۤءِ وَالضَّرَّاۤءِ وَحِيْنَ الْبَأْسِۗ اُولٰۤىِٕكَ الَّذِيْنَ صَدَقُوْا ۗوَاُولٰۤىِٕكَ هُمُ الْمُتَّقُوْنَ ",
+   "arti": "Kebajikan itu bukanlah menghadapkan wajahmu ke arah timur dan barat, melainkan kebajikan itu ialah (kebajikan) orang yang beriman kepada Allah, hari Akhir, malaikat-malaikat, kitab suci, dan nabi-nabi; memberikan harta yang dicintainya kepada kerabat, anak yatim, orang miskin, musafir, peminta-minta, dan (memerdekakan) hamba sahaya; melaksanakan salat; menunaikan zakat; menepati janji apabila berjanji; sabar dalam kemelaratan, penderitaan, dan pada masa peperangan. Mereka itulah orang-orang yang benar dan mereka itulah orang-orang yang bertakwa.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 177",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q54_49": {
+   "judul": "Segala sesuatu Kami ciptakan dengan takdir",
+   "arab": "اِنَّا كُلَّ شَيْءٍ خَلَقْنٰهُ بِقَدَرٍ ",
+   "arti": "Sesungguhnya Kami menciptakan segala sesuatu sesuai dengan ukuran.",
+   "perawi": "",
+   "rujukan": "QS Al-Qamar [54]: 49",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q16_128": {
+   "judul": "Allah bersama orang bertakwa dan berbuat ihsan",
+   "arab": "اِنَّ اللّٰهَ مَعَ الَّذِيْنَ اتَّقَوْا وَّالَّذِيْنَ هُمْ مُّحْسِنُوْنَ ࣖ   ۔",
+   "arti": "Sesungguhnya Allah bersama orang-orang yang bertakwa dan yang berbuat kebaikan.",
+   "perawi": "",
+   "rujukan": "QS An-Nahl [16]: 128",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q26_217": {
+   "judul": "Allah melihatmu ketika berdiri dan bersujud",
+   "arab": "وَتَوَكَّلْ عَلَى الْعَزِيْزِ الرَّحِيْمِ ۙ  (217) الَّذِيْ يَرٰىكَ حِيْنَ تَقُوْمُ   (218) وَتَقَلُّبَكَ فِى السّٰجِدِيْنَ   (219) اِنَّهٗ هُوَ السَّمِيْعُ الْعَلِيْمُ   (220)",
+   "arti": "(217) Bertawakallah kepada (Allah) Yang Maha Perkasa lagi Maha Penyayang. (218) (Dia) yang melihat ketika engkau berdiri (untuk salat). (219) Dan, (melihat) perubahan gerakan badanmu di antara orang-orang yang sujud. (220) Sesungguhnya Dialah Yang Maha Mendengar lagi Maha Mengetahui.",
+   "perawi": "",
+   "rujukan": "QS Asy-Syu'ara' [26]: 217–220",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q10_61": {
+   "judul": "Tidak ada amalan kecuali Kami menyaksikannya",
+   "arab": "وَمَا تَكُوْنُ فِيْ شَأْنٍ وَّمَا تَتْلُوْا مِنْهُ مِنْ قُرْاٰنٍ وَّلَا تَعْمَلُوْنَ مِنْ عَمَلٍ اِلَّا كُنَّا عَلَيْكُمْ شُهُوْدًا اِذْ تُفِيْضُوْنَ فِيْهِۗ وَمَا يَعْزُبُ عَنْ رَّبِّكَ مِنْ مِّثْقَالِ ذَرَّةٍ فِى الْاَرْضِ وَلَا فِى السَّمَاۤءِ وَلَآ اَصْغَرَ مِنْ ذٰلِكَ وَلَآ اَكْبَرَ اِلَّا فِيْ كِتٰبٍ مُّبِيْنٍ ",
+   "arti": "Engkau (Nabi Muhammad) tidak berada dalam suatu urusan, tidak membaca suatu ayat Al-Qur’an, dan tidak pula mengerjakan suatu pekerjaan, kecuali Kami menjadi saksi atasmu ketika kamu melakukannya. Tidak ada yang luput sedikit pun dari (pengetahuan) Tuhanmu, walaupun seberat zarah, baik di bumi maupun di langit. Tidak ada sesuatu yang lebih kecil dan yang lebih besar daripada itu, kecuali semua tercatat dalam kitab yang nyata (Lauhulmahfuz).",
+   "perawi": "",
+   "rujukan": "QS Yunus [10]: 61",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q74_1": {
+   "judul": "Wahai orang yang berselimut, bangun dan berilah peringatan",
+   "arab": "يٰٓاَيُّهَا الْمُدَّثِّرُۙ (1) قُمْ فَاَنْذِرْۖ (2) وَرَبَّكَ فَكَبِّرْۖ (3) وَثِيَابَكَ فَطَهِّرْۖ (4) وَالرُّجْزَ فَاهْجُرْۖ  (5) وَلَا تَمْنُنْ تَسْتَكْثِرُۖ  (6) وَلِرَبِّكَ فَاصْبِرْۗ  (7)",
+   "arti": "(1) Wahai orang yang berselimut (Nabi Muhammad), (2) bangunlah, lalu berilah peringatan! (3) Tuhanmu, agungkanlah! (4) Pakaianmu, bersihkanlah! (5) Segala (perbuatan) yang keji, tinggalkanlah! (6) Janganlah memberi (dengan maksud) memperoleh (balasan) yang lebih banyak! (7) Karena Tuhanmu, bersabarlah!",
+   "perawi": "",
+   "rujukan": "QS Al-Muddassir [74]: 1–7",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q96_1": {
+   "judul": "Bacalah dengan nama Rabbmu",
+   "arab": "اِقْرَأْ بِاسْمِ رَبِّكَ الَّذِيْ خَلَقَۚ (1) خَلَقَ الْاِنْسَانَ مِنْ عَلَقٍۚ (2) اِقْرَأْ وَرَبُّكَ الْاَكْرَمُۙ (3) الَّذِيْ عَلَّمَ بِالْقَلَمِۙ (4) عَلَّمَ الْاِنْسَانَ مَا لَمْ يَعْلَمْۗ (5)",
+   "arti": "(1) Bacalah dengan (menyebut) nama Tuhanmu yang menciptakan! (2) Dia menciptakan manusia dari segumpal darah. (3) Bacalah! Tuhanmulah Yang Maha Mulia, (4) yang mengajar (manusia) dengan pena. (5) Dia mengajarkan manusia apa yang tidak diketahuinya.",
+   "perawi": "",
+   "rujukan": "QS Al-'Alaq [96]: 1–5",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_97": {
+   "judul": "Hijrah dari negeri yang tidak bisa menegakkan agama",
+   "arab": "اِنَّ الَّذِيْنَ تَوَفّٰىهُمُ الْمَلٰۤىِٕكَةُ ظَالِمِيْٓ اَنْفُسِهِمْ قَالُوْا فِيْمَ كُنْتُمْ ۗ قَالُوْا كُنَّا مُسْتَضْعَفِيْنَ فِى الْاَرْضِۗ  قَالُوْٓا اَلَمْ تَكُنْ اَرْضُ اللّٰهِ وَاسِعَةً فَتُهَاجِرُوْا فِيْهَا ۗ فَاُولٰۤىِٕكَ مَأْوٰىهُمْ جَهَنَّمُ ۗ وَسَاۤءَتْ مَصِيْرًاۙ   (97) اِلَّا الْمُسْتَضْعَفِيْنَ مِنَ الرِّجَالِ وَالنِّسَاۤءِ وَالْوِلْدَانِ لَا يَسْتَطِيْعُوْنَ حِيْلَةً وَّلَا يَهْتَدُوْنَ سَبِيْلًاۙ   (98) فَاُولٰۤىِٕكَ عَسَى اللّٰهُ اَنْ يَّعْفُوَ عَنْهُمْ ۗ وَكَانَ اللّٰهُ عَفُوًّا غَفُوْرًا  (99)",
+   "arti": "(97) Sesungguhnya orang-orang yang dicabut nyawanya oleh malaikat dalam keadaan menzalimi dirinya, mereka (malaikat) bertanya, “Bagaimana kamu ini?” Mereka menjawab, “Kami adalah orang-orang yang tertindas di bumi (Makkah).” Mereka (malaikat) bertanya, “Bukankah bumi Allah itu luas sehingga kamu dapat berhijrah di sana?” Maka, tempat mereka itu (neraka) Jahanam dan itu seburuk-buruk tempat kembali. (98) Kecuali, mereka yang tertindas dari (kalangan) laki-laki, perempuan, dan anak-anak yang tidak berdaya dan tidak mengetahui jalan (untuk berhijrah). (99) Mereka itu, mudah-mudahan Allah memaafkannya. Allah Maha Pemaaf lagi Maha Pengampun.",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 97–99",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q29_56": {
+   "judul": "Bumi-Ku luas, maka beribadahlah kepada-Ku",
+   "arab": "يٰعِبَادِيَ الَّذِيْنَ اٰمَنُوْٓا اِنَّ اَرْضِيْ وَاسِعَةٌ فَاِيَّايَ فَاعْبُدُوْنِ",
+   "arti": "Wahai hamba-hamba-Ku yang beriman, sesungguhnya bumi-Ku itu luas, maka menyembahlah hanya kepada-Ku.",
+   "perawi": "",
+   "rujukan": "QS Al-'Ankabut [29]: 56",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q7_158": {
+   "judul": "Aku utusan Allah kepada kalian semua",
+   "arab": "قُلْ يٰٓاَيُّهَا النَّاسُ اِنِّيْ رَسُوْلُ اللّٰهِ اِلَيْكُمْ جَمِيْعًا ۨالَّذِيْ لَهٗ مُلْكُ السَّمٰوٰتِ وَالْاَرْضِۚ  لَآ اِلٰهَ اِلَّا هُوَ يُحْيٖ وَيُمِيْتُۖ فَاٰمِنُوْا بِاللّٰهِ وَرَسُوْلِهِ النَّبِيِّ الْاُمِّيِّ الَّذِيْ يُؤْمِنُ بِاللّٰهِ وَكَلِمٰتِهٖ وَاتَّبِعُوْهُ لَعَلَّكُمْ تَهْتَدُوْنَ",
+   "arti": "Katakanlah (Nabi Muhammad), “Wahai manusia, sesungguhnya aku ini utusan Allah bagi kamu semua, Yang memiliki kerajaan langit dan bumi, tidak ada tuhan selain Dia, serta Yang menghidupkan dan mematikan. Maka, berimanlah kamu kepada Allah dan Rasul-Nya, (yaitu) nabi ummi (tidak pandai baca tulis) yang beriman kepada Allah dan kalimat-kalimat-Nya (kitab-kitab-Nya). Ikutilah dia agar kamu mendapat petunjuk.”",
+   "perawi": "",
+   "rujukan": "QS Al-A'raf [7]: 158",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_3": {
+   "judul": "Hari ini telah Aku sempurnakan agama kalian",
+   "arab": "حُرِّمَتْ عَلَيْكُمُ الْمَيْتَةُ وَالدَّمُ وَلَحْمُ الْخِنْزِيْرِ وَمَآ اُهِلَّ لِغَيْرِ اللّٰهِ بِهٖ وَالْمُنْخَنِقَةُ وَالْمَوْقُوْذَةُ وَالْمُتَرَدِّيَةُ وَالنَّطِيْحَةُ وَمَآ اَكَلَ السَّبُعُ اِلَّا مَا ذَكَّيْتُمْۗ وَمَا ذُبِحَ عَلَى النُّصُبِ وَاَنْ تَسْتَقْسِمُوْا بِالْاَزْلَامِۗ  ذٰلِكُمْ فِسْقٌۗ  اَلْيَوْمَ يَىِٕسَ الَّذِيْنَ كَفَرُوْا مِنْ دِيْنِكُمْ فَلَا تَخْشَوْهُمْ وَاخْشَوْنِۗ  اَلْيَوْمَ اَكْمَلْتُ لَكُمْ دِيْنَكُمْ وَاَتْمَمْتُ عَلَيْكُمْ نِعْمَتِيْ وَرَضِيْتُ لَكُمُ الْاِسْلَامَ دِيْنًاۗ  فَمَنِ اضْطُرَّ فِيْ مَخْمَصَةٍ غَيْرَ مُتَجَانِفٍ لِّاِثْمٍۙ  فَاِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ",
+   "arti": "Diharamkan bagimu (memakan) bangkai, darah, daging babi, dan (daging hewan) yang disembelih bukan atas (nama) Allah, yang tercekik, yang dipukul, yang jatuh, yang ditanduk, dan yang diterkam binatang buas, kecuali yang (sempat) kamu sembelih. (Diharamkan pula) apa yang disembelih untuk berhala. (Demikian pula) mengundi nasib dengan azlām (anak panah), (karena) itu suatu perbuatan fasik. Pada hari ini orang-orang kafir telah putus asa untuk (mengalahkan) agamamu. Oleh sebab itu, janganlah kamu takut kepada mereka, tetapi takutlah kepada-Ku. Pada hari ini telah Aku sempurnakan agamamu untukmu, telah Aku cukupkan nikmat-Ku bagimu, dan telah Aku ridai Islam sebagai agamamu. Maka, siapa yang terpaksa karena lapar, bukan karena ingin berbuat dosa, sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 3",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q39_30": {
+   "judul": "Engkau akan mati dan mereka pun akan mati",
+   "arab": "اِنَّكَ مَيِّتٌ وَّاِنَّهُمْ مَّيِّتُوْنَ ۖ (30) ثُمَّ اِنَّكُمْ يَوْمَ الْقِيٰمَةِ عِنْدَ رَبِّكُمْ تَخْتَصِمُوْنَ ࣖ   ۔ (31)",
+   "arti": "(30) Sesungguhnya engkau (Nabi Muhammad akan) mati dan sesungguhnya mereka pun (akan) mati. (31) Kemudian, sesungguhnya kamu sekalian pada hari Kiamat akan berbantah-bantahan di hadapan Tuhanmu.",
+   "perawi": "",
+   "rujukan": "QS Az-Zumar [39]: 30–31",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q20_55": {
+   "judul": "Dari tanah Kami ciptakan dan ke sana Kami kembalikan",
+   "arab": "۞ مِنْهَا خَلَقْنٰكُمْ وَفِيْهَا نُعِيْدُكُمْ وَمِنْهَا نُخْرِجُكُمْ تَارَةً اُخْرٰى ",
+   "arti": "Darinya (tanah) itulah Kami menciptakanmu, kepadanyalah Kami akan mengembalikanmu dan dari sanalah Kami akan mengeluarkanmu pada waktu yang lain.",
+   "perawi": "",
+   "rujukan": "QS Taha [20]: 55",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q71_17": {
+   "judul": "Allah menumbuhkan kalian dari tanah lalu membangkitkan",
+   "arab": "وَاللّٰهُ اَنْۢبَتَكُمْ مِّنَ الْاَرْضِ نَبَاتًاۙ (17) ثُمَّ يُعِيْدُكُمْ فِيْهَا وَيُخْرِجُكُمْ اِخْرَاجًا  (18)",
+   "arti": "(17) Allah benar-benar menciptakanmu dari tanah. (18) Kemudian, dia akan mengembalikanmu ke dalamnya (tanah) dan mengeluarkanmu (pada hari Kiamat) dengan pasti.",
+   "perawi": "",
+   "rujukan": "QS Nuh [71]: 17–18",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q53_31": {
+   "judul": "Balasan bagi yang berbuat buruk dan berbuat baik",
+   "arab": "وَلِلّٰهِ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ لِيَجْزِيَ الَّذِيْنَ اَسَاۤءُوْا بِمَا عَمِلُوْا وَيَجْزِيَ الَّذِيْنَ اَحْسَنُوْا بِالْحُسْنٰىۚ ",
+   "arti": "Milik Allahlah apa yang ada di langit dan apa yang ada di bumi. (Dengan demikian,) Dia akan memberi balasan kepada orang-orang yang berbuat jahat sesuai dengan apa yang telah mereka kerjakan dan Dia akan memberi balasan kepada orang-orang yang berbuat baik dengan pahala yang lebih baik (surga).",
+   "perawi": "",
+   "rujukan": "QS An-Najm [53]: 31",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q64_7": {
+   "judul": "Kalian pasti dibangkitkan",
+   "arab": "زَعَمَ الَّذِيْنَ كَفَرُوْٓا اَنْ لَّنْ يُّبْعَثُوْاۗ قُلْ بَلٰى وَرَبِّيْ لَتُبْعَثُنَّ ثُمَّ لَتُنَبَّؤُنَّ بِمَا عَمِلْتُمْۗ وَذٰلِكَ عَلَى اللّٰهِ يَسِيْرٌ ",
+   "arti": "Orang-orang yang kufur mengira bahwa sesungguhnya mereka tidak akan dibangkitkan. Katakanlah (Nabi Muhammad), “Tidak demikian. Demi Tuhanku, kamu pasti akan dibangkitkan, kemudian pasti akan diberitakan apa yang telah kamu kerjakan.” Yang demikian itu mudah bagi Allah.",
+   "perawi": "",
+   "rujukan": "QS At-Tagabun [64]: 7",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_165": {
+   "judul": "Para rasul pemberi kabar gembira dan peringatan",
+   "arab": "رُسُلًا مُّبَشِّرِيْنَ وَمُنْذِرِيْنَ لِئَلَّا يَكُوْنَ لِلنَّاسِ عَلَى اللّٰهِ حُجَّةٌ ۢ بَعْدَ الرُّسُلِ ۗوَكَانَ اللّٰهُ عَزِيْزًا حَكِيْمًا",
+   "arti": "(Kami mengutus) rasul-rasul sebagai pembawa berita gembira dan pemberi peringatan agar tidak ada alasan bagi manusia untuk membantah Allah setelah rasul-rasul itu (diutus). Allah Maha Perkasa lagi Maha Bijaksana.",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 165",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_163": {
+   "judul": "Wahyu kepada Nuh dan para nabi sesudahnya",
+   "arab": "۞ اِنَّآ اَوْحَيْنَآ اِلَيْكَ كَمَآ اَوْحَيْنَآ اِلٰى نُوْحٍ وَّالنَّبِيّٖنَ مِنْۢ بَعْدِهٖۚ وَاَوْحَيْنَآ اِلٰٓى اِبْرٰهِيْمَ وَاِسْمٰعِيْلَ وَاِسْحٰقَ وَيَعْقُوْبَ وَالْاَسْبَاطِ وَعِيْسٰى وَاَيُّوْبَ وَيُوْنُسَ وَهٰرُوْنَ وَسُلَيْمٰنَ ۚوَاٰتَيْنَا دَاوٗدَ زَبُوْرًاۚ ",
+   "arti": "Sesungguhnya Kami telah mewahyukan kepadamu (Nabi Muhammad) sebagaimana Kami telah mewahyukan kepada Nuh dan nabi-nabi setelahnya. Kami telah mewahyukan pula kepada Ibrahim, Ismail, Ishaq, Ya‘qub dan keturunan(-nya), Isa, Ayyub, Yunus, Harun, dan Sulaiman. Kami telah memberikan (Kitab) Zabur kepada Daud.",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 163",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q16_36": {
+   "judul": "Setiap umat diutus rasul: sembahlah Allah, jauhi thaghut",
+   "arab": "وَلَقَدْ بَعَثْنَا فِيْ كُلِّ اُمَّةٍ رَّسُوْلًا اَنِ اعْبُدُوا اللّٰهَ وَاجْتَنِبُوا الطَّاغُوْتَۚ فَمِنْهُمْ مَّنْ هَدَى اللّٰهُ وَمِنْهُمْ مَّنْ حَقَّتْ عَلَيْهِ الضَّلٰلَةُ ۗ فَسِيْرُوْا فِى الْاَرْضِ فَانْظُرُوْا كَيْفَ كَانَ عَاقِبَةُ الْمُكَذِّبِيْنَ ",
+   "arti": "Sungguh, Kami telah mengutus seorang rasul untuk setiap umat (untuk menyerukan), “Sembahlah Allah dan jauhilah tagut!” Di antara mereka ada yang diberi petunjuk oleh Allah dan ada pula yang ditetapkan dalam kesesatan. Maka, berjalanlah kamu di bumi dan perhatikanlah bagaimana kesudahan orang yang mendustakan (rasul-rasul).",
+   "perawi": "",
+   "rujukan": "QS An-Nahl [16]: 36",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_256": {
+   "judul": "Kufur kepada thaghut dan beriman kepada Allah: tali yang kokoh",
+   "arab": "لَآ اِكْرَاهَ فِى الدِّيْنِۗ  قَدْ تَّبَيَّنَ الرُّشْدُ مِنَ الْغَيِّ ۚ فَمَنْ يَّكْفُرْ بِالطَّاغُوْتِ وَيُؤْمِنْۢ بِاللّٰهِ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقٰى لَا انْفِصَامَ لَهَا ۗوَاللّٰهُ سَمِيْعٌ عَلِيْمٌ",
+   "arti": "Tidak ada paksaan dalam (menganut) agama (Islam). Sungguh, telah jelas jalan yang benar dari jalan yang sesat. Siapa yang ingkar kepada tagut dan beriman kepada Allah sungguh telah berpegang teguh pada tali yang sangat kuat yang tidak akan putus. Allah Maha Mendengar lagi Maha Mengetahui.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 256",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q14_27": {
+   "judul": "Allah meneguhkan orang beriman dengan ucapan yang teguh",
+   "arab": "يُثَبِّتُ اللّٰهُ الَّذِيْنَ اٰمَنُوْا بِالْقَوْلِ الثَّابِتِ فِى الْحَيٰوةِ الدُّنْيَا وَفِى الْاٰخِرَةِۚ وَيُضِلُّ اللّٰهُ الظّٰلِمِيْنَۗ وَيَفْعَلُ اللّٰهُ مَا يَشَاۤءُ ࣖ   ",
+   "arti": "Allah meneguhkan orang-orang yang beriman dengan ucapan yang teguh dalam kehidupan di dunia dan di akhirat. Allah menyesatkan orang-orang yang zalim, dan Allah berbuat apa yang Dia kehendaki.",
+   "perawi": "",
+   "rujukan": "QS Ibrahim [14]: 27",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q33_40": {
+   "judul": "Muhammad penutup para nabi",
+   "arab": "مَا كَانَ مُحَمَّدٌ اَبَآ اَحَدٍ مِّنْ رِّجَالِكُمْ وَلٰكِنْ رَّسُوْلَ اللّٰهِ وَخَاتَمَ النَّبِيّٖنَۗ وَكَانَ اللّٰهُ بِكُلِّ شَيْءٍ عَلِيْمًا ࣖ",
+   "arti": "Muhammad itu bukanlah bapak dari seseorang di antara kamu, melainkan dia adalah utusan Allah dan penutup para nabi. Allah Maha Mengetahui segala sesuatu.",
+   "perawi": "",
+   "rujukan": "QS Al-Ahzab [33]: 40",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q12_108": {
+   "judul": "Inilah jalanku: berdakwah di atas bashirah",
+   "arab": "قُلْ هٰذِهٖ سَبِيْلِيْٓ اَدْعُوْٓا اِلَى اللّٰهِ ۗعَلٰى بَصِيْرَةٍ اَنَا۠ وَمَنِ اتَّبَعَنِيْ ۗوَسُبْحٰنَ اللّٰهِ وَمَآ اَنَا۠ مِنَ الْمُشْرِكِيْنَ",
+   "arti": "Katakanlah (Nabi Muhammad), “Inilah jalanku, aku dan orang-orang yang mengikutiku mengajak (seluruh manusia) kepada Allah dengan bukti yang nyata. Maha Suci Allah dan aku tidak termasuk golongan orang-orang musyrik.”",
+   "perawi": "",
+   "rujukan": "QS Yusuf [12]: 108",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_116": {
+   "judul": "Allah tidak mengampuni dosa syirik",
+   "arab": "اِنَّ اللّٰهَ لَا يَغْفِرُ اَنْ يُّشْرَكَ بِهٖ وَيَغْفِرُ مَا دُوْنَ ذٰلِكَ لِمَنْ يَّشَاۤءُ ۗ وَمَنْ يُّشْرِكْ بِاللّٰهِ فَقَدْ ضَلَّ ضَلٰلًا ۢ بَعِيْدًا ",
+   "arti": "Sesungguhnya Allah tidak akan mengampuni (dosa) karena mempersekutukan-Nya (syirik), tetapi Dia mengampuni apa (dosa) yang selain (syirik) itu bagi siapa yang Dia kehendaki. Siapa pun yang mempersekutukan Allah sungguh telah tersesat jauh.",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 116",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q10_31": {
+   "judul": "Musyrikin mengakui Allah Pemberi rezeki dan Pengatur",
+   "arab": "قُلْ مَنْ يَّرْزُقُكُمْ مِّنَ السَّمَاۤءِ وَالْاَرْضِ اَمَّنْ يَّمْلِكُ السَّمْعَ وَالْاَبْصَارَ وَمَنْ يُّخْرِجُ الْحَيَّ مِنَ الْمَيِّتِ وَيُخْرِجُ الْمَيِّتَ مِنَ الْحَيِّ وَمَنْ يُّدَبِّرُ الْاَمْرَۗ فَسَيَقُوْلُوْنَ اللّٰهُ ۚفَقُلْ اَفَلَا تَتَّقُوْنَ ",
+   "arti": "Katakanlah (Nabi Muhammad), “Siapakah yang menganugerahkan rezeki kepadamu dari langit dan bumi, siapakah yang kuasa (menciptakan) pendengaran dan penglihatan, siapakah yang mengeluarkan yang hidup dari yang mati dan mengeluarkan yang mati dari yang hidup, serta siapakah yang mengatur segala urusan?” Maka, mereka akan menjawab, “Allah.” Maka, katakanlah, “Apakah kamu tidak takut (akan azab Allah)?”",
+   "perawi": "",
+   "rujukan": "QS Yunus [10]: 31",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q39_3": {
+   "judul": "Kami tidak menyembah mereka kecuali agar mendekatkan kami kepada Allah",
+   "arab": "اَلَا لِلّٰهِ الدِّيْنُ الْخَالِصُ ۗوَالَّذِيْنَ اتَّخَذُوْا مِنْ دُوْنِهٖٓ اَوْلِيَاۤءَۘ مَا نَعْبُدُهُمْ اِلَّا لِيُقَرِّبُوْنَآ اِلَى اللّٰهِ زُلْفٰىۗ اِنَّ اللّٰهَ يَحْكُمُ بَيْنَهُمْ فِيْ مَا هُمْ فِيْهِ يَخْتَلِفُوْنَ ەۗ اِنَّ اللّٰهَ لَا يَهْدِيْ مَنْ هُوَ كٰذِبٌ كَفَّارٌ",
+   "arti": "Ketahuilah, hanya untuk Allah agama yang bersih (dari syirik). Orang-orang yang mengambil pelindung selain Dia (berkata,) “Kami tidak menyembah mereka, kecuali (berharap) agar mereka mendekatkan kami kepada Allah dengan sedekat-dekatnya.” Sesungguhnya Allah akan memberi putusan di antara mereka tentang apa yang mereka perselisihkan. Sesungguhnya Allah tidak memberi petunjuk kepada pendusta lagi sangat ingkar.",
+   "perawi": "",
+   "rujukan": "QS Az-Zumar [39]: 3",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q10_18": {
+   "judul": "Mereka berkata: mereka adalah pemberi syafaat kami",
+   "arab": "وَيَعْبُدُوْنَ مِنْ دُوْنِ اللّٰهِ مَا لَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ وَيَقُوْلُوْنَ هٰٓؤُلَاۤءِ شُفَعَاۤؤُنَا عِنْدَ اللّٰهِ ۗقُلْ اَتُنَبِّـُٔوْنَ اللّٰهَ بِمَا لَا يَعْلَمُ فِى السَّمٰوٰتِ وَلَا فِى الْاَرْضِۗ سُبْحٰنَهٗ وَتَعٰلٰى عَمَّا يُشْرِكُوْنَ ",
+   "arti": "Mereka menyembah selain Allah apa yang tidak dapat mendatangkan mudarat kepada mereka dan tidak (pula) memberi manfaat. Mereka berkata, “Mereka (sembahan) itu adalah penolong-penolong kami di hadapan Allah.” Katakanlah, “Apakah kamu akan memberitahukan kepada Allah sesuatu di langit dan di bumi yang tidak Dia ketahui?” Maha Suci dan Maha Tinggi Dia dari apa yang mereka persekutukan.",
+   "perawi": "",
+   "rujukan": "QS Yunus [10]: 18",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_254": {
+   "judul": "Hari tanpa jual beli, persahabatan, dan syafaat",
+   "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اَنْفِقُوْا مِمَّا رَزَقْنٰكُمْ مِّنْ قَبْلِ اَنْ يَّأْتِيَ يَوْمٌ لَّا بَيْعٌ فِيْهِ وَلَا خُلَّةٌ وَّلَا شَفَاعَةٌ  ۗوَالْكٰفِرُوْنَ هُمُ الظّٰلِمُوْنَ",
+   "arti": "Wahai orang-orang yang beriman, infakkanlah sebagian dari rezeki yang telah Kami anugerahkan kepadamu sebelum datang hari (Kiamat) yang tidak ada (lagi) jual beli padanya (hari itu), tidak ada juga persahabatan yang akrab, dan tidak ada pula syafaat. Orang-orang kafir itulah orang-orang zalim.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 254",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_255": {
+   "judul": "Ayat Kursi: tiada syafaat kecuali dengan izin-Nya",
+   "arab": "اَللّٰهُ لَآ اِلٰهَ اِلَّا هُوَۚ اَلْحَيُّ الْقَيُّوْمُ ەۚ لَا تَأْخُذُهٗ سِنَةٌ وَّلَا نَوْمٌۗ  لَهٗ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۗ مَنْ ذَا الَّذِيْ يَشْفَعُ عِنْدَهٗٓ اِلَّا بِاِذْنِهٖۗ يَعْلَمُ مَا بَيْنَ اَيْدِيْهِمْ وَمَا خَلْفَهُمْۚ وَلَا يُحِيْطُوْنَ بِشَيْءٍ مِّنْ عِلْمِهٖٓ اِلَّا بِمَا شَاۤءَۚ وَسِعَ كُرْسِيُّهُ السَّمٰوٰتِ وَالْاَرْضَۚ وَلَا يَـُٔوْدُهٗ حِفْظُهُمَاۚ وَهُوَ الْعَلِيُّ الْعَظِيْمُ",
+   "arti": "Allah, tidak ada tuhan selain Dia, Yang Maha Hidup lagi terus-menerus mengurus (makhluk-Nya). Dia tidak dilanda oleh kantuk dan tidak (pula) oleh tidur. Milik-Nyalah apa yang ada di langit dan apa yang ada di bumi. Tidak ada yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya. Dia mengetahui apa yang ada di hadapan mereka dan apa yang ada di belakang mereka. Mereka tidak mengetahui sesuatu apa pun dari ilmu-Nya, kecuali apa yang Dia kehendaki. Kursi-Nya (ilmu dan kekuasaan-Nya) meliputi langit dan bumi. Dia tidak merasa berat memelihara keduanya. Dialah yang Maha Tinggi lagi Maha Agung.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 255",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q8_39": {
+   "judul": "Perangi mereka hingga agama seluruhnya milik Allah",
+   "arab": "وَقَاتِلُوْهُمْ حَتّٰى لَا تَكُوْنَ فِتْنَةٌ وَّيَكُوْنَ الدِّيْنُ كُلُّهٗ لِلّٰهِۚ فَاِنِ انْتَهَوْا فَاِنَّ اللّٰهَ بِمَا يَعْمَلُوْنَ بَصِيْرٌ",
+   "arti": "Perangilah mereka sampai tidak ada lagi fitnah (penganiayaan atau syirik) dan agama seutuhnya hanya bagi Allah. Jika mereka berhenti (dari kekufuran), sesungguhnya Allah Maha Melihat apa yang mereka kerjakan.",
+   "perawi": "",
+   "rujukan": "QS Al-Anfal [8]: 39",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_80": {
+   "judul": "Tidak menyuruh menjadikan malaikat dan nabi sebagai rabb",
+   "arab": "وَلَا يَأْمُرَكُمْ اَنْ تَتَّخِذُوا الْمَلٰۤىِٕكَةَ وَالنَّبِيّٖنَ اَرْبَابًا ۗ اَيَأْمُرُكُمْ بِالْكُفْرِ بَعْدَ اِذْ اَنْتُمْ مُّسْلِمُوْنَ ࣖ",
+   "arti": "Tidak (sepatutnya) pula dia menyuruh kamu menjadikan para malaikat dan para nabi sebagai tuhan. Apakah (patut) dia menyuruh kamu (berbuat) kekufuran setelah kamu menjadi muslim?",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 80",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_116": {
+   "judul": "Isa tidak pernah menyuruh manusia menyembahnya",
+   "arab": "وَاِذْ قَالَ اللّٰهُ يٰعِيْسَى ابْنَ مَرْيَمَ ءَاَنْتَ قُلْتَ لِلنَّاسِ اتَّخِذُوْنِيْ وَاُمِّيَ اِلٰهَيْنِ مِنْ دُوْنِ اللّٰهِ ۗقَالَ سُبْحٰنَكَ مَا يَكُوْنُ لِيْٓ اَنْ اَقُوْلَ مَا لَيْسَ لِيْ بِحَقٍّ ۗاِنْ كُنْتُ قُلْتُهٗ فَقَدْ عَلِمْتَهٗ ۗتَعْلَمُ مَا فِيْ نَفْسِيْ وَلَآ اَعْلَمُ مَا فِيْ نَفْسِكَ ۗاِنَّكَ اَنْتَ عَلَّامُ الْغُيُوْبِ",
+   "arti": "(Ingatlah) ketika Allah berfirman, “Wahai Isa putra Maryam, apakah engkau mengatakan kepada orang-orang, ‘Jadikanlah aku dan ibuku sebagai dua tuhan selain Allah?’” Dia (Isa) menjawab, “Maha Suci Engkau, tidak patut bagiku mengatakan apa pun yang bukan hakku. Jika aku pernah mengatakannya tentulah Engkau telah mengetahuinya. Engkau mengetahui apa pun yang ada pada diriku dan aku tidak mengetahui apa pun yang ada pada diri-Mu. Sungguh, Engkaulah Yang Maha Mengetahui segala yang gaib.”",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 116",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q17_57": {
+   "judul": "Yang mereka seru pun mencari jalan kepada Rabbnya",
+   "arab": "اُولٰۤىِٕكَ الَّذِيْنَ يَدْعُوْنَ يَبْتَغُوْنَ اِلٰى رَبِّهِمُ الْوَسِيْلَةَ اَيُّهُمْ اَقْرَبُ وَيَرْجُوْنَ رَحْمَتَهٗ وَيَخَافُوْنَ عَذَابَهٗۗ اِنَّ عَذَابَ رَبِّكَ كَانَ مَحْذُوْرًا",
+   "arti": "Orang-orang yang mereka seru itu, mereka (sendiri) mencari jalan kepada Tuhan (masing-masing berharap) siapa di antara mereka yang lebih dekat (kepada Allah). Mereka juga mengharapkan rahmat-Nya dan takut akan azab-Nya. Sesungguhnya, azab Tuhanmu itu adalah yang (harus) ditakuti.",
+   "perawi": "",
+   "rujukan": "QS Al-Isra' [17]: 57",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q53_19": {
+   "judul": "Al-Lata, Al-'Uzza, dan Manat",
+   "arab": "اَفَرَءَيْتُمُ اللّٰتَ وَالْعُزّٰى (19) وَمَنٰوةَ الثَّالِثَةَ الْاُخْرٰى  (20)",
+   "arti": "(19) Apakah patut kamu (orang-orang musyrik) menganggap (dua berhala) al-Lata dan al-‘Uzza, (20) serta Manata (berhala) ketiga yang lain (sebagai anak-anak perempuan Allah yang kamu sembah)?",
+   "perawi": "",
+   "rujukan": "QS An-Najm [53]: 19–20",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q29_65": {
+   "judul": "Ikhlas ketika di kapal, syirik ketika selamat di darat",
+   "arab": "فَاِذَا رَكِبُوْا فِى الْفُلْكِ دَعَوُا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ ەۚ فَلَمَّا نَجّٰىهُمْ اِلَى الْبَرِّ اِذَا هُمْ يُشْرِكُوْنَۙ ",
+   "arti": "Apabila naik ke dalam bahtera, mereka berdoa kepada Allah dengan penuh rasa pengabdian (ikhlas) kepada-Nya. Akan tetapi, ketika Dia (Allah) menyelamatkan mereka sampai ke darat, tiba-tiba mereka (kembali) mempersekutukan (Allah).",
+   "perawi": "",
+   "rujukan": "QS Al-'Ankabut [29]: 65",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q7_138": {
+   "judul": "Bani Israil meminta sesembahan seperti kaum lain",
+   "arab": "وَجَاوَزْنَا بِبَنِيْٓ اِسْرَاۤءِيْلَ الْبَحْرَ فَاَتَوْا عَلٰى قَوْمٍ يَّعْكُفُوْنَ عَلٰٓى اَصْنَامٍ لَّهُمْ ۚقَالُوْا يٰمُوْسَى اجْعَلْ لَّنَآ اِلٰهًا كَمَا لَهُمْ اٰلِهَةٌ  ۗقَالَ اِنَّكُمْ قَوْمٌ تَجْهَلُوْنَ",
+   "arti": "Kami menyeberangkan Bani Israil (melintasi) laut itu (dengan selamat). Ketika mereka sampai kepada suatu kaum yang masih tetap menyembah berhala, mereka (Bani Israil) berkata, “Wahai Musa, buatlah untuk kami tuhan (berupa berhala) sebagaimana tuhan-tuhan mereka.” (Musa) menjawab, “Sesungguhnya kamu adalah kaum yang bodoh.”",
+   "perawi": "",
+   "rujukan": "QS Al-A'raf [7]: 138",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_103": {
+   "judul": "Berpegang teguhlah pada tali Allah dan jangan berpecah",
+   "arab": "وَاعْتَصِمُوْا بِحَبْلِ اللّٰهِ جَمِيْعًا وَّلَا تَفَرَّقُوْا ۖوَاذْكُرُوْا نِعْمَتَ اللّٰهِ عَلَيْكُمْ اِذْ كُنْتُمْ اَعْدَاۤءً فَاَلَّفَ بَيْنَ قُلُوْبِكُمْ فَاَصْبَحْتُمْ بِنِعْمَتِهٖٓ اِخْوَانًاۚ وَكُنْتُمْ عَلٰى شَفَا حُفْرَةٍ مِّنَ النَّارِ فَاَنْقَذَكُمْ مِّنْهَا ۗ كَذٰلِكَ يُبَيِّنُ اللّٰهُ لَكُمْ اٰيٰتِهٖ لَعَلَّكُمْ تَهْتَدُوْنَ ",
+   "arti": "Berpegangteguhlah kamu semuanya pada tali (agama) Allah, janganlah bercerai berai, dan ingatlah nikmat Allah kepadamu ketika kamu dahulu bermusuhan, lalu Allah mempersatukan hatimu sehingga dengan karunia-Nya kamu menjadi bersaudara. (Ingatlah pula ketika itu) kamu berada di tepi jurang neraka, lalu Allah menyelamatkan kamu dari sana. Demikianlah Allah menerangkan ayat-ayat-Nya kepadamu agar kamu mendapat petunjuk.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 103",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_105": {
+   "judul": "Jangan seperti orang-orang yang berpecah dan berselisih",
+   "arab": "وَلَا تَكُوْنُوْا كَالَّذِيْنَ تَفَرَّقُوْا وَاخْتَلَفُوْا مِنْۢ بَعْدِ مَا جَاۤءَهُمُ الْبَيِّنٰتُ ۗ وَاُولٰۤىِٕكَ لَهُمْ عَذَابٌ عَظِيْمٌ ۙ",
+   "arti": "Janganlah kamu menjadi seperti orang-orang yang bercerai-berai dan berselisih setelah sampai kepada mereka keterangan yang jelas. Mereka itulah orang-orang yang mendapat azab yang sangat berat.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 105",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q6_159": {
+   "judul": "Yang memecah belah agamanya, engkau berlepas diri dari mereka",
+   "arab": "اِنَّ الَّذِيْنَ فَرَّقُوْا دِيْنَهُمْ وَكَانُوْا شِيَعًا لَّسْتَ مِنْهُمْ فِيْ شَيْءٍۗ اِنَّمَآ اَمْرُهُمْ اِلَى اللّٰهِ ثُمَّ يُنَبِّئُهُمْ بِمَا كَانُوْا يَفْعَلُوْنَ ",
+   "arti": "Sesungguhnya orang-orang yang memecah belah agamanya dan mereka menjadi (terpecah) dalam golongan-golongan, sedikit pun engkau (Nabi Muhammad) tidak bertanggung jawab terhadap mereka. Sesungguhnya urusan mereka (terserah) hanya kepada Allah. Kemudian, Dia akan memberitahukan kepada mereka apa yang telah mereka perbuat.",
+   "perawi": "",
+   "rujukan": "QS Al-An'am [6]: 159",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q42_13": {
+   "judul": "Tegakkan agama dan jangan berpecah di dalamnya",
+   "arab": "۞ شَرَعَ لَكُمْ مِّنَ الدِّيْنِ مَا وَصّٰى بِهٖ نُوْحًا وَّالَّذِيْٓ اَوْحَيْنَآ اِلَيْكَ وَمَا وَصَّيْنَا بِهٖٓ اِبْرٰهِيْمَ وَمُوْسٰى وَعِيْسٰٓى اَنْ اَقِيْمُوا الدِّيْنَ وَلَا تَتَفَرَّقُوْا فِيْهِۗ  كَبُرَ عَلَى الْمُشْرِكِيْنَ مَا تَدْعُوْهُمْ اِلَيْهِۗ  اَللّٰهُ يَجْتَبِيْٓ اِلَيْهِ مَنْ يَّشَاۤءُ وَيَهْدِيْٓ اِلَيْهِ مَنْ يُّنِيْبُۗ",
+   "arti": "Dia (Allah) telah mensyariatkan bagi kamu agama yang Dia wasiatkan (juga) kepada Nuh, yang telah Kami wahyukan kepadamu (Nabi Muhammad), dan yang telah Kami wasiatkan kepada Ibrahim, Musa, dan Isa yaitu: tegakkanlah agama (keimanan dan ketakwaan) dan janganlah kamu berpecah-belah di dalamnya. Sangat berat bagi orang-orang musyrik (untuk mengikuti) agama yang kamu serukan kepada mereka. Allah memilih orang yang Dia kehendaki pada (agama)-Nya dan memberi petunjuk pada (agama)-Nya bagi orang yang kembali (kepada-Nya).",
+   "perawi": "",
+   "rujukan": "QS Asy-Syura [42]: 13",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_59": {
+   "judul": "Taatilah Allah, Rasul, dan ulil amri",
+   "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اَطِيْعُوا اللّٰهَ وَاَطِيْعُوا الرَّسُوْلَ وَاُولِى الْاَمْرِ مِنْكُمْۚ  فَاِنْ تَنَازَعْتُمْ فِيْ شَيْءٍ فَرُدُّوْهُ اِلَى اللّٰهِ وَالرَّسُوْلِ اِنْ كُنْتُمْ تُؤْمِنُوْنَ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِۗ ذٰلِكَ خَيْرٌ وَّاَحْسَنُ تَأْوِيْلًا ࣖ ",
+   "arti": "Wahai orang-orang yang beriman, taatilah Allah dan taatilah Rasul (Nabi Muhammad) serta ululamri (pemegang kekuasaan) di antara kamu. Jika kamu berbeda pendapat tentang sesuatu, kembalikanlah kepada Allah (Al-Qur’an) dan Rasul (sunahnya) jika kamu beriman kepada Allah dan hari Akhir. Yang demikian itu lebih baik (bagimu) dan lebih bagus akibatnya (di dunia dan di akhirat).",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 59",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_40": {
+   "judul": "Wahai Bani Israil, jangan campur aduk haq dengan batil",
+   "arab": "يٰبَنِيْٓ اِسْرَاۤءِيْلَ اذْكُرُوْا نِعْمَتِيَ الَّتِيْٓ اَنْعَمْتُ عَلَيْكُمْ وَاَوْفُوْا بِعَهْدِيْٓ اُوْفِ بِعَهْدِكُمْۚ وَاِيَّايَ فَارْهَبُوْنِ (40) وَاٰمِنُوْا بِمَآ اَنْزَلْتُ مُصَدِّقًا لِّمَا مَعَكُمْ وَلَا تَكُوْنُوْٓا اَوَّلَ كَافِرٍۢ بِهٖ ۖ وَلَا تَشْتَرُوْا بِاٰيٰتِيْ ثَمَنًا قَلِيْلًا  ۖوَّاِيَّايَ فَاتَّقُوْنِ  (41) وَلَا تَلْبِسُوا الْحَقَّ بِالْبَاطِلِ وَتَكْتُمُوا الْحَقَّ وَاَنْتُمْ تَعْلَمُوْنَ  (42) وَاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ وَارْكَعُوْا مَعَ الرّٰكِعِيْنَ (43) ۞ اَتَأْمُرُوْنَ النَّاسَ بِالْبِرِّ وَتَنْسَوْنَ اَنْفُسَكُمْ وَاَنْتُمْ تَتْلُوْنَ الْكِتٰبَ ۗ اَفَلَا تَعْقِلُوْنَ  (44)",
+   "arti": "(40) Wahai Bani Israil, ingatlah nikmat-Ku yang telah Aku berikan kepadamu dan penuhilah janjimu kepada-Ku, niscaya Aku penuhi janji-Ku kepadamu. Hanya kepada-Ku hendaknya kamu takut. (41) Berimanlah kamu kepada apa (Al-Qur’an) yang telah Aku turunkan sebagai pembenar bagi apa yang ada pada kamu (Taurat) dan janganlah kamu menjadi orang yang pertama kafir kepadanya. Janganlah kamu menukarkan ayat-ayat-Ku dengan harga murah dan bertakwalah hanya kepada-Ku. (42) Janganlah kamu campuradukkan kebenaran dengan kebatilan dan (jangan pula) kamu sembunyikan kebenaran, sedangkan kamu mengetahui(-nya). (43) Tegakkanlah salat, tunaikanlah zakat, dan rukuklah beserta orang-orang yang rukuk. (44) Mengapa kamu menyuruh orang lain untuk (mengerjakan) kebajikan, sedangkan kamu melupakan dirimu sendiri, padahal kamu membaca kitab suci (Taurat)? Tidakkah kamu mengerti?",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 40–44",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q35_28": {
+   "judul": "Yang takut kepada Allah adalah ulama",
+   "arab": "وَمِنَ النَّاسِ وَالدَّوَاۤبِّ وَالْاَنْعَامِ مُخْتَلِفٌ اَلْوَانُهٗ كَذٰلِكَۗ اِنَّمَا يَخْشَى اللّٰهَ مِنْ عِبَادِهِ الْعُلَمٰۤؤُاۗ اِنَّ اللّٰهَ عَزِيْزٌ غَفُوْرٌ ",
+   "arti": "(Demikian pula) di antara manusia, makhluk bergerak yang bernyawa, dan hewan-hewan ternak ada yang bermacam-macam warnanya (dan jenisnya). Di antara hamba-hamba Allah yang takut kepada-Nya, hanyalah para ulama. Sesungguhnya Allah Maha Perkasa lagi Maha Pengampun.",
+   "perawi": "",
+   "rujukan": "QS Fatir [35]: 28",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q39_9": {
+   "judul": "Samakah orang yang berilmu dan yang tidak berilmu",
+   "arab": "اَمَّنْ هُوَ قَانِتٌ اٰنَاۤءَ الَّيْلِ سَاجِدًا وَّقَاۤىِٕمًا يَّحْذَرُ الْاٰخِرَةَ وَيَرْجُوْا رَحْمَةَ رَبِّهٖۗ قُلْ هَلْ يَسْتَوِى الَّذِيْنَ يَعْلَمُوْنَ وَالَّذِيْنَ لَا يَعْلَمُوْنَ ۗ اِنَّمَا يَتَذَكَّرُ اُولُوا الْاَلْبَابِ ࣖ",
+   "arti": "(Apakah orang musyrik yang lebih beruntung) ataukah orang yang beribadah pada waktu malam dalam keadaan bersujud, berdiri, takut pada (azab) akhirat, dan mengharapkan rahmat Tuhannya? Katakanlah (Nabi Muhammad), “Apakah sama orang-orang yang mengetahui (hak-hak Allah) dengan orang-orang yang tidak mengetahui (hak-hak Allah)?” Sesungguhnya hanya ululalbab (orang yang berakal sehat) yang dapat menerima pelajaran.",
+   "perawi": "",
+   "rujukan": "QS Az-Zumar [39]: 9",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_31": {
+   "judul": "Jika mencintai Allah, ikutilah aku",
+   "arab": "قُلْ اِنْ كُنْتُمْ تُحِبُّوْنَ اللّٰهَ فَاتَّبِعُوْنِيْ يُحْبِبْكُمُ اللّٰهُ وَيَغْفِرْ لَكُمْ ذُنُوْبَكُمْ ۗ وَاللّٰهُ غَفُوْرٌ رَّحِيْمٌ",
+   "arti": "Katakanlah (Nabi Muhammad), “Jika kamu mencintai Allah, ikutilah aku, niscaya Allah akan mencintaimu dan mengampuni dosa-dosamu.” Allah Maha Pengampun lagi Maha Penyayang.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 31",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_54": {
+   "judul": "Kaum yang Allah cintai dan mereka mencintai-Nya",
+   "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا مَنْ يَّرْتَدَّ مِنْكُمْ عَنْ دِيْنِهٖ فَسَوْفَ يَأْتِى اللّٰهُ بِقَوْمٍ يُّحِبُّهُمْ وَيُحِبُّوْنَهٗٓ  ۙاَذِلَّةٍ عَلَى الْمُؤْمِنِيْنَ اَعِزَّةٍ عَلَى الْكٰفِرِيْنَۖ  يُجَاهِدُوْنَ فِيْ سَبِيْلِ اللّٰهِ وَلَا يَخَافُوْنَ لَوْمَةَ لَاۤىِٕمٍ ۗذٰلِكَ فَضْلُ اللّٰهِ يُؤْتِيْهِ مَنْ يَّشَاۤءُۗ وَاللّٰهُ وَاسِعٌ عَلِيْمٌ",
+   "arti": "Wahai orang-orang yang beriman, siapa di antara kamu yang murtad dari agamanya, maka Allah akan mendatangkan suatu kaum yang Dia mencintai mereka dan mereka pun mencintai-Nya, yang bersikap lemah lembut terhadap orang-orang mukmin dan bersikap tegas terhadap orang-orang kafir. Mereka berjihad di jalan Allah dan tidak takut pada celaan orang yang mencela. Itulah karunia Allah yang diberikan-Nya kepada siapa yang Dia kehendaki. Allah Maha Luas (pemberian-Nya) lagi Maha Mengetahui.",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 54",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q10_62": {
+   "judul": "Wali-wali Allah: beriman dan bertakwa",
+   "arab": "اَلَآ اِنَّ اَوْلِيَاۤءَ اللّٰهِ لَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَۚ   (62) اَلَّذِيْنَ اٰمَنُوْا وَكَانُوْا يَتَّقُوْنَۗ   (63) لَهُمُ الْبُشْرٰى فِى الْحَيٰوةِ الدُّنْيَا وَفِى الْاٰخِرَةِۗ  لَا تَبْدِيْلَ لِكَلِمٰتِ اللّٰهِ ۗذٰلِكَ هُوَ الْفَوْزُ الْعَظِيْمُۗ   (64)",
+   "arti": "(62) Ketahuilah bahwa sesungguhnya (bagi) para wali Allah itu tidak ada rasa takut yang menimpa mereka dan mereka pun tidak bersedih. (63) (Mereka adalah) orang-orang yang beriman dan selalu bertakwa. (64) Bagi mereka berita gembira di dalam kehidupan di dunia dan di akhirat. Tidak ada perubahan bagi kalimat-kalimat (ketetapan dan janji) Allah. Demikian itulah kemenangan yang agung.",
+   "perawi": "",
+   "rujukan": "QS Yunus [10]: 62–64",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q54_17": {
+   "judul": "Al-Qur'an dimudahkan untuk diingat",
+   "arab": "وَلَقَدْ يَسَّرْنَا الْقُرْاٰنَ لِلذِّكْرِ فَهَلْ مِنْ مُّدَّكِرٍ ",
+   "arti": "Sungguh, Kami benar-benar telah memudahkan Al-Qur’an sebagai pelajaran. Maka, adakah orang yang mau mengambil pelajaran?",
+   "perawi": "",
+   "rujukan": "QS Al-Qamar [54]: 17",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q36_7": {
+   "judul": "Peringatan bermanfaat bagi yang mengikuti Al-Qur'an",
+   "arab": "لَقَدْ حَقَّ الْقَوْلُ عَلٰٓى اَكْثَرِهِمْ فَهُمْ لَا يُؤْمِنُوْنَ  (7) اِنَّا جَعَلْنَا فِيْٓ اَعْنَاقِهِمْ اَغْلٰلًا فَهِيَ اِلَى الْاَذْقَانِ فَهُمْ مُّقْمَحُوْنَ  (8) وَجَعَلْنَا مِنْۢ بَيْنِ اَيْدِيْهِمْ سَدًّا وَّمِنْ خَلْفِهِمْ سَدًّا فَاَغْشَيْنٰهُمْ فَهُمْ لَا يُبْصِرُوْنَ  (9) وَسَوَاۤءٌ عَلَيْهِمْ ءَاَنْذَرْتَهُمْ اَمْ لَمْ تُنْذِرْهُمْ لَا يُؤْمِنُوْنَ  (10) اِنَّمَا تُنْذِرُ مَنِ اتَّبَعَ الذِّكْرَ وَخَشِيَ الرَّحْمٰنَ بِالْغَيْبِۚ فَبَشِّرْهُ بِمَغْفِرَةٍ وَّاَجْرٍ كَرِيْمٍ  (11)",
+   "arti": "(7) Sungguh, benar-benar berlaku perkataan (ketetapan takdir) terhadap kebanyakan mereka, maka mereka tidak akan beriman. (8) Sesungguhnya Kami telah memasang belenggu di leher mereka, lalu (tangan mereka yang terbelenggu diangkat) ke dagu, karena itu mereka tertengadah. (9) Kami memasang penghalang di hadapan mereka dan di belakang mereka, sehingga Kami menutupi (pandangan) mereka. Mereka pun tidak dapat melihat. (10) Sama saja bagi mereka, apakah engkau (Nabi Muhammad) memberi peringatan kepada mereka atau tidak. Mereka (tetap) tidak akan beriman. (11) Sesungguhnya engkau (Nabi Muhammad) hanya (bisa) memberi peringatan kepada orang-orang yang mau mengikutinya dan yang takut kepada Tuhan Yang Maha Pengasih tanpa melihat-Nya. Berilah mereka kabar gembira dengan ampunan dan pahala yang mulia.",
+   "perawi": "",
+   "rujukan": "QS Yasin [36]: 7–11",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_82": {
+   "judul": "Tidakkah mereka mentadabburi Al-Qur'an",
+   "arab": "اَفَلَا يَتَدَبَّرُوْنَ الْقُرْاٰنَ ۗ وَلَوْ كَانَ مِنْ عِنْدِ غَيْرِ اللّٰهِ لَوَجَدُوْا فِيْهِ اخْتِلَافًا كَثِيْرًا ",
+   "arti": "Tidakkah mereka menadaburi Al-Qur’an? Seandainya (Al-Qur’an) itu tidak datang dari sisi Allah, tentulah mereka menemukan banyak pertentangan di dalamnya.",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 82",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q38_29": {
+   "judul": "Kitab yang diberkahi agar direnungkan ayat-ayatnya",
+   "arab": "كِتٰبٌ اَنْزَلْنٰهُ اِلَيْكَ مُبٰرَكٌ لِّيَدَّبَّرُوْٓا اٰيٰتِهٖ وَلِيَتَذَكَّرَ اُولُوا الْاَلْبَابِ",
+   "arti": "(Al-Qur’an ini adalah) kitab yang Kami turunkan kepadamu (Nabi Muhammad) yang penuh berkah supaya mereka menghayati ayat-ayatnya dan orang-orang yang berakal sehat mendapat pelajaran.",
+   "perawi": "",
+   "rujukan": "QS Sad [38]: 29",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q4_48": {
+   "judul": "Allah tidak mengampuni syirik dan mengampuni selainnya",
+   "arab": "اِنَّ اللّٰهَ لَا يَغْفِرُ اَنْ يُّشْرَكَ بِهٖ وَيَغْفِرُ مَا دُوْنَ ذٰلِكَ لِمَنْ يَّشَاۤءُ ۚ وَمَنْ يُّشْرِكْ بِاللّٰهِ فَقَدِ افْتَرٰٓى اِثْمًا عَظِيْمًا ",
+   "arti": "Sesungguhnya Allah tidak akan mengampuni (dosa) karena mempersekutukan-Nya (syirik), tetapi Dia mengampuni apa (dosa) yang selain (syirik) itu bagi siapa yang Dia kehendaki. Siapa pun yang mempersekutukan Allah sungguh telah berbuat dosa yang sangat besar.",
+   "perawi": "",
+   "rujukan": "QS An-Nisa' [4]: 48",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_72": {
+   "judul": "Siapa berbuat syirik, diharamkan baginya surga",
+   "arab": "لَقَدْ كَفَرَ الَّذِيْنَ قَالُوْٓا اِنَّ اللّٰهَ هُوَ الْمَسِيْحُ ابْنُ مَرْيَمَ ۗوَقَالَ الْمَسِيْحُ يٰبَنِيْٓ اِسْرَاۤءِيْلَ اعْبُدُوا اللّٰهَ رَبِّيْ وَرَبَّكُمْ ۗاِنَّهٗ مَنْ يُّشْرِكْ بِاللّٰهِ فَقَدْ حَرَّمَ اللّٰهُ عَلَيْهِ الْجَنَّةَ وَمَأْوٰىهُ النَّارُ ۗوَمَا لِلظّٰلِمِيْنَ مِنْ اَنْصَارٍ ",
+   "arti": "Sungguh, telah kufur orang-orang yang berkata, “Sesungguhnya Allah itulah Almasih putra Maryam.” Almasih (sendiri) berkata, “Wahai Bani Israil, sembahlah Allah, Tuhanku dan Tuhanmu!” Sesungguhnya siapa yang mempersekutukan (sesuatu dengan) Allah, maka sungguh, Allah mengharamkan surga baginya dan tempatnya ialah neraka. Tidak ada seorang penolong pun bagi orang-orang zalim itu.",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 72",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q47_9": {
+   "judul": "Mereka membenci apa yang Allah turunkan, maka amalnya terhapus",
+   "arab": "ذٰلِكَ بِاَنَّهُمْ كَرِهُوْا مَآ اَنْزَلَ اللّٰهُ فَاَحْبَطَ اَعْمَالَهُمْ ",
+   "arti": "Hal itu (terjadi) karena mereka membenci apa yang diturunkan Allah (Al-Qur’an) sehingga Dia menggugurkan amal-amalnya.",
+   "perawi": "",
+   "rujukan": "QS Muhammad [47]: 9",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q9_65": {
+   "judul": "Apakah dengan Allah, ayat-Nya, dan Rasul-Nya kalian berolok-olok",
+   "arab": "وَلَىِٕنْ سَاَلْتَهُمْ لَيَقُوْلُنَّ اِنَّمَا كُنَّا نَخُوْضُ وَنَلْعَبُۗ  قُلْ اَبِاللّٰهِ وَاٰيٰتِهٖ وَرَسُوْلِهٖ كُنْتُمْ تَسْتَهْزِءُوْنَ  (65) لَا تَعْتَذِرُوْا قَدْ كَفَرْتُمْ بَعْدَ اِيْمَانِكُمْ ۗ اِنْ نَّعْفُ عَنْ طَاۤىِٕفَةٍ مِّنْكُمْ نُعَذِّبْ طَاۤىِٕفَةً ۢ بِاَنَّهُمْ كَانُوْا مُجْرِمِيْنَ ࣖ (66)",
+   "arti": "(65) Sesungguhnya jika kamu tanyakan kepada mereka, mereka pasti akan menjawab, “Sesungguhnya kami hanya bersenda gurau dan bermain-main saja.” Katakanlah, “Apakah terhadap Allah, ayat-ayat-Nya, dan Rasul-Nya kamu selalu berolok-olok?” (66) Tidak perlu kamu membuat-buat alasan karena kamu telah kufur sesudah beriman. Jika Kami memaafkan sebagian dari kamu (karena telah bertobat), niscaya Kami akan mengazab golongan (yang lain), karena sesungguhnya mereka adalah orang-orang yang berbuat dosa.",
+   "perawi": "",
+   "rujukan": "QS At-Taubah [9]: 65–66",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_102": {
+   "judul": "Sihir: janganlah engkau kafir",
+   "arab": "وَاتَّبَعُوْا مَا تَتْلُوا الشَّيٰطِيْنُ عَلٰى مُلْكِ سُلَيْمٰنَ ۚ وَمَا كَفَرَ سُلَيْمٰنُ وَلٰكِنَّ الشَّيٰطِيْنَ كَفَرُوْا يُعَلِّمُوْنَ النَّاسَ السِّحْرَ وَمَآ اُنْزِلَ عَلَى الْمَلَكَيْنِ بِبَابِلَ هَارُوْتَ وَمَارُوْتَ ۗ وَمَا يُعَلِّمٰنِ مِنْ اَحَدٍ حَتّٰى يَقُوْلَآ اِنَّمَا نَحْنُ فِتْنَةٌ فَلَا تَكْفُرْ ۗ فَيَتَعَلَّمُوْنَ مِنْهُمَا مَا يُفَرِّقُوْنَ بِهٖ بَيْنَ الْمَرْءِ وَزَوْجِهٖ ۗ وَمَا هُمْ بِضَاۤرِّيْنَ بِهٖ مِنْ اَحَدٍ اِلَّا بِاِذْنِ اللّٰهِ ۗ وَيَتَعَلَّمُوْنَ مَا يَضُرُّهُمْ وَلَا يَنْفَعُهُمْ ۗ وَلَقَدْ عَلِمُوْا لَمَنِ اشْتَرٰىهُ مَا لَهٗ فِى الْاٰخِرَةِ مِنْ خَلَاقٍ ۗ وَلَبِئْسَ مَاشَرَوْا بِهٖٓ اَنْفُسَهُمْ ۗ  لَوْ كَانُوْا يَعْلَمُوْنَ ",
+   "arti": "Mereka mengikuti apa yang dibaca oleh setan-setan pada masa Kerajaan Sulaiman. Sulaiman itu tidak kufur, tetapi setan-setan itulah yang kufur. Mereka mengajarkan sihir kepada manusia dan apa yang diturunkan kepada dua malaikat di negeri Babilonia, yaitu Harut dan Marut. Padahal, keduanya tidak mengajarkan sesuatu kepada seseorang sebelum mengatakan, “Sesungguhnya kami hanyalah fitnah (cobaan bagimu) oleh sebab itu janganlah kufur!” Maka, mereka mempelajari dari keduanya (malaikat itu) apa yang (dapat) memisahkan antara seorang (suami) dan istrinya. Mereka tidak akan dapat mencelakakan seseorang dengan (sihir)-nya, kecuali dengan izin Allah. Mereka mempelajari sesuatu yang mencelakakan dan tidak memberi manfaat kepada mereka. Sungguh, mereka benar-benar sudah mengetahui bahwa siapa yang membeli (menggunakan sihir) itu niscaya tidak akan mendapat keuntungan di akhirat. Sungguh, buruk sekali perbuatan mereka yang menjual dirinya dengan sihir jika mereka mengetahui(-nya).",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 102",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_51": {
+   "judul": "Siapa menjadikan mereka pemimpin, ia termasuk golongan mereka",
+   "arab": "۞ يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تَتَّخِذُوا الْيَهُوْدَ وَالنَّصٰرٰٓى اَوْلِيَاۤءَ ۘ بَعْضُهُمْ اَوْلِيَاۤءُ بَعْضٍۗ وَمَنْ يَّتَوَلَّهُمْ مِّنْكُمْ فَاِنَّهٗ مِنْهُمْ ۗ اِنَّ اللّٰهَ لَا يَهْدِى الْقَوْمَ الظّٰلِمِيْنَ",
+   "arti": "Wahai orang-orang yang beriman, janganlah kamu menjadikan orang Yahudi dan Nasrani sebagai teman setia(-mu). Sebagian mereka menjadi teman setia bagi sebagian yang lain. Siapa di antara kamu yang menjadikan mereka teman setia, maka sesungguhnya dia termasuk golongan mereka. Sesungguhnya Allah tidak memberi petunjuk kepada kaum yang zalim.",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 51",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_85": {
+   "judul": "Siapa mencari agama selain Islam, tidak diterima",
+   "arab": "وَمَنْ يَّبْتَغِ غَيْرَ الْاِسْلَامِ دِيْنًا فَلَنْ يُّقْبَلَ مِنْهُۚ وَهُوَ فِى الْاٰخِرَةِ مِنَ الْخٰسِرِيْنَ",
+   "arti": "Siapa yang mencari agama selain Islam, sekali-kali (agamanya) tidak akan diterima darinya dan di akhirat dia termasuk orang-orang yang rugi.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 85",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q32_22": {
+   "judul": "Siapa yang lebih zalim dari orang yang berpaling dari ayat-ayat-Nya",
+   "arab": "وَمَنْ اَظْلَمُ مِمَّنْ ذُكِّرَ بِاٰيٰتِ رَبِّهٖ ثُمَّ اَعْرَضَ عَنْهَا ۗاِنَّا مِنَ الْمُجْرِمِيْنَ مُنْتَقِمُوْنَ ࣖ",
+   "arti": "Siapakah yang lebih zalim daripada orang yang telah diperingatkan dengan ayat-ayat Tuhannya, kemudian dia berpaling darinya? Sesungguhnya Kami akan memberikan balasan kepada para pendosa.",
+   "perawi": "",
+   "rujukan": "QS As-Sajdah [32]: 22",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_165": {
+   "judul": "Orang beriman sangat besar cintanya kepada Allah",
+   "arab": "وَمِنَ النَّاسِ مَنْ يَّتَّخِذُ مِنْ دُوْنِ اللّٰهِ اَنْدَادًا يُّحِبُّوْنَهُمْ كَحُبِّ اللّٰهِ ۗ وَالَّذِيْنَ اٰمَنُوْٓا اَشَدُّ حُبًّا لِّلّٰهِ ۙوَلَوْ يَرَى الَّذِيْنَ ظَلَمُوْٓا اِذْ يَرَوْنَ الْعَذَابَۙ اَنَّ الْقُوَّةَ لِلّٰهِ جَمِيْعًا ۙوَّاَنَّ اللّٰهَ شَدِيْدُ الْعَذَابِ ",
+   "arti": "Di antara manusia ada yang menjadikan (sesuatu) selain Allah sebagai tandingan-tandingan (bagi-Nya) yang mereka cintai seperti mencintai Allah. Adapun orang-orang yang beriman sangat kuat cinta mereka kepada Allah. Sekiranya orang-orang yang berbuat zalim itu melihat, ketika mereka melihat azab (pada hari Kiamat), bahwa kekuatan itu semuanya milik Allah dan bahwa Allah sangat keras azab-Nya, (niscaya mereka menyesal).",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 165",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q31_22": {
+   "judul": "Siapa menyerahkan dirinya kepada Allah, ia berpegang pada tali yang kokoh",
+   "arab": "۞ وَمَنْ يُّسْلِمْ وَجْهَهٗٓ اِلَى اللّٰهِ وَهُوَ مُحْسِنٌ فَقَدِ اسْتَمْسَكَ بِالْعُرْوَةِ الْوُثْقٰىۗ وَاِلَى اللّٰهِ عَاقِبَةُ الْاُمُوْرِ",
+   "arti": "Siapa yang berserah diri kepada Allah dan dia seorang muhsin, maka sungguh dia telah berpegang teguh pada buhul (tali) yang kukuh. Hanya kepada Allah kesudahan segala urusan.",
+   "perawi": "",
+   "rujukan": "QS Luqman [31]: 22",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q37_35": {
+   "judul": "Mereka menyombongkan diri ketika diseru La ilaha illallah",
+   "arab": "اِنَّهُمْ كَانُوْٓا اِذَا قِيْلَ لَهُمْ لَآ اِلٰهَ اِلَّا اللّٰهُ يَسْتَكْبِرُوْنَ ۙ (35) وَيَقُوْلُوْنَ اَىِٕنَّا لَتَارِكُوْٓا اٰلِهَتِنَا لِشَاعِرٍ مَّجْنُوْنٍ ۗ  (36)",
+   "arti": "(35) Sesungguhnya dahulu apabila dikatakan kepada mereka, “Lā ilāha illallāh” (Tidak ada tuhan selain Allah), mereka menyombongkan diri. (36) Mereka berkata, “Apakah kami harus meninggalkan sesembahan kami karena seorang penyair gila?”",
+   "perawi": "",
+   "rujukan": "QS As-Saffat [37]: 35–36",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q42_11": {
+   "judul": "Tidak ada sesuatu pun yang serupa dengan-Nya",
+   "arab": "فَاطِرُ السَّمٰوٰتِ وَالْاَرْضِۗ جَعَلَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا وَّمِنَ الْاَنْعَامِ اَزْوَاجًاۚ يَذْرَؤُكُمْ فِيْهِۗ  لَيْسَ كَمِثْلِهٖ شَيْءٌ ۚوَهُوَ السَّمِيْعُ الْبَصِيْرُ ",
+   "arti": "(Allah) Pencipta langit dan bumi. Dia menjadikan bagimu pasangan-pasangan dari jenismu sendiri dan (menjadikan pula) dari jenis hewan ternak pasangan-pasangan(-nya). Dia menjadikanmu berkembang biak dengan jalan itu. Tidak ada sesuatu pun yang serupa dengan-Nya. Dia Maha Mendengar lagi Maha Melihat.",
+   "perawi": "",
+   "rujukan": "QS Asy-Syura [42]: 11",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q7_180": {
+   "judul": "Allah memiliki Asmaul Husna",
+   "arab": "وَلِلّٰهِ الْاَسْمَاۤءُ الْحُسْنٰى فَادْعُوْهُ بِهَاۖ وَذَرُوا الَّذِيْنَ يُلْحِدُوْنَ فِيْٓ اَسْمَاۤىِٕهٖۗ سَيُجْزَوْنَ مَا كَانُوْا يَعْمَلُوْنَ ۖ",
+   "arti": "Allah memiliki Asmaulhusna (nama-nama yang terbaik). Maka, bermohonlah kepada-Nya dengan menyebut (Asmaulhusna) itu dan tinggalkanlah orang-orang yang menyalahartikan nama-nama-Nya. Mereka kelak akan mendapat balasan atas apa yang telah mereka kerjakan.",
+   "perawi": "",
+   "rujukan": "QS Al-A'raf [7]: 180",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q112_1": {
+   "judul": "Surat Al-Ikhlas: Allah Maha Esa",
+   "arab": "قُلْ هُوَ اللّٰهُ اَحَدٌۚ (1) اَللّٰهُ الصَّمَدُۚ (2) لَمْ يَلِدْ وَلَمْ يُوْلَدْۙ (3) وَلَمْ يَكُنْ لَّهٗ كُفُوًا اَحَدٌ ࣖ (4)",
+   "arti": "(1) Katakanlah (Nabi Muhammad), “Dialah Allah Yang Maha Esa. (2) Allah tempat meminta segala sesuatu. (3) Dia tidak beranak dan tidak pula diperanakkan (4) serta tidak ada sesuatu pun yang setara dengan-Nya.”",
+   "perawi": "",
+   "rujukan": "QS Al-Ikhlas [112]: 1–4",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q39_65": {
+   "judul": "Jika berbuat syirik, terhapus amalmu",
+   "arab": "وَلَقَدْ اُوْحِيَ اِلَيْكَ وَاِلَى الَّذِيْنَ مِنْ قَبْلِكَۚ  لَىِٕنْ اَشْرَكْتَ لَيَحْبَطَنَّ عَمَلُكَ وَلَتَكُوْنَنَّ مِنَ الْخٰسِرِيْنَ",
+   "arti": "Sungguh, benar-benar telah diwahyukan kepadamu dan kepada orang-orang (para nabi) sebelummu, “Sungguh, jika engkau mempersekutukan (Allah), niscaya akan gugurlah amalmu dan tentulah engkau termasuk orang-orang yang rugi.",
+   "perawi": "",
+   "rujukan": "QS Az-Zumar [39]: 65",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q16_106": {
+   "judul": "Kecuali yang dipaksa sedangkan hatinya tenang dalam iman",
+   "arab": "مَنْ كَفَرَ بِاللّٰهِ مِنْۢ بَعْدِ اِيْمَانِهٖٓ اِلَّا مَنْ اُكْرِهَ وَقَلْبُهٗ مُطْمَىِٕنٌّۢ بِالْاِيْمَانِ وَلٰكِنْ مَّنْ شَرَحَ بِالْكُفْرِ صَدْرًا فَعَلَيْهِمْ غَضَبٌ مِّنَ اللّٰهِ ۗوَلَهُمْ عَذَابٌ عَظِيْمٌ ",
+   "arti": "Siapa yang kufur kepada Allah setelah beriman (dia mendapat kemurkaan Allah), kecuali orang yang dipaksa (mengucapkan kalimat kekufuran), sedangkan hatinya tetap tenang dengan keimanannya (dia tidak berdosa). Akan tetapi, siapa yang berlapang dada untuk (menerima) kekufuran, niscaya kemurkaan Allah menimpanya dan bagi mereka ada azab yang besar.",
+   "perawi": "",
+   "rujukan": "QS An-Nahl [16]: 106",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q33_5": {
+   "judul": "Tidak ada dosa atas kekeliruan yang tidak disengaja",
+   "arab": "اُدْعُوْهُمْ لِاٰبَاۤىِٕهِمْ هُوَ اَقْسَطُ عِنْدَ اللّٰهِ ۚ فَاِنْ لَّمْ تَعْلَمُوْٓا اٰبَاۤءَهُمْ فَاِخْوَانُكُمْ فِى الدِّيْنِ وَمَوَالِيْكُمْ ۗوَلَيْسَ عَلَيْكُمْ جُنَاحٌ فِيْمَآ اَخْطَأْتُمْ بِهٖ وَلٰكِنْ مَّا تَعَمَّدَتْ قُلُوْبُكُمْ ۗوَكَانَ اللّٰهُ غَفُوْرًا رَّحِيْمًا",
+   "arti": "Panggillah mereka (anak angkat itu) dengan (memakai) nama bapak mereka. Itulah yang adil di sisi Allah. Jika kamu tidak mengetahui bapak mereka, (panggillah mereka sebagai) saudara-saudaramu seagama dan maula-maulamu. Tidak ada dosa atasmu jika kamu khilaf tentang itu, tetapi (yang ada dosanya) apa yang disengaja oleh hatimu. Allah Maha Pengampun lagi Maha Penyayang.",
+   "perawi": "",
+   "rujukan": "QS Al-Ahzab [33]: 5",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q17_15": {
+   "judul": "Kami tidak mengazab sebelum mengutus rasul",
+   "arab": "مَنِ اهْتَدٰى فَاِنَّمَا يَهْتَدِيْ لِنَفْسِهٖۚ وَمَنْ ضَلَّ فَاِنَّمَا يَضِلُّ عَلَيْهَاۗ وَلَا تَزِرُ وَازِرَةٌ وِّزْرَ اُخْرٰىۗ وَمَا كُنَّا مُعَذِّبِيْنَ حَتّٰى نَبْعَثَ رَسُوْلًا",
+   "arti": "Siapa yang mendapat petunjuk, sesungguhnya ia mendapat petunjuk itu hanya untuk dirinya. Siapa yang tersesat, sesungguhnya (akibat) kesesatannya itu hanya akan menimpa dirinya. Seorang yang berdosa tidak akan memikul dosa orang lain. Kami tidak akan menyiksa (seseorang) hingga Kami mengutus seorang rasul.",
+   "perawi": "",
+   "rujukan": "QS Al-Isra' [17]: 15",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q47_2": {
+   "judul": "Beriman kepada apa yang diturunkan kepada Muhammad",
+   "arab": "وَالَّذِيْنَ اٰمَنُوْا وَعَمِلُوا الصّٰلِحٰتِ وَاٰمَنُوْا بِمَا نُزِّلَ عَلٰى مُحَمَّدٍ وَّهُوَ الْحَقُّ مِنْ رَّبِّهِمْ ۚ كَفَّرَ عَنْهُمْ سَيِّاٰتِهِمْ وَاَصْلَحَ بَالَهُمْ ",
+   "arti": "Orang-orang yang beriman, beramal saleh, dan beriman pada apa yang diturunkan kepada (Nabi) Muhammad bahwa ia merupakan kebenaran dari Tuhan mereka, Allah menghapuskan kesalahan-kesalahan mereka dan memperbaiki keadaannya.",
+   "perawi": "",
+   "rujukan": "QS Muhammad [47]: 2",
+   "derajat": "Ayat Al-Qur'an"
+  }
+ },
+ "bab": [
+  {
+   "id": "empat-masalah",
+   "kitab": "tsalatsah",
+   "ikon": "📚",
+   "judul": "Empat Masalah Wajib: Ilmu, Amal, Dakwah, Sabar",
+   "ringkas": "Pembuka kitab: setiap muslim wajib mempelajari empat masalah — ilmu, mengamalkannya, mendakwahkannya, dan sabar atas gangguan di dalamnya — berdalil surat Al-'Ashr.",
+   "matan": [
+    {
+     "arab": "اعْلمْ رَحِمَكَ اللهُ أنه يجب علينا تعلم أربع مسائل. (الأُولَى) الْعِلْمُ وَهُوَ مَعْرِفَةُ اللهِ، وَمَعْرِفَةُ نَبِيِّهِ، ومعرفة دين الإسلام بالأدلة. (الثانية) العمل به. (الثالثة) الدعوة إليه. (الرَّابِعَةُ) الصَّبْرُ عَلَى الأَذَى فِيهِ",
+     "arti": "Ketahuilah — semoga Allah merahmatimu — bahwa wajib atas kita mempelajari empat masalah. Pertama: ilmu, yaitu mengenal Allah, mengenal Nabi-Nya, dan mengenal agama Islam dengan dalil-dalilnya. Kedua: mengamalkannya. Ketiga: mendakwahkannya. Keempat: bersabar atas gangguan di dalamnya."
+    },
+    {
+     "arab": "قال الشافعي رحمه الله تَعَالَى: لَوْ مَا أَنْزَلَ اللهُ حُجَّةً عَلَى خَلْقِهِ إِلا هَذِهِ السُّورَةَ لَكَفَتْهُمْ. وَقَالَ البُخَارِيُّ رحمه الله تعالى: بَابُ العِلْمُ قَبْلَ القَوْلِ وَالْعَمَلِ، وَالدَّلِيلُ قَوْلُهُ تَعَالَى: {فَاعْلَمْ أَنَّهُ لَا إِلَهَ إِلَّا اللَّهُ وَاسْتَغْفِرْ لِذَنْبِكَ} فَبَدَأَ بِالْعِلْمِ قَبْلَ القَوْلِ وَالعَمَلِ",
+     "arti": "Asy-Syafi'i rahimahullah berkata: Seandainya Allah tidak menurunkan hujjah atas makhluk-Nya selain surat ini (Al-'Ashr), niscaya sudah mencukupi mereka. Al-Bukhari rahimahullah berkata: Bab ilmu sebelum ucapan dan amalan. Dalilnya firman Allah: 'Ketahuilah bahwa tidak ada sesembahan yang berhak disembah selain Allah, dan mohonlah ampun atas dosamu.' Allah memulai dengan ilmu sebelum ucapan dan amalan."
+    }
+   ],
+   "poin": [
+    "Ilmu yang dimaksud adalah ilmu syar'i yang fardhu 'ain: mengenal Allah, Nabi-Nya, dan Islam — tiga hal yang akan ditanyakan di kubur.",
+    "Ilmu didahulukan karena amal tanpa ilmu tertolak atau menyimpang; Allah memerintahkan 'ketahuilah' sebelum 'mohonlah ampun' (QS Muhammad: 19).",
+    "Ilmu tanpa amal berbahaya: orang yang menyuruh kebaikan tetapi tidak melakukannya diazab di neraka (Bukhari 3267). Nabi ﷺ berlindung dari ilmu yang tidak bermanfaat (Muslim 2722).",
+    "Dakwah dengan ilmu (bashirah): mengetahui hukum syariat, keadaan yang didakwahi, dan cara yang tepat (QS Yusuf: 108). Satu orang mendapat hidayah lewat kita lebih baik dari unta merah (Bukhari 2942).",
+    "Sabar tiga macam: sabar dalam ketaatan, sabar menjauhi maksiat, dan sabar atas takdir yang menyakitkan.",
+    "Semua manusia merugi kecuali yang memenuhi empat sifat dalam surat Al-'Ashr."
+   ],
+   "dalil": [
+    "q103_1",
+    "q47_19",
+    "q12_108",
+    "b3267",
+    "m2722",
+    "b2942"
+   ]
+  },
+  {
+   "id": "tiga-masalah",
+   "kitab": "tsalatsah",
+   "ikon": "🧭",
+   "judul": "Tiga Masalah: Tujuan Hidup, Larangan Syirik, Wala' & Bara'",
+   "ringkas": "Allah menciptakan kita tidak sia-sia dan mengutus Rasul; Allah tidak ridha disekutukan dengan siapa pun; dan seorang muwahhid tidak boleh mencintai penentang Allah dan Rasul-Nya.",
+   "matan": [
+    {
+     "arab": "(اعْلَمْ) رَحِمَكَ اللهُ أَنَّه يَجِبُ عَلَى كُلِّ مُسْلِمٍ وَمُسْلِمَةٍ تَعَلُّمُ هَذِهِ الثَّلاثِ مَسَائِل والْعَمَلُ بِهِنَّ. (الأُولَى) أَنَّ اللهَ خَلَقَنَا وَرَزَقَنَا وَلَمْ يَتْرُكْنَا هَمَلا بَلْ أَرْسَلَ إِلَيْنَا رَسُولاً فَمَنْ أَطَاعَهُ دَخَلَ الجَنَّةَ وَمَنْ عَصَاهُ دَخَلَ النَّارَ",
+     "arti": "Ketahuilah — semoga Allah merahmatimu — bahwa wajib atas setiap muslim dan muslimah mempelajari tiga masalah ini dan mengamalkannya. Pertama: Allah menciptakan kita, memberi rezeki, dan tidak membiarkan kita begitu saja, bahkan Dia mengutus kepada kita seorang Rasul. Siapa yang menaatinya masuk surga, dan siapa yang mendurhakainya masuk neraka."
+    },
+    {
+     "arab": "(الثَّانِيَةُ) أَنَّ الله لا يَرْضَى أَنْ يُشْرَكَ معه في عبادته أحد لا مَلَكٌ مُقَرَّبٌ وَلا نَبِيٌّ مُرْسَلٌ",
+     "arti": "Kedua: Allah tidak ridha disekutukan dalam ibadah kepada-Nya dengan siapa pun, tidak dengan malaikat yang didekatkan, tidak pula dengan nabi yang diutus."
+    },
+    {
+     "arab": "(الثَّالِثَةُ) أَنَّ مَنْ أَطَاعَ الرَّسُولَ وَوَحَّدَ اللهَ لا يجوز له موالاة من حاد الله وَرَسُولَهُ وَلَوْ كَانَ أَقْرَبَ قَرِيبٍ",
+     "arti": "Ketiga: siapa yang menaati Rasul dan mentauhidkan Allah, tidak boleh baginya berloyalitas (mencintai dan membela agamanya) kepada orang yang menentang Allah dan Rasul-Nya, walaupun ia kerabat terdekat."
+    }
+   ],
+   "poin": [
+    "Manusia tidak diciptakan sia-sia (QS Al-Mu'minun: 115; Al-Qiyamah: 36): ada perintah, larangan, dan balasan.",
+    "Ketaatan kepada Rasul adalah jalan surga: semua umatku masuk surga kecuali yang enggan, yaitu yang mendurhakaiku (Bukhari 7280).",
+    "Jika malaikat dan nabi saja tidak boleh disekutukan dengan Allah, terlebih lagi wali, kuburan, pohon, atau batu.",
+    "Wala' (loyalitas) kepada orang beriman dan bara' (berlepas diri) dari kekafiran adalah konsekuensi tauhid. Ini tidak menghalangi berbuat baik dan adil kepada non-muslim yang tidak memerangi (QS Al-Mumtahanah: 8), berbakti kepada orang tua yang kafir, dan bermuamalah dengan mereka.",
+    "Yang terlarang adalah mencintai agama mereka, membela kekafiran, atau memusuhi kaum muslimin bersama mereka."
+   ],
+   "dalil": [
+    "q73_15",
+    "q72_18",
+    "q58_22",
+    "b7280"
+   ]
+  },
+  {
+   "id": "hanifiyyah",
+   "kitab": "tsalatsah",
+   "ikon": "🕋",
+   "judul": "Millah Ibrahim: Tauhid adalah Tujuan Penciptaan",
+   "ringkas": "Agama Ibrahim yang lurus (hanifiyyah) adalah beribadah kepada Allah semata dengan ikhlas. Perintah terbesar adalah tauhid dan larangan terbesar adalah syirik.",
+   "matan": [
+    {
+     "arab": "(اعْلَمْ) أَرْشَدَكَ اللهُ لِطَاعَتِهِ أَنَّ الْحَنِيفِيَّةَ مِلَّةَ إِبْرَاهِيمَ أَنْ تَعْبُدَ اللهَ وَحْدَهُ مُخْلِصًا لَهُ الدِّينَ! وَبِذَلِكَ أَمَرَ اللهُ جَمِيعَ النَّاسِ وَخَلَقَهُمْ لَهَا كَمَا قَالَ تَعَالَى: {وَمَا خَلَقْتُ الْجِنَّ وَالْإِنْسَ إِلَّا لِيَعْبُدُونِ} وَمَعْنَى يَعْبُدُونِ: يُوَحِّدُونِ.",
+     "arti": "Ketahuilah — semoga Allah membimbingmu untuk menaati-Nya — bahwa hanifiyyah, agama Ibrahim, adalah engkau beribadah kepada Allah semata dengan memurnikan agama untuk-Nya. Dengan itulah Allah memerintahkan seluruh manusia dan untuk itulah Dia menciptakan mereka, sebagaimana firman-Nya: 'Tidaklah Aku menciptakan jin dan manusia melainkan agar mereka beribadah kepada-Ku.' Makna 'beribadah kepada-Ku' adalah mentauhidkan-Ku."
+    },
+    {
+     "arab": "وَأَعْظَمُ مَا أَمَرَ اللهُ بِهِ التَّوْحيِدُ، وَهُوَ إِفْرَادُ اللهِ بِالْعِبَادَةِ. وَأَعْظَمُ مَا نَهَى عَنْه الشِّركُ وَهُوَ دَعْوَةُ غَيْرِهِ مَعَهُ وَالدَّلِيلُ قَوْلُهُ تَعَالَى: {وَاعْبُدُوا اللَّهَ وَلَا تُشْرِكُوا بِهِ شَيْئًا}",
+     "arti": "Perintah Allah yang paling agung adalah tauhid, yaitu mengesakan Allah dalam ibadah. Larangan-Nya yang paling besar adalah syirik, yaitu berdoa (beribadah) kepada selain-Nya bersama-Nya. Dalilnya firman Allah: 'Sembahlah Allah dan janganlah kalian menyekutukan-Nya dengan sesuatu pun.'"
+    }
+   ],
+   "poin": [
+    "Tauhid secara istilah: mengesakan Allah dalam hal-hal yang khusus bagi-Nya — rububiyah (penciptaan, kepemilikan, pengaturan), uluhiyah (ibadah), serta asma' wa shifat.",
+    "Syirik: menjadikan bagi Allah tandingan dalam hal yang khusus bagi-Nya. Dosa terbesar adalah menjadikan tandingan bagi Allah padahal Dia yang menciptakanmu (Bukhari 4477).",
+    "Siapa yang mati dalam keadaan berdoa kepada tandingan selain Allah, masuk neraka (Bukhari 4497).",
+    "Kaum musyrikin Quraisy mengakui rububiyah Allah, tetapi itu tidak memasukkan mereka ke dalam Islam karena mereka menyekutukan dalam ibadah (lihat Al-Qawa'id Al-Arba')."
+   ],
+   "dalil": [
+    "q51_56",
+    "q4_36",
+    "q16_36",
+    "b4477",
+    "b4497"
+   ]
+  },
+  {
+   "id": "landasan-1",
+   "kitab": "tsalatsah",
+   "ikon": "☝️",
+   "judul": "Landasan Pertama: Mengenal Allah (Siapa Rabbmu?)",
+   "ringkas": "Rabbku adalah Allah yang memelihara aku dan seluruh alam dengan nikmat-Nya, dan Dialah sesembahanku. Aku mengenal-Nya melalui ayat-ayat dan makhluk-makhluk-Nya.",
+   "matan": [
+    {
+     "arab": "(فَإِذَا قِيلَ لَكَ) : مَا الأُصُولُ الثَّلاثَةُ التِي يَجِبُ عَلَى الإِنْسَانِ مَعْرِفَتُهَا؟ فَقُلْ: مَعْرِفَةُ الْعَبْدِ رَبَّهُ، وَدِينَهُ وَنَبِيَّهُ مُحَمَّدًا صَلَّى اللهُ عَلَيْهِ وسلم.",
+     "arti": "Jika ditanyakan kepadamu: Apa tiga landasan yang wajib diketahui manusia? Jawablah: Seorang hamba mengenal Rabbnya, agamanya, dan Nabinya, Muhammad ﷺ."
+    },
+    {
+     "arab": "(فَإِذَا قِيلَ لَكَ) : مَنْ رَبُّكَ؟ فَقُلْ: رَبِّيَ اللهُ الَّذِي رَبَّانِي وَرَبَّى جَمِيعَ الْعَالَمِينَ بِنِعَمِهِ وَهُوَ مَعْبُودِي لَيْسَ لِي مَعْبُودٌ سِوَاهُ، وَالدَّلِيلُ قَوْلُهُ تَعَالَى: {الْحَمْدُ لِلَّهِ رَبِّ الْعَالَمِينَ} وكل ما سِوَى اللهِ عَالَمٌ وَأَنَا وَاحِدٌ مِنْ ذَلِكَ الْعَالَمِ.",
+     "arti": "Jika ditanyakan kepadamu: Siapa Rabbmu? Jawablah: Rabbku adalah Allah yang telah memeliharaku dan memelihara seluruh alam dengan nikmat-nikmat-Nya. Dialah sesembahanku, tidak ada sesembahan bagiku selain Dia. Dalilnya firman Allah: 'Segala puji bagi Allah, Rabb semesta alam.' Segala sesuatu selain Allah adalah alam, dan aku salah satu bagian dari alam itu."
+    },
+    {
+     "arab": "(فَإِذَا قِيلَ لَكَ) : بِمَ عَرَفْتَ رَبَّكَ؟ فَقُلْ: بِآيَاتِهِ وَمَخْلُوقَاتِهِ وَمِنْ آيَاتِهِ اللَّيْلُ وَالنَّهَارُ وَالشَّمْسُ وَالْقَمَرُ وَمِنْ مَخْلُوقَاتِهِ السَّمَاوَاتُ السَّبْعُ وَالأَرَضُونَ السَّبْعُ وَمَنْ فِيهِنَّ وَمَا بَيْنَهُمَا",
+     "arti": "Jika ditanyakan kepadamu: Dengan apa engkau mengenal Rabbmu? Jawablah: Dengan ayat-ayat (tanda-tanda) dan makhluk-makhluk-Nya. Di antara tanda-tanda-Nya adalah malam, siang, matahari, dan bulan. Di antara makhluk-Nya adalah tujuh langit, tujuh bumi, siapa yang ada di dalamnya, dan apa yang ada di antara keduanya."
+    },
+    {
+     "arab": "وَالرَّبُ هُوَ الْمَعْبُودُ ... قَالَ ابْنُ كَثِيرٍ رَحِمَهُ اللهُ تَعَالَى: الخَالِقُ لهذه الأشياء هو المستحق للعبادة.",
+     "arti": "Rabb itulah yang (berhak) disembah... Ibnu Katsir rahimahullah berkata: Yang menciptakan semua ini, Dialah yang berhak diibadahi."
+    }
+   ],
+   "poin": [
+    "Ar-Rabb: Pencipta, Pemilik, Pengatur, dan Pemberi nikmat. Pengakuan rububiyah mengharuskan pengesaan dalam ibadah (uluhiyah).",
+    "Ayat Allah ada dua: ayat kauniyah (alam semesta) dan ayat syar'iyyah (wahyu). Dengan merenungkan keduanya seseorang mengenal Rabbnya.",
+    "QS Fushshilat 37 sekaligus membantah penyembah matahari dan bulan: sujudlah kepada Allah yang menciptakannya.",
+    "Pengakuan bahwa Allah Pencipta saja belum cukup tanpa mengesakan-Nya dalam ibadah — QS Al-Baqarah 21–22: 'janganlah kalian mengadakan tandingan-tandingan bagi Allah padahal kalian mengetahui'."
+   ],
+   "dalil": [
+    "q1_2",
+    "q41_37",
+    "q7_54",
+    "q2_21",
+    "q42_11",
+    "q7_180",
+    "q112_1"
+   ]
+  },
+  {
+   "id": "macam-ibadah",
+   "kitab": "tsalatsah",
+   "ikon": "🤲",
+   "judul": "Macam-Macam Ibadah: Semuanya Hanya untuk Allah",
+   "ringkas": "Doa, takut, harap, tawakal, raghbah, rahbah, khusyu', khasyyah, inabah, isti'anah, isti'adzah, istighatsah, menyembelih, nadzar — semuanya milik Allah. Memalingkan satu saja kepada selain-Nya adalah syirik.",
+   "matan": [
+    {
+     "arab": "(وَأَنْوَاعُ الْعِبَادَةِ) الَّتِي أَمَرَ اللهُ بِهَا مِثْلُ الإِسْلامِ وَالإِيمَانِ، وَالإِحْسَانِ، وَمِنْهُ الدُّعَاءُ وَالْخَوْفُ وَالرَّجَاءُ وَالتَّوَكُّلُ وَالرَّغْبَةُ، وَالرَّهْبَةُ، وَالْخُشُوعُ، وَالْخَشْيَةُ، وَالإِنَابَةُ، وَالاسْتِعَانَةُ، والاستعاذة، والاستغاثة، والذبح، والنذر، وغير ذلك من الْعِبَادَةِ الَّتِي أَمَرَ اللهُ بِهَا (كُلُّهَا للهِ)",
+     "arti": "Macam-macam ibadah yang Allah perintahkan seperti Islam, iman, dan ihsan; di antaranya doa, takut (khauf), harap (raja'), tawakal, raghbah (penuh harap), rahbah (cemas), khusyu', khasyyah (takut disertai ilmu), inabah (kembali kepada Allah), isti'anah (meminta pertolongan), isti'adzah (meminta perlindungan), istighatsah (meminta pertolongan saat genting), menyembelih, nadzar, dan ibadah lain yang Allah perintahkan — semuanya hanya untuk Allah."
+    },
+    {
+     "arab": "فَمَنْ صَرَفَ مِنْهَا شَيْئًا لِغَيْرِ اللهِ فَهُوَ مُشْرِكٌ كَافِرٌ، وَالدَّلِيلُ قَوْلُهُ تَعَالَى: {وَمَنْ يَدْعُ مَعَ اللَّهِ إِلَهًا آخَرَ لَا بُرْهَانَ لَهُ بِهِ فَإِنَّمَا حِسَابُهُ عِنْدَ رَبِّهِ إِنَّهُ لَا يُفْلِحُ الْكَافِرُونَ}",
+     "arti": "Siapa yang memalingkan sedikit saja darinya kepada selain Allah, ia musyrik lagi kafir. Dalilnya firman Allah: 'Siapa yang menyeru sesembahan lain bersama Allah, padahal tidak ada bukti baginya tentang itu, maka perhitungannya di sisi Rabbnya. Sesungguhnya orang-orang kafir itu tidak beruntung.'"
+    }
+   ],
+   "poin": [
+    "Definisi ibadah (Ibnu Taimiyyah): nama yang mencakup segala yang Allah cintai dan ridhai berupa ucapan dan perbuatan, yang batin maupun yang lahir.",
+    "Rincian dalil setiap jenis ibadah ada di layar 'Tabel Macam Ibadah'.",
+    "Matan menukil 'Doa adalah otak ibadah' (Tirmidzi 3371) yang sanadnya lemah; yang shahih: 'Doa itulah ibadah' (Abu Dawud 1479).",
+    "Meminta kepada makhluk yang hidup, hadir, dan mampu (misalnya minta tolong mengangkat barang) bukan syirik. Yang syirik adalah meminta kepada makhluk sesuatu yang hanya mampu dilakukan Allah, atau kepada mayit dan yang ghaib.",
+    "Takut yang bernilai ibadah adalah takut yang disertai pengagungan dan ketundukan (khauf as-sirr). Takut alami kepada binatang buas dan semisalnya bukan syirik.",
+    "Menyembelih untuk jin, kuburan, atau sesajen termasuk syirik besar dan dilaknat (Muslim 1978)."
+   ],
+   "dalil": [
+    "q72_18",
+    "q23_117",
+    "q40_60",
+    "d1479",
+    "t3371",
+    "q3_175",
+    "q18_110",
+    "q5_23",
+    "q65_3",
+    "q21_90",
+    "q2_150",
+    "q39_54",
+    "q1_5",
+    "t2516",
+    "q114_1",
+    "q113_1",
+    "q8_9",
+    "q6_162",
+    "m1978",
+    "q76_7"
+   ]
+  },
+  {
+   "id": "landasan-2-islam",
+   "kitab": "tsalatsah",
+   "ikon": "🕌",
+   "judul": "Landasan Kedua: Islam dan Makna Dua Kalimat Syahadat",
+   "ringkas": "Islam adalah berserah diri kepada Allah dengan tauhid, tunduk dengan ketaatan, dan berlepas diri dari syirik. Rukunnya lima, yang pertama dua kalimat syahadat.",
+   "matan": [
+    {
+     "arab": "الأَصْلُ الثَّانِي مَعْرِفَةُ دِينِ الإِسْلامِ بِالأَدِلَّةِ وَهُوَ الاستسلام لله بالتوحيد، والانقياد له بالطاعة، والخلوص من الشرك. وهو ثلاث مراتب: (الإسلام) و (الإيمان) و (الإحسان) ، وكل مرتبة لها أركان.",
+     "arti": "Landasan kedua: mengenal agama Islam dengan dalil-dalilnya. Islam adalah berserah diri kepada Allah dengan tauhid, tunduk kepada-Nya dengan ketaatan, dan berlepas diri dari syirik. Ia memiliki tiga tingkatan: Islam, iman, dan ihsan; setiap tingkatan memiliki rukun-rukun."
+    },
+    {
+     "arab": "فَأَرْكَانُ الإِسْلامِ (خَمْسَةٌ) شَهَادَةُ أَن لا اله إلا الله وأن محمدا رسول الله و (إقام الصلاة) و (إيتاء الزكاة) و (صوم رمضان) و (حج بَيْتِ اللهِ الْحَرَامِ)",
+     "arti": "Rukun Islam ada lima: persaksian bahwa tidak ada sesembahan yang berhak disembah selain Allah dan Muhammad adalah utusan Allah, menegakkan shalat, menunaikan zakat, puasa Ramadhan, dan haji ke Baitullah Al-Haram."
+    },
+    {
+     "arab": "ومعناها لا معبود بحق إلا الله وحده، و (لا اله) نَافِيًا جَمِيعَ مَا يُعْبَدُ مِنْ دُونِ اللهِ، (إِلا اللهُ) مُثْبِتًا الْعِبَادَةَ للهِ وَحْدَهُ لا شَرِيكَ لَهُ فِي عِبَادَتِهِ كَمَا أَنَّهُ لَيْسَ لَهُ شَرِيكٌ فِي مُلْكِهِ.",
+     "arti": "Maknanya: tidak ada sesembahan yang berhak disembah selain Allah semata. 'La ilaha' menafikan semua yang disembah selain Allah; 'illallah' menetapkan ibadah hanya untuk Allah semata, tidak ada sekutu bagi-Nya dalam ibadah sebagaimana tidak ada sekutu bagi-Nya dalam kerajaan-Nya."
+    },
+    {
+     "arab": "وَمَعْنَى شَهَادَة أَنَّ مُحَمَّدًا رَسُولُ اللهِ: طَاعَتُهُ فِيمَا أَمَرَ، وَتَصْدِيقُهُ فِيمَا أَخْبَرَ، واجْتِنَابُ مَا عنه نهى وزجر، وأن لا يُعْبَدَ اللهُ إِلا بِمَا شَرَعَ.",
+     "arti": "Makna persaksian bahwa Muhammad adalah utusan Allah: menaatinya dalam apa yang ia perintahkan, membenarkannya dalam apa yang ia kabarkan, menjauhi apa yang ia larang dan cegah, dan tidak beribadah kepada Allah kecuali dengan apa yang ia syariatkan."
+    }
+   ],
+   "poin": [
+    "La ilaha illallah punya dua rukun: an-nafyu (meniadakan semua sesembahan selain Allah) dan al-itsbat (menetapkan ibadah hanya untuk Allah). Inilah makna berlepas diri Ibrahim dari sesembahan kaumnya (QS Az-Zukhruf 26–28).",
+    "Menafsirkan La ilaha illallah hanya dengan 'tidak ada pencipta selain Allah' tidak cukup, karena kaum musyrikin pun mengakuinya.",
+    "Empat konsekuensi Muhammad Rasulullah: taat perintahnya, membenarkan beritanya, menjauhi larangannya, dan beribadah hanya dengan syariatnya — siapa yang mengada-adakan dalam agama, amalnya tertolak (Muslim 1718).",
+    "Beliau hamba yang tidak boleh disembah dan rasul yang tidak boleh didustakan; jangan berlebihan memujinya (Bukhari 3445).",
+    "Dalil rukun Islam lainnya: shalat dan zakat (QS Al-Bayyinah 5), puasa (QS Al-Baqarah 183), haji (QS Ali 'Imran 97) — rinciannya ada di menu Shalat, Zakat, Puasa, dan Haji."
+   ],
+   "dalil": [
+    "b8",
+    "q3_18",
+    "q43_26",
+    "q3_64",
+    "q9_128",
+    "q98_5",
+    "q2_183",
+    "q3_97",
+    "q47_2",
+    "m1718",
+    "b3445"
+   ]
+  },
+  {
+   "id": "landasan-2-iman",
+   "kitab": "tsalatsah",
+   "ikon": "💚",
+   "judul": "Tingkatan Iman: Enam Rukun dan Cabang-Cabangnya",
+   "ringkas": "Iman lebih dari tujuh puluh cabang; tertinggi La ilaha illallah, terendah menyingkirkan gangguan dari jalan, dan malu termasuk iman. Rukunnya enam.",
+   "matan": [
+    {
+     "arab": "الْمَرْتَبَةُ الثَّانِيَةُ الإِيمَانُ: وَهُوَ بِضْعٌ وَسَبْعُونَ شُعْبَةً. فَأَعْلاهَا قَوْلُ لا اله إِلا اللهُ وَأَدْنَاهَا إِمَاطَةُ الأَذَى عَنِ الطَّرِيقِ وَالْحَيَاءُ شُعْبَةٌ مِنْ الإيمان. وأركانه ستة: أَنْ تُؤْمِنَ بِاللهِ وَمَلائِكَتِهِ وَكُتُبِهِ وَرُسُلِهِ وَالْيَوْمِ الآخر وبالقدر خَيْرِهِ وَشَرِّهِ.",
+     "arti": "Tingkatan kedua: iman. Iman itu tujuh puluh sekian cabang; yang tertinggi ucapan La ilaha illallah, yang terendah menyingkirkan gangguan dari jalan, dan rasa malu adalah cabang dari iman. Rukunnya enam: engkau beriman kepada Allah, malaikat-malaikat-Nya, kitab-kitab-Nya, rasul-rasul-Nya, hari akhir, dan takdir yang baik maupun yang buruk."
+    }
+   ],
+   "poin": [
+    "Iman menurut Ahlus Sunnah: ucapan hati dan lisan, amalan hati, lisan, dan anggota badan; bertambah dengan ketaatan dan berkurang dengan maksiat.",
+    "Iman kepada takdir mencakup empat tingkatan: ilmu Allah, penulisan di Lauhul Mahfuzh, kehendak (masyi'ah), dan penciptaan (QS Al-Qamar 49).",
+    "Iman kepada Allah mencakup iman akan wujud-Nya, rububiyah, uluhiyah, serta nama dan sifat-Nya tanpa tahrif, ta'thil, takyif, dan tamtsil (QS Asy-Syura 11)."
+   ],
+   "dalil": [
+    "m35",
+    "q2_177",
+    "q54_49",
+    "m8",
+    "q42_11"
+   ]
+  },
+  {
+   "id": "landasan-2-ihsan",
+   "kitab": "tsalatsah",
+   "ikon": "✨",
+   "judul": "Tingkatan Ihsan dan Hadits Jibril",
+   "ringkas": "Ihsan satu rukun: beribadah kepada Allah seakan-akan melihat-Nya; jika tidak melihat-Nya, yakinlah Dia melihatmu. Dalil tiga tingkatan agama adalah hadits Jibril.",
+   "matan": [
+    {
+     "arab": "المرتبة الثالثة: الإحسان ركن واحد: وهو أن تعبد الله كأنك تراه فإن لم تَكُنْ تَرَاهُ فَإِنَّهُ يَرَاكَ",
+     "arti": "Tingkatan ketiga: ihsan. Rukunnya satu, yaitu engkau beribadah kepada Allah seakan-akan engkau melihat-Nya; jika engkau tidak melihat-Nya, sesungguhnya Dia melihatmu."
+    }
+   ],
+   "poin": [
+    "Ihsan dua derajat: musyahadah (beribadah seolah melihat Allah — derajat tertinggi) dan muraqabah (merasa diawasi Allah).",
+    "Setiap muhsin pasti mukmin, setiap mukmin pasti muslim, tetapi tidak sebaliknya.",
+    "Hadits Jibril menunjukkan bahwa seluruh agama mencakup Islam, iman, dan ihsan: 'Ia datang untuk mengajarkan agama kalian' (Muslim 8)."
+   ],
+   "dalil": [
+    "m8",
+    "q16_128",
+    "q26_217",
+    "q10_61"
+   ]
+  },
+  {
+   "id": "landasan-3",
+   "kitab": "tsalatsah",
+   "ikon": "🌙",
+   "judul": "Landasan Ketiga: Mengenal Nabi Muhammad ﷺ",
+   "ringkas": "Muhammad bin 'Abdillah bin 'Abdil Muththalib bin Hasyim, dari Quraisy, keturunan Isma'il. Usia 63 tahun: 40 sebelum kenabian, 23 sebagai nabi dan rasul. Diangkat menjadi nabi dengan Iqra' dan menjadi rasul dengan Al-Muddatstsir.",
+   "matan": [
+    {
+     "arab": "وَهُوَ مُحَمَّدُ بْنُ عَبْدِ اللهِ بْنِ عَبْدِ الْمُطَّلِبِ بْنِ هَاشِمٍ، وَهَاشِمٌ مِنْ قُرَيْشٍ، وَقُرَيْشٌ مِنَ الْعَرَبِ، وَالْعَرَبُ مِنْ ذُرِّيَّةِ إِسْمَاعِيلَ بْنِ إِبْرَاهِيمَ الْخَلِيلِ ... وَلَهُ مِنَ الِعُمُرِ ثَلاثٌ وَسِتُّونَ سَنَةً مِنْهَا أَرْبَعُونَ قَبْلَ النُّبُوَّةِ وَثَلاثٌ وعشرون نبيا رسولا. نبئ باقرأ. وأرسل بالمدثر. وَبَلَدُهُ مَكَّةُ بَعَثَهُ اللهُ بِالنِّذَارَةِ عَنِ الشِّرْكِ ويدعو إِلَى التَّوْحِيدِ",
+     "arti": "Beliau adalah Muhammad bin 'Abdillah bin 'Abdil Muththalib bin Hasyim. Hasyim dari Quraisy, Quraisy dari bangsa Arab, dan bangsa Arab dari keturunan Isma'il bin Ibrahim Al-Khalil. Usia beliau 63 tahun: 40 tahun sebelum kenabian dan 23 tahun sebagai nabi dan rasul. Diangkat menjadi nabi dengan (wahyu) Iqra' dan diutus menjadi rasul dengan Al-Muddatstsir. Negerinya Makkah. Allah mengutusnya untuk memperingatkan dari syirik dan mengajak kepada tauhid."
+    },
+    {
+     "arab": "وَمَعْنَى قُمْ فَأَنذِرْ: يُنْذِرُ عَنِ الشِّرْكِ وَيَدْعُو إلى التوحيد، وربك فكبر عَظِّمْهُ بِالتَّوْحِيدِ، وَثِيَابَكَ فَطَهِّرْ: أَيْ طَهِّرْ أَعْمَالَكَ من الشِّرْكِ، وَالرُّجْزَ فَاهْجُرْ، الرُّجْزَ: الأَصْنَامُ، وَهَجْرُهَا: تَرْكُهَا وأهلها وَالْبَرَاءَةُ مِنْهَا وَأَهْلُهَا. أَخَذَ عَلَى هَذَا عَشْرَ سِنِينَ يَدْعُو إِلَى التَّوْحِيدِ، وَبَعْدَ الْعَشْرِ عُرِجَ بِهِ إِلَى السَّمَاءِ وَفُرِضَتْ عَلَيْهِ الصَّلَواتُ الْخَمْسُ",
+     "arti": "Makna 'bangunlah lalu berilah peringatan': memperingatkan dari syirik dan mengajak kepada tauhid. 'Dan Rabbmu agungkanlah': agungkan Dia dengan tauhid. 'Dan pakaianmu bersihkanlah': bersihkan amalmu dari syirik. 'Dan perbuatan dosa (ar-rujz) tinggalkanlah': ar-rujz adalah berhala; meninggalkannya berarti meninggalkannya beserta para pemujanya dan berlepas diri darinya. Beliau menjalani dakwah tauhid ini selama sepuluh tahun. Setelah sepuluh tahun beliau dimi'rajkan ke langit dan diwajibkan atasnya shalat lima waktu."
+    }
+   ],
+   "poin": [
+    "Dakwah beliau di Makkah sepuluh tahun pertama berfokus pada tauhid sebelum syariat-syariat lain diwajibkan — menunjukkan tauhid adalah prioritas utama dakwah.",
+    "Beliau rasul terakhir, tidak ada nabi setelahnya (QS Al-Ahzab 40).",
+    "Mengenal Nabi ﷺ wajib karena beliau perantara (wasithah) antara kita dan Allah dalam menyampaikan syariat; kita tidak bisa beribadah dengan benar kecuali melalui ajarannya."
+   ],
+   "dalil": [
+    "q96_1",
+    "q74_1",
+    "q33_40",
+    "b3445"
+   ]
+  },
+  {
+   "id": "hijrah",
+   "kitab": "tsalatsah",
+   "ikon": "🧳",
+   "judul": "Hijrah dan Penyempurnaan Syariat",
+   "ringkas": "Hijrah adalah pindah dari negeri syirik ke negeri Islam; wajib atas umat ini dan tetap berlaku sampai kiamat. Di Madinah syariat disempurnakan, lalu Nabi ﷺ wafat dan agamanya tetap.",
+   "matan": [
+    {
+     "arab": "وَالْهِجْرَةُ الانْتِقَالُ مِنْ بَلَدِ الشِّرْكِ إِلَى بَلَدِ الإِسْلامِ، وَالْهِجْرَةُ فَرِيضَةٌ عَلَى هَذِهِ الأُمَّةِ مِنْ بَلَدِ الشِّرْكِ إِلَى بلد الإِسْلامِ، وَهِيَ بَاقِيَةٌ إِلَى أَنْ تَقُومَ السَّاعَةُ.",
+     "arti": "Hijrah adalah berpindah dari negeri syirik ke negeri Islam. Hijrah wajib atas umat ini dari negeri syirik ke negeri Islam, dan ia tetap berlaku sampai hari kiamat."
+    },
+    {
+     "arab": "فَلَمَّا اسْتَقَرَّ فِي الْمَدِينَةِ أُمِرَ بِبَقِيَّةِ شَرَائِعِ الإِسْلامِ مِثلِ الزَّكَاةِ، وَالصَّوْمِ، وَالْحَجِّ، وَالأَذَانِ، وَالْجِهَادِ، وَالأَمْرِ بِالْمَعْرُوفِ، وَالنَّهْيِ عَنِ الْمُنْكَرِ ... وَتُوُفِّيَ صَلواتُ اللهِ وَسَلامُهُ عَلَيْهِ وَدِينُهُ بَاقٍ، وَهَذَا دِينُهُ، لا خَيْرَ إِلا دَلَّ الأُمَّةَ عَلَيْهِ وَلا شَرَّ إِلا حَذَّرَهَا مِنْهُ، وَالْخَيْرُ الَّذِي دَلَّهَا عَلَيْهِ التَّوْحِيدُ وَجَمِيعُ مَا يُحِبُّهُ اللهُ وَيَرْضَاهُ، وَالشَّرُ الَّذِي حَذَّرَهَا مِنْهُ الشِّرْكُ وَجَمِيعُ مَا يَكْرَهُ اللهُ وَيَأْبَاهُ",
+     "arti": "Setelah menetap di Madinah, beliau diperintahkan dengan syariat-syariat Islam yang lain seperti zakat, puasa, haji, adzan, jihad, amar ma'ruf nahi munkar... Beliau wafat sementara agamanya tetap ada. Inilah agamanya: tidak ada kebaikan kecuali telah beliau tunjukkan kepada umat, dan tidak ada keburukan kecuali telah beliau peringatkan. Kebaikan yang beliau tunjukkan adalah tauhid dan segala yang Allah cintai dan ridhai; keburukan yang beliau peringatkan adalah syirik dan segala yang Allah benci dan tolak."
+    }
+   ],
+   "poin": [
+    "Hijrah wajib bagi yang tidak mampu menampakkan agamanya di negeri tempat tinggalnya dan mampu berpindah; yang lemah dimaafkan (QS An-Nisa' 97–99).",
+    "Termasuk makna hijrah: meninggalkan maksiat dan apa yang Allah larang.",
+    "Agama telah sempurna (QS Al-Ma'idah 3), sehingga tidak perlu tambahan ibadah baru.",
+    "Nabi ﷺ diutus kepada seluruh manusia dan jin (QS Al-A'raf 158)."
+   ],
+   "dalil": [
+    "q4_97",
+    "q29_56",
+    "d2479",
+    "q7_158",
+    "q5_3",
+    "q39_30",
+    "d4607"
+   ]
+  },
+  {
+   "id": "bats-thaghut",
+   "kitab": "tsalatsah",
+   "ikon": "⚖️",
+   "judul": "Kebangkitan, Para Rasul, dan Kufur kepada Thaghut",
+   "ringkas": "Manusia dibangkitkan, dihisab, dan dibalas; yang mendustakan kebangkitan kafir. Semua rasul dari Nuh hingga Muhammad mengajak menyembah Allah dan menjauhi thaghut — itulah makna La ilaha illallah.",
+   "matan": [
+    {
+     "arab": "وَالنَّاسُ إِذَا مَاتُواْ يُبْعَثُونَ ... وَبَعْدَ الْبَعْثِ مُحَاسَبُونَ وَمَجْزِيُّونَ بِأَعْمَالِهِمْ ... وَمَنْ كَذَّبَ بِالْبَعْثِ كَفَرَ",
+     "arti": "Manusia apabila meninggal akan dibangkitkan... Setelah dibangkitkan mereka dihisab dan dibalas sesuai amal mereka... Siapa yang mendustakan kebangkitan, ia kafir."
+    },
+    {
+     "arab": "وَأَرْسَلَ اللهُ جَمِيعَ الرُّسُلِ مُبَشِّرِينَ وَمُنْذِرِينَ ... َوَأَّولُهُمْ نُوحٌ عَلَيْهِ السَّلامُ وَآخِرُهُمْ مُحَمَّدٌ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ وَهُوَ خَاتَمُ النَّبِيِّينَ ... وَافْتَرَضَ اللهُ عَلَى جَمِيعِ الْعِبَادِ الْكُفْرَ بِالطَّاغُوتِ وَالإِيمَانَ بِاللهِ.",
+     "arti": "Allah mengutus seluruh rasul sebagai pemberi kabar gembira dan pemberi peringatan... Yang pertama adalah Nuh 'alaihissalam dan yang terakhir Muhammad ﷺ, penutup para nabi... Allah mewajibkan atas seluruh hamba untuk kufur kepada thaghut dan beriman kepada Allah."
+    },
+    {
+     "arab": "قَالَ ابْنُ الْقَيِّمِ رَحِمَهُ اللهُ تَعَالَى: مَعْنَى الطَّاغُوتِ مَا تَجَاوَزَ بِهِ الْعَبْدُ حَدَّهُ مِنْ مَعْبُودٍ أَوْ مَتْبُوعٍ أَوْ مُطَاعٍ، وَالطَّوَاغِيتُ كَثِيرُونَ. وَرُؤُوسُهُمْ خَمْسَةٌ، إِبْلِيسُ لَعَنَهُ اللهُ، وَمَنْ عُبِدَ وَهُوَ رَاضٍ، وَمَنْ دَعَا النَّاسَ إِلَى عِبَادَةِ نَفْسِهِ، وَمَنْ ادَّعَى شَيْئًا مِنْ عِلْمِ الْغَيْبِ، وَمَنْ حَكَمَ بِغَيْرِ مَا أَنْزَلَ اللهُ ... وَهَذَا هُوَ مَعْنَى لا اله إِلا اللهُ.",
+     "arti": "Ibnul Qayyim rahimahullah berkata: Thaghut adalah segala sesuatu yang membuat seorang hamba melampaui batasnya, baik yang disembah, diikuti, maupun ditaati. Thaghut itu banyak, dan pemimpinnya ada lima: Iblis — semoga Allah melaknatnya; siapa yang disembah dalam keadaan ridha; siapa yang mengajak manusia menyembah dirinya; siapa yang mengaku mengetahui sesuatu dari ilmu ghaib; dan siapa yang berhukum dengan selain apa yang Allah turunkan... Inilah makna La ilaha illallah."
+    }
+   ],
+   "poin": [
+    "Rasul pertama adalah Nuh; nabi pertama adalah Adam (QS An-Nisa' 163).",
+    "Kufur kepada thaghut berarti meyakini batilnya peribadatan kepada selain Allah, meninggalkannya, membencinya, dan berlepas diri darinya (QS Al-Baqarah 256) — inilah an-nafyu dalam La ilaha illallah.",
+    "Berhukum dengan selain hukum Allah: kufur akbar bila meyakininya setara atau lebih baik daripada hukum Allah, atau menghalalkannya; kufur ashghar bila mengakui hukum Allah yang benar tetapi menyelisihinya karena hawa nafsu (penjelasan Ibnu 'Abbas dan para ulama).",
+    "Matan ditutup dengan hadits: Pokok urusan adalah Islam, tiangnya shalat, puncaknya jihad (Tirmidzi 2616)."
+   ],
+   "dalil": [
+    "q20_55",
+    "q71_17",
+    "q53_31",
+    "q64_7",
+    "q4_165",
+    "q4_163",
+    "q16_36",
+    "q2_256",
+    "t2616"
+   ]
+  },
+  {
+   "id": "qawaid-arba",
+   "kitab": "qawaid",
+   "ikon": "🧱",
+   "judul": "Empat Kaidah Memahami Syirik",
+   "ringkas": "Kaum musyrikin mengakui Allah Pencipta; mereka berdalih mencari kedekatan dan syafaat; sesembahan mereka beragam dan Nabi ﷺ tidak membedakan; dan musyrikin zaman ini lebih parah karena syirik di saat lapang maupun sempit.",
+   "matan": [
+    {
+     "arab": "فإذا عرفت أن الله خلقك لعبادته فاعلم أن العبادة لا تسمى عبادة إلا مع التوحيد، كما أن الصلاة لا تسمى صلاة إلا مع الطهارة فإذا دخل الشرك في العبادة فسدت، كالحدث إذا دخل في الطهارة.",
+     "arti": "Jika engkau telah mengetahui bahwa Allah menciptakanmu untuk beribadah kepada-Nya, ketahuilah bahwa ibadah tidak disebut ibadah kecuali bersama tauhid, sebagaimana shalat tidak disebut shalat kecuali dengan bersuci. Jika syirik masuk ke dalam ibadah, ibadah itu rusak, seperti hadats yang masuk ke dalam thaharah."
+    },
+    {
+     "arab": "القاعدة الأولى أن تعلم أن الكفار الذين قاتلهم رسول الله صلى الله عليه وسلم يقرون بأن الله تعالى هو الخالق الرازق المدبر وأن ذلك لم يدخلهم في الإسلام",
+     "arti": "Kaidah pertama: ketahuilah bahwa orang-orang kafir yang diperangi Rasulullah ﷺ mengakui bahwa Allah Ta'ala adalah Pencipta, Pemberi rezeki, dan Pengatur, tetapi itu tidak memasukkan mereka ke dalam Islam."
+    },
+    {
+     "arab": "القاعدة الثانية أنهم يقولون: ما دعوناهم وتوجهنا إليهم إلا لطلب القربة والشفاعة.",
+     "arti": "Kaidah kedua: mereka berkata, 'Kami tidak berdoa dan menghadap kepada mereka kecuali untuk mencari kedekatan (kepada Allah) dan syafaat.'"
+    },
+    {
+     "arab": "القاعدة الثالثة أن النبي صلى الله عليه وسلم ظهر على أناس متفرقين في عباداتهم، منهم من يعبد الملائكة، ومنهم من يعبد الأنبياء والصالحين، ومنهم من يعبد الأشجار والأحجار، ومنهم من يعبد الشمس والقمر وقاتلهم رسول الله صلى الله عليه وسلم ولم يفرق بينهم",
+     "arti": "Kaidah ketiga: Nabi ﷺ muncul di tengah manusia yang beragam sesembahannya; ada yang menyembah malaikat, ada yang menyembah para nabi dan orang saleh, ada yang menyembah pohon dan batu, ada yang menyembah matahari dan bulan. Rasulullah ﷺ memerangi mereka semua tanpa membeda-bedakan."
+    },
+    {
+     "arab": "القاعدة الرابعة أن مشركي زماننا أغلظ شركا من الأولين لأن الأولين يشركون في الرخاء ويخلصون في الشدة، ومشركو زماننا شركهم دائما في الرخاء والشدة",
+     "arti": "Kaidah keempat: kaum musyrikin zaman kita lebih parah syiriknya daripada orang-orang terdahulu, karena orang terdahulu berbuat syirik ketika lapang dan ikhlas ketika susah, sedangkan musyrikin zaman kita syiriknya terus-menerus, baik ketika lapang maupun susah."
+    }
+   ],
+   "poin": [
+    "Syafaat ada dua: syafaat yang ditolak — diminta kepada selain Allah dalam perkara yang hanya Allah mampu; dan syafaat yang ditetapkan — diminta kepada Allah, dengan izin-Nya bagi pemberi syafaat dan ridha-Nya kepada yang disyafaati (QS Al-Baqarah 254–255).",
+    "Niat baik 'agar lebih dekat kepada Allah' tidak mengubah syirik menjadi tauhid (QS Az-Zumar 3).",
+    "Menyembah orang saleh sama hukumnya dengan menyembah berhala; orang-orang saleh itu sendiri mencari jalan kepada Allah (QS Al-Isra' 57).",
+    "Hadits Dzatu Anwath (Tirmidzi 2180): ucapan sahabat yang baru masuk Islam disamakan dengan permintaan Bani Israil kepada Musa — mencari berkah dari pohon termasuk perbuatan musyrikin."
+   ],
+   "dalil": [
+    "q4_116",
+    "q10_31",
+    "q39_3",
+    "q10_18",
+    "q2_254",
+    "q2_255",
+    "q8_39",
+    "q41_37",
+    "q3_80",
+    "q5_116",
+    "q17_57",
+    "q53_19",
+    "t2180",
+    "q7_138",
+    "q29_65"
+   ]
+  },
+  {
+   "id": "sittah-pengantar",
+   "kitab": "sittah",
+   "ikon": "6️⃣",
+   "judul": "Pengantar Enam Landasan",
+   "ringkas": "Enam landasan yang Allah jelaskan dengan sangat terang bahkan bagi orang awam, namun banyak orang cerdas keliru di dalamnya.",
+   "matan": [
+    {
+     "arab": "من أعجب العجاب وأكبر الآيات الدالة على قدرة الملك الغلاب، ستة أصول بيَّنَها الله تعالى بياناً واضحاً للعوام فوق ما يظن الظانون، ثم بعد هذا غلط فيها كثير من أذكياء العالم وعقلاء بني آدم إلا أقل القليل.",
+     "arti": "Di antara perkara yang paling mengherankan dan tanda terbesar yang menunjukkan kekuasaan Raja Yang Mahaperkasa adalah enam landasan yang Allah Ta'ala jelaskan dengan sangat jelas bagi orang awam, melebihi dugaan orang-orang. Namun setelah itu banyak orang cerdas di dunia dan orang berakal dari anak Adam keliru di dalamnya, kecuali sedikit sekali."
+    }
+   ],
+   "poin": [
+    "'Al-Ghallab' bukan nama Allah, tetapi sifat yang diambil dari makna Al-'Aziz (Mahaperkasa, Maha Mengalahkan).",
+    "Kejelasan enam landasan ini menunjukkan bahwa Al-Qur'an mudah dipahami (QS Al-Qamar 17), dan kesesatan banyak orang di dalamnya menunjukkan besarnya hidayah Allah.",
+    "Para ulama yang mensyarah: Syaikh Al-'Utsaimin, Syaikh Shalih Al-Fauzan, Syaikh 'Abdurrahman bin Qasim; di Indonesia: Ustadz Dzulqarnain, Ustadz Firanda, Ustadz Abdullah Roy (HSI), Ustadz Yulian Purnama."
+   ],
+   "dalil": [
+    "q54_17"
+   ]
+  },
+  {
+   "id": "sittah-1",
+   "kitab": "sittah",
+   "ikon": "💎",
+   "judul": "Landasan 1: Ikhlas dan Bahaya Syirik",
+   "ringkas": "Memurnikan agama hanya untuk Allah dan menjelaskan lawannya, yaitu syirik. Setan menampilkan tauhid seolah merendahkan orang saleh, dan menampilkan syirik seolah mencintai mereka.",
+   "matan": [
+    {
+     "arab": "الأصل الأول: إخلاص الدين لله وحده لا شريك له، وبيان ضده الذي هو الشرك بالله، وكون أكثر القرآن في بيان هذا الأصل من وجوه شتى، بكلام يفهمه أبلد العامة، ثم لما صار على أكثر الأمة ما صار، أظهر لهم الشيطان الإخلاص في صورة تنقص الصالحين، والتقصير في حقهم، وأظهر لهم الشرك بالله في صورة محبة الصالحين واتِّباعهم.",
+     "arti": "Landasan pertama: memurnikan agama hanya untuk Allah semata tanpa sekutu bagi-Nya, dan menjelaskan lawannya yaitu syirik kepada Allah. Sebagian besar Al-Qur'an menjelaskan landasan ini dari berbagai sisi, dengan ucapan yang dapat dipahami oleh orang awam yang paling lamban sekalipun. Kemudian ketika terjadi pada kebanyakan umat apa yang terjadi, setan menampakkan kepada mereka keikhlasan dalam rupa merendahkan orang-orang saleh dan melalaikan hak mereka, dan menampakkan syirik kepada Allah dalam rupa mencintai orang-orang saleh dan mengikuti mereka."
+    }
+   ],
+   "poin": [
+    "Mencintai orang saleh adalah bagian dari iman, tetapi mencintai mereka tidak berarti berdoa, beristighatsah, bernadzar, atau thawaf di kubur mereka.",
+    "Hak orang saleh: dicintai, didoakan, diteladani, dan diambil ilmunya — bukan diibadahi.",
+    "Syirik membatalkan seluruh amal (QS Az-Zumar 65) dan tidak diampuni bila dibawa mati tanpa taubat (QS An-Nisa' 48).",
+    "Riya' adalah syirik kecil yang merusak amal yang tercampur dengannya (Muslim 2985)."
+   ],
+   "dalil": [
+    "q98_5",
+    "q39_3",
+    "q39_65",
+    "q4_48",
+    "m2985",
+    "b3445"
+   ]
+  },
+  {
+   "id": "sittah-2",
+   "kitab": "sittah",
+   "ikon": "🤝",
+   "judul": "Landasan 2: Bersatu dalam Agama, Larangan Berpecah",
+   "ringkas": "Allah memerintahkan bersatu di atas agama dan melarang berpecah-belah. Anehnya, berpecah dalam pokok dan cabang agama justru dianggap ilmu dan fikih.",
+   "matan": [
+    {
+     "arab": "الأصل الثاني: أمر الله بالاجتماع في الدين ونهى عن التفرق فيه، فبين الله هذا بياناً شافيا تفهمه العوام، ونهانا أن نكون كالذين تفرقوا واختلفوا قبلنا فهلكوا، وذكر أنه أمر المرسلين بالاجتماع في الدين ونهاهم عن التفرق فيه. ويزيده وضوحاً ما وردت به السنة من العجب العجاب في ذلك، ثم صار الأمر إلى أن الافتراق في أصول الدين وفروعه هو العلم والفقه في الدين، وصار الأمر بالاجتماع في الدين لا يقول به إلا زنديق أو مجنون!",
+     "arti": "Landasan kedua: Allah memerintahkan bersatu dalam agama dan melarang berpecah di dalamnya. Allah menjelaskan hal ini dengan penjelasan yang memuaskan dan dipahami orang awam. Dia melarang kita menjadi seperti orang-orang sebelum kita yang berpecah dan berselisih lalu binasa, dan Dia menyebutkan bahwa Dia memerintahkan para rasul untuk bersatu dalam agama dan melarang mereka berpecah. Hal ini semakin jelas dengan keterangan Sunnah yang sangat menakjubkan. Kemudian keadaan berubah hingga berpecah dalam pokok dan cabang agama dianggap sebagai ilmu dan fikih, dan perintah bersatu dalam agama dianggap tidak diucapkan kecuali oleh zindiq atau orang gila!"
+    }
+   ],
+   "poin": [
+    "Persatuan yang diperintahkan adalah persatuan di atas kebenaran — Al-Qur'an dan Sunnah dengan pemahaman para sahabat — bukan persatuan dengan mengorbankan akidah.",
+    "Golongan yang selamat adalah Al-Jama'ah (Abu Dawud 4597), yaitu yang berada di atas jalan Nabi ﷺ dan para sahabatnya.",
+    "Khilaf ijtihadiyah dalam masalah fikih yang dalilnya memungkinkan perbedaan tidak boleh menjadi sebab permusuhan; berbeda dengan penyimpangan dalam pokok akidah.",
+    "Allah ridha kita berpegang pada tali-Nya dan tidak berpecah (Muslim 1715)."
+   ],
+   "dalil": [
+    "q3_103",
+    "q3_105",
+    "q6_159",
+    "q42_13",
+    "m1715",
+    "d4597",
+    "t2641"
+   ]
+  },
+  {
+   "id": "sittah-3",
+   "kitab": "sittah",
+   "ikon": "🏛️",
+   "judul": "Landasan 3: Mendengar dan Taat kepada Pemimpin",
+   "ringkas": "Kesempurnaan persatuan adalah mendengar dan taat kepada pemimpin kaum muslimin dalam perkara yang ma'ruf, walaupun ia seorang budak Habasyi.",
+   "matan": [
+    {
+     "arab": "الأصل الثالث: أن من تمام الاجتماع: السمع والطاعة لمن تأمر علينا، ولو كان عبدا حبشيا، فبـيَّن الله هذا بياناً شافياً كافياً بوجوه من أنواع البيان شرعاً وقدراً، ثم صار هذا الأصل لا يُعرف عند أكثر ممن يدعي العلم فكيف العمل به؟!",
+     "arti": "Landasan ketiga: termasuk kesempurnaan persatuan adalah mendengar dan taat kepada orang yang memimpin kita, walaupun ia seorang budak Habasyi. Allah menjelaskan hal ini dengan penjelasan yang memuaskan dan mencukupi dari berbagai sisi, secara syar'i maupun takdir. Kemudian landasan ini tidak dikenal oleh kebanyakan orang yang mengaku berilmu, lalu bagaimana dengan mengamalkannya?!"
+    }
+   ],
+   "poin": [
+    "Taat kepada ulil amri dalam hal yang ma'ruf, bukan dalam maksiat — tidak ada ketaatan kepada makhluk dalam bermaksiat kepada Allah (QS An-Nisa' 59).",
+    "Tidak memberontak kepada pemimpin muslim walaupun zalim, selama tidak terlihat kekufuran yang nyata; nasihat disampaikan dengan cara yang benar, bukan dengan provokasi.",
+    "Hikmahnya: menjaga darah, kehormatan, dan keamanan kaum muslimin, serta tegaknya ibadah."
+   ],
+   "dalil": [
+    "q4_59",
+    "b7142",
+    "d4607",
+    "b7084"
+   ]
+  },
+  {
+   "id": "sittah-4",
+   "kitab": "sittah",
+   "ikon": "🎓",
+   "judul": "Landasan 4: Ilmu dan Ulama, Fikih dan Fuqaha",
+   "ringkas": "Penjelasan tentang ilmu dan ulama, fikih dan fuqaha, serta orang yang menyerupai mereka padahal bukan. Allah menjelaskannya di awal surat Al-Baqarah (ayat 40–122) tentang Bani Israil.",
+   "matan": [
+    {
+     "arab": "الأصل الرابع: بيان العلم والعلماء، والفقه والفقهاء، وبيان من تشبه بهم وليس منهم. وقد بين الله هذا الأصل في أول سورة البقرة من قوله: {يَا بَنِي إِسْرائيلَ اذْكُرُوا نِعْمَتِيَ الَّتِي أَنْعَمْتُ عَلَيْكُم} إلى قوله قبل ذكر إبراهيم عليه السلام: {يَا بَنِي إِسْرائيلَ اذْكُرُوا} ويزيده وضوحاً: ما صرَّحتْ به السنة في هذا من الكلام الكثير البيِّن الواضح للعامي البليد، ثم صار هذا أغرب الأشياء! وصار العلم والفقه هو البدع والضلالات، وخيار ما عندهم: لبس الحق بالباطل!",
+     "arti": "Landasan keempat: penjelasan tentang ilmu dan ulama, fikih dan fuqaha, serta penjelasan tentang orang yang menyerupai mereka padahal bukan dari mereka. Allah telah menjelaskan landasan ini di awal surat Al-Baqarah, dari firman-Nya 'Wahai Bani Israil, ingatlah nikmat-Ku yang telah Aku berikan kepada kalian' (ayat 40) hingga firman-Nya sebelum kisah Ibrahim 'Wahai Bani Israil, ingatlah...' (ayat 122). Hal ini semakin jelas dengan keterangan Sunnah yang banyak dan terang, bahkan bagi orang awam yang lamban. Kemudian ini menjadi perkara yang paling asing! Ilmu dan fikih dianggap bid'ah dan kesesatan, dan yang terbaik di sisi mereka adalah mencampuradukkan kebenaran dengan kebatilan!"
+    }
+   ],
+   "poin": [
+    "Ulama sejati: berilmu tentang Al-Qur'an dan Sunnah, mengamalkannya, takut kepada Allah (QS Fathir 28), dan menyampaikannya tanpa menyembunyikan atau mencampuradukkan.",
+    "Sifat Bani Israil yang dicela dalam QS Al-Baqarah 40–44: mencampuradukkan yang haq dengan yang batil, menyembunyikan kebenaran, dan menyuruh orang berbuat baik sementara melupakan diri sendiri.",
+    "Ulama adalah pewaris para nabi; warisan mereka adalah ilmu (Abu Dawud 3641). Allah memahamkan agama kepada orang yang Dia kehendaki kebaikan (Bukhari 71)."
+   ],
+   "dalil": [
+    "q2_40",
+    "q35_28",
+    "q39_9",
+    "b71",
+    "d3641",
+    "b3267"
+   ]
+  },
+  {
+   "id": "sittah-5",
+   "kitab": "sittah",
+   "ikon": "🌿",
+   "judul": "Landasan 5: Wali-Wali Allah dan yang Menyerupai Mereka",
+   "ringkas": "Wali Allah adalah setiap mukmin yang bertakwa dan mengikuti Rasul ﷺ — bukan orang yang meninggalkan syariat dengan klaim karamah.",
+   "matan": [
+    {
+     "arab": "الأصل الخامس: بيان الله سبحانه للأولياء، وتفريقه بينهم وبين المتشبهين بهم من أعدائه المنافقين والفجار. ويكفي في هذا آية آل عمران، وهي قوله تعالى: {قُلْ إِنْ كُنْتُمْ تُحِبُّونَ اللَّهَ فَاتَّبِعُونِي يُحْبِبْكُمُ اللَّهُ} والآية التي في المائدة وهي قوله تعالى: {يَا أَيُّهَا الَّذِينَ آمَنُوا مَنْ يَرْتَدَّ مِنْكُمْ عَنْ دِينِهِ} وآية في سورة يونس وهي قوله: {أَلا إِنَّ أَوْلِيَاءَ اللَّهِ لا خَوْفٌ عَلَيْهِمْ وَلا هُمْ يَحْزَنُونَ * الَّذِينَ آمَنُوا وَكَانُوا يَتَّقُونَ}",
+     "arti": "Landasan kelima: penjelasan Allah Subhanahu tentang para wali dan pembedaan mereka dari orang-orang yang menyerupai mereka, yaitu musuh-musuh-Nya dari kalangan munafik dan pendosa. Cukuplah dalam hal ini ayat di Ali 'Imran: 'Katakanlah: Jika kalian mencintai Allah, ikutilah aku, niscaya Allah mencintai kalian'; ayat di Al-Ma'idah: 'Wahai orang-orang yang beriman, siapa di antara kalian yang murtad dari agamanya...'; dan ayat di Yunus: 'Ketahuilah, sesungguhnya wali-wali Allah itu tidak ada rasa takut atas mereka dan tidak pula mereka bersedih hati, (yaitu) orang-orang yang beriman dan senantiasa bertakwa.'"
+    },
+    {
+     "arab": "ثم صار الأمر عند أكثر من يدعي العلم وأنه من هُداة الخلق، وحفاظ الشرع، إلى أن الأولياء لا بد فيهم من ترك اتباع الرسول، ومن اتبعه فليس منهم! ولا بد من ترك الجهاد، فمن جاهد فليس منهم! ولا بد من ترك الإيمان والتقوى! فمن تقيد بالإيمان والتقوى، فليس منهم! يا ربنا إنا نسألك العفو والعافية، إنك سميع الدعاء.",
+     "arti": "Kemudian keadaan di sisi kebanyakan orang yang mengaku berilmu, mengaku sebagai pemberi petunjuk bagi makhluk dan penjaga syariat, berubah hingga (mereka menganggap) para wali itu harus meninggalkan ittiba' kepada Rasul — siapa yang mengikutinya bukan wali! Harus meninggalkan jihad — siapa yang berjihad bukan wali! Harus meninggalkan iman dan takwa — siapa yang terikat dengan iman dan takwa bukan wali! Wahai Rabb kami, kami memohon kepada-Mu ampunan dan keselamatan; sesungguhnya Engkau Maha Mendengar doa."
+    }
+   ],
+   "poin": [
+    "Setiap mukmin yang bertakwa adalah wali Allah; kadar kewaliannya sesuai kadar iman dan takwanya (Syaikhul Islam Ibnu Taimiyyah, Al-Furqan baina Auliya'ir Rahman wa Auliya'isy Syaithan).",
+    "Jalan menjadi wali: menunaikan kewajiban lalu memperbanyak amalan sunnah (Bukhari 6502).",
+    "Karamah tidak menjadi syarat kewalian; kejadian luar biasa pada orang yang menyelisihi syariat adalah tipuan setan.",
+    "Wali tidak boleh diibadahi, dimintai hajat setelah wafatnya, atau dianggap boleh keluar dari syariat."
+   ],
+   "dalil": [
+    "q3_31",
+    "q5_54",
+    "q10_62",
+    "b6502"
+   ]
+  },
+  {
+   "id": "sittah-6",
+   "kitab": "sittah",
+   "ikon": "📖",
+   "judul": "Landasan 6: Bantahan Syubhat Meninggalkan Al-Qur'an & Sunnah",
+   "ringkas": "Membantah syubhat setan bahwa Al-Qur'an dan Sunnah hanya boleh dipahami mujtahid mutlak, sehingga orang lain wajib berpaling darinya. Allah menjadikan Al-Qur'an mudah untuk dipahami.",
+   "matan": [
+    {
+     "arab": "الأصل السادس: ردُّ الشبهة التي وضعها الشيطان، في ترك القرآن والسنة، واتباع الآراء والأهواء المتفرقة المختلفة، وهي: أن القرآن والسنة لا يعرفهما إلا المجتهد المطلق؛ والمجتهد هو: الموصوف بكذا و كذا، أوصافاً لعلها لا توجد تامة في أبي بكر وعمر! فإن لم يكن الإنسان كذلك؛ فلْيُعرِضْ عنهما فرضاً حتماً لا شك ولا إشكال فيه، ومن طلب الهدى منهما؛ فهو إما زنديق، وإما مجنون، لأجل صعوبة فهمهما!!",
+     "arti": "Landasan keenam: membantah syubhat yang dibuat setan untuk meninggalkan Al-Qur'an dan Sunnah serta mengikuti pendapat dan hawa nafsu yang bercerai-berai, yaitu (anggapan) bahwa Al-Qur'an dan Sunnah tidak dapat dipahami kecuali oleh mujtahid mutlak; dan mujtahid itu adalah yang bersifat begini dan begitu — sifat-sifat yang barangkali tidak terpenuhi sempurna pada Abu Bakar dan Umar! Jika seseorang tidak demikian, ia wajib berpaling dari keduanya secara pasti tanpa keraguan, dan siapa yang mencari petunjuk dari keduanya dianggap zindiq atau orang gila karena sulitnya memahami keduanya!!"
+    },
+    {
+     "arab": "فسبحان الله وبحمده: كم بيَّن الله سبحانه شرعاً وقَدَرَاً، خلقاً وأمراً في رد هذه الشبهة الملعونة من وجوه شتى، بلغت إلى حدِّ الضروريات العامة {وَلَكِنَّ أَكْثَرَ النَّاسِ لا يَعْلَمُونَ}",
+     "arti": "Mahasuci Allah dan dengan memuji-Nya: betapa banyak Allah Subhanahu menjelaskan, secara syar'i maupun takdir, penciptaan maupun perintah, bantahan atas syubhat terlaknat ini dari berbagai sisi, hingga mencapai batas perkara yang diketahui secara pasti oleh semua orang. 'Akan tetapi kebanyakan manusia tidak mengetahui.' (Lalu beliau membaca QS Yasin 7–11.)"
+    }
+   ],
+   "poin": [
+    "Bertingkat-tingkatnya ilmu tidak berarti orang awam terhalang dari Al-Qur'an dan Sunnah: setiap orang mengambil sesuai kemampuannya, dan bertanya kepada ulama dalam hal yang tidak ia ketahui (QS An-Nahl 43).",
+    "Al-Qur'an diturunkan untuk ditadabburi (QS Shad 29; An-Nisa' 82) dan dimudahkan untuk diingat (QS Al-Qamar 17).",
+    "Ijtihad mutlak memang punya syarat, tetapi mengamalkan dalil yang jelas tidak membutuhkan derajat mujtahid.",
+    "Taqlid buta yang menolak dalil yang jelas demi pendapat seseorang adalah sikap tercela."
+   ],
+   "dalil": [
+    "q36_7",
+    "q54_17",
+    "q38_29",
+    "q4_82",
+    "q7_158"
+   ]
+  },
+  {
+   "id": "syarat-lailaha",
+   "kitab": "pelengkap",
+   "ikon": "🔑",
+   "judul": "Syarat-Syarat La ilaha illallah",
+   "ringkas": "Kalimat tauhid adalah kunci surga, dan setiap kunci punya gerigi: ilmu, yakin, ikhlas, jujur, cinta, tunduk, menerima, dan mengingkari thaghut. Lihat tabel syarat beserta dalilnya.",
+   "matan": [],
+   "poin": [
+    "Syarat-syarat ini dirumuskan para ulama dari dalil-dalil (di antaranya Syaikh Hafizh Al-Hakami dalam Sullamul Wushul / Ma'arijul Qabul). Al-Hasan Al-Bashri dan Wahb bin Munabbih menggambarkan La ilaha illallah sebagai kunci yang memiliki gerigi.",
+    "Bukan sekadar dihafal, tetapi dipahami dan diwujudkan dalam hati, lisan, dan amalan.",
+    "Delapan syarat dan lawannya: ilmu ↔ jahil, yakin ↔ ragu, ikhlas ↔ syirik, jujur ↔ dusta (nifaq), cinta ↔ benci, tunduk (inqiyad) ↔ meninggalkan, menerima (qabul) ↔ menolak, mengingkari thaghut ↔ beriman kepada thaghut."
+   ],
+   "dalil": [
+    "q47_19",
+    "m26",
+    "m27",
+    "b99",
+    "b425",
+    "b128",
+    "q2_165",
+    "q31_22",
+    "q37_35",
+    "q2_256"
+   ]
+  },
+  {
+   "id": "keutamaan-tauhid",
+   "kitab": "pelengkap",
+   "ikon": "🌟",
+   "judul": "Keutamaan La ilaha illallah",
+   "ringkas": "Dzikir paling utama, cabang iman tertinggi, memberatkan timbangan melebihi 99 catatan dosa, menjadi sebab masuk surga dan syafaat, serta jawaban yang meneguhkan di alam kubur.",
+   "matan": [],
+   "poin": [
+    "Dzikir paling utama (Tirmidzi 3383) dan cabang iman tertinggi (Muslim 35).",
+    "Hadits bithaqah: satu kartu syahadat mengalahkan 99 gulungan catatan dosa (Tirmidzi 2639).",
+    "Siapa yang akhir ucapannya La ilaha illallah masuk surga (Abu Dawud 3116) — maka talqinkan orang yang menjelang wafat.",
+    "Diharamkan atas neraka orang yang mengucapkannya karena mengharap wajah Allah (Bukhari 425), jujur dari hatinya (Bukhari 128).",
+    "Keutamaan ini bagi yang memenuhi syarat-syaratnya dan tidak membatalkannya — bukan sekadar ucapan lisan."
+   ],
+   "dalil": [
+    "t3383",
+    "m35",
+    "t2639",
+    "d3116",
+    "b425",
+    "b128",
+    "b99",
+    "q14_27"
+   ]
+  },
+  {
+   "id": "nawaqidh",
+   "kitab": "nawaqidh",
+   "ikon": "⛔",
+   "judul": "Sepuluh Pembatal Keislaman (Nawaqidhul Islam)",
+   "ringkas": "Sepuluh pembatal yang paling berbahaya dan paling sering terjadi, disebutkan Syaikh Muhammad bin 'Abdil Wahhab dan dijelaskan Syaikh Ibnu Baz. Pelajari untuk menjauhinya, bukan untuk mudah mengkafirkan orang.",
+   "matan": [
+    {
+     "arab": "ولا فرق في جميع هذه النواقض بين الهازل والجاد والخائف، إلا المكره، وكلها من أعظم ما يكون خطراً، وأكثر ما يكون وقوعاً، فينبغي للمسلم أن يحذرها، ويخاف منها على نفسه، نعوذ بالله من موجبات غضبه وأليم عقابه",
+     "arti": "Tidak ada perbedaan dalam semua pembatal ini antara yang bercanda, yang serius, dan yang takut, kecuali orang yang dipaksa. Semuanya termasuk perkara yang paling besar bahayanya dan paling sering terjadi. Maka hendaknya seorang muslim mewaspadainya dan takut terjatuh ke dalamnya. Kami berlindung kepada Allah dari hal-hal yang mendatangkan murka-Nya dan azab-Nya yang pedih."
+    }
+   ],
+   "poin": [
+    "Daftar lengkap sepuluh pembatal ada di layar 'Pembatal Keislaman'.",
+    "PENTING: Menghukumi perbuatan sebagai kekufuran berbeda dengan mengkafirkan orang tertentu (takfir mu'ayyan). Vonis kepada individu hanya dilakukan ulama setelah terpenuhi syarat (berilmu, sengaja, bebas memilih) dan hilang penghalang (jahil, keliru, dipaksa, ta'wil) — Allah tidak mengazab sebelum mengutus rasul (QS Al-Isra' 15) dan memaafkan kekeliruan (QS Al-Ahzab 5).",
+    "Orang yang dipaksa sementara hatinya tetap tenang dengan iman tidak kafir (QS An-Nahl 106).",
+    "Sikap ekstrem mudah mengkafirkan adalah jalan Khawarij yang dicela Nabi ﷺ; sebaliknya, meremehkan pembatal-pembatal ini adalah jalan Murji'ah. Ahlus Sunnah berada di tengah."
+   ],
+   "dalil": [
+    "q4_48",
+    "q5_72",
+    "q47_9",
+    "q9_65",
+    "q2_102",
+    "q5_51",
+    "q3_85",
+    "q32_22",
+    "q16_106",
+    "q33_5",
+    "q17_15"
+   ]
+  },
+  {
+   "id": "syirik",
+   "kitab": "pelengkap",
+   "ikon": "🚫",
+   "judul": "Syirik Besar, Syirik Kecil, dan Contohnya",
+   "ringkas": "Syirik besar mengeluarkan dari Islam dan menghapus seluruh amal; syirik kecil (riya', bersumpah dengan selain Allah, jimat) mengurangi tauhid dan merupakan dosa besar.",
+   "matan": [],
+   "poin": [
+    "Syirik akbar: memalingkan ibadah kepada selain Allah — berdoa kepada mayit, istighatsah kepada kuburan, menyembelih untuk jin, nadzar untuk wali, meyakini ada yang mengatur alam selain Allah.",
+    "Syirik ashghar: sarana menuju syirik besar yang disebut syirik oleh dalil, seperti riya' ringan, bersumpah dengan selain Allah (Tirmidzi 1535), ucapan 'atas kehendak Allah dan kehendakmu', memakai jimat dengan keyakinan sebagai sebab (Abu Dawud 3883).",
+    "Jimat atau benda yang diyakini memberi manfaat atau menolak bala dengan sendirinya adalah syirik akbar; jika diyakini sekadar sebab, syirik ashghar.",
+    "Ruqyah yang syar'i (dengan ayat, doa yang dipahami, dan diyakini Allah yang menyembuhkan) dibolehkan; yang dilarang adalah ruqyah berisi syirik.",
+    "Mencari berkah dari pohon, batu, atau kubur termasuk perbuatan musyrikin (Tirmidzi 2180)."
+   ],
+   "dalil": [
+    "q4_48",
+    "q39_65",
+    "b4477",
+    "b4497",
+    "m2985",
+    "t1535",
+    "d3883",
+    "t2180",
+    "m1978"
+   ]
+  },
+  {
+   "id": "pertanyaan-kubur",
+   "kitab": "pelengkap",
+   "ikon": "⚰️",
+   "judul": "Tiga Pertanyaan Kubur",
+   "ringkas": "Siapa Rabbmu? Apa agamamu? Siapa nabimu? Hanya yang hidup di atas tiga landasan ini dengan ilmu dan amal yang diteguhkan Allah untuk menjawabnya.",
+   "matan": [],
+   "poin": [
+    "Seluruh Tsalatsatul Ushul disusun untuk menyiapkan jawaban tiga pertanyaan ini.",
+    "Jawaban tidak bisa dihafal menjelang mati; yang menjawab adalah keyakinan dan amalan selama hidup — Allah meneguhkan orang beriman dengan ucapan yang teguh (QS Ibrahim 27).",
+    "Orang munafik menjawab: 'Aku tidak tahu, aku hanya mengatakan apa yang dikatakan orang-orang' (Bukhari 1374) — bahaya beragama sekadar ikut-ikutan tanpa ilmu.",
+    "Disunnahkan berlindung dari azab kubur di setiap shalat sebelum salam."
+   ],
+   "dalil": [
+    "q14_27",
+    "t3120",
+    "d4753",
+    "b1369",
+    "b1374"
+   ]
+  }
+ ],
+ "macamIbadah": [
+  {
+   "nama": "Doa",
+   "arab": "الدُّعَاءُ",
+   "makna": "Memohon kepada Allah, baik doa permintaan maupun doa ibadah (pujian).",
+   "dalil": [
+    "q40_60",
+    "d1479"
+   ]
+  },
+  {
+   "nama": "Khauf (takut)",
+   "arab": "الْخَوْفُ",
+   "makna": "Takut yang disertai pengagungan dan ketundukan; hanya kepada Allah.",
+   "dalil": [
+    "q3_175"
+   ]
+  },
+  {
+   "nama": "Raja' (harap)",
+   "arab": "الرَّجَاءُ",
+   "makna": "Mengharap rahmat dan pahala Allah disertai amal saleh.",
+   "dalil": [
+    "q18_110"
+   ]
+  },
+  {
+   "nama": "Tawakal",
+   "arab": "التَّوَكُّلُ",
+   "makna": "Menyandarkan hati sepenuhnya kepada Allah sambil menempuh sebab.",
+   "dalil": [
+    "q5_23",
+    "q65_3"
+   ]
+  },
+  {
+   "nama": "Raghbah, Rahbah, Khusyu'",
+   "arab": "الرَّغْبَةُ وَالرَّهْبَةُ وَالْخُشُوعُ",
+   "makna": "Penuh harap, cemas, dan tunduk merendah di hadapan Allah.",
+   "dalil": [
+    "q21_90"
+   ]
+  },
+  {
+   "nama": "Khasyyah",
+   "arab": "الْخَشْيَةُ",
+   "makna": "Takut yang dilandasi ilmu tentang keagungan Allah.",
+   "dalil": [
+    "q2_150",
+    "q35_28"
+   ]
+  },
+  {
+   "nama": "Inabah",
+   "arab": "الإِنَابَةُ",
+   "makna": "Kembali kepada Allah dengan taubat dan ketaatan.",
+   "dalil": [
+    "q39_54"
+   ]
+  },
+  {
+   "nama": "Isti'anah",
+   "arab": "الاسْتِعَانَةُ",
+   "makna": "Memohon pertolongan dalam urusan agama dan dunia.",
+   "dalil": [
+    "q1_5",
+    "t2516"
+   ]
+  },
+  {
+   "nama": "Isti'adzah",
+   "arab": "الاسْتِعَاذَةُ",
+   "makna": "Memohon perlindungan dari keburukan.",
+   "dalil": [
+    "q114_1",
+    "q113_1"
+   ]
+  },
+  {
+   "nama": "Istighatsah",
+   "arab": "الاسْتِغَاثَةُ",
+   "makna": "Memohon pertolongan ketika dalam kesulitan yang genting.",
+   "dalil": [
+    "q8_9"
+   ]
+  },
+  {
+   "nama": "Menyembelih (dzabh)",
+   "arab": "الذَّبْحُ",
+   "makna": "Menyembelih sebagai bentuk pendekatan diri; untuk selain Allah adalah syirik.",
+   "dalil": [
+    "q6_162",
+    "m1978"
+   ]
+  },
+  {
+   "nama": "Nadzar",
+   "arab": "النَّذْرُ",
+   "makna": "Mewajibkan diri melakukan ketaatan; hanya untuk Allah.",
+   "dalil": [
+    "q76_7"
+   ]
+  }
+ ],
+ "syarat": [
+  {
+   "nama": "Ilmu",
+   "arab": "الْعِلْمُ",
+   "makna": "Mengetahui makna kalimat ini: menafikan sesembahan selain Allah dan menetapkan ibadah hanya untuk-Nya.",
+   "lawan": "Kebodohan (jahil)",
+   "dalil": [
+    "q47_19",
+    "m26"
+   ]
+  },
+  {
+   "nama": "Yakin",
+   "arab": "الْيَقِينُ",
+   "makna": "Meyakini kandungannya tanpa keraguan sedikit pun.",
+   "lawan": "Ragu (syak)",
+   "dalil": [
+    "m27"
+   ]
+  },
+  {
+   "nama": "Ikhlas",
+   "arab": "الْإِخْلَاصُ",
+   "makna": "Memurnikan seluruh ibadah hanya untuk Allah.",
+   "lawan": "Syirik",
+   "dalil": [
+    "b99",
+    "q98_5"
+   ]
+  },
+  {
+   "nama": "Jujur (shidq)",
+   "arab": "الصِّدْقُ",
+   "makna": "Mengucapkannya dengan jujur dari hati, sesuai antara lisan dan hati.",
+   "lawan": "Dusta (nifaq)",
+   "dalil": [
+    "b128"
+   ]
+  },
+  {
+   "nama": "Cinta (mahabbah)",
+   "arab": "الْمَحَبَّةُ",
+   "makna": "Mencintai kalimat ini, kandungannya, dan orang yang mengamalkannya.",
+   "lawan": "Benci",
+   "dalil": [
+    "q2_165"
+   ]
+  },
+  {
+   "nama": "Tunduk (inqiyad)",
+   "arab": "الِانْقِيَادُ",
+   "makna": "Tunduk melaksanakan tuntutannya dengan amal.",
+   "lawan": "Meninggalkan",
+   "dalil": [
+    "q31_22",
+    "q39_54"
+   ]
+  },
+  {
+   "nama": "Menerima (qabul)",
+   "arab": "الْقَبُولُ",
+   "makna": "Menerima kandungannya dengan hati dan lisan tanpa menolak atau sombong.",
+   "lawan": "Menolak",
+   "dalil": [
+    "q37_35"
+   ]
+  },
+  {
+   "nama": "Kufur kepada thaghut",
+   "arab": "الْكُفْرُ بِالطَّاغُوتِ",
+   "makna": "Mengingkari segala yang disembah selain Allah (syarat kedelapan menurut sebagian ulama).",
+   "lawan": "Beriman kepada thaghut",
+   "dalil": [
+    "q2_256"
+   ]
+  }
+ ],
+ "nawaqidh": [
+  {
+   "no": 1,
+   "arab": "الشرك في عبادة الله ... ومن ذلك دعاء الأموات والاستغاثة بهم والنذر والذبح لهم.",
+   "arti": "Syirik dalam beribadah kepada Allah, termasuk berdoa kepada orang mati, beristighatsah kepada mereka, bernadzar dan menyembelih untuk mereka.",
+   "dalil": [
+    "q4_48",
+    "q5_72"
+   ]
+  },
+  {
+   "no": 2,
+   "arab": "من جعل بينه وبين الله وسائط يدعوهم ويسألهم الشفاعة ويتوكل عليهم فقد كفر إجماعا.",
+   "arti": "Siapa yang menjadikan perantara antara dirinya dan Allah, berdoa kepada mereka, meminta syafaat kepada mereka, dan bertawakal kepada mereka, ia kafir menurut ijma'.",
+   "dalil": [
+    "q39_3",
+    "q10_18"
+   ]
+  },
+  {
+   "no": 3,
+   "arab": "من لم يكفر المشركين أو شك في كفرهم أو صحح مذهبهم كفر.",
+   "arti": "Siapa yang tidak mengkafirkan orang-orang musyrik, ragu akan kekafiran mereka, atau membenarkan ajaran mereka, ia kafir.",
+   "dalil": [
+    "q3_85"
+   ]
+  },
+  {
+   "no": 4,
+   "arab": "من اعتقد أن هدي غير النبي ﷺ أكمل من هديه، أو أن حكم غيره أحسن من حكمه، كالذين يفضلون حكم الطواغيت على حكمه، فهو كافر.",
+   "arti": "Siapa yang meyakini petunjuk selain Nabi ﷺ lebih sempurna daripada petunjuk beliau, atau hukum selain beliau lebih baik daripada hukum beliau — seperti yang mengutamakan hukum thaghut atas hukum beliau — ia kafir.",
+   "dalil": [
+    "q5_3"
+   ]
+  },
+  {
+   "no": 5,
+   "arab": "من أبغض شيئاً مما جاء به الرسول ﷺ ولو عمل به فقد كفر",
+   "arti": "Siapa yang membenci sesuatu yang dibawa Rasul ﷺ, walaupun ia mengamalkannya, ia kafir.",
+   "dalil": [
+    "q47_9"
+   ]
+  },
+  {
+   "no": 6,
+   "arab": "من استهزأ بشيء من دين الرسول ﷺ أو ثوابه أو عقابه كفر",
+   "arti": "Siapa yang memperolok sesuatu dari agama Rasul ﷺ, pahalanya, atau siksanya, ia kafir.",
+   "dalil": [
+    "q9_65"
+   ]
+  },
+  {
+   "no": 7,
+   "arab": "السحر ومنه الصرف والعطف، فمن فعله أو رضي به كفر",
+   "arti": "Sihir, termasuk sharf (memisahkan) dan 'athf (pelet/mengasihi). Siapa yang melakukannya atau ridha dengannya, ia kafir.",
+   "dalil": [
+    "q2_102"
+   ]
+  },
+  {
+   "no": 8,
+   "arab": "مظاهرة المشركين ومعاونتهم على المسلمين",
+   "arti": "Membantu dan menolong orang-orang musyrik untuk memerangi kaum muslimin.",
+   "dalil": [
+    "q5_51"
+   ]
+  },
+  {
+   "no": 9,
+   "arab": "من اعتقد أن بعض الناس يسعه الخروج عن شريعة محمد ﷺ فهو كافر.",
+   "arti": "Siapa yang meyakini bahwa sebagian manusia boleh keluar dari syariat Muhammad ﷺ, ia kafir.",
+   "dalil": [
+    "q3_85"
+   ]
+  },
+  {
+   "no": 10,
+   "arab": "الإعراض عن دين الله لا يتعلمه ولا يعمل به",
+   "arti": "Berpaling dari agama Allah: tidak mempelajarinya dan tidak mengamalkannya.",
+   "dalil": [
+    "q32_22"
+   ]
+  }
+ ],
+ "kuis": [
+  {
+   "tanya": "Siapa Rabbmu?",
+   "pilihan": [
+    "Allah, yang memeliharaku dan seluruh alam dengan nikmat-Nya, dan Dialah satu-satunya sesembahanku",
+    "Allah dan para wali perantara kepada-Nya",
+    "Yang menciptakan alam saja, ibadah boleh kepada siapa pun"
+   ],
+   "benar": 0,
+   "jelas": "Rabb adalah Pencipta, Pemberi nikmat, sekaligus satu-satunya yang berhak diibadahi (Tsalatsatul Ushul; QS Al-Fatihah 2)."
+  },
+  {
+   "tanya": "Apa agamamu?",
+   "pilihan": [
+    "Islam: berserah diri kepada Allah dengan tauhid, tunduk dengan ketaatan, dan berlepas diri dari syirik",
+    "Semua agama sama benarnya",
+    "Islam cukup di KTP"
+   ],
+   "benar": 0,
+   "jelas": "Definisi Islam dalam Landasan Kedua; siapa mencari agama selain Islam tidak diterima (QS Ali 'Imran 85)."
+  },
+  {
+   "tanya": "Siapa nabimu?",
+   "pilihan": [
+    "Muhammad ﷺ, hamba Allah dan Rasul-Nya, nabi terakhir",
+    "Semua orang saleh adalah nabi",
+    "Ada nabi setelah Muhammad ﷺ"
+   ],
+   "benar": 0,
+   "jelas": "Landasan Ketiga; beliau penutup para nabi (QS Al-Ahzab 40)."
+  },
+  {
+   "tanya": "Apa makna La ilaha illallah?",
+   "pilihan": [
+    "Tidak ada pencipta selain Allah",
+    "Tidak ada sesembahan yang berhak disembah selain Allah",
+    "Allah ada di mana-mana"
+   ],
+   "benar": 1,
+   "jelas": "La ilaha menafikan semua sesembahan selain Allah, illallah menetapkan ibadah hanya untuk-Nya. Makna 'tidak ada pencipta' sudah diakui kaum musyrikin (QS Yunus 31)."
+  },
+  {
+   "tanya": "Manakah yang BUKAN konsekuensi syahadat Muhammad Rasulullah?",
+   "pilihan": [
+    "Menaati perintahnya",
+    "Membenarkan beritanya",
+    "Boleh menambah ibadah baru selama niatnya baik",
+    "Menjauhi larangannya"
+   ],
+   "benar": 2,
+   "jelas": "Termasuk konsekuensinya: tidak beribadah kecuali dengan yang beliau syariatkan. Amalan baru dalam agama tertolak (Muslim 1718)."
+  },
+  {
+   "tanya": "Berapa rukun Islam, iman, dan ihsan?",
+   "pilihan": [
+    "5, 6, 1",
+    "5, 5, 2",
+    "6, 5, 1"
+   ],
+   "benar": 0,
+   "jelas": "Islam 5 rukun, iman 6 rukun, ihsan 1 rukun (hadits Jibril, Muslim 8)."
+  },
+  {
+   "tanya": "Berdoa kepada orang saleh yang sudah wafat agar menyampaikan hajat kepada Allah, hukumnya?",
+   "pilihan": [
+    "Boleh karena hanya perantara",
+    "Syirik besar",
+    "Makruh saja"
+   ],
+   "benar": 1,
+   "jelas": "Kaidah kedua Al-Qawa'id Al-Arba': musyrikin dahulu juga beralasan mencari kedekatan dan syafaat (QS Az-Zumar 3; Yunus 18). Juga pembatal kedua."
+  },
+  {
+   "tanya": "Siapa wali Allah?",
+   "pilihan": [
+    "Yang punya kesaktian",
+    "Setiap mukmin yang bertakwa dan mengikuti Rasul ﷺ",
+    "Yang sudah tidak wajib shalat"
+   ],
+   "benar": 1,
+   "jelas": "QS Yunus 62–63 dan Al-Ushul As-Sittah landasan kelima."
+  },
+  {
+   "tanya": "Empat masalah wajib di awal Tsalatsatul Ushul adalah…",
+   "pilihan": [
+    "Ilmu, amal, dakwah, sabar",
+    "Shalat, zakat, puasa, haji",
+    "Iman, Islam, ihsan, taubat"
+   ],
+   "benar": 0,
+   "jelas": "Dalilnya surat Al-'Ashr."
+  },
+  {
+   "tanya": "Bersumpah 'demi Ka'bah' atau 'demi ibuku' termasuk…",
+   "pilihan": [
+    "Boleh",
+    "Syirik kecil",
+    "Sunnah"
+   ],
+   "benar": 1,
+   "jelas": "Siapa bersumpah dengan selain Allah telah kafir atau syirik (Tirmidzi 1535) — dimaknai syirik kecil."
+  },
+  {
+   "tanya": "Siapa rasul pertama?",
+   "pilihan": [
+    "Adam",
+    "Nuh",
+    "Ibrahim"
+   ],
+   "benar": 1,
+   "jelas": "Adam adalah nabi pertama; rasul pertama adalah Nuh (QS An-Nisa' 163; Tsalatsatul Ushul)."
+  },
+  {
+   "tanya": "Sikap yang benar terhadap pembatal keislaman?",
+   "pilihan": [
+    "Mudah memvonis kafir orang lain",
+    "Mewaspadainya untuk diri sendiri; vonis individu diserahkan kepada ulama setelah terpenuhi syarat dan hilang penghalang",
+    "Menganggapnya tidak penting"
+   ],
+   "benar": 1,
+   "jelas": "Jalan tengah Ahlus Sunnah antara Khawarij dan Murji'ah."
+  }
+ ],
+ "sumber": [
+  {
+   "judul": "Matan Tsalatsatul Ushul, Syuruthush Shalah, Al-Qawa'id Al-Arba' (teks Arab)",
+   "situs": "Al-Maktabah Asy-Syamilah",
+   "url": "https://shamela.ws/book/239/6"
+  },
+  {
+   "judul": "Syarh Al-Ushul As-Sittah (teks Arab)",
+   "situs": "Al-Maktabah Asy-Syamilah",
+   "url": "https://shamela.ws/book/7731/2"
+  },
+  {
+   "judul": "Nawaqidhul Islam dengan penjelasan Syaikh Ibnu Baz",
+   "situs": "binbaz.org.sa",
+   "url": "https://binbaz.org.sa/articles/20/%D9%86%D9%88%D8%A7%D9%82%D8%B6-%D8%A7%D9%84%D8%A7%D8%B3%D9%84%D8%A7%D9%85"
+  },
+  {
+   "judul": "Seri Tsalatsatul Ushul (Tiga Landasan Utama)",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/tag/tsalatsatul-ushul"
+  },
+  {
+   "judul": "Tsalatsatul Ushul: Tauhid, Syirik, dan Tiga Pertanyaan Kubur",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/22660-tsalatsatul-ushul-tauhid-syirik-dan-tiga-pertanyaan-kubur.html"
+  },
+  {
+   "judul": "Tsalatsatul Ushul: Ilmu, Amal, Dakwah, dan Sabar",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/18152-tsalatsatul-ushul-ilmu-amal-dakwah-dan-sabar.html"
+  },
+  {
+   "judul": "Tsalatsatul Ushul: Mengenal Nabi, Hari Berbangkit, Thaghut",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/31828-tsalatsatul-ushul-mengenal-nabi-kita-muhammad-hari-berbangkit-pengertian-thaghut-hingga-jihad.html"
+  },
+  {
+   "judul": "Tiga Landasan Utama",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/3985-tiga-landasan-utama.html"
+  },
+  {
+   "judul": "Tiga Landasan Utama (bag. 01)",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/1519-tiga-landasan-utama-bag-01.html"
+  },
+  {
+   "judul": "Al-Ushulus Sittah (video & audio)",
+   "situs": "dzulqarnain.net",
+   "url": "https://dzulqarnain.net/video-al-ushulus-sittah-pendahuluan.html"
+  },
+  {
+   "judul": "Syarat Laa ilaaha illallah: 7 Syarat Kalimat Tauhid",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/22183-syarat-laa-ilaaha-illallah.html"
+  },
+  {
+   "judul": "Syarat-Syarat La Ilaha Illallah",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/6615-syaratsyarat-la-ilaha-illallah.html"
+  },
+  {
+   "judul": "Makna Syahadat Muhammad adalah Rasulullah",
+   "situs": "Muslimah.or.id",
+   "url": "https://muslimah.or.id/3912-makna-syahadat-muhammad-adalah-rasulullah.html"
+  }
+ ],
+ "ebook": [
+  {
+   "judul": "Syarh Tsalatsatil Ushul",
+   "penulis": "Syaikh Muhammad bin Shalih Al-'Utsaimin",
+   "penerbit": "Dar Ats-Tsurayya; terjemahan: Syarah Tiga Landasan Utama"
+  },
+  {
+   "judul": "Hasyiyah Tsalatsatil Ushul",
+   "penulis": "Syaikh 'Abdurrahman bin Muhammad bin Qasim",
+   "penerbit": "Catatan kaki terlengkap atas matan"
+  },
+  {
+   "judul": "Syarh Tsalatsatil Ushul",
+   "penulis": "Syaikh 'Abdul 'Aziz bin Baz",
+   "penerbit": "Dar Al-Fath, Madinah"
+  },
+  {
+   "judul": "Syarh Al-Ushul As-Sittah",
+   "penulis": "Syaikh Muhammad bin Shalih Al-'Utsaimin",
+   "penerbit": "Dicetak bersama Syarh Kasyfisy Syubuhat"
+  },
+  {
+   "judul": "Syarh Al-Ushul As-Sittah",
+   "penulis": "Syaikh Shalih bin Fauzan Al-Fauzan",
+   "penerbit": "Kajian & buku syarah"
+  },
+  {
+   "judul": "Kitab At-Tauhid alladzi huwa Haqqullah 'alal 'Abid",
+   "penulis": "Syaikh Muhammad bin 'Abdil Wahhab",
+   "penerbit": "Syarah: Fathul Majid, Al-Qaulul Mufid (Al-'Utsaimin)"
+  },
+  {
+   "judul": "Kasyfusy Syubuhat",
+   "penulis": "Syaikh Muhammad bin 'Abdil Wahhab",
+   "penerbit": "Bantahan syubhat seputar tauhid"
+  },
+  {
+   "judul": "Al-'Aqidah Al-Wasithiyyah",
+   "penulis": "Syaikhul Islam Ibnu Taimiyyah",
+   "penerbit": "Syarah Al-'Utsaimin, Al-Harras, Al-Fauzan"
+  },
+  {
+   "judul": "Lum'atul I'tiqad",
+   "penulis": "Imam Ibnu Qudamah Al-Maqdisi",
+   "penerbit": "Syarah Al-'Utsaimin"
+  },
+  {
+   "judul": "Ushulus Sunnah",
+   "penulis": "Imam Ahmad bin Hanbal",
+   "penerbit": "Syarah Syaikh Rabi' Al-Madkhali, dll."
+  },
+  {
+   "judul": "Al-'Aqidah Ath-Thahawiyyah",
+   "penulis": "Imam Abu Ja'far Ath-Thahawi",
+   "penerbit": "Syarah Ibnu Abil 'Izz Al-Hanafi"
+  },
+  {
+   "judul": "Sullamul Wushul & Ma'arijul Qabul / A'lamus Sunnah Al-Mansyurah",
+   "penulis": "Syaikh Hafizh bin Ahmad Al-Hakami",
+   "penerbit": "Sumber rumusan syarat La ilaha illallah"
+  },
+  {
+   "judul": "Al-Irsyad ila Shahihil I'tiqad",
+   "penulis": "Syaikh Shalih bin Fauzan Al-Fauzan",
+   "penerbit": "Diterjemahkan: Kitab Tauhid (Al-Fauzan)"
+  },
+  {
+   "judul": "Al-Furqan baina Auliya'ir Rahman wa Auliya'isy Syaithan",
+   "penulis": "Syaikhul Islam Ibnu Taimiyyah",
+   "penerbit": "Rujukan landasan kelima (wali Allah)"
+  }
+ ],
+ "video": [
+  {
+   "judul": "Tsalatsatul Ushul (Tiga Landasan Utama, Pertanyaan Kubur) — playlist",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/playlist?list=PLUYZIGi0rAXD7Ui4zXTrI7HdC05GWKgBK",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Ushul Tsalatsah — playlist",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Firanda Andirja",
+   "url": "https://www.youtube.com/playlist?list=PLXHX25swM0h_hdxrJd5w8X-qw55YgSiJb",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Kitab Ushul Ats-Tsalatsah - FKUI — playlist",
+   "ustadz": "Dr. Abdullah Roy",
+   "kanal": "HSI Abdullahroy",
+   "url": "https://www.youtube.com/playlist?list=PLMCHgQQQyU7DajHk476F-m7TV8LYaHKfS",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Menjawab Tiga Pertanyaan Malaikat di Alam Kubur (Kitab Tsalatsatul Ushul) — playlist",
+   "ustadz": "Dzulqarnain M. Sunusi",
+   "kanal": "DzulqarnainMS",
+   "url": "https://www.youtube.com/playlist?list=PLvN5LG3AB3-sp0ehZCgcqAfg6h5rP1LJv",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Al Ushul Ats Tsalatsah (Tiga Landasan Utama) - Ustadz Abu Yahya Badrusalam, Lc. — playlist",
+   "ustadz": "Badrusalam",
+   "kanal": "Tarbiyah Sunnah Channel",
+   "url": "https://www.youtube.com/playlist?list=PLWuskLOeEb4pLWTzT757-WsesC2HH6RyE",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tsalatsatul Ushul (01). Mengenal Syaikh Muhammad Bin 'Abdul Wahhab",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=Z0QTxJ_Zp20",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tsalatsatul Ushul (05). Mengenal Macam-Macam Ibadah - Ustadz Muhammad Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=sZq-18uu0_0",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tsalatsatul Ushul (07). Mengenal Islam dan Rukun Islam - Ustadz Muhammad Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=7qaMljgEB4w",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tsalatsatul Ushul (10). Mengenal Nabi Muhammad - Ustadz Muhammad Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=nGxx88js2TM",
+   "bab": "Tsalatsatul Ushul",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Enam Pokok Agama (Kitab Al-Ushulus Sittah) — playlist",
+   "ustadz": "Dzulqarnain M. Sunusi",
+   "kanal": "DzulqarnainMS",
+   "url": "https://www.youtube.com/playlist?list=PLvN5LG3AB3-uuQAL7N50-lyYyMuvUPY2o",
+   "bab": "Al-Ushul As-Sittah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Kitab Ushulus Sittah — playlist",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Firanda Andirja",
+   "url": "https://www.youtube.com/playlist?list=PLXHX25swM0h-_GB_S3J3hVe78bQLrUF8l",
+   "bab": "Al-Ushul As-Sittah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Syarah Ushulus Sittah — playlist",
+   "ustadz": "Yulian Purnama",
+   "kanal": "Yulian Purnama",
+   "url": "https://www.youtube.com/playlist?list=PLpg17f9LB6q2ajjl1oCKnVq7n7kxn0RK-",
+   "bab": "Al-Ushul As-Sittah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Syarah kitab Ushul Sittah Sesi 1 - Ustadz Dr. Abdullah Roy, M.A.",
+   "ustadz": "Dr. Abdullah Roy",
+   "kanal": "HSI Abdullahroy",
+   "url": "https://www.youtube.com/watch?v=Di4Rjq1f97s",
+   "bab": "Al-Ushul As-Sittah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Mengenal Empat Kaidah Penting dalam Beragama (Kitab Al-Qawa'idul Arba'ah) — playlist",
+   "ustadz": "Dzulqarnain M. Sunusi",
+   "kanal": "DzulqarnainMS",
+   "url": "https://www.youtube.com/playlist?list=PLvN5LG3AB3-ul8C1Ao3A5SF86xcUkkLzr",
+   "bab": "Al-Qawa'id Al-Arba'",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Syarah Kitab Al-Qawaidul Arba' #1 - Ustadz Dr. Firanda Andirja, M.A.",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Firanda Andirja",
+   "url": "https://www.youtube.com/watch?v=xKWW31YNla4",
+   "bab": "Al-Qawa'id Al-Arba'",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Serial Penuntut Ilmu Kitab Al Qowaid Al Arba' - Ustadz Johan Saputra Halim, M.H.I. — playlist",
+   "ustadz": "Johan Saputra Halim",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/playlist?list=PLUuYlj8dcEXYwFfuCj4RrWJzgxQNLfUXv",
+   "bab": "Al-Qawa'id Al-Arba'",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Mengenal Pembatal-Pembatal Keislaman (Kitab Nawaqidhul Islam) — playlist",
+   "ustadz": "Dzulqarnain M. Sunusi",
+   "kanal": "DzulqarnainMS",
+   "url": "https://www.youtube.com/playlist?list=PLvN5LG3AB3-vB51UBijoZjHnRR_9gB5Zw",
+   "bab": "Pembatal Keislaman",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Kitab Nawaqidhul Islam (Sepuluh Pembatal Islam) — playlist",
+   "ustadz": "Sofyan Chalid Ruray",
+   "kanal": "Sofyan Chalid bin Idham Ruray",
+   "url": "https://www.youtube.com/playlist?list=PLhVGA__jRg4QQ_a_fwbwAMiG_TGGy8Y2p",
+   "bab": "Pembatal Keislaman",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Pembatal Keislaman #1 - Muqaddimah - Ust Dr. Firanda Andirja, MA",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Firanda Andirja",
+   "url": "https://www.youtube.com/watch?v=0NLE_5OZC-o",
+   "bab": "Pembatal Keislaman",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Ceramah Agama: Syarat-syarat Laa Ilaha Illallaah 1 - Ustadz Johan Saputra Halim, M.H.I.",
+   "ustadz": "Johan Saputra Halim",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=z3YtD2KWTxg",
+   "bab": "Makna & Syarat Syahadat",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Safari Dakwah Aceh V: 7 Syarat Laa Ilaaha Illallah - Ustadz Badru Salam, Lc",
+   "ustadz": "Badrusalam",
+   "kanal": "SAFDAH TV",
+   "url": "https://www.youtube.com/watch?v=ZJ69lWqhfwU",
+   "bab": "Makna & Syarat Syahadat",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "La Ilaha Illallah: Arti La Ilaha Illallah yang BENAR - Ustadz Abdullah Roy",
+   "ustadz": "Dr. Abdullah Roy",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=hzvOlgzoM_8",
+   "bab": "Makna & Syarat Syahadat",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Rukun Islam #2: Makna Laa ilaaha illallah - Ustadz Abdullah Zaen, Lc., MA",
+   "ustadz": "Abdullah Zaen",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=eA072DjKgAs",
+   "bab": "Makna & Syarat Syahadat",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Memurnikan Ibadah kepada Allah Subhanahu Wa Ta'ala (Kitab Tauhid) — playlist",
+   "ustadz": "Dzulqarnain M. Sunusi",
+   "kanal": "DzulqarnainMS",
+   "url": "https://www.youtube.com/playlist?list=PLvN5LG3AB3-vaZ2gr9uR90QDWHB-fPidA",
+   "bab": "Kitab Tauhid",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Syarah Kitab Tauhid #1: Mukadimah - Ustadz Dr. Firanda Andirja, M.A.",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Firanda Andirja",
+   "url": "https://www.youtube.com/watch?v=jUDi0g-4kVI",
+   "bab": "Kitab Tauhid",
+   "status": "judul_terverifikasi"
+  }
+ ]
+}

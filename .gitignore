@@ -10,3 +10,10 @@ _figural_preview/
 web/node_modules/
 web/dist/
 web/tsconfig.tsbuildinfo
+ibadah-web/node_modules/
+ibadah-web/dist/
+ibadah-web/.expo/
+ibadah-web/expo-env.d.ts
+telegram-bot-ibadah/node_modules/
+telegram-bot-ibadah/.wrangler/
+telegram-bot-ibadah/.dev.vars

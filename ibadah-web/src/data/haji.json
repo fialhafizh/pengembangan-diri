@@ -1,0 +1,1978 @@
+{
+ "versi": 1,
+ "catatanVerifikasi": "Teks Arab hadits dan derajatnya diambil dari sunnah.com (18 Okt 2026); ayat dari API equran.id (terjemah Kemenag). Terjemah hadits disusun sendiri. Hadits lemah diberi label. Rujukan fikih utama: Ibnu Baz, At-Tahqiq wal Idhah.",
+ "dalil": {
+  "b1519": {
+   "judul": "Haji mabrur: amalan terbaik setelah iman dan jihad",
+   "arab": "إِيمَانٌ بِاللَّهِ وَرَسُولِهِ. قِيلَ ثُمَّ مَاذَا قَالَ جِهَادٌ فِي سَبِيلِ اللَّهِ. قِيلَ ثُمَّ مَاذَا قَالَ حَجٌّ مَبْرُورٌ",
+   "arti": "(Nabi ﷺ ditanya: Amalan apa yang paling utama?) Beliau menjawab: Iman kepada Allah dan Rasul-Nya. Ditanya: Kemudian apa? Beliau menjawab: Jihad di jalan Allah. Ditanya: Kemudian apa? Beliau menjawab: Haji mabrur.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1519; Muslim 83",
+   "derajat": "Shahih"
+  },
+  "b1520": {
+   "judul": "Jihad terbaik bagi wanita adalah haji mabrur",
+   "arab": "لاَ، لَكِنَّ أَفْضَلَ الْجِهَادِ حَجٌّ مَبْرُورٌ",
+   "arti": "(Aisyah berkata: Wahai Rasulullah, kami memandang jihad adalah amalan terbaik, tidakkah kami ikut berjihad?) Beliau bersabda: Tidak, akan tetapi jihad yang paling utama (bagi kalian) adalah haji mabrur.",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1520; lihat juga 1861",
+   "derajat": "Shahih"
+  },
+  "b1521": {
+   "judul": "Pulang seperti hari dilahirkan ibunya",
+   "arab": "مَنْ حَجَّ لِلَّهِ فَلَمْ يَرْفُثْ وَلَمْ يَفْسُقْ رَجَعَ كَيَوْمِ وَلَدَتْهُ أُمُّهُ",
+   "arti": "Siapa yang berhaji karena Allah, lalu tidak berkata/berbuat rafats (hal yang menjurus kepada hubungan suami-istri) dan tidak berbuat fasik, ia pulang (bersih dari dosa) seperti hari ia dilahirkan ibunya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1521; Muslim 1350",
+   "derajat": "Shahih"
+  },
+  "b1773": {
+   "judul": "Umrah ke umrah menghapus dosa; haji mabrur balasannya surga",
+   "arab": "الْعُمْرَةُ إِلَى الْعُمْرَةِ كَفَّارَةٌ لِمَا بَيْنَهُمَا، وَالْحَجُّ الْمَبْرُورُ لَيْسَ لَهُ جَزَاءٌ إِلاَّ الْجَنَّةُ",
+   "arti": "Umrah ke umrah berikutnya adalah penghapus (dosa) di antara keduanya, dan haji mabrur tidak ada balasan baginya selain surga.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1773; Muslim 1349",
+   "derajat": "Shahih"
+  },
+  "b1782": {
+   "judul": "Umrah di bulan Ramadhan senilai haji",
+   "arab": "فَإِذَا كَانَ رَمَضَانُ اعْتَمِرِي فِيهِ فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ",
+   "arti": "(Kepada wanita Anshar yang tidak bisa ikut haji karena unta mereka dipakai suami dan anaknya:) Jika datang Ramadhan, berumrahlah di dalamnya, karena umrah di bulan Ramadhan senilai haji. (Dalam riwayat Muslim 1256: senilai haji bersamaku. Pahalanya setara, tetapi tidak menggugurkan kewajiban haji.)",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1782; Muslim 1256",
+   "derajat": "Shahih"
+  },
+  "b1524": {
+   "judul": "Miqat-miqat makani yang ditetapkan Nabi ﷺ",
+   "arab": "إِنَّ النَّبِيَّ صلى الله عليه وسلم وَقَّتَ لأَهْلِ الْمَدِينَةِ ذَا الْحُلَيْفَةِ، وَلأَهْلِ الشَّأْمِ الْجُحْفَةَ، وَلأَهْلِ نَجْدٍ قَرْنَ الْمَنَازِلِ، وَلأَهْلِ الْيَمَنِ يَلَمْلَمَ، هُنَّ لَهُنَّ وَلِمَنْ أَتَى عَلَيْهِنَّ مِنْ غَيْرِهِنَّ، مِمَّنْ أَرَادَ الْحَجَّ وَالْعُمْرَةَ، وَمَنْ كَانَ دُونَ ذَلِكَ فَمِنْ حَيْثُ أَنْشَأَ، حَتَّى أَهْلُ مَكَّةَ مِنْ مَكَّةَ",
+   "arti": "Nabi ﷺ menetapkan miqat bagi penduduk Madinah di Dzul Hulaifah, bagi penduduk Syam di Al-Juhfah, bagi penduduk Najd di Qarnul Manazil, dan bagi penduduk Yaman di Yalamlam. Miqat-miqat itu untuk penduduknya dan untuk orang lain yang melewatinya, bagi yang ingin haji dan umrah. Siapa yang tinggal lebih dekat dari itu, (ihram) dari tempat ia berangkat, hingga penduduk Makkah (berihram haji) dari Makkah.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1524; Muslim 1181",
+   "derajat": "Shahih"
+  },
+  "b1531": {
+   "judul": "Dzatu 'Irq: miqat penduduk Irak (ijtihad Umar)",
+   "arab": "لَمَّا فُتِحَ هَذَانِ الْمِصْرَانِ أَتَوْا عُمَرَ فَقَالُوا يَا أَمِيرَ الْمُؤْمِنِينَ، إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم حَدَّ لأَهْلِ نَجْدٍ قَرْنًا، وَهُوَ جَوْرٌ عَنْ طَرِيقِنَا، وَإِنَّا إِنْ أَرَدْنَا قَرْنًا شَقَّ عَلَيْنَا. قَالَ فَانْظُرُوا حَذْوَهَا مِنْ طَرِيقِكُمْ. فَحَدَّ لَهُمْ ذَاتَ عِرْقٍ",
+   "arti": "Ketika dua kota (Bashrah dan Kufah) dibuka, penduduknya datang kepada Umar dan berkata: Wahai Amirul Mukminin, Rasulullah ﷺ menetapkan Qarn bagi penduduk Najd, padahal ia menyimpang dari jalan kami; jika kami harus ke Qarn, itu memberatkan kami. Umar berkata: Lihatlah tempat yang sejajar dengannya di jalan kalian. Lalu beliau menetapkan Dzatu 'Irq untuk mereka. (Dasar kaidah muhadzat/sejajar miqat — termasuk bagi jamaah pesawat.)",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1531",
+   "derajat": "Shahih"
+  },
+  "b1539": {
+   "judul": "Memakai wewangian di badan sebelum berihram",
+   "arab": "كُنْتُ أُطَيِّبُ رَسُولَ اللَّهِ صلى الله عليه وسلم لإِحْرَامِهِ حِينَ يُحْرِمُ، وَلِحِلِّهِ قَبْلَ أَنْ يَطُوفَ بِالْبَيْتِ",
+   "arti": "Aku dahulu memberi wewangian kepada Rasulullah ﷺ untuk ihramnya ketika beliau akan berihram, dan untuk tahallulnya sebelum beliau thawaf di Ka'bah (thawaf ifadhah).",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1539; Muslim 1189",
+   "derajat": "Shahih"
+  },
+  "b1542": {
+   "judul": "Pakaian yang tidak boleh dipakai laki-laki yang berihram",
+   "arab": "لاَ يَلْبَسُ الْقُمُصَ وَلاَ الْعَمَائِمَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْبَرَانِسَ وَلاَ الْخِفَافَ، إِلاَّ أَحَدٌ لاَ يَجِدُ نَعْلَيْنِ فَلْيَلْبَسْ خُفَّيْنِ، وَلْيَقْطَعْهُمَا أَسْفَلَ مِنَ الْكَعْبَيْنِ، وَلاَ تَلْبَسُوا مِنَ الثِّيَابِ شَيْئًا مَسَّهُ الزَّعْفَرَانُ أَوْ وَرْسٌ",
+   "arti": "(Ditanya pakaian apa yang dipakai orang berihram, beliau bersabda:) Ia tidak memakai gamis, sorban, celana panjang, burnus (baju bertudung kepala), dan khuf (sepatu), kecuali orang yang tidak mendapatkan sandal, maka boleh memakai khuf dan hendaknya dipotong hingga di bawah mata kaki. Dan janganlah kalian memakai pakaian yang terkena za'faran atau wars (pewangi).",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1542; Muslim 1177",
+   "derajat": "Shahih"
+  },
+  "b1549": {
+   "judul": "Lafaz talbiyah Rasulullah ﷺ",
+   "arab": "لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ، لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ، إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ، لاَ شَرِيكَ لَكَ",
+   "arti": "Aku penuhi panggilan-Mu ya Allah, aku penuhi panggilan-Mu. Aku penuhi panggilan-Mu, tiada sekutu bagi-Mu, aku penuhi panggilan-Mu. Sesungguhnya segala puji, nikmat, dan kerajaan adalah milik-Mu, tiada sekutu bagi-Mu.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1549; Muslim 1184",
+   "derajat": "Shahih",
+   "latin": "Labbaika Allahumma labbaik, labbaika la syarika laka labbaik, innal hamda wan ni'mata laka wal mulk, la syarika lak"
+  },
+  "b1556": {
+   "judul": "Wanita haid tetap berihram; umrah pengganti dari Tan'im",
+   "arab": "فَقَدِمْتُ مَكَّةَ وَأَنَا حَائِضٌ، وَلَمْ أَطُفْ بِالْبَيْتِ وَلاَ بَيْنَ الصَّفَا وَالْمَرْوَةِ، فَشَكَوْتُ ذَلِكَ إِلَى النَّبِيِّ صلى الله عليه وسلم فَقَالَ انْقُضِي رَأْسَكِ وَامْتَشِطِي، وَأَهِلِّي بِالْحَجِّ، وَدَعِي الْعُمْرَةَ. فَفَعَلْتُ فَلَمَّا قَضَيْنَا الْحَجَّ أَرْسَلَنِي النَّبِيُّ صلى الله عليه وسلم مَعَ عَبْدِ الرَّحْمَنِ بْنِ أَبِي بَكْرٍ إِلَى التَّنْعِيمِ فَاعْتَمَرْتُ فَقَالَ هَذِهِ مَكَانَ عُمْرَتِكِ",
+   "arti": "Aku tiba di Makkah dalam keadaan haid, sehingga belum thawaf di Ka'bah dan belum sa'i antara Shafa dan Marwah. Aku mengadukannya kepada Nabi ﷺ, maka beliau bersabda: Uraikan rambutmu, sisirlah, berihramlah untuk haji, dan tinggalkan (amalan) umrah. Aku pun melakukannya. Setelah kami selesai haji, Nabi ﷺ mengutusku bersama 'Abdurrahman bin Abi Bakr ke Tan'im, lalu aku berumrah. Beliau bersabda: Ini pengganti umrahmu.",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1556; Muslim 1211",
+   "derajat": "Shahih"
+  },
+  "b1562": {
+   "judul": "Tiga jenis manasik: tamattu', qiran, ifrad",
+   "arab": "خَرَجْنَا مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم عَامَ حَجَّةِ الْوَدَاعِ، فَمِنَّا مَنْ أَهَلَّ بِعُمْرَةٍ، وَمِنَّا مَنْ أَهَلَّ بِحَجَّةٍ وَعُمْرَةٍ، وَمِنَّا مَنْ أَهَلَّ بِالْحَجِّ وَأَهَلَّ رَسُولُ اللَّهِ صلى الله عليه وسلم بِالْحَجِّ، فَأَمَّا مَنْ أَهَلَّ بِالْحَجِّ أَوْ جَمَعَ الْحَجَّ وَالْعُمْرَةَ لَمْ يَحِلُّوا حَتَّى كَانَ يَوْمُ النَّحْرِ",
+   "arti": "Kami keluar bersama Rasulullah ﷺ pada tahun haji wada'. Di antara kami ada yang berihram untuk umrah (tamattu'), ada yang berihram untuk haji dan umrah sekaligus (qiran), dan ada yang berihram untuk haji saja (ifrad). Rasulullah ﷺ berihram untuk haji. Adapun yang berihram haji atau menggabungkan haji dan umrah, mereka tidak bertahallul sampai hari nahr (10 Dzulhijjah).",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1562; Muslim 1211",
+   "derajat": "Shahih"
+  },
+  "b1597": {
+   "judul": "Umar mencium Hajar Aswad: batu yang tidak memberi manfaat dan mudarat",
+   "arab": "إِنِّي أَعْلَمُ أَنَّكَ حَجَرٌ لاَ تَضُرُّ وَلاَ تَنْفَعُ، وَلَوْلاَ أَنِّي رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يُقَبِّلُكَ مَا قَبَّلْتُكَ",
+   "arti": "(Umar mendatangi Hajar Aswad, menciumnya, lalu berkata:) Sungguh aku tahu engkau hanyalah batu yang tidak bisa memberi mudarat dan tidak bisa memberi manfaat. Seandainya aku tidak melihat Nabi ﷺ menciummu, aku tidak akan menciummu. (Dasar: mencium Hajar Aswad semata-mata ittiba', bukan mencari berkah dari batu.)",
+   "perawi": "'Umar bin Al-Khaththab",
+   "rujukan": "Shahih Al-Bukhari 1597; Muslim 1270",
+   "derajat": "Shahih"
+  },
+  "b1603": {
+   "judul": "Ramal (jalan cepat) pada tiga putaran pertama thawaf qudum",
+   "arab": "رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم حِينَ يَقْدَمُ مَكَّةَ، إِذَا اسْتَلَمَ الرُّكْنَ الأَسْوَدَ أَوَّلَ مَا يَطُوفُ يَخُبُّ ثَلاَثَةَ أَطْوَافٍ مِنَ السَّبْعِ",
+   "arti": "Aku melihat Rasulullah ﷺ ketika tiba di Makkah, saat mengusap Hajar Aswad di awal thawafnya, beliau berjalan cepat (ramal) pada tiga putaran dari tujuh putaran.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1603; Muslim 1261",
+   "derajat": "Shahih"
+  },
+  "b1609": {
+   "judul": "Yang diusap hanya dua rukun Yamani",
+   "arab": "لَمْ أَرَ النَّبِيَّ صلى الله عليه وسلم يَسْتَلِمُ مِنَ الْبَيْتِ إِلاَّ الرُّكْنَيْنِ الْيَمَانِيَيْنِ",
+   "arti": "Aku tidak pernah melihat Nabi ﷺ mengusap bagian Ka'bah kecuali dua rukun Yamani (rukun Hajar Aswad dan rukun Yamani).",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1609; Muslim 1267",
+   "derajat": "Shahih"
+  },
+  "b1613": {
+   "judul": "Berisyarat dan bertakbir ke arah Hajar Aswad",
+   "arab": "طَافَ النَّبِيُّ صلى الله عليه وسلم بِالْبَيْتِ عَلَى بَعِيرٍ، كُلَّمَا أَتَى الرُّكْنَ أَشَارَ إِلَيْهِ بِشَىْءٍ كَانَ عِنْدَهُ وَكَبَّرَ",
+   "arti": "Nabi ﷺ thawaf di Ka'bah di atas unta. Setiap kali beliau sampai di rukun (Hajar Aswad), beliau berisyarat kepadanya dengan sesuatu yang ada di tangannya dan bertakbir. (Jika tidak bisa mencium/mengusap, cukup berisyarat dan bertakbir — tidak perlu berdesakan.)",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1613; lihat 1612",
+   "derajat": "Shahih"
+  },
+  "b1627": {
+   "judul": "Shalat dua rakaat di belakang Maqam Ibrahim lalu ke Shafa",
+   "arab": "قَدِمَ النَّبِيُّ صلى الله عليه وسلم فَطَافَ بِالْبَيْتِ سَبْعًا وَصَلَّى خَلْفَ الْمَقَامِ رَكْعَتَيْنِ، ثُمَّ خَرَجَ إِلَى الصَّفَا، وَقَدْ قَالَ اللَّهُ تَعَالَى {لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ}",
+   "arti": "Nabi ﷺ tiba (di Makkah), lalu thawaf di Ka'bah tujuh kali, shalat dua rakaat di belakang Maqam (Ibrahim), kemudian keluar menuju Shafa. Dan Allah Ta'ala berfirman: Sungguh telah ada pada diri Rasulullah suri teladan yang baik bagi kalian.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1627",
+   "derajat": "Shahih"
+  },
+  "b1650": {
+   "judul": "Wanita haid melakukan semua manasik kecuali thawaf",
+   "arab": "افْعَلِي كَمَا يَفْعَلُ الْحَاجُّ غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي",
+   "arti": "(Aisyah haid ketika tiba di Makkah. Beliau bersabda:) Lakukanlah apa yang dilakukan orang yang berhaji, hanya saja jangan thawaf di Ka'bah sampai engkau suci.",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1650; Muslim 1211",
+   "derajat": "Shahih"
+  },
+  "b1658": {
+   "judul": "Nabi ﷺ tidak berpuasa pada hari Arafah saat wukuf",
+   "arab": "شَكَّ النَّاسُ يَوْمَ عَرَفَةَ فِي صَوْمِ النَّبِيِّ صلى الله عليه وسلم فَبَعَثْتُ إِلَى النَّبِيِّ صلى الله عليه وسلم بِشَرَابٍ فَشَرِبَهُ",
+   "arti": "Orang-orang ragu pada hari Arafah apakah Nabi ﷺ berpuasa. Maka aku mengirimkan minuman kepada beliau, lalu beliau meminumnya. (Bagi jamaah haji yang wukuf, lebih utama tidak berpuasa Arafah.)",
+   "perawi": "Ummul Fadhl",
+   "rujukan": "Shahih Al-Bukhari 1658; Muslim 1123",
+   "derajat": "Shahih"
+  },
+  "m1337": {
+   "judul": "Haji wajib sekali seumur hidup",
+   "arab": "أَيُّهَا النَّاسُ قَدْ فَرَضَ اللَّهُ عَلَيْكُمُ الْحَجَّ فَحُجُّوا. فَقَالَ رَجُلٌ أَكُلَّ عَامٍ يَا رَسُولَ اللَّهِ فَسَكَتَ حَتَّى قَالَهَا ثَلاَثًا فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم لَوْ قُلْتُ نَعَمْ لَوَجَبَتْ وَلَمَا اسْتَطَعْتُمْ",
+   "arti": "Wahai manusia, Allah telah mewajibkan haji atas kalian, maka berhajilah. (Seseorang bertanya: Apakah setiap tahun, wahai Rasulullah? Beliau diam hingga ia mengulanginya tiga kali, lalu beliau bersabda:) Seandainya aku katakan ya, niscaya menjadi wajib (setiap tahun) dan kalian tidak akan mampu. (Lalu beliau bersabda: Biarkanlah aku selama aku membiarkan kalian... Jika aku memerintahkan sesuatu, kerjakan semampu kalian.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1337",
+   "derajat": "Shahih"
+  },
+  "m1348": {
+   "judul": "Hari Arafah: hari paling banyak dibebaskan dari neraka",
+   "arab": "مَا مِنْ يَوْمٍ أَكْثَرَ مِنْ أَنْ يُعْتِقَ اللَّهُ فِيهِ عَبْدًا مِنَ النَّارِ مِنْ يَوْمِ عَرَفَةَ وَإِنَّهُ لَيَدْنُو ثُمَّ يُبَاهِي بِهِمُ الْمَلاَئِكَةَ فَيَقُولُ مَا أَرَادَ هَؤُلاَءِ",
+   "arti": "Tidak ada hari yang lebih banyak Allah membebaskan hamba dari neraka daripada hari Arafah. Sungguh Dia mendekat, lalu membanggakan mereka di hadapan para malaikat seraya berfirman: Apa yang diinginkan mereka?",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Muslim 1348",
+   "derajat": "Shahih"
+  },
+  "m1336": {
+   "judul": "Haji anak kecil sah, walinya mendapat pahala",
+   "arab": "فَرَفَعَتْ إِلَيْهِ امْرَأَةٌ صَبِيًّا فَقَالَتْ أَلِهَذَا حَجٌّ قَالَ نَعَمْ وَلَكِ أَجْرٌ",
+   "arti": "Seorang wanita mengangkat seorang anak kecil kepada beliau dan bertanya: Apakah anak ini mendapat (pahala) haji? Beliau menjawab: Ya, dan engkau mendapat pahala. (Haji anak sah, tetapi belum menggugurkan kewajiban haji Islam setelah baligh menurut jumhur.)",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Muslim 1336",
+   "derajat": "Shahih"
+  },
+  "m1409": {
+   "judul": "Orang berihram tidak boleh menikah, menikahkan, atau melamar",
+   "arab": "لاَ يَنْكِحُ الْمُحْرِمُ وَلاَ يُنْكَحُ وَلاَ يَخْطُبُ",
+   "arti": "Orang yang sedang berihram tidak boleh menikah, tidak boleh dinikahkan, dan tidak boleh melamar.",
+   "perawi": "'Utsman bin 'Affan",
+   "rujukan": "Shahih Muslim 1409",
+   "derajat": "Shahih"
+  },
+  "m1297": {
+   "judul": "Ambillah manasik kalian dariku",
+   "arab": "لِتَأْخُذُوا مَنَاسِكَكُمْ فَإِنِّي لاَ أَدْرِي لَعَلِّي لاَ أَحُجُّ بَعْدَ حَجَّتِي هَذِهِ",
+   "arti": "(Jabir melihat Nabi ﷺ melempar jumrah di atas untanya pada hari nahr sambil bersabda:) Ambillah manasik kalian (dariku), karena aku tidak tahu, barangkali aku tidak berhaji lagi setelah hajiku ini.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1297",
+   "derajat": "Shahih"
+  },
+  "m1338": {
+   "judul": "Wanita tidak bersafar tanpa mahram",
+   "arab": "لاَ تُسَافِرِ الْمَرْأَةُ ثَلاَثًا إِلاَّ وَمَعَهَا ذُو مَحْرَمٍ",
+   "arti": "Seorang wanita tidak boleh bersafar (perjalanan) tiga hari kecuali bersama mahramnya.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Muslim 1338",
+   "derajat": "Shahih"
+  },
+  "b1862": {
+   "judul": "Suami diperintah menemani istrinya berhaji",
+   "arab": "لاَ تُسَافِرِ الْمَرْأَةُ إِلاَّ مَعَ ذِي مَحْرَمٍ، وَلاَ يَدْخُلُ عَلَيْهَا رَجُلٌ إِلاَّ وَمَعَهَا مَحْرَمٌ. فَقَالَ رَجُلٌ يَا رَسُولَ اللَّهِ إِنِّي أُرِيدُ أَنْ أَخْرُجَ فِي جَيْشِ كَذَا وَكَذَا، وَامْرَأَتِي تُرِيدُ الْحَجَّ. فَقَالَ اخْرُجْ مَعَهَا",
+   "arti": "Wanita tidak boleh bersafar kecuali bersama mahram, dan tidak boleh seorang laki-laki masuk menemuinya kecuali ada mahramnya. Seorang laki-laki berkata: Wahai Rasulullah, aku ingin ikut pasukan ini dan itu, sedangkan istriku ingin berhaji. Beliau bersabda: Keluarlah (berhajilah) bersamanya.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1862; Muslim 1341",
+   "derajat": "Shahih"
+  },
+  "m1209": {
+   "judul": "Wanita nifas/haid tetap mandi dan berihram",
+   "arab": "نُفِسَتْ أَسْمَاءُ بِنْتُ عُمَيْسٍ بِمُحَمَّدِ بْنِ أَبِي بَكْرٍ بِالشَّجَرَةِ فَأَمَرَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَبَا بَكْرٍ يَأْمُرُهَا أَنْ تَغْتَسِلَ وَتُهِلَّ",
+   "arti": "Asma' binti 'Umais melahirkan Muhammad bin Abi Bakr di Asy-Syajarah (Dzul Hulaifah), maka Rasulullah ﷺ memerintahkan Abu Bakar agar menyuruhnya mandi dan berihram.",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Muslim 1209",
+   "derajat": "Shahih"
+  },
+  "b1673": {
+   "judul": "Jamak Maghrib dan Isya di Muzdalifah",
+   "arab": "جَمَعَ النَّبِيُّ صلى الله عليه وسلم بَيْنَ الْمَغْرِبِ وَالْعِشَاءِ بِجَمْعٍ، كُلُّ وَاحِدَةٍ مِنْهُمَا بِإِقَامَةٍ، وَلَمْ يُسَبِّحْ بَيْنَهُمَا وَلاَ عَلَى إِثْرِ كُلِّ وَاحِدَةٍ مِنْهُمَا",
+   "arti": "Nabi ﷺ menjamak Maghrib dan Isya di Jam' (Muzdalifah), masing-masing dengan iqamah, dan beliau tidak shalat sunnah di antara keduanya maupun setelah masing-masing.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1673",
+   "derajat": "Shahih"
+  },
+  "b1680": {
+   "judul": "Keringanan bagi yang lemah untuk meninggalkan Muzdalifah lebih awal",
+   "arab": "اسْتَأْذَنَتْ سَوْدَةُ النَّبِيَّ صلى الله عليه وسلم لَيْلَةَ جَمْعٍ وَكَانَتْ ثَقِيلَةً ثَبْطَةً فَأَذِنَ لَهَا",
+   "arti": "Saudah meminta izin kepada Nabi ﷺ pada malam (Muzdalifah) — ia wanita yang berbadan berat dan lamban — lalu beliau mengizinkannya (berangkat lebih awal ke Mina).",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1680; Muslim 1290",
+   "derajat": "Shahih"
+  },
+  "b1684": {
+   "judul": "Meninggalkan Muzdalifah sebelum matahari terbit, menyelisihi musyrikin",
+   "arab": "إِنَّ الْمُشْرِكِينَ كَانُوا لاَ يُفِيضُونَ حَتَّى تَطْلُعَ الشَّمْسُ، وَيَقُولُونَ أَشْرِقْ ثَبِيرُ. وَأَنَّ النَّبِيَّ صلى الله عليه وسلم خَالَفَهُمْ، ثُمَّ أَفَاضَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ",
+   "arti": "(Umar shalat Subuh di Muzdalifah lalu berdiri dan berkata:) Orang-orang musyrik dahulu tidak bertolak sampai matahari terbit, dan mereka berkata: Terbitlah wahai (gunung) Tsabir! Nabi ﷺ menyelisihi mereka, beliau bertolak sebelum matahari terbit.",
+   "perawi": "'Umar bin Al-Khaththab (riwayat 'Amr bin Maimun)",
+   "rujukan": "Shahih Al-Bukhari 1684",
+   "derajat": "Shahih"
+  },
+  "b1685": {
+   "judul": "Talbiyah terus dibaca sampai melempar jumrah 'Aqabah",
+   "arab": "أَنَّ النَّبِيَّ صلى الله عليه وسلم أَرْدَفَ الْفَضْلَ، فَأَخْبَرَ الْفَضْلُ أَنَّهُ لَمْ يَزَلْ يُلَبِّي حَتَّى رَمَى الْجَمْرَةَ",
+   "arti": "Nabi ﷺ memboncengkan Al-Fadhl, dan Al-Fadhl mengabarkan bahwa beliau terus bertalbiyah sampai melempar jumrah ('Aqabah).",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1685",
+   "derajat": "Shahih"
+  },
+  "b1728": {
+   "judul": "Doa tiga kali untuk yang mencukur gundul",
+   "arab": "اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ. قَالُوا وَلِلْمُقَصِّرِينَ. قَالَ اللَّهُمَّ اغْفِرْ لِلْمُحَلِّقِينَ. قَالُوا وَلِلْمُقَصِّرِينَ. قَالَهَا ثَلاَثًا. قَالَ وَلِلْمُقَصِّرِينَ",
+   "arti": "Ya Allah, ampunilah orang-orang yang mencukur gundul. Mereka berkata: Dan orang-orang yang memendekkan? Beliau bersabda: Ya Allah, ampunilah orang-orang yang mencukur gundul. Mereka berkata: Dan yang memendekkan? Beliau mengucapkannya tiga kali, lalu bersabda: Dan orang-orang yang memendekkan. (Bagi laki-laki, gundul lebih utama; wanita cukup memotong seujung jari.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1728; Muslim 1302",
+   "derajat": "Shahih"
+  },
+  "b1736": {
+   "judul": "Tidak mengapa mendahulukan atau mengakhirkan amalan hari nahr",
+   "arab": "اذْبَحْ وَلاَ حَرَجَ. فَجَاءَ آخَرُ فَقَالَ لَمْ أَشْعُرْ فَنَحَرْتُ قَبْلَ أَنْ أَرْمِيَ. قَالَ ارْمِ وَلاَ حَرَجَ",
+   "arti": "(Seseorang berkata: Aku tidak tahu, sehingga aku mencukur sebelum menyembelih. Beliau bersabda:) Sembelihlah, tidak mengapa. (Orang lain berkata: Aku tidak tahu, sehingga aku menyembelih sebelum melempar.) Beliau bersabda: Lemparlah, tidak mengapa. (Tidaklah beliau ditanya tentang sesuatu yang didahulukan atau diakhirkan hari itu melainkan beliau menjawab: Lakukan, tidak mengapa.)",
+   "perawi": "'Abdullah bin 'Amr bin Al-'Ash",
+   "rujukan": "Shahih Al-Bukhari 1736; Muslim 1306",
+   "derajat": "Shahih"
+  },
+  "b1741": {
+   "judul": "Khutbah hari nahr: darah dan harta kalian haram",
+   "arab": "فَإِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ عَلَيْكُمْ حَرَامٌ، كَحُرْمَةِ يَوْمِكُمْ هَذَا، فِي شَهْرِكُمْ هَذَا، فِي بَلَدِكُمْ هَذَا، إِلَى يَوْمِ تَلْقَوْنَ رَبَّكُمْ. أَلاَ هَلْ بَلَّغْتُ. قَالُوا نَعَمْ. قَالَ اللَّهُمَّ اشْهَدْ، فَلْيُبَلِّغِ الشَّاهِدُ الْغَائِبَ",
+   "arti": "(Dalam khutbah hari nahr beliau bertanya tentang hari, bulan, dan negeri itu, lalu bersabda:) Sesungguhnya darah dan harta kalian haram atas sesama kalian seperti haramnya hari kalian ini, di bulan kalian ini, di negeri kalian ini, sampai hari kalian berjumpa dengan Rabb kalian. Bukankah aku telah menyampaikan? Mereka menjawab: Ya. Beliau bersabda: Ya Allah, saksikanlah. Hendaklah yang hadir menyampaikan kepada yang tidak hadir.",
+   "perawi": "Abu Bakrah",
+   "rujukan": "Shahih Al-Bukhari 1741; Muslim 1679",
+   "derajat": "Shahih"
+  },
+  "b1746": {
+   "judul": "Waktu melempar jumrah hari tasyriq: setelah tergelincir matahari",
+   "arab": "كُنَّا نَتَحَيَّنُ، فَإِذَا زَالَتِ الشَّمْسُ رَمَيْنَا",
+   "arti": "(Ibnu 'Umar ditanya kapan melempar jumrah, ia menjawab:) Kami dahulu menunggu-nunggu waktunya; apabila matahari telah tergelincir (masuk waktu Zhuhur), kami melempar.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1746",
+   "derajat": "Shahih"
+  },
+  "b1751": {
+   "judul": "Tata cara melempar tiga jumrah dan berdoa setelahnya",
+   "arab": "أَنَّهُ كَانَ يَرْمِي الْجَمْرَةَ الدُّنْيَا بِسَبْعِ حَصَيَاتٍ، يُكَبِّرُ عَلَى إِثْرِ كُلِّ حَصَاةٍ، ثُمَّ يَتَقَدَّمُ حَتَّى يُسْهِلَ فَيَقُومَ مُسْتَقْبِلَ الْقِبْلَةِ فَيَقُومُ طَوِيلاً، وَيَدْعُو وَيَرْفَعُ يَدَيْهِ، ثُمَّ يَرْمِي الْوُسْطَى، ثُمَّ يَأْخُذُ ذَاتَ الشِّمَالِ فَيَسْتَهِلُ وَيَقُومُ مُسْتَقْبِلَ الْقِبْلَةِ فَيَقُومُ طَوِيلاً وَيَدْعُو وَيَرْفَعُ يَدَيْهِ، وَيَقُومُ طَوِيلاً، ثُمَّ يَرْمِي جَمْرَةَ ذَاتِ الْعَقَبَةِ مِنْ بَطْنِ الْوَادِي، وَلاَ يَقِفُ عِنْدَهَا ثُمَّ يَنْصَرِفُ فَيَقُولُ هَكَذَا رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَفْعَلُهُ",
+   "arti": "Ibnu 'Umar melempar jumrah pertama (Ula/Shughra) dengan tujuh kerikil, bertakbir setiap kali melempar. Kemudian maju ke tempat datar, berdiri lama menghadap kiblat, berdoa sambil mengangkat kedua tangan. Lalu melempar jumrah Wustha, mengambil sisi kiri ke tempat datar, berdiri lama menghadap kiblat, berdoa sambil mengangkat tangan. Kemudian melempar jumrah 'Aqabah dari tengah lembah dan tidak berhenti (berdoa) di sana, lalu pergi. Ia berkata: Beginilah aku melihat Nabi ﷺ melakukannya.",
+   "perawi": "Ibnu 'Umar (riwayat Salim)",
+   "rujukan": "Shahih Al-Bukhari 1751",
+   "derajat": "Shahih"
+  },
+  "b1755": {
+   "judul": "Thawaf wada' sebagai amalan terakhir, kecuali wanita haid",
+   "arab": "أُمِرَ النَّاسُ أَنْ يَكُونَ آخِرُ عَهْدِهِمْ بِالْبَيْتِ، إِلاَّ أَنَّهُ خُفِّفَ عَنِ الْحَائِضِ",
+   "arti": "Manusia diperintahkan agar akhir urusan mereka (sebelum meninggalkan Makkah) adalah di Ka'bah (thawaf wada'), hanya saja diringankan bagi wanita yang haid.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1755; Muslim 1328",
+   "derajat": "Shahih"
+  },
+  "b1757": {
+   "judul": "Wanita yang haid setelah thawaf ifadhah boleh pulang",
+   "arab": "أَحَابِسَتُنَا هِيَ. قَالُوا إِنَّهَا قَدْ أَفَاضَتْ. قَالَ فَلاَ إِذًا",
+   "arti": "(Shafiyyah haid. Beliau bersabda:) Apakah ia akan menahan (keberangkatan) kita? Mereka menjawab: Ia sudah thawaf ifadhah. Beliau bersabda: Kalau begitu tidak (perlu menunggu).",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1757; Muslim 1211",
+   "derajat": "Shahih"
+  },
+  "b1809": {
+   "judul": "Muhshar (terhalang): menyembelih, mencukur, lalu tahallul",
+   "arab": "قَدْ أُحْصِرَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَحَلَقَ رَأْسَهُ وَجَامَعَ نِسَاءَهُ، وَنَحَرَ هَدْيَهُ، حَتَّى اعْتَمَرَ عَامًا قَابِلاً",
+   "arti": "Rasulullah ﷺ pernah terhalang (di Hudaibiyah), maka beliau mencukur kepalanya, menggauli istri-istrinya, dan menyembelih hadyunya, hingga beliau berumrah pada tahun berikutnya.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1809",
+   "derajat": "Shahih"
+  },
+  "b1814": {
+   "judul": "Fidyah mencukur rambut karena uzur: puasa 3 hari, memberi makan 6 miskin, atau kambing",
+   "arab": "لَعَلَّكَ آذَاكَ هَوَامُّكَ. قَالَ نَعَمْ يَا رَسُولَ اللَّهِ. فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم احْلِقْ رَأْسَكَ وَصُمْ ثَلاَثَةَ أَيَّامٍ، أَوْ أَطْعِمْ سِتَّةَ مَسَاكِينَ، أَوِ انْسُكْ بِشَاةٍ",
+   "arti": "(Kepada Ka'b bin 'Ujrah:) Barangkali kutu-kutumu mengganggumu? Ia menjawab: Ya, wahai Rasulullah. Beliau bersabda: Cukurlah kepalamu, lalu berpuasalah tiga hari, atau berilah makan enam orang miskin (masing-masing setengah sha'), atau sembelihlah seekor kambing. (Tafsir QS Al-Baqarah: 196 — dasar fidyah pelanggaran larangan ihram.)",
+   "perawi": "Ka'b bin 'Ujrah",
+   "rujukan": "Shahih Al-Bukhari 1814; Muslim 1201",
+   "derajat": "Shahih"
+  },
+  "b1829": {
+   "judul": "Lima hewan fasiq yang boleh dibunuh di tanah haram",
+   "arab": "خَمْسٌ مِنَ الدَّوَابِّ كُلُّهُنَّ فَاسِقٌ، يَقْتُلُهُنَّ فِي الْحَرَمِ الْغُرَابُ وَالْحِدَأَةُ وَالْعَقْرَبُ وَالْفَأْرَةُ وَالْكَلْبُ الْعَقُورُ",
+   "arti": "Lima hewan yang semuanya fasiq (pengganggu), boleh dibunuh di tanah haram: gagak, elang, kalajengking, tikus, dan anjing galak.",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1829; Muslim 1198",
+   "derajat": "Shahih"
+  },
+  "b1834": {
+   "judul": "Kehormatan tanah haram Makkah",
+   "arab": "فَإِنَّ هَذَا بَلَدٌ حَرَّمَ اللَّهُ يَوْمَ خَلَقَ السَّمَوَاتِ وَالأَرْضَ، وَهُوَ حَرَامٌ بِحُرْمَةِ اللَّهِ إِلَى يَوْمِ الْقِيَامَةِ ... لاَ يُعْضَدُ شَوْكُهُ، وَلاَ يُنَفَّرُ صَيْدُهُ، وَلاَ يَلْتَقِطُ لُقَطَتَهُ إِلاَّ مَنْ عَرَّفَهَا، وَلاَ يُخْتَلَى خَلاَهَا. قَالَ الْعَبَّاسُ يَا رَسُولَ اللَّهِ. إِلاَّ الإِذْخِرَ ... قَالَ إِلاَّ الإِذْخِرَ",
+   "arti": "Sesungguhnya negeri ini telah Allah haramkan sejak hari Dia menciptakan langit dan bumi; ia haram dengan pengharaman Allah sampai hari kiamat... Tidak boleh dipotong durinya, tidak boleh diusir hewan buruannya, tidak boleh dipungut barang temuannya kecuali oleh orang yang akan mengumumkannya, dan tidak boleh dicabut rumputnya. Al-'Abbas berkata: Kecuali idzkhir (sejenis rumput wangi), wahai Rasulullah. Beliau bersabda: Kecuali idzkhir.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1834; Muslim 1353",
+   "derajat": "Shahih"
+  },
+  "b1838": {
+   "judul": "Wanita berihram tidak memakai niqab dan sarung tangan",
+   "arab": "لاَ تَلْبَسُوا الْقَمِيصَ وَلاَ السَّرَاوِيلاَتِ وَلاَ الْعَمَائِمَ، وَلاَ الْبَرَانِسَ ... وَلاَ تَلْبَسُوا شَيْئًا مَسَّهُ زَعْفَرَانٌ، وَلاَ الْوَرْسُ، وَلاَ تَنْتَقِبِ الْمَرْأَةُ الْمُحْرِمَةُ وَلاَ تَلْبَسِ الْقُفَّازَيْنِ",
+   "arti": "Janganlah kalian (laki-laki) memakai gamis, celana, sorban, burnus... dan jangan memakai sesuatu yang terkena za'faran atau wars. Wanita yang berihram tidak boleh memakai niqab (cadar yang diikat) dan tidak boleh memakai sarung tangan. (Wanita boleh menutup wajah dengan kain yang diulurkan dari atas kepala ketika ada laki-laki asing — atsar Aisyah.)",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1838",
+   "derajat": "Shahih"
+  },
+  "b1841": {
+   "judul": "Boleh memakai celana dan khuf bila tidak ada kain ihram dan sandal",
+   "arab": "مَنْ لَمْ يَجِدِ النَّعْلَيْنِ فَلْيَلْبَسِ الْخُفَّيْنِ، وَمَنْ لَمْ يَجِدْ إِزَارًا فَلْيَلْبَسْ سَرَاوِيلَ",
+   "arti": "Siapa yang tidak mendapatkan sandal, boleh memakai khuf; siapa yang tidak mendapatkan izar (kain ihram bawah), boleh memakai celana.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1841; Muslim 1178",
+   "derajat": "Shahih"
+  },
+  "b1849": {
+   "judul": "Yang wafat saat ihram dibangkitkan dalam keadaan bertalbiyah",
+   "arab": "اغْسِلُوهُ بِمَاءٍ وَسِدْرٍ، وَكَفِّنُوهُ فِي ثَوْبَيْنِ، وَلاَ تُحَنِّطُوهُ، وَلاَ تُخَمِّرُوا رَأْسَهُ، فَإِنَّ اللَّهَ يَبْعَثُهُ يَوْمَ الْقِيَامَةِ يُلَبِّي",
+   "arti": "(Seorang laki-laki jatuh dari kendaraannya di Arafah hingga patah lehernya. Beliau bersabda:) Mandikanlah ia dengan air dan daun bidara, kafanilah dengan dua kainnya, jangan diberi wewangian, dan jangan tutup kepalanya, karena Allah akan membangkitkannya pada hari kiamat dalam keadaan bertalbiyah.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1849; Muslim 1206",
+   "derajat": "Shahih"
+  },
+  "b1852": {
+   "judul": "Badal haji untuk orang tua yang wafat: utang kepada Allah lebih berhak dibayar",
+   "arab": "نَعَمْ. حُجِّي عَنْهَا، أَرَأَيْتِ لَوْ كَانَ عَلَى أُمِّكِ دَيْنٌ أَكُنْتِ قَاضِيَةً اقْضُوا اللَّهَ، فَاللَّهُ أَحَقُّ بِالْوَفَاءِ",
+   "arti": "(Seorang wanita Juhainah berkata: Ibuku bernazar haji, lalu wafat sebelum berhaji. Bolehkah aku berhaji untuknya?) Beliau bersabda: Ya, berhajilah untuknya. Bagaimana pendapatmu jika ibumu punya utang, bukankah engkau akan melunasinya? Tunaikanlah (hak) Allah, karena Allah lebih berhak untuk dipenuhi.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1852",
+   "derajat": "Shahih"
+  },
+  "b1513": {
+   "judul": "Badal haji untuk orang tua yang tidak mampu secara fisik",
+   "arab": "فَقَالَتْ يَا رَسُولَ اللَّهِ إِنَّ فَرِيضَةَ اللَّهِ عَلَى عِبَادِهِ فِي الْحَجِّ أَدْرَكَتْ أَبِي شَيْخًا كَبِيرًا، لاَ يَثْبُتُ عَلَى الرَّاحِلَةِ، أَفَأَحُجُّ عَنْهُ قَالَ نَعَمْ. وَذَلِكَ فِي حَجَّةِ الْوَدَاعِ",
+   "arti": "(Seorang wanita dari Khats'am) berkata: Wahai Rasulullah, kewajiban haji dari Allah atas hamba-hamba-Nya mendapati ayahku dalam keadaan sangat tua, tidak mampu duduk tegak di atas kendaraan. Bolehkah aku berhaji untuknya? Beliau menjawab: Ya. Itu terjadi pada haji wada'. (Dalam kisah ini Nabi ﷺ memalingkan wajah Al-Fadhl yang memandang wanita itu.)",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1513; Muslim 1334",
+   "derajat": "Shahih"
+  },
+  "d1810": {
+   "judul": "Berhaji dan berumrahlah untuk ayahmu",
+   "arab": "احْجُجْ عَنْ أَبِيكَ وَاعْتَمِرْ",
+   "arti": "(Abu Razin berkata: Ayahku sangat tua, tidak mampu haji, umrah, maupun naik kendaraan.) Beliau bersabda: Berhajilah untuk ayahmu dan berumrahlah.",
+   "perawi": "Abu Razin Al-'Uqaili",
+   "rujukan": "Sunan Abi Dawud 1810",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b1797": {
+   "judul": "Dzikir ketika pulang dari haji atau umrah",
+   "arab": "لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ، لَهُ الْمُلْكُ، وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ، آيِبُونَ تَائِبُونَ عَابِدُونَ سَاجِدُونَ لِرَبِّنَا حَامِدُونَ، صَدَقَ اللَّهُ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ",
+   "arti": "(Setiap kali pulang dari perang, haji, atau umrah, beliau bertakbir tiga kali di setiap tempat tinggi, lalu mengucapkan:) Tidak ada sesembahan yang benar selain Allah semata, tiada sekutu bagi-Nya, milik-Nya kerajaan dan pujian, dan Dia Mahakuasa atas segala sesuatu. Kami kembali, bertaubat, beribadah, bersujud, dan memuji Rabb kami. Allah telah menepati janji-Nya, menolong hamba-Nya, dan mengalahkan golongan-golongan musuh sendirian.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1797; Muslim 1344",
+   "derajat": "Shahih",
+   "latin": "La ilaha illallah wahdahu la syarika lah, lahul mulku wa lahul hamdu wa huwa 'ala kulli syai-in qadir. Ayibuna ta-ibuna 'abiduna sajiduna li rabbina hamidun. Shadaqallahu wa'dah, wa nashara 'abdah, wa hazamal ahzaba wahdah"
+  },
+  "b1637": {
+   "judul": "Nabi ﷺ minum air Zamzam",
+   "arab": "سَقَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم مِنْ زَمْزَمَ فَشَرِبَ وَهُوَ قَائِمٌ",
+   "arti": "Aku memberi minum Rasulullah ﷺ dari (air) Zamzam, lalu beliau meminumnya sambil berdiri.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1637; Muslim 2027",
+   "derajat": "Shahih"
+  },
+  "i3062": {
+   "judul": "Air Zamzam sesuai niat peminumnya",
+   "arab": "مَاءُ زَمْزَمَ لِمَا شُرِبَ لَهُ",
+   "arti": "Air Zamzam itu sesuai dengan (niat) untuk apa ia diminum.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Sunan Ibnu Majah 3062",
+   "derajat": "Hasan (Darussalam); dishahihkan Al-Albani"
+  },
+  "b1189": {
+   "judul": "Tidak bersafar (untuk ibadah) kecuali ke tiga masjid",
+   "arab": "لاَ تُشَدُّ الرِّحَالُ إِلاَّ إِلَى ثَلاَثَةِ مَسَاجِدَ الْمَسْجِدِ الْحَرَامِ، وَمَسْجِدِ الرَّسُولِ صلى الله عليه وسلم وَمَسْجِدِ الأَقْصَى",
+   "arti": "Tidak boleh bersengaja melakukan perjalanan (ibadah) kecuali ke tiga masjid: Masjidil Haram, Masjid Rasul ﷺ, dan Masjidil Aqsha. (Niat ke Madinah adalah ziarah Masjid Nabawi; dari sana disyariatkan mengucapkan salam kepada Nabi ﷺ dan kedua sahabatnya.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1189; Muslim 1397",
+   "derajat": "Shahih"
+  },
+  "b1190": {
+   "judul": "Shalat di Masjid Nabawi lebih baik dari seribu shalat",
+   "arab": "صَلاَةٌ فِي مَسْجِدِي هَذَا خَيْرٌ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ إِلاَّ الْمَسْجِدَ الْحَرَامَ",
+   "arti": "Satu shalat di masjidku ini lebih baik daripada seribu shalat di masjid lain, kecuali Masjidil Haram.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1190; Muslim 1394",
+   "derajat": "Shahih"
+  },
+  "b1867": {
+   "judul": "Madinah adalah tanah haram",
+   "arab": "الْمَدِينَةُ حَرَمٌ، مِنْ كَذَا إِلَى كَذَا، لاَ يُقْطَعُ شَجَرُهَا، وَلاَ يُحْدَثُ فِيهَا حَدَثٌ، مَنْ أَحْدَثَ حَدَثًا فَعَلَيْهِ لَعْنَةُ اللَّهِ وَالْمَلاَئِكَةِ وَالنَّاسِ أَجْمَعِينَ",
+   "arti": "Madinah adalah tanah haram dari batas ini sampai batas itu. Pohonnya tidak boleh ditebang dan tidak boleh diadakan perkara baru (bid'ah/kejahatan) di dalamnya. Siapa yang mengadakan perkara baru di dalamnya, atasnya laknat Allah, para malaikat, dan seluruh manusia.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1867; Muslim 1366",
+   "derajat": "Shahih"
+  },
+  "t810": {
+   "judul": "Iringilah haji dengan umrah: menghilangkan kefakiran dan dosa",
+   "arab": "تَابِعُوا بَيْنَ الْحَجِّ وَالْعُمْرَةِ فَإِنَّهُمَا يَنْفِيَانِ الْفَقْرَ وَالذُّنُوبَ كَمَا يَنْفِي الْكِيرُ خَبَثَ الْحَدِيدِ وَالذَّهَبِ وَالْفِضَّةِ وَلَيْسَ لِلْحَجَّةِ الْمَبْرُورَةِ ثَوَابٌ إِلاَّ الْجَنَّةُ",
+   "arti": "Iringilah antara haji dan umrah, karena keduanya menghilangkan kefakiran dan dosa sebagaimana alat peniup api menghilangkan karat besi, emas, dan perak. Dan tidak ada pahala bagi haji mabrur kecuali surga.",
+   "perawi": "'Abdullah bin Mas'ud",
+   "rujukan": "Jami' At-Tirmidzi 810",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "n2625": {
+   "judul": "Tamu Allah ada tiga",
+   "arab": "وَفْدُ اللَّهِ ثَلاَثَةٌ الْغَازِي وَالْحَاجُّ وَالْمُعْتَمِرُ",
+   "arti": "Tamu (utusan) Allah ada tiga: orang yang berperang (di jalan Allah), orang yang berhaji, dan orang yang berumrah.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan An-Nasa'i 2625",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "i2893": {
+   "judul": "Jamaah haji dan umrah: Allah memanggil, mereka menjawab; mereka meminta, Allah memberi",
+   "arab": "الْغَازِي فِي سَبِيلِ اللَّهِ وَالْحَاجُّ وَالْمُعْتَمِرُ وَفْدُ اللَّهِ دَعَاهُمْ فَأَجَابُوهُ وَسَأَلُوهُ فَأَعْطَاهُمْ",
+   "arti": "Orang yang berperang di jalan Allah, orang yang berhaji, dan orang yang berumrah adalah tamu Allah. Dia memanggil mereka lalu mereka memenuhi panggilan-Nya, dan mereka meminta kepada-Nya lalu Dia memberi mereka.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Sunan Ibnu Majah 2893",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "t889": {
+   "judul": "Haji adalah Arafah",
+   "arab": "الْحَجُّ عَرَفَةُ مَنْ جَاءَ لَيْلَةَ جَمْعٍ قَبْلَ طُلُوعِ الْفَجْرِ فَقَدْ أَدْرَكَ الْحَجَّ أَيَّامُ مِنًى ثَلاَثَةٌ فَمَنْ تَعَجَّلَ فِي يَوْمَيْنِ فَلاَ إِثْمَ عَلَيْهِ وَمَنْ تَأَخَّرَ فَلاَ إِثْمَ عَلَيْهِ",
+   "arti": "Haji itu (intinya) Arafah. Siapa yang datang (ke Arafah) pada malam Muzdalifah sebelum terbit fajar, sungguh ia telah mendapatkan haji. Hari-hari Mina ada tiga; siapa yang ingin cepat (nafar awal) dalam dua hari, tidak ada dosa baginya, dan siapa yang mengakhirkan (nafar tsani), tidak ada dosa baginya.",
+   "perawi": "'Abdurrahman bin Ya'mar",
+   "rujukan": "Jami' At-Tirmidzi 889; Abu Dawud 1949",
+   "derajat": "Shahih (Darussalam, Al-Albani)"
+  },
+  "d1892": {
+   "judul": "Doa di antara rukun Yamani dan Hajar Aswad",
+   "arab": "رَبَّنَا آتِنَا فِي الدُّنْيَا حَسَنَةً وَفِي الآخِرَةِ حَسَنَةً وَقِنَا عَذَابَ النَّارِ",
+   "arti": "Aku mendengar Rasulullah ﷺ mengucapkan di antara dua rukun (Yamani dan Hajar Aswad): Wahai Rabb kami, berilah kami kebaikan di dunia dan kebaikan di akhirat, dan lindungilah kami dari azab neraka.",
+   "perawi": "'Abdullah bin As-Sa'ib",
+   "rujukan": "Sunan Abi Dawud 1892",
+   "derajat": "Hasan (Al-Albani)",
+   "latin": "Rabbana atina fid dunya hasanah, wa fil akhirati hasanah, wa qina 'adzaban nar"
+  },
+  "t3585": {
+   "judul": "Sebaik-baik doa adalah doa hari Arafah",
+   "arab": "خَيْرُ الدُّعَاءِ دُعَاءُ يَوْمِ عَرَفَةَ وَخَيْرُ مَا قُلْتُ أَنَا وَالنَّبِيُّونَ مِنْ قَبْلِي لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+   "arti": "Sebaik-baik doa adalah doa hari Arafah, dan sebaik-baik yang aku ucapkan dan para nabi sebelumku adalah: La ilaha illallah wahdahu la syarika lah, lahul mulku wa lahul hamdu wa huwa 'ala kulli syai-in qadir.",
+   "perawi": "'Amr bin Syu'aib dari ayahnya dari kakeknya",
+   "rujukan": "Jami' At-Tirmidzi 3585",
+   "derajat": "Diperselisihkan: Da'if (Darussalam, sunnah.com); Al-Albani menghasankannya karena syawahid (Ash-Shahihah 1503)."
+  },
+  "d1888": {
+   "judul": "Thawaf, sa'i, dan melempar jumrah untuk menegakkan dzikir (lemah)",
+   "arab": "إِنَّمَا جُعِلَ الطَّوَافُ بِالْبَيْتِ وَبَيْنَ الصَّفَا وَالْمَرْوَةِ وَرَمْىُ الْجِمَارِ لإِقَامَةِ ذِكْرِ اللَّهِ",
+   "arti": "Sesungguhnya thawaf di Ka'bah, sa'i antara Shafa dan Marwah, dan melempar jumrah dijadikan untuk menegakkan dzikir kepada Allah.",
+   "perawi": "'Aisyah",
+   "rujukan": "Sunan Abi Dawud 1888",
+   "derajat": "Da'if (Al-Albani). Maknanya benar dan didukung QS Al-Baqarah 198–203, tetapi lafaz marfu'-nya lemah."
+  },
+  "m1218a": {
+   "judul": "Pengumuman haji dan ihram di Dzul Hulaifah",
+   "arab": "إِنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم مَكَثَ تِسْعَ سِنِينَ لَمْ يَحُجَّ ثُمَّ أَذَّنَ فِي النَّاسِ فِي الْعَاشِرَةِ أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم حَاجٌّ فَقَدِمَ الْمَدِينَةَ بَشَرٌ كَثِيرٌ كُلُّهُمْ يَلْتَمِسُ أَنْ يَأْتَمَّ بِرَسُولِ اللَّهِ صلى الله عليه وسلم وَيَعْمَلَ مِثْلَ عَمَلِهِ فَخَرَجْنَا مَعَهُ حَتَّى أَتَيْنَا ذَا الْحُلَيْفَةِ فَوَلَدَتْ أَسْمَاءُ بِنْتُ عُمَيْسٍ مُحَمَّدَ بْنَ أَبِي بَكْرٍ فَأَرْسَلَتْ إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم كَيْفَ أَصْنَعُ قَالَ اغْتَسِلِي وَاسْتَثْفِرِي بِثَوْبٍ وَأَحْرِمِي",
+   "arti": "Rasulullah ﷺ tinggal (di Madinah) sembilan tahun tanpa berhaji. Kemudian pada tahun kesepuluh diumumkan kepada manusia bahwa Rasulullah ﷺ akan berhaji. Maka datanglah ke Madinah banyak orang, semuanya ingin mengikuti Rasulullah ﷺ dan beramal seperti amalan beliau. Kami keluar bersama beliau hingga sampai di Dzul Hulaifah. Di sana Asma' binti 'Umais melahirkan Muhammad bin Abi Bakr. Ia mengutus orang bertanya kepada Rasulullah ﷺ: Apa yang harus kulakukan? Beliau bersabda: Mandilah, pakailah pembalut kain, dan berihramlah.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218b": {
+   "judul": "Talbiyah tauhid di Al-Baida'",
+   "arab": "فَصَلَّى رَسُولُ اللَّهِ صلى الله عليه وسلم فِي الْمَسْجِدِ ثُمَّ رَكِبَ الْقَصْوَاءَ حَتَّى إِذَا اسْتَوَتْ بِهِ نَاقَتُهُ عَلَى الْبَيْدَاءِ ... وَرَسُولُ اللَّهِ صلى الله عليه وسلم بَيْنَ أَظْهُرِنَا وَعَلَيْهِ يَنْزِلُ الْقُرْآنُ وَهُوَ يَعْرِفُ تَأْوِيلَهُ وَمَا عَمِلَ بِهِ مِنْ شَىْءٍ عَمِلْنَا بِهِ فَأَهَلَّ بِالتَّوْحِيدِ لَبَّيْكَ اللَّهُمَّ لَبَّيْكَ لَبَّيْكَ لاَ شَرِيكَ لَكَ لَبَّيْكَ إِنَّ الْحَمْدَ وَالنِّعْمَةَ لَكَ وَالْمُلْكَ لاَ شَرِيكَ لَكَ",
+   "arti": "Rasulullah ﷺ shalat di masjid (Dzul Hulaifah), lalu menaiki (unta) Al-Qashwa'. Ketika untanya telah tegak di Al-Baida', (aku melihat lautan manusia sejauh mata memandang)... Rasulullah ﷺ berada di tengah-tengah kami, Al-Qur'an turun kepadanya dan beliau mengetahui tafsirnya; apa pun yang beliau amalkan, kami pun mengamalkannya. Lalu beliau bertalbiyah dengan tauhid: Labbaika Allahumma labbaik, labbaika la syarika laka labbaik, innal hamda wan ni'mata laka wal mulk, la syarika lak.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218c": {
+   "judul": "Thawaf: ramal tiga putaran dan shalat di Maqam Ibrahim",
+   "arab": "حَتَّى إِذَا أَتَيْنَا الْبَيْتَ مَعَهُ اسْتَلَمَ الرُّكْنَ فَرَمَلَ ثَلاَثًا وَمَشَى أَرْبَعًا ثُمَّ نَفَذَ إِلَى مَقَامِ إِبْرَاهِيمَ - عَلَيْهِ السَّلاَمُ - فَقَرَأَ {وَاتَّخِذُوا مِنْ مَقَامِ إِبْرَاهِيمَ مُصَلًّى} فَجَعَلَ الْمَقَامَ بَيْنَهُ وَبَيْنَ الْبَيْتِ ... كَانَ يَقْرَأُ فِي الرَّكْعَتَيْنِ {قُلْ هُوَ اللَّهُ أَحَدٌ} وَ {قُلْ يَا أَيُّهَا الْكَافِرُونَ} ثُمَّ رَجَعَ إِلَى الرُّكْنِ فَاسْتَلَمَهُ",
+   "arti": "Ketika kami sampai di Ka'bah bersama beliau, beliau mengusap rukun (Hajar Aswad), lalu berjalan cepat (ramal) tiga putaran dan berjalan biasa empat putaran. Kemudian beliau menuju Maqam Ibrahim dan membaca: 'Dan jadikanlah Maqam Ibrahim sebagai tempat shalat' (QS Al-Baqarah 125), dan menjadikan Maqam di antara beliau dan Ka'bah. Dalam dua rakaat itu beliau membaca Qul huwallahu ahad dan Qul ya ayyuhal kafirun. Kemudian beliau kembali ke rukun (Hajar Aswad) dan mengusapnya.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218d": {
+   "judul": "Sa'i: memulai dari Shafa, dzikir di atas bukit",
+   "arab": "ثُمَّ خَرَجَ مِنَ الْبَابِ إِلَى الصَّفَا فَلَمَّا دَنَا مِنَ الصَّفَا قَرَأَ {إِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَائِرِ اللَّهِ} أَبْدَأُ بِمَا بَدَأَ اللَّهُ بِهِ. فَبَدَأَ بِالصَّفَا فَرَقِيَ عَلَيْهِ حَتَّى رَأَى الْبَيْتَ فَاسْتَقْبَلَ الْقِبْلَةَ فَوَحَّدَ اللَّهَ وَكَبَّرَهُ وَقَالَ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ لاَ شَرِيكَ لَهُ لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَى كُلِّ شَىْءٍ قَدِيرٌ لاَ إِلَهَ إِلاَّ اللَّهُ وَحْدَهُ أَنْجَزَ وَعْدَهُ وَنَصَرَ عَبْدَهُ وَهَزَمَ الأَحْزَابَ وَحْدَهُ. ثُمَّ دَعَا بَيْنَ ذَلِكَ قَالَ مِثْلَ هَذَا ثَلاَثَ مَرَّاتٍ ثُمَّ نَزَلَ إِلَى الْمَرْوَةِ حَتَّى إِذَا انْصَبَّتْ قَدَمَاهُ فِي بَطْنِ الْوَادِي سَعَى حَتَّى إِذَا صَعِدَتَا مَشَى حَتَّى أَتَى الْمَرْوَةَ فَفَعَلَ عَلَى الْمَرْوَةِ كَمَا فَعَلَ عَلَى الصَّفَا",
+   "arti": "Kemudian beliau keluar dari pintu menuju Shafa. Ketika mendekati Shafa beliau membaca: 'Sesungguhnya Shafa dan Marwah termasuk syi'ar-syi'ar Allah' (QS Al-Baqarah 158), (lalu bersabda:) Aku memulai dengan apa yang Allah mulai. Beliau memulai dari Shafa, menaikinya hingga melihat Ka'bah, menghadap kiblat, mentauhidkan dan membesarkan Allah, dan mengucapkan: La ilaha illallah wahdahu la syarika lah, lahul mulku wa lahul hamdu wa huwa 'ala kulli syai-in qadir. La ilaha illallah wahdah, anjaza wa'dah, wa nashara 'abdah, wa hazamal ahzaba wahdah. Beliau berdoa di sela-selanya, mengucapkan itu tiga kali. Lalu turun menuju Marwah; ketika kakinya menginjak dasar lembah beliau berlari kecil, dan ketika mulai naik beliau berjalan, hingga sampai di Marwah. Di Marwah beliau melakukan seperti yang dilakukan di Shafa.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218e": {
+   "judul": "Perintah tahallul (tamattu') bagi yang tidak membawa hadyu",
+   "arab": "لَوْ أَنِّي اسْتَقْبَلْتُ مِنْ أَمْرِي مَا اسْتَدْبَرْتُ لَمْ أَسُقِ الْهَدْىَ وَجَعَلْتُهَا عُمْرَةً فَمَنْ كَانَ مِنْكُمْ لَيْسَ مَعَهُ هَدْىٌ فَلْيَحِلَّ وَلْيَجْعَلْهَا عُمْرَةً. فَقَامَ سُرَاقَةُ بْنُ مَالِكِ بْنِ جُعْشُمٍ فَقَالَ يَا رَسُولَ اللَّهِ أَلِعَامِنَا هَذَا أَمْ لأَبَدٍ فَشَبَّكَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَصَابِعَهُ وَاحِدَةً فِي الأُخْرَى وَقَالَ دَخَلَتِ الْعُمْرَةُ فِي الْحَجِّ - مَرَّتَيْنِ - لاَ بَلْ لأَبَدٍ أَبَدٍ",
+   "arti": "(Di akhir sa'i di Marwah beliau bersabda:) Seandainya aku mengetahui sejak awal apa yang baru aku ketahui sekarang, aku tidak akan membawa hadyu dan aku jadikan (ihram) ini umrah. Siapa di antara kalian yang tidak membawa hadyu, hendaklah ia bertahallul dan menjadikannya umrah. Suraqah bin Malik berdiri dan bertanya: Wahai Rasulullah, apakah ini untuk tahun ini saja atau untuk selamanya? Rasulullah ﷺ menjalinkan jari-jemarinya dan bersabda: Umrah telah masuk ke dalam haji — dua kali — bahkan untuk selama-lamanya. (Dalil keutamaan haji tamattu'.)",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218f": {
+   "judul": "Hari Tarwiyah di Mina, lalu ke Namirah dan khutbah Arafah",
+   "arab": "فَلَمَّا كَانَ يَوْمُ التَّرْوِيَةِ تَوَجَّهُوا إِلَى مِنًى فَأَهَلُّوا بِالْحَجِّ وَرَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَصَلَّى بِهَا الظُّهْرَ وَالْعَصْرَ وَالْمَغْرِبَ وَالْعِشَاءَ وَالْفَجْرَ ثُمَّ مَكَثَ قَلِيلاً حَتَّى طَلَعَتِ الشَّمْسُ وَأَمَرَ بِقُبَّةٍ مِنْ شَعَرٍ تُضْرَبُ لَهُ بِنَمِرَةَ ... حَتَّى إِذَا زَاغَتِ الشَّمْسُ أَمَرَ بِالْقَصْوَاءِ فَرُحِلَتْ لَهُ فَأَتَى بَطْنَ الْوَادِي فَخَطَبَ النَّاسَ وَقَالَ إِنَّ دِمَاءَكُمْ وَأَمْوَالَكُمْ حَرَامٌ عَلَيْكُمْ كَحُرْمَةِ يَوْمِكُمْ هَذَا فِي شَهْرِكُمْ هَذَا فِي بَلَدِكُمْ هَذَا أَلاَ كُلُّ شَىْءٍ مِنْ أَمْرِ الْجَاهِلِيَّةِ تَحْتَ قَدَمَىَّ مَوْضُوعٌ ... فَاتَّقُوا اللَّهَ فِي النِّسَاءِ ... وَقَدْ تَرَكْتُ فِيكُمْ مَا لَنْ تَضِلُّوا بَعْدَهُ إِنِ اعْتَصَمْتُمْ بِهِ كِتَابَ اللَّهِ",
+   "arti": "Ketika hari Tarwiyah (8 Dzulhijjah), mereka berangkat ke Mina dan berihram untuk haji. Rasulullah ﷺ berkendara lalu shalat di sana Zhuhur, Ashar, Maghrib, Isya, dan Subuh. Kemudian beliau menunggu sebentar hingga matahari terbit, dan memerintahkan agar didirikan kemah dari bulu di Namirah... Ketika matahari tergelincir, beliau memerintahkan untanya disiapkan, lalu mendatangi tengah lembah ('Uranah) dan berkhutbah: Sesungguhnya darah dan harta kalian haram atas sesama kalian seperti haramnya hari ini, di bulan ini, di negeri ini. Ketahuilah, segala perkara jahiliyah di bawah kakiku telah dihapus... Bertakwalah kepada Allah dalam urusan wanita... Aku telah meninggalkan untuk kalian sesuatu yang kalian tidak akan tersesat setelahnya jika berpegang teguh dengannya: Kitabullah.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218g": {
+   "judul": "Jamak Zhuhur-Ashar, wukuf hingga terbenam, bertolak dengan tenang",
+   "arab": "ثُمَّ أَذَّنَ ثُمَّ أَقَامَ فَصَلَّى الظُّهْرَ ثُمَّ أَقَامَ فَصَلَّى الْعَصْرَ وَلَمْ يُصَلِّ بَيْنَهُمَا شَيْئًا ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى أَتَى الْمَوْقِفَ فَجَعَلَ بَطْنَ نَاقَتِهِ الْقَصْوَاءِ إِلَى الصَّخَرَاتِ وَجَعَلَ حَبْلَ الْمُشَاةِ بَيْنَ يَدَيْهِ وَاسْتَقْبَلَ الْقِبْلَةَ فَلَمْ يَزَلْ وَاقِفًا حَتَّى غَرَبَتِ الشَّمْسُ وَذَهَبَتِ الصُّفْرَةُ قَلِيلاً حَتَّى غَابَ الْقُرْصُ ... وَيَقُولُ بِيَدِهِ الْيُمْنَى أَيُّهَا النَّاسُ السَّكِينَةَ السَّكِينَةَ",
+   "arti": "Kemudian diserukan adzan, lalu iqamah dan beliau shalat Zhuhur, lalu iqamah dan shalat Ashar, tanpa shalat apa pun di antara keduanya. Kemudian beliau berkendara hingga tiba di tempat wukuf, menghadapkan perut untanya ke batu-batu besar (di kaki Jabal Rahmah), menjadikan jalur pejalan kaki di depannya, dan menghadap kiblat. Beliau terus wukuf hingga matahari terbenam dan cahaya kuning sedikit hilang hingga bulatan matahari lenyap... (Lalu beliau bertolak) sambil berisyarat dengan tangan kanannya: Wahai manusia, tenanglah, tenanglah.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218h": {
+   "judul": "Muzdalifah, Masy'aril Haram, dan bertolak sebelum matahari terbit",
+   "arab": "حَتَّى أَتَى الْمُزْدَلِفَةَ فَصَلَّى بِهَا الْمَغْرِبَ وَالْعِشَاءَ بِأَذَانٍ وَاحِدٍ وَإِقَامَتَيْنِ وَلَمْ يُسَبِّحْ بَيْنَهُمَا شَيْئًا ثُمَّ اضْطَجَعَ رَسُولُ اللَّهِ صلى الله عليه وسلم حَتَّى طَلَعَ الْفَجْرُ وَصَلَّى الْفَجْرَ - حِينَ تَبَيَّنَ لَهُ الصُّبْحُ - بِأَذَانٍ وَإِقَامَةٍ ثُمَّ رَكِبَ الْقَصْوَاءَ حَتَّى أَتَى الْمَشْعَرَ الْحَرَامَ فَاسْتَقْبَلَ الْقِبْلَةَ فَدَعَاهُ وَكَبَّرَهُ وَهَلَّلَهُ وَوَحَّدَهُ فَلَمْ يَزَلْ وَاقِفًا حَتَّى أَسْفَرَ جِدًّا فَدَفَعَ قَبْلَ أَنْ تَطْلُعَ الشَّمْسُ",
+   "arti": "Hingga beliau sampai di Muzdalifah, lalu shalat Maghrib dan Isya dengan satu adzan dan dua iqamah, tanpa shalat sunnah di antara keduanya. Kemudian Rasulullah ﷺ berbaring (tidur) hingga terbit fajar, lalu shalat Subuh ketika telah jelas waktu subuh dengan adzan dan iqamah. Kemudian beliau menaiki Al-Qashwa' hingga sampai di Al-Masy'aril Haram, menghadap kiblat, berdoa, bertakbir, bertahlil, dan mentauhidkan Allah. Beliau terus berdiri hingga langit sangat terang, lalu bertolak sebelum matahari terbit.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "m1218i": {
+   "judul": "Hari nahr: melempar jumrah 'Aqabah, menyembelih, thawaf ifadhah",
+   "arab": "حَتَّى أَتَى بَطْنَ مُحَسِّرٍ فَحَرَّكَ قَلِيلاً ثُمَّ سَلَكَ الطَّرِيقَ الْوُسْطَى الَّتِي تَخْرُجُ عَلَى الْجَمْرَةِ الْكُبْرَى حَتَّى أَتَى الْجَمْرَةَ الَّتِي عِنْدَ الشَّجَرَةِ فَرَمَاهَا بِسَبْعِ حَصَيَاتٍ يُكَبِّرُ مَعَ كُلِّ حَصَاةٍ مِنْهَا مِثْلِ حَصَى الْخَذْفِ رَمَى مِنْ بَطْنِ الْوَادِي ثُمَّ انْصَرَفَ إِلَى الْمَنْحَرِ فَنَحَرَ ثَلاَثًا وَسِتِّينَ بِيَدِهِ ثُمَّ أَعْطَى عَلِيًّا فَنَحَرَ مَا غَبَرَ ... ثُمَّ رَكِبَ رَسُولُ اللَّهِ صلى الله عليه وسلم فَأَفَاضَ إِلَى الْبَيْتِ فَصَلَّى بِمَكَّةَ الظُّهْرَ",
+   "arti": "Hingga beliau sampai di lembah Muhassir, beliau mempercepat (untanya) sedikit. Lalu menempuh jalan tengah yang keluar ke jumrah Kubra ('Aqabah), hingga sampai di jumrah dekat pohon, lalu melemparnya dengan tujuh kerikil, bertakbir setiap kerikil — kerikilnya seukuran kerikil ketapel (sedikit lebih besar dari biji kacang) — dari tengah lembah. Kemudian beliau ke tempat penyembelihan, menyembelih 63 ekor unta dengan tangannya sendiri, lalu memberikan kepada 'Ali untuk menyembelih sisanya... Kemudian Rasulullah ﷺ berkendara, bertolak ke Ka'bah (thawaf ifadhah), dan shalat Zhuhur di Makkah.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 1218",
+   "derajat": "Shahih"
+  },
+  "d1732": {
+   "judul": "Siapa yang ingin berhaji, hendaklah bersegera",
+   "arab": "مَنْ أَرَادَ الْحَجَّ فَلْيَتَعَجَّلْ",
+   "arti": "Siapa yang hendak berhaji, hendaklah ia bersegera.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Sunan Abi Dawud 1732",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "t812": {
+   "judul": "Mampu tetapi tidak berhaji, mati seperti Yahudi atau Nasrani (lemah)",
+   "arab": "مَنْ مَلَكَ زَادًا وَرَاحِلَةً تُبَلِّغُهُ إِلَى بَيْتِ اللَّهِ وَلَمْ يَحُجَّ فَلاَ عَلَيْهِ أَنْ يَمُوتَ يَهُودِيًّا أَوْ نَصْرَانِيًّا",
+   "arti": "Siapa yang memiliki bekal dan kendaraan yang dapat mengantarkannya ke Baitullah lalu tidak berhaji, maka tidak mengapa baginya mati sebagai Yahudi atau Nasrani.",
+   "perawi": "'Ali bin Abi Thalib",
+   "rujukan": "Jami' At-Tirmidzi 812",
+   "derajat": "Da'if (Darussalam). Sering dikutip; ancaman bagi yang menunda haji cukup dengan QS Ali 'Imran 97 dan perintah bersegera (Abu Dawud 1732)."
+  },
+  "b5089": {
+   "judul": "Isytirath: berihram dengan syarat bila khawatir terhalang",
+   "arab": "حُجِّي وَاشْتَرِطِي، قُولِي اللَّهُمَّ مَحِلِّي حَيْثُ حَبَسْتَنِي",
+   "arti": "(Dhuba'ah binti Az-Zubair ingin berhaji tetapi sedang sakit. Beliau bersabda:) Berhajilah dan ajukan syarat. Ucapkan: Ya Allah, tempat tahallulku adalah di mana Engkau menahanku. (Jika terhalang sakit dsb., ia bertahallul tanpa dam.)",
+   "perawi": "'Aisyah",
+   "rujukan": "Shahih Al-Bukhari 5089; Muslim 1207",
+   "derajat": "Shahih",
+   "latin": "Allahumma mahilli haitsu habastani"
+  },
+  "m1342": {
+   "judul": "Doa safar",
+   "arab": "سُبْحَانَ الَّذِي سَخَّرَ لَنَا هَذَا وَمَا كُنَّا لَهُ مُقْرِنِينَ وَإِنَّا إِلَى رَبِّنَا لَمُنْقَلِبُونَ اللَّهُمَّ إِنَّا نَسْأَلُكَ فِي سَفَرِنَا هَذَا الْبِرَّ وَالتَّقْوَى وَمِنَ الْعَمَلِ مَا تَرْضَى اللَّهُمَّ هَوِّنْ عَلَيْنَا سَفَرَنَا هَذَا وَاطْوِ عَنَّا بُعْدَهُ اللَّهُمَّ أَنْتَ الصَّاحِبُ فِي السَّفَرِ وَالْخَلِيفَةُ فِي الأَهْلِ اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ وَعْثَاءِ السَّفَرِ وَكَآبَةِ الْمَنْظَرِ وَسُوءِ الْمُنْقَلَبِ فِي الْمَالِ وَالأَهْلِ",
+   "arti": "(Setelah bertakbir tiga kali di atas kendaraan:) Mahasuci Dzat yang telah menundukkan ini untuk kami, padahal kami sebelumnya tidak mampu menguasainya, dan sesungguhnya kami akan kembali kepada Rabb kami. Ya Allah, kami memohon kepada-Mu dalam perjalanan ini kebaikan dan takwa, serta amal yang Engkau ridhai. Ya Allah, mudahkanlah perjalanan kami ini dan dekatkanlah jaraknya. Ya Allah, Engkaulah teman dalam perjalanan dan pengganti (penjaga) bagi keluarga. Ya Allah, aku berlindung kepada-Mu dari kesulitan perjalanan, pemandangan yang menyedihkan, dan kembali dalam keadaan buruk pada harta dan keluarga. (Ketika pulang ditambah: Ayibuna ta-ibuna 'abiduna li rabbina hamidun.)",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Muslim 1342",
+   "derajat": "Shahih",
+   "latin": "Subhanalladzi sakhkhara lana hadza wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun. Allahumma inna nas-aluka fi safarina hadzal birra wat taqwa, wa minal 'amali ma tardha. Allahumma hawwin 'alaina safarana hadza, wathwi 'anna bu'dah. Allahumma antash shahibu fis safar, wal khalifatu fil ahl. Allahumma inni a'udzu bika min wa'tsa-is safar, wa ka-abatil manzhar, wa su-il munqalabi fil mali wal ahl"
+  },
+  "b1847": {
+   "judul": "Yang memakai pakaian berwewangian karena tidak tahu: lepaskan, tanpa fidyah",
+   "arab": "اصْنَعْ فِي عُمْرَتِكَ مَا تَصْنَعُ فِي حَجِّكَ",
+   "arti": "(Seorang laki-laki datang memakai jubah yang terkena wewangian kuning dan bertanya apa yang harus ia lakukan dalam umrahnya. Setelah wahyu turun, beliau memerintahkannya melepas jubah dan mencuci bekas wewangian tiga kali, lalu bersabda:) Lakukan dalam umrahmu apa yang engkau lakukan dalam hajimu. (Beliau tidak memerintahkan fidyah karena ia tidak tahu — dalil udzur bagi yang jahil.)",
+   "perawi": "Ya'la bin Umayyah",
+   "rujukan": "Shahih Al-Bukhari 1847; Muslim 1180",
+   "derajat": "Shahih"
+  },
+  "b1858": {
+   "judul": "As-Sa'ib dihajikan saat berusia tujuh tahun",
+   "arab": "حُجَّ بِي مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم وَأَنَا ابْنُ سَبْعِ سِنِينَ",
+   "arti": "Aku dihajikan (oleh orang tuaku) bersama Rasulullah ﷺ ketika aku berusia tujuh tahun.",
+   "perawi": "As-Sa'ib bin Yazid",
+   "rujukan": "Shahih Al-Bukhari 1858",
+   "derajat": "Shahih"
+  },
+  "i3038": {
+   "judul": "Bertalbiyah dan melempar jumrah untuk anak-anak",
+   "arab": "حَجَجْنَا مَعَ رَسُولِ اللَّهِ ـ صلى الله عليه وسلم ـ وَمَعَنَا النِّسَاءُ وَالصِّبْيَانُ فَلَبَّيْنَا عَنِ الصِّبْيَانِ وَرَمَيْنَا عَنْهُمْ",
+   "arti": "Kami berhaji bersama Rasulullah ﷺ dan bersama kami ada wanita dan anak-anak. Kami bertalbiyah untuk anak-anak dan melempar jumrah untuk mereka.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Sunan Ibnu Majah 3038",
+   "derajat": "Da'if (Darussalam). Mewakilkan lemparan bagi anak/orang lemah tetap diamalkan berdasarkan atsar dan kaidah kemudahan (Ibnu Baz)."
+  },
+  "b1572": {
+   "judul": "Perintah menjadikan ihram haji sebagai umrah (tamattu')",
+   "arab": "اجْعَلُوا إِهْلاَلَكُمْ بِالْحَجِّ عُمْرَةً إِلاَّ مَنْ قَلَّدَ الْهَدْىَ. فَطُفْنَا بِالْبَيْتِ وَبِالصَّفَا وَالْمَرْوَةِ وَأَتَيْنَا النِّسَاءَ، وَلَبِسْنَا الثِّيَابَ وَقَالَ مَنْ قَلَّدَ الْهَدْىَ فَإِنَّهُ لاَ يَحِلُّ لَهُ حَتَّى يَبْلُغَ الْهَدْىُ مَحِلَّهُ",
+   "arti": "(Ketika tiba di Makkah, Rasulullah ﷺ bersabda:) Jadikanlah ihram haji kalian sebagai umrah, kecuali yang telah mengalungi hadyu. Maka kami thawaf di Ka'bah, sa'i antara Shafa dan Marwah, mendatangi istri-istri, dan memakai pakaian biasa. Beliau bersabda: Siapa yang mengalungi hadyu, ia tidak boleh bertahallul sampai hadyu sampai di tempat penyembelihannya.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1572",
+   "derajat": "Shahih"
+  },
+  "b1195": {
+   "judul": "Raudhah: taman dari taman-taman surga",
+   "arab": "مَا بَيْنَ بَيْتِي وَمِنْبَرِي رَوْضَةٌ مِنْ رِيَاضِ الْجَنَّةِ",
+   "arti": "Di antara rumahku dan mimbarku adalah satu taman dari taman-taman surga.",
+   "perawi": "'Abdullah bin Zaid Al-Mazini",
+   "rujukan": "Shahih Al-Bukhari 1195; Muslim 1390",
+   "derajat": "Shahih"
+  },
+  "i1406": {
+   "judul": "Shalat di Masjidil Haram lebih baik dari 100.000 shalat",
+   "arab": "صَلاَةٌ فِي مَسْجِدِي أَفْضَلُ مِنْ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ. إِلاَّ الْمَسْجِدَ الْحَرَامَ. وَصَلاَةٌ فِي الْمَسْجِدِ الْحَرَامِ أَفْضَلُ مِنْ مِائَةِ أَلْفِ صَلاَةٍ فِيمَا سِوَاهُ",
+   "arti": "Satu shalat di masjidku lebih utama daripada seribu shalat di masjid lain kecuali Masjidil Haram, dan satu shalat di Masjidil Haram lebih utama daripada seratus ribu shalat di masjid lainnya.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Sunan Ibnu Majah 1406",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "d2041": {
+   "judul": "Salam kepada Nabi ﷺ dijawab oleh beliau",
+   "arab": "مَا مِنْ أَحَدٍ يُسَلِّمُ عَلَىَّ إِلاَّ رَدَّ اللَّهُ عَلَىَّ رُوحِي حَتَّى أَرُدَّ عَلَيْهِ السَّلاَمَ",
+   "arti": "Tidaklah seseorang mengucapkan salam kepadaku melainkan Allah mengembalikan ruhku sehingga aku menjawab salamnya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan Abi Dawud 2041",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "d1833": {
+   "judul": "Wanita berihram menjulurkan kain ke wajah saat ada laki-laki asing",
+   "arab": "كَانَ الرُّكْبَانُ يَمُرُّونَ بِنَا وَنَحْنُ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم مُحْرِمَاتٌ فَإِذَا حَاذَوْا بِنَا سَدَلَتْ إِحْدَانَا جِلْبَابَهَا مِنْ رَأْسِهَا إِلَى وَجْهِهَا فَإِذَا جَاوَزُونَا كَشَفْنَاهُ",
+   "arti": "Para pengendara melewati kami ketika kami bersama Rasulullah ﷺ dalam keadaan berihram. Jika mereka sejajar dengan kami, salah seorang dari kami menjulurkan jilbabnya dari kepala ke wajahnya; jika mereka telah lewat, kami membukanya.",
+   "perawi": "'Aisyah",
+   "rujukan": "Sunan Abi Dawud 1833",
+   "derajat": "Da'if (Al-Albani di sunnah.com) karena Yazid bin Abi Ziyad; maknanya dikuatkan atsar Asma' binti Abi Bakr (Ibnu Khuzaimah, Al-Hakim) dan diamalkan para ulama (Ibnu Baz)."
+  },
+  "q3_96": {
+   "judul": "Rumah pertama di Bakkah dan kewajiban haji bagi yang mampu",
+   "arab": "اِنَّ اَوَّلَ بَيْتٍ وُّضِعَ لِلنَّاسِ لَلَّذِيْ بِبَكَّةَ مُبٰرَكًا وَّهُدًى لِّلْعٰلَمِيْنَۚ (96) فِيْهِ اٰيٰتٌۢ بَيِّنٰتٌ مَّقَامُ اِبْرٰهِيْمَ ەۚ وَمَنْ دَخَلَهٗ كَانَ اٰمِنًا ۗ وَلِلّٰهِ عَلَى النَّاسِ حِجُّ الْبَيْتِ مَنِ اسْتَطَاعَ اِلَيْهِ سَبِيْلًا ۗ وَمَنْ كَفَرَ فَاِنَّ اللّٰهَ غَنِيٌّ عَنِ الْعٰلَمِيْنَ (97)",
+   "arti": "(96) Sesungguhnya rumah (ibadah) pertama yang dibangun untuk manusia adalah (Baitullah) yang (berada) di Bakkah (Makkah) yang diberkahi dan menjadi petunjuk bagi seluruh alam. (97) Di dalamnya terdapat tanda-tanda yang jelas, (di antaranya) Maqam Ibrahim. Siapa yang memasukinya (Baitullah), maka amanlah dia. (Di antara) kewajiban manusia terhadap Allah adalah melaksanakan ibadah haji ke Baitullah, (yaitu bagi) orang yang mampu mengadakan perjalanan ke sana. Siapa yang mengingkari (kewajiban haji), maka sesungguhnya Allah Maha Kaya (tidak memerlukan sesuatu pun) dari seluruh alam.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 96–97",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_125": {
+   "judul": "Ka'bah tempat berkumpul dan aman; Maqam Ibrahim tempat shalat",
+   "arab": "وَاِذْ جَعَلْنَا الْبَيْتَ مَثَابَةً لِّلنَّاسِ وَاَمْنًاۗ وَاتَّخِذُوْا مِنْ مَّقَامِ اِبْرٰهٖمَ مُصَلًّىۗ  وَعَهِدْنَآ اِلٰٓى اِبْرٰهٖمَ وَاِسْمٰعِيْلَ اَنْ طَهِّرَا بَيْتِيَ لِلطَّاۤىِٕفِيْنَ وَالْعٰكِفِيْنَ وَالرُّكَّعِ السُّجُوْدِ ",
+   "arti": "(Ingatlah) ketika Kami menjadikan rumah itu (Ka‘bah) tempat berkumpul dan tempat yang aman bagi manusia. (Ingatlah ketika Aku katakan,) “Jadikanlah sebagian Maqam Ibrahim sebagai tempat salat.” (Ingatlah ketika) Kami wasiatkan kepada Ibrahim dan Ismail, “Bersihkanlah rumah-Ku untuk orang-orang yang tawaf, yang iktikaf, serta yang rukuk dan sujud (salat)!”",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 125",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_127": {
+   "judul": "Ibrahim dan Isma'il meninggikan fondasi Ka'bah",
+   "arab": "وَاِذْ يَرْفَعُ اِبْرٰهٖمُ الْقَوَاعِدَ مِنَ الْبَيْتِ وَاِسْمٰعِيْلُۗ رَبَّنَا تَقَبَّلْ مِنَّا ۗ اِنَّكَ اَنْتَ السَّمِيْعُ الْعَلِيْمُ  (127) رَبَّنَا وَاجْعَلْنَا مُسْلِمَيْنِ لَكَ وَمِنْ ذُرِّيَّتِنَآ اُمَّةً مُّسْلِمَةً لَّكَۖ وَاَرِنَا مَنَاسِكَنَا وَتُبْ عَلَيْنَا ۚ اِنَّكَ اَنْتَ التَّوَّابُ الرَّحِيْمُ  (128)",
+   "arti": "(127) (Ingatlah) ketika Ibrahim meninggikan fondasi Baitullah bersama Ismail (seraya berdoa), “Ya Tuhan kami, terimalah (amal) dari kami. Sesungguhnya Engkaulah Yang Maha Mendengar lagi Maha Mengetahui. (128) Ya Tuhan kami, jadikanlah kami berdua orang yang berserah diri kepada-Mu, (jadikanlah) dari keturunan kami umat yang berserah diri kepada-Mu, tunjukkanlah kepada kami cara-cara melakukan manasik (rangkaian ibadah) haji, dan terimalah tobat kami. Sesungguhnya Engkaulah Yang Maha Penerima Tobat lagi Maha Penyayang.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 127–128",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_158": {
+   "judul": "Shafa dan Marwah termasuk syi'ar Allah",
+   "arab": "۞ اِنَّ الصَّفَا وَالْمَرْوَةَ مِنْ شَعَاۤىِٕرِ اللّٰهِ ۚ فَمَنْ حَجَّ الْبَيْتَ اَوِ اعْتَمَرَ فَلَا جُنَاحَ عَلَيْهِ اَنْ يَّطَّوَّفَ بِهِمَا ۗ وَمَنْ تَطَوَّعَ خَيْرًاۙ فَاِنَّ اللّٰهَ شَاكِرٌ عَلِيْمٌ ",
+   "arti": "Sesungguhnya Safa dan Marwah merupakan sebagian syiar (agama) Allah. Maka, siapa beribadah haji ke Baitullah atau berumrah, tidak ada dosa baginya mengerjakan sai antara keduanya. Siapa yang dengan kerelaan hati mengerjakan kebajikan, maka sesungguhnya Allah Maha Mensyukuri, lagi Maha Mengetahui.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 158",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_189": {
+   "judul": "Hilal adalah penanda waktu bagi manusia dan haji",
+   "arab": "۞ يَسْـَٔلُوْنَكَ عَنِ الْاَهِلَّةِ ۗ قُلْ هِيَ مَوَاقِيْتُ لِلنَّاسِ وَالْحَجِّ ۗ وَلَيْسَ الْبِرُّ بِاَنْ تَأْتُوا الْبُيُوْتَ مِنْ ظُهُوْرِهَا وَلٰكِنَّ الْبِرَّ مَنِ اتَّقٰىۚ وَأْتُوا الْبُيُوْتَ مِنْ اَبْوَابِهَا ۖ وَاتَّقُوا اللّٰهَ لَعَلَّكُمْ تُفْلِحُوْنَ ",
+   "arti": "Mereka bertanya kepadamu (Nabi Muhammad) tentang bulan sabit. Katakanlah, “Itu adalah (penunjuk) waktu bagi manusia dan (ibadah) haji.” Bukanlah suatu kebajikan memasuki rumah dari belakangnya, tetapi kebajikan itu adalah (kebajikan) orang yang bertakwa. Masukilah rumah-rumah dari pintu-pintunya, dan bertakwalah kepada Allah agar kamu beruntung.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 189",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_196": {
+   "judul": "Sempurnakan haji dan umrah; hukum muhshar, fidyah, dan dam tamattu'",
+   "arab": "وَاَتِمُّوا الْحَجَّ وَالْعُمْرَةَ لِلّٰهِ ۗ فَاِنْ اُحْصِرْتُمْ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِۚ وَلَا تَحْلِقُوْا رُءُوْسَكُمْ حَتّٰى يَبْلُغَ الْهَدْيُ مَحِلَّهٗ ۗ فَمَنْ كَانَ مِنْكُمْ مَّرِيْضًا اَوْ بِهٖٓ اَذًى مِّنْ رَّأْسِهٖ فَفِدْيَةٌ مِّنْ صِيَامٍ اَوْ صَدَقَةٍ اَوْ نُسُكٍ ۚ فَاِذَآ اَمِنْتُمْ ۗ فَمَنْ تَمَتَّعَ بِالْعُمْرَةِ اِلَى الْحَجِّ فَمَا اسْتَيْسَرَ مِنَ الْهَدْيِۚ فَمَنْ لَّمْ يَجِدْ فَصِيَامُ ثَلٰثَةِ اَيَّامٍ فِى الْحَجِّ وَسَبْعَةٍ اِذَا رَجَعْتُمْ ۗ تِلْكَ عَشَرَةٌ كَامِلَةٌ  ۗذٰلِكَ لِمَنْ لَّمْ يَكُنْ اَهْلُهٗ حَاضِرِى الْمَسْجِدِ الْحَرَامِ ۗ وَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّ اللّٰهَ شَدِيْدُ الْعِقَابِ ࣖ",
+   "arti": "Sempurnakanlah ibadah haji dan umrah karena Allah. Akan tetapi, jika kamu terkepung (oleh musuh), (sembelihlah) hadyu yang mudah didapat dan jangan mencukur (rambut) kepalamu sebelum hadyu sampai di tempat penyembelihannya. Jika ada di antara kamu yang sakit atau ada gangguan di kepala (lalu dia bercukur), dia wajib berfidyah, yaitu berpuasa, bersedekah, atau berkurban. Apabila kamu dalam keadaan aman, siapa yang mengerjakan umrah sebelum haji (tamatu’), dia (wajib menyembelih) hadyu yang mudah didapat. Akan tetapi, jika tidak mendapatkannya, dia (wajib) berpuasa tiga hari dalam (masa) haji dan tujuh (hari) setelah kamu kembali. Itulah sepuluh hari yang sempurna. Ketentuan itu berlaku bagi orang yang keluarganya tidak menetap di sekitar Masjidilharam. Bertakwalah kepada Allah dan ketahuilah bahwa Allah Maha Keras hukuman-Nya.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 196",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_197": {
+   "judul": "Bulan-bulan haji; larangan rafats, fusuq, dan jidal; bekal terbaik adalah takwa",
+   "arab": "اَلْحَجُّ اَشْهُرٌ مَّعْلُوْمٰتٌ ۚ فَمَنْ فَرَضَ فِيْهِنَّ الْحَجَّ فَلَا رَفَثَ وَلَا فُسُوْقَ وَلَا جِدَالَ فِى الْحَجِّ ۗ وَمَا تَفْعَلُوْا مِنْ خَيْرٍ يَّعْلَمْهُ اللّٰهُ ۗ وَتَزَوَّدُوْا فَاِنَّ خَيْرَ الزَّادِ التَّقْوٰىۖ وَاتَّقُوْنِ يٰٓاُولِى الْاَلْبَابِ",
+   "arti": "(Musim) haji itu (berlangsung pada) bulan-bulan yang telah dimaklumi. Siapa yang mengerjakan (ibadah) haji dalam (bulan-bulan) itu, janganlah berbuat rafaṡ, berbuat maksiat, dan bertengkar dalam (melakukan ibadah) haji. Segala kebaikan yang kamu kerjakan (pasti) Allah mengetahuinya. Berbekallah karena sesungguhnya sebaik-baik bekal adalah takwa. Bertakwalah kepada-Ku wahai orang-orang yang mempunyai akal sehat.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 197",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_198": {
+   "judul": "Berdagang saat haji; dzikir di Masy'aril Haram; bertolak bersama manusia",
+   "arab": "لَيْسَ عَلَيْكُمْ جُنَاحٌ اَنْ تَبْتَغُوْا فَضْلًا مِّنْ رَّبِّكُمْ ۗ فَاِذَآ اَفَضْتُمْ مِّنْ عَرَفٰتٍ فَاذْكُرُوا اللّٰهَ عِنْدَ الْمَشْعَرِ الْحَرَامِ ۖ وَاذْكُرُوْهُ كَمَا هَدٰىكُمْ ۚ وَاِنْ كُنْتُمْ مِّنْ قَبْلِهٖ لَمِنَ الضَّاۤلِّيْنَ  (198) ثُمَّ اَفِيْضُوْا مِنْ حَيْثُ اَفَاضَ النَّاسُ وَاسْتَغْفِرُوا اللّٰهَ ۗ اِنَّ اللّٰهَ غَفُوْرٌ رَّحِيْمٌ (199)",
+   "arti": "(198) Bukanlah suatu dosa bagimu mencari karunia dari Tuhanmu (pada musim haji). Apabila kamu bertolak dari Arafah, berzikirlah kepada Allah di Masyarilharam. Berzikirlah kepada-Nya karena Dia telah memberi petunjuk kepadamu meskipun sebelumnya kamu benar-benar termasuk orang-orang yang sesat. (199) Kemudian, bertolaklah kamu dari tempat orang-orang bertolak (Arafah) dan mohonlah ampunan kepada Allah. Sesungguhnya Allah Maha Pengampun lagi Maha Penyayang.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 198–199",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_200": {
+   "judul": "Berdzikir setelah manasik; doa kebaikan dunia dan akhirat",
+   "arab": "فَاِذَا قَضَيْتُمْ مَّنَاسِكَكُمْ فَاذْكُرُوا اللّٰهَ كَذِكْرِكُمْ اٰبَاۤءَكُمْ اَوْ اَشَدَّ ذِكْرًا ۗ فَمِنَ النَّاسِ مَنْ يَّقُوْلُ رَبَّنَآ اٰتِنَا فِى الدُّنْيَا وَمَا لَهٗ فِى الْاٰخِرَةِ مِنْ خَلَاقٍ  (200) وَمِنْهُمْ مَّنْ يَّقُوْلُ رَبَّنَآ اٰتِنَا فِى الدُّنْيَا حَسَنَةً وَّفِى الْاٰخِرَةِ حَسَنَةً وَّقِنَا عَذَابَ النَّارِ  (201) اُولٰۤىِٕكَ لَهُمْ نَصِيْبٌ مِّمَّا كَسَبُوْا ۗ وَاللّٰهُ سَرِيْعُ الْحِسَابِ  (202)",
+   "arti": "(200) Apabila kamu telah menyelesaikan manasik (rangkaian ibadah) haji, berzikirlah kepada Allah sebagaimana kamu menyebut-nyebut nenek moyang kamu, bahkan berzikirlah lebih dari itu. Di antara manusia ada yang berdoa, “Ya Tuhan kami, berilah kami (kebaikan) di dunia,” sedangkan di akhirat dia tidak memperoleh bagian apa pun. (201) Di antara mereka ada juga yang berdoa, “Ya Tuhan kami, berilah kami kebaikan di dunia dan kebaikan di akhirat serta lindungilah kami dari azab neraka.” (202) Mereka itulah yang memperoleh bagian dari apa yang telah mereka kerjakan. Allah Maha Cepat perhitungan-Nya.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 200–202",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_203": {
+   "judul": "Berdzikir pada hari-hari tasyriq; nafar awal dan nafar tsani",
+   "arab": "۞ وَاذْكُرُوا اللّٰهَ فِيْٓ اَيَّامٍ مَّعْدُوْدٰتٍ ۗ فَمَنْ تَعَجَّلَ فِيْ يَوْمَيْنِ فَلَآ اِثْمَ عَلَيْهِ ۚوَمَنْ تَاَخَّرَ فَلَآ اِثْمَ عَلَيْهِۙ لِمَنِ اتَّقٰىۗ وَاتَّقُوا اللّٰهَ وَاعْلَمُوْٓا اَنَّكُمْ اِلَيْهِ تُحْشَرُوْنَ ",
+   "arti": "Berzikirlah kepada Allah pada hari yang telah ditentukan jumlahnya. Siapa yang mempercepat (meninggalkan Mina) setelah dua hari, tidak ada dosa baginya. Siapa yang mengakhirkannya tidak ada dosa (pula) baginya, (yakni) bagi orang yang bertakwa. Bertakwalah kepada Allah dan ketahuilah bahwa hanya kepada-Nya kamu akan dikumpulkan.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 203",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q14_37": {
+   "judul": "Doa Ibrahim untuk keturunannya di lembah dekat Baitullah",
+   "arab": "رَبَّنَآ اِنِّيْٓ اَسْكَنْتُ مِنْ ذُرِّيَّتِيْ بِوَادٍ غَيْرِ ذِيْ زَرْعٍ عِنْدَ بَيْتِكَ الْمُحَرَّمِۙ رَبَّنَا لِيُقِيْمُوا الصَّلٰوةَ فَاجْعَلْ اَفْـِٕدَةً مِّنَ النَّاسِ تَهْوِيْٓ اِلَيْهِمْ وَارْزُقْهُمْ مِّنَ الثَّمَرٰتِ لَعَلَّهُمْ يَشْكُرُوْنَ",
+   "arti": "Ya Tuhan kami, sesungguhnya aku telah menempatkan sebagian keturunanku di lembah yang tidak ada tanamannya (dan berada) di sisi rumah-Mu (Baitullah) yang dihormati. Ya Tuhan kami, (demikian itu kami lakukan) agar mereka melaksanakan salat. Maka, jadikanlah hati sebagian manusia cenderung kepada mereka dan anugerahilah mereka rezeki dari buah-buahan. Mudah-mudahan mereka bersyukur.",
+   "perawi": "",
+   "rujukan": "QS Ibrahim [14]: 37",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q22_25": {
+   "judul": "Kehormatan Masjidil Haram; ancaman bagi yang berniat zalim di dalamnya",
+   "arab": "اِنَّ الَّذِيْنَ كَفَرُوْا وَيَصُدُّوْنَ عَنْ سَبِيْلِ اللّٰهِ وَالْمَسْجِدِ الْحَرَامِ الَّذِيْ جَعَلْنٰهُ لِلنَّاسِ سَوَاۤءً ۨالْعَاكِفُ فِيْهِ وَالْبَادِۗ وَمَنْ يُّرِدْ فِيْهِ بِاِلْحَادٍۢ بِظُلْمٍ نُّذِقْهُ مِنْ عَذَابٍ اَلِيْمٍ ࣖ",
+   "arti": "Sesungguhnya orang-orang yang kufur dan menghalangi (manusia) dari jalan Allah dan (dari) Masjidilharam yang telah Kami jadikan (terbuka) untuk semua manusia, baik yang bermukim di sana maupun yang datang dari luar (akan mendapatkan siksa yang sangat pedih). Siapa saja yang bermaksud melakukan kejahatan secara zalim di dalamnya pasti akan Kami jadikan dia merasakan sebagian siksa yang pedih.",
+   "perawi": "",
+   "rujukan": "QS Al-Hajj [22]: 25",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q22_26": {
+   "judul": "Sucikan rumah-Ku bagi yang thawaf, berdiri, ruku', dan sujud",
+   "arab": "وَاِذْ بَوَّأْنَا لِاِبْرٰهِيْمَ مَكَانَ الْبَيْتِ اَنْ لَّا تُشْرِكْ بِيْ شَيْـًٔا وَّطَهِّرْ بَيْتِيَ لِلطَّاۤىِٕفِيْنَ وَالْقَاۤىِٕمِيْنَ وَالرُّكَّعِ السُّجُوْدِ ",
+   "arti": "(Ingatlah) ketika Kami menempatkan Ibrahim di tempat Baitullah (dengan berfirman), “Janganlah engkau mempersekutukan Aku dengan apa pun, sucikanlah rumah-Ku bagi orang-orang yang tawaf, mukim (di sekitarnya), serta rukuk (dan) sujud.",
+   "perawi": "",
+   "rujukan": "QS Al-Hajj [22]: 26",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q22_27": {
+   "judul": "Serulah manusia untuk berhaji",
+   "arab": "وَاَذِّنْ فِى النَّاسِ بِالْحَجِّ يَأْتُوْكَ رِجَالًا وَّعَلٰى كُلِّ ضَامِرٍ يَّأْتِيْنَ مِنْ كُلِّ فَجٍّ عَمِيْقٍ ۙ (27) لِّيَشْهَدُوْا مَنَافِعَ لَهُمْ وَيَذْكُرُوا اسْمَ اللّٰهِ فِيْٓ اَيَّامٍ مَّعْلُوْمٰتٍ عَلٰى مَا رَزَقَهُمْ مِّنْۢ بَهِيْمَةِ الْاَنْعَامِۚ فَكُلُوْا مِنْهَا وَاَطْعِمُوا الْبَاۤىِٕسَ الْفَقِيْرَ ۖ (28)",
+   "arti": "(27) (Wahai Ibrahim, serulah manusia untuk (mengerjakan) haji, niscaya mereka akan datang kepadamu dengan berjalan kaki dan mengendarai unta kurus yang datang dari segenap penjuru yang jauh. (28) (Mereka berdatangan) supaya menyaksikan berbagai manfaat untuk mereka dan menyebut nama Allah pada beberapa hari yang telah ditentukan atas rezeki yang telah dianugerahkan-Nya kepada mereka berupa binatang ternak. Makanlah sebagian darinya dan (sebagian lainnya) berilah makan orang yang sengsara lagi fakir.",
+   "perawi": "",
+   "rujukan": "QS Al-Hajj [22]: 27–28",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q22_29": {
+   "judul": "Menyelesaikan manasik, menunaikan nazar, dan thawaf di Baitul 'Atiq",
+   "arab": "ثُمَّ لْيَقْضُوْا تَفَثَهُمْ وَلْيُوْفُوْا نُذُوْرَهُمْ وَلْيَطَّوَّفُوْا بِالْبَيْتِ الْعَتِيْقِ ",
+   "arti": "Kemudian, hendaklah mereka menghilangkan kotoran yang ada di badan mereka, menyempurnakan nazar-nazar mereka, dan melakukan tawaf di sekeliling al-Bait al-‘Atīq (Baitullah).”",
+   "perawi": "",
+   "rujukan": "QS Al-Hajj [22]: 29",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q22_32": {
+   "judul": "Mengagungkan syi'ar Allah tanda takwa hati",
+   "arab": "ذٰلِكَ وَمَنْ يُّعَظِّمْ شَعَاۤىِٕرَ اللّٰهِ فَاِنَّهَا مِنْ تَقْوَى الْقُلُوْبِ ",
+   "arti": "Demikianlah (perintah Allah). Siapa yang mengagungkan syiar-syiar Allah sesungguhnya hal itu termasuk dalam ketakwaan hati.",
+   "perawi": "",
+   "rujukan": "QS Al-Hajj [22]: 32",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q22_36": {
+   "judul": "Hewan kurban syi'ar Allah; yang sampai kepada-Nya adalah takwa",
+   "arab": "وَالْبُدْنَ جَعَلْنٰهَا لَكُمْ مِّنْ شَعَاۤىِٕرِ اللّٰهِ لَكُمْ فِيْهَا خَيْرٌۖ فَاذْكُرُوا اسْمَ اللّٰهِ عَلَيْهَا صَوَاۤفَّۚ فَاِذَا وَجَبَتْ جُنُوْبُهَا فَكُلُوْا مِنْهَا وَاَطْعِمُوا الْقَانِعَ وَالْمُعْتَرَّۗ  كَذٰلِكَ سَخَّرْنٰهَا لَكُمْ لَعَلَّكُمْ تَشْكُرُوْنَ  (36) لَنْ يَّنَالَ اللّٰهَ لُحُوْمُهَا وَلَا دِمَاۤؤُهَا وَلٰكِنْ يَّنَالُهُ التَّقْوٰى مِنْكُمْۗ  كَذٰلِكَ سَخَّرَهَا لَكُمْ لِتُكَبِّرُوا اللّٰهَ عَلٰى مَا هَدٰىكُمْ ۗ وَبَشِّرِ الْمُحْسِنِيْنَ  (37)",
+   "arti": "(36) Unta-unta itu Kami jadikan untukmu sebagai bagian dari syiar agama Allah. Bagimu terdapat kebaikan padanya. Maka, sebutlah nama Allah (ketika kamu akan menyembelihnya, sedangkan unta itu) dalam keadaan berdiri (dan kaki-kaki telah terikat). Lalu, apabila telah rebah (mati), makanlah sebagiannya dan berilah makan orang yang merasa cukup dengan apa yang ada padanya (tidak meminta-minta) dan orang yang meminta-minta. Demikianlah Kami telah menundukkannya (unta-unta itu) untukmu agar kamu bersyukur. (37) Daging (hewan kurban) dan darahnya itu sekali-kali tidak akan sampai kepada Allah, tetapi yang sampai kepada-Nya adalah ketakwaanmu. Demikianlah Dia menundukkannya untukmu agar kamu mengagungkan Allah atas petunjuk yang Dia berikan kepadamu. Berilah kabar gembira kepada orang-orang yang muhsin.",
+   "perawi": "",
+   "rujukan": "QS Al-Hajj [22]: 36–37",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_2": {
+   "judul": "Jangan melanggar syi'ar Allah dan bulan haram; tolong-menolong dalam kebaikan",
+   "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تُحِلُّوْا شَعَاۤىِٕرَ اللّٰهِ وَلَا الشَّهْرَ الْحَرَامَ وَلَا الْهَدْيَ وَلَا الْقَلَاۤىِٕدَ وَلَآ اٰۤمِّيْنَ الْبَيْتَ الْحَرَامَ يَبْتَغُوْنَ فَضْلًا مِّنْ رَّبِّهِمْ وَرِضْوَانًا ۗوَاِذَا حَلَلْتُمْ فَاصْطَادُوْا ۗوَلَا يَجْرِمَنَّكُمْ شَنَاٰنُ قَوْمٍ اَنْ صَدُّوْكُمْ عَنِ الْمَسْجِدِ الْحَرَامِ اَنْ تَعْتَدُوْاۘ وَتَعَاوَنُوْا عَلَى الْبِرِّ وَالتَّقْوٰىۖ وَلَا تَعَاوَنُوْا عَلَى الْاِثْمِ وَالْعُدْوَانِ ۖوَاتَّقُوا اللّٰهَ ۗاِنَّ اللّٰهَ شَدِيْدُ الْعِقَابِ",
+   "arti": "Wahai orang-orang yang beriman, janganlah kamu melanggar syiar-syiar (kesucian) Allah, jangan (melanggar kehormatan) bulan-bulan haram, jangan (mengganggu) hadyu (hewan-hewan kurban) dan qalā’id (hewan-hewan kurban yang diberi tanda), dan jangan (pula mengganggu) para pengunjung Baitulharam sedangkan mereka mencari karunia dan rida Tuhannya! Apabila kamu telah bertahalul (menyelesaikan ihram), berburulah (jika mau). Janganlah sekali-kali kebencian(-mu) kepada suatu kaum, karena mereka menghalang-halangimu dari Masjidilharam, mendorongmu berbuat melampaui batas (kepada mereka). Tolong-menolonglah kamu dalam (mengerjakan) kebajikan dan takwa, dan jangan tolong-menolong dalam berbuat dosa dan permusuhan. Bertakwalah kepada Allah, sesungguhnya Allah sangat berat siksaan-Nya.",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 2",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_95": {
+   "judul": "Larangan berburu saat ihram dan dendanya",
+   "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْا لَا تَقْتُلُوا الصَّيْدَ وَاَنْتُمْ حُرُمٌ ۗوَمَنْ قَتَلَهٗ مِنْكُمْ مُّتَعَمِّدًا فَجَزَۤاءٌ مِّثْلُ مَا قَتَلَ مِنَ النَّعَمِ يَحْكُمُ بِهٖ ذَوَا عَدْلٍ مِّنْكُمْ هَدْيًاۢ بٰلِغَ الْكَعْبَةِ اَوْ كَفَّارَةٌ طَعَامُ مَسٰكِيْنَ اَوْ عَدْلُ ذٰلِكَ صِيَامًا لِّيَذُوْقَ وَبَالَ اَمْرِهٖ ۗعَفَا اللّٰهُ عَمَّا سَلَفَ ۗوَمَنْ عَادَ فَيَنْتَقِمُ اللّٰهُ مِنْهُ ۗوَاللّٰهُ عَزِيْزٌ ذُو انْتِقَامٍ ",
+   "arti": "Wahai orang-orang yang beriman, janganlah kamu membunuh hewan buruan, ketika kamu sedang berihram (haji atau umrah). Siapa di antara kamu membunuhnya dengan sengaja, dendanya (ialah menggantinya) dengan hewan ternak yang sepadan dengan (hewan buruan) yang dibunuhnya menurut putusan dua orang yang adil di antara kamu sebagai hadyu (hewan kurban) yang (dibawa) sampai ke Ka‘bah atau (membayar) kafarat dengan memberi makan orang-orang miskin atau berpuasa, seimbang dengan makanan yang dikeluarkan itu, agar dia merasakan akibat buruk dari perbuatannya. Allah telah memaafkan perbuatan yang telah lalu. Siapa kembali mengerjakannya, pasti Allah akan menyiksanya. Allah Maha Perkasa lagi Maha Memiliki (kekuasaan) untuk membalas.",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 95",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q5_96": {
+   "judul": "Halal buruan laut; Ka'bah tegaknya urusan manusia",
+   "arab": "اُحِلَّ لَكُمْ صَيْدُ الْبَحْرِ وَطَعَامُهٗ مَتَاعًا لَّكُمْ وَلِلسَّيَّارَةِ ۚوَحُرِّمَ عَلَيْكُمْ صَيْدُ الْبَرِّ مَا دُمْتُمْ حُرُمًا ۗوَاتَّقُوا اللّٰهَ الَّذِيْٓ اِلَيْهِ تُحْشَرُوْنَ  (96) ۞ جَعَلَ اللّٰهُ الْكَعْبَةَ الْبَيْتَ الْحَرَامَ قِيٰمًا لِّلنَّاسِ وَالشَّهْرَ الْحَرَامَ وَالْهَدْيَ وَالْقَلَاۤىِٕدَ ۗذٰلِكَ لِتَعْلَمُوْٓا اَنَّ اللّٰهَ يَعْلَمُ مَا فِى السَّمٰوٰتِ وَمَا فِى الْاَرْضِۙ وَاَنَّ اللّٰهَ بِكُلِّ شَيْءٍ عَلِيْمٌ  (97)",
+   "arti": "(96) Dihalalkan bagi kamu hewan buruan laut dan makanan (yang berasal dari) laut sebagai kesenangan bagimu, dan bagi orang-orang yang dalam perjalanan; dan diharamkan atasmu (menangkap) hewan buruan darat selama kamu dalam keadaan ihram. Bertakwalah kepada Allah yang hanya kepada-Nya kamu akan dikumpulkan. (97) Allah telah menjadikan Ka‘bah, rumah suci itu sebagai pusat kegiatan (peribadatan dan urusan dunia) bagi manusia, dan (demikian pula) bulan haram, hadyu (hewan kurban) dan qalā’id (hewan kurban yang diberi kalung). Yang demikian itu agar kamu mengetahui bahwa sesungguhnya Allah mengetahui apa pun yang ada di langit dan apa pun yang ada di bumi dan bahwa Allah Maha Mengetahui segala sesuatu.",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'idah [5]: 96–97",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q48_27": {
+   "judul": "Mimpi Nabi yang benar: masuk Masjidil Haram dengan mencukur dan memendekkan",
+   "arab": "لَقَدْ صَدَقَ اللّٰهُ رَسُوْلَهُ الرُّءْيَا بِالْحَقِّ ۚ لَتَدْخُلُنَّ الْمَسْجِدَ الْحَرَامَ اِنْ شَاۤءَ اللّٰهُ اٰمِنِيْنَۙ مُحَلِّقِيْنَ رُءُوْسَكُمْ وَمُقَصِّرِيْنَۙ  لَا تَخَافُوْنَ ۗفَعَلِمَ مَا لَمْ تَعْلَمُوْا فَجَعَلَ مِنْ دُوْنِ ذٰلِكَ فَتْحًا قَرِيْبًا ",
+   "arti": "Sungguh, Allah benar-benar akan membuktikan kepada Rasul-Nya tentang kebenaran mimpinya dengan sebenar-benarnya, (yaitu) bahwa kamu pasti akan memasuki Masjidilharam, jika Allah menghendaki, dalam keadaan aman, dengan mencukur rambut kepala, dan memendekkannya, sedang kamu tidak merasa takut. Allah mengetahui apa yang tidak kamu ketahui dan sebelum itu Dia telah memberikan kemenangan yang dekat.",
+   "perawi": "",
+   "rujukan": "QS Al-Fath [48]: 27",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q33_21": {
+   "judul": "Rasulullah teladan yang baik",
+   "arab": "لَقَدْ كَانَ لَكُمْ فِيْ رَسُوْلِ اللّٰهِ اُسْوَةٌ حَسَنَةٌ لِّمَنْ كَانَ يَرْجُوا اللّٰهَ وَالْيَوْمَ الْاٰخِرَ وَذَكَرَ اللّٰهَ كَثِيْرًاۗ",
+   "arti": "Sungguh, pada (diri) Rasulullah benar-benar ada suri teladan yang baik bagimu, (yaitu) bagi orang yang mengharap (rahmat) Allah dan (kedatangan) hari Kiamat serta yang banyak mengingat Allah.",
+   "perawi": "",
+   "rujukan": "QS Al-Ahzab [33]: 21",
+   "derajat": "Ayat Al-Qur'an"
+  }
+ },
+ "bab": [
+  {
+   "id": "keutamaan",
+   "ikon": "🌟",
+   "judul": "Keutamaan Haji & Umrah",
+   "ringkas": "Haji mabrur balasannya surga, menghapus dosa hingga seperti bayi baru lahir, jihad terbaik bagi wanita, dan jamaahnya adalah tamu Allah.",
+   "poin": [
+    "Haji mabrur tidak ada balasan baginya selain surga; umrah ke umrah menghapus dosa di antaranya (Bukhari 1773).",
+    "Siapa berhaji tanpa rafats dan fusuq, pulang bersih seperti hari dilahirkan (Bukhari 1521).",
+    "Haji mabrur amalan terbaik setelah iman dan jihad (Bukhari 1519), dan jihad terbaik bagi wanita (Bukhari 1520).",
+    "Iringilah haji dan umrah: keduanya menghapus kefakiran dan dosa (Tirmidzi 810, hasan).",
+    "Jamaah haji dan umrah adalah tamu Allah: Dia memanggil, mereka menjawab; mereka meminta, Dia memberi (Ibnu Majah 2893).",
+    "Hari Arafah: hari paling banyak hamba dibebaskan dari neraka (Muslim 1348).",
+    "Umrah di bulan Ramadhan pahalanya senilai haji (Bukhari 1782).",
+    "Tanda haji mabrur (dinukil para ulama): ikhlas, dari harta halal, menjauhi rafats-fusuq-jidal, akhlak baik selama haji, dan keadaan setelah pulang lebih baik daripada sebelumnya (Al-Hasan Al-Bashri)."
+   ],
+   "dalil": [
+    "q3_96",
+    "q22_27",
+    "b1773",
+    "b1521",
+    "b1519",
+    "b1520",
+    "t810",
+    "n2625",
+    "i2893",
+    "m1348",
+    "b1782"
+   ]
+  },
+  {
+   "id": "hukum",
+   "ikon": "⚖️",
+   "judul": "Hukum, Syarat & Istitha'ah",
+   "ringkas": "Haji wajib sekali seumur hidup bagi muslim, baligh, berakal, merdeka, dan mampu — dan wajib disegerakan. Umrah wajib sekali menurut pendapat yang dipilih Ibnu Baz (khilaf).",
+   "poin": [
+    "Rukun Islam kelima; wajib sekali seumur hidup, selebihnya sunnah (Muslim 1337).",
+    "Wajib segera bagi yang mampu (Abu Dawud 1732); menunda tanpa uzur berdosa menurut jumhur.",
+    "Syarat wajib: Islam, baligh, berakal, merdeka, mampu (istitha'ah).",
+    "Mampu: sehat badan, punya bekal & biaya perjalanan pulang-pergi yang lebih dari kebutuhan pokok dan nafkah keluarga yang ditinggal, aman di perjalanan. Bagi wanita: ada mahram (Muslim 1338; Bukhari 1862).",
+    "Orang yang mampu secara harta tetapi tidak mampu fisik secara permanen (tua renta, sakit menahun) wajib mewakilkan (badal) haji (Bukhari 1513).",
+    "Antrean haji (waiting list): orang yang sudah mendaftar dan menunggu giliran dianggap sudah berusaha; jika wafat sebelum berangkat, disunnahkan dibadalkan dari hartanya.",
+    "Utang: yang punya utang jatuh tempo hendaknya melunasi dulu; utang cicilan yang tidak mengganggu pembayaran tidak menghalangi haji (fatwa Ibnu 'Utsaimin).",
+    "Umrah: wajib sekali menurut Asy-Syafi'i, Ahmad, dan dipilih Ibnu Baz; sunnah muakkadah menurut Malik dan Abu Hanifah. Paling hati-hati: menunaikannya."
+   ],
+   "dalil": [
+    "q3_96",
+    "m1337",
+    "d1732",
+    "t812",
+    "m1338",
+    "b1862",
+    "b1513"
+   ]
+  },
+  {
+   "id": "jenis",
+   "ikon": "🔀",
+   "judul": "Tiga Cara Manasik: Tamattu', Qiran, Ifrad",
+   "ringkas": "Tamattu': umrah dulu di bulan haji, tahallul, lalu ihram haji 8 Dzulhijjah (wajib dam). Qiran: ihram haji & umrah sekaligus (wajib dam). Ifrad: haji saja (tanpa dam).",
+   "poin": [
+    "Tamattu': ihram umrah di bulan haji (Syawal–Dzulqa'dah–awal Dzulhijjah) → thawaf, sa'i, cukur, tahallul → 8 Dzulhijjah ihram haji dari penginapan. Wajib hadyu (dam).",
+    "Qiran: ihram untuk haji dan umrah sekaligus, tetap berihram sampai hari nahr; cukup satu thawaf dan satu sa'i (Ibnu Baz). Wajib hadyu.",
+    "Ifrad: ihram untuk haji saja; tidak wajib hadyu.",
+    "Yang paling utama bagi yang tidak membawa hadyu: tamattu' — Nabi ﷺ memerintahkan para sahabat yang tidak membawa hadyu menjadikan ihramnya umrah, dan bersabda: seandainya aku tidak membawa hadyu, aku jadikan umrah (Muslim 1218; Bukhari 1572). Ini pendapat Ahmad dan dipilih Ibnu Baz.",
+    "Nabi ﷺ sendiri berhaji qiran karena membawa hadyu.",
+    "Jamaah Indonesia umumnya tamattu' (gelombang awal & akhir)."
+   ],
+   "dalil": [
+    "b1562",
+    "m1218e",
+    "b1572",
+    "q2_196"
+   ]
+  },
+  {
+   "id": "miqat",
+   "ikon": "📍",
+   "judul": "Miqat",
+   "ringkas": "Miqat zamani: Syawal, Dzulqa'dah, 10 hari Dzulhijjah. Miqat makani: Dzul Hulaifah, Al-Juhfah, Qarnul Manazil, Yalamlam, dan Dzatu 'Irq.",
+   "poin": [
+    "Miqat zamani (waktu) haji: Syawal, Dzulqa'dah, dan sepuluh hari pertama Dzulhijjah (QS Al-Baqarah 197). Umrah boleh sepanjang tahun.",
+    "Dzul Hulaifah (Bir 'Ali) — penduduk Madinah dan yang lewat jalurnya; ±420 km dari Makkah.",
+    "Al-Juhfah (kini ihram dari Rabigh) — penduduk Syam, Mesir, Maghrib; ±186 km.",
+    "Qarnul Manazil (As-Sail Al-Kabir) — penduduk Najd dan Thaif; ±75 km.",
+    "Yalamlam (As-Sa'diyyah) — penduduk Yaman dan yang lewat jalurnya, termasuk jalur udara dari Indonesia; ±100 km.",
+    "Dzatu 'Irq — penduduk Irak; ditetapkan Umar dengan kaidah sejajar miqat (Bukhari 1531).",
+    "Yang tinggal di dalam batas miqat (misalnya Jeddah) berihram dari tempatnya; penduduk Makkah ihram haji dari Makkah, ihram umrah keluar ke tanah halal (Tan'im) (Bukhari 1524, 1556).",
+    "Jamaah pesawat: berihram ketika pesawat sejajar miqat (Yalamlam/Qarnul Manazil), biasanya diumumkan awak kabin ±30 menit sebelumnya. Siapkan kain ihram sejak di bandara asal (Lajnah Daimah, Ibnu Baz).",
+    "Khilaf ihram dari Jeddah bagi jamaah udara: MUI dan sebagian ulama membolehkan karena Jeddah dianggap sejajar; Lajnah Daimah, Ibnu Baz, dan Al-'Utsaimin tidak membolehkan bagi yang melewati miqat di udara. Paling hati-hati: berihram di pesawat.",
+    "Melewati miqat tanpa ihram padahal berniat haji/umrah: wajib kembali ke miqat; jika tidak, wajib dam menurut jumhur (atsar Ibnu 'Abbas)."
+   ],
+   "dalil": [
+    "b1524",
+    "b1531",
+    "q2_197",
+    "q2_189",
+    "b1556"
+   ]
+  },
+  {
+   "id": "ihram",
+   "ikon": "🤍",
+   "judul": "Ihram & Talbiyah",
+   "ringkas": "Mandi, memakai wewangian di badan, mengenakan izar dan rida' putih bagi pria, lalu berniat dan bertalbiyah dengan suara keras (pria).",
+   "poin": [
+    "Sunnah sebelum ihram: mandi (termasuk wanita haid/nifas — Muslim 1209), merapikan kuku, kumis, bulu ketiak dan kemaluan, memakai wewangian di badan, bukan di kain ihram (Bukhari 1539).",
+    "Pria: dua kain putih (izar & rida') dan sandal; tidak memakai pakaian yang membentuk tubuh, penutup kepala, dan sepatu yang menutup mata kaki (Bukhari 1542).",
+    "Wanita: pakaian syar'i biasa warna apa pun, tanpa niqab yang dijahit/diikat ke wajah dan tanpa sarung tangan (Bukhari 1838).",
+    "Tidak ada shalat sunnah khusus ihram; jika bertepatan waktu shalat wajib, ihram setelahnya; atau setelah shalat sunnah wudhu (Ibnu Baz).",
+    "Niat di hati dengan lafaz: Labbaika 'umratan (umrah), Labbaika hajjan (ifrad), atau Labbaika 'umratan wa hajjan (qiran). Ini satu-satunya ibadah yang niatnya diucapkan sesuai sunnah.",
+    "Isytirath bagi yang khawatir terhalang (sakit dsb.): Allahumma mahilli haitsu habastani (Bukhari 5089).",
+    "Talbiyah dibaca sejak berihram; pria mengeraskan suara, wanita sekadar didengar dirinya. Dihentikan saat mulai thawaf (umrah) dan saat melempar jumrah 'Aqabah (haji) (Bukhari 1685).",
+    "Idhthiba' (membuka bahu kanan) hanya saat thawaf qudum/umrah, bukan sepanjang ihram."
+   ],
+   "dalil": [
+    "b1539",
+    "m1209",
+    "b1542",
+    "b1838",
+    "b1549",
+    "m1218b",
+    "b5089",
+    "b1685"
+   ]
+  },
+  {
+   "id": "larangan",
+   "ikon": "⛔",
+   "judul": "Larangan Ihram & Fidyahnya",
+   "ringkas": "Sembilan larangan: mencukur/mencabut rambut, memotong kuku, wewangian, pakaian berjahit (pria), menutup kepala (pria), niqab & sarung tangan (wanita), berburu, akad nikah, dan jima'/cumbuan.",
+   "poin": [
+    "Lihat tabel larangan & fidyah di layar Larangan Ihram.",
+    "Fidyah al-adza (rambut, kuku, wewangian, pakaian, menutup kepala): memilih — puasa 3 hari, atau memberi makan 6 orang miskin @ ½ sha', atau menyembelih kambing (QS Al-Baqarah 196; Bukhari 1814).",
+    "Berburu hewan darat: denda hewan ternak yang sepadan, atau senilai makanan, atau puasa (QS Al-Ma'idah 95).",
+    "Akad nikah saat ihram tidak sah, tanpa fidyah (Muslim 1409).",
+    "Jima' sebelum tahallul awal: haji rusak, tetap wajib menyempurnakan, mengqadha tahun berikutnya, dan menyembelih unta (fatwa para sahabat). Setelah tahallul awal: haji sah, wajib kambing (menurut banyak ulama).",
+    "Yang melanggar karena lupa, tidak tahu, atau dipaksa: tidak berdosa dan tidak ada fidyah menurut pendapat yang dipilih Ibnu Baz & Al-'Utsaimin (Bukhari 1847); jumhur tetap mewajibkan fidyah pada mencukur dan memotong kuku. Segera hentikan begitu ingat/tahu.",
+    "Boleh: mandi, mengganti kain ihram, memakai jam, kacamata, sabuk/tas pinggang, payung, sandal; berbekam; membunuh hewan pengganggu (Bukhari 1829); memakai celana/khuf bila tidak ada izar/sandal (Bukhari 1841)."
+   ],
+   "dalil": [
+    "q2_197",
+    "q2_196",
+    "b1814",
+    "q5_95",
+    "q5_96",
+    "m1409",
+    "b1838",
+    "b1542",
+    "b1841",
+    "b1847",
+    "b1829",
+    "d1833"
+   ]
+  },
+  {
+   "id": "thawaf",
+   "ikon": "🕋",
+   "judul": "Thawaf",
+   "ringkas": "Tujuh putaran mengelilingi Ka'bah berlawanan arah jarum jam, dimulai dan diakhiri di Hajar Aswad, dalam keadaan suci, lalu shalat dua rakaat di belakang Maqam Ibrahim.",
+   "poin": [
+    "Syarat: suci dari hadats (menurut jumhur) dan najis, menutup aurat, tujuh putaran penuh, Ka'bah di sebelah kiri, di dalam Masjidil Haram.",
+    "Mulai dari Hajar Aswad: mengusap dan mencium bila mudah; jika tidak, mengusap dengan tangan lalu mencium tangan; jika tidak, berisyarat dengan tangan kanan sambil bertakbir tanpa mencium tangan (Bukhari 1613). Ucapkan: Bismillah, Allahu akbar.",
+    "Ramal (jalan cepat langkah pendek) di tiga putaran pertama dan idhthiba' — khusus pria, hanya pada thawaf pertama (qudum/umrah) (Bukhari 1603).",
+    "Rukun Yamani diusap tanpa dicium dan tanpa isyarat bila tidak bisa (Bukhari 1609).",
+    "Tidak ada doa khusus tiap putaran; berdzikir, berdoa, atau membaca Al-Qur'an sesuai kemampuan. Antara Rukun Yamani dan Hajar Aswad membaca Rabbana atina... (Abu Dawud 1892).",
+    "Setelah thawaf shalat dua rakaat di belakang Maqam Ibrahim (atau di mana saja di masjid) membaca Al-Kafirun dan Al-Ikhlas, lalu minum Zamzam, dan kembali mengusap Hajar Aswad bila mudah (Muslim 1218).",
+    "Jenis: thawaf qudum (sunnah, bagi ifrad/qiran), thawaf umrah (rukun), thawaf ifadhah (rukun haji), thawaf wada' (wajib), thawaf sunnah.",
+    "Ragu jumlah putaran: ambil yang paling sedikit (yakin)."
+   ],
+   "dalil": [
+    "q22_26",
+    "q22_29",
+    "q2_125",
+    "m1218c",
+    "b1603",
+    "b1609",
+    "b1613",
+    "b1597",
+    "d1892",
+    "b1627",
+    "b1637",
+    "i3062"
+   ]
+  },
+  {
+   "id": "sai",
+   "ikon": "⛰️",
+   "judul": "Sa'i Antara Shafa dan Marwah",
+   "ringkas": "Tujuh kali perjalanan dimulai dari Shafa dan berakhir di Marwah (Shafa→Marwah = satu), dengan dzikir di atas bukit dan lari kecil di antara dua lampu hijau bagi pria.",
+   "poin": [
+    "Mendekati Shafa membaca QS Al-Baqarah 158 dan: Abda-u bima bada-allahu bihi (hanya di awal sa'i).",
+    "Naik ke Shafa, menghadap Ka'bah, bertakbir, bertahlil dengan dzikir dalam hadits Jabir, lalu berdoa — diulang tiga kali (Muslim 1218).",
+    "Pria berlari kecil di antara dua tanda hijau; wanita berjalan biasa.",
+    "Di Marwah melakukan seperti di Shafa. Tidak ada doa khusus tiap putaran.",
+    "Suci dari hadats disunnahkan, bukan syarat. Boleh memakai kursi roda/skuter.",
+    "Rukun haji dan umrah menurut jumhur (Bukhari 1643)."
+   ],
+   "dalil": [
+    "q2_158",
+    "m1218d",
+    "b1627"
+   ]
+  },
+  {
+   "id": "tahallul",
+   "ikon": "✂️",
+   "judul": "Mencukur & Tahallul",
+   "ringkas": "Pria mencukur gundul (lebih utama) atau memendekkan seluruh rambut; wanita memotong seujung jari. Tahallul awal setelah dua dari tiga amalan hari nahr.",
+   "poin": [
+    "Mencukur gundul didoakan ampunan tiga kali, memendekkan sekali (Bukhari 1728).",
+    "Memendekkan harus merata di seluruh kepala, bukan tiga helai (pendapat yang kuat).",
+    "Wanita memotong seruas ujung jari dari ujung rambutnya.",
+    "Umrah tamattu' yang dekat dengan haji: lebih baik memendekkan agar bisa mencukur saat haji (Ibnu Baz).",
+    "Tahallul awal (haji): setelah dua dari tiga — lempar jumrah 'Aqabah, mencukur, thawaf ifadhah(+sa'i). Semua larangan halal kecuali hubungan suami-istri.",
+    "Tahallul tsani: setelah ketiganya; semua halal."
+   ],
+   "dalil": [
+    "b1728",
+    "q48_27",
+    "b1736",
+    "b1539"
+   ]
+  },
+  {
+   "id": "hari-haji",
+   "ikon": "📅",
+   "judul": "Hari-Hari Haji (8–13 Dzulhijjah)",
+   "ringkas": "Tarwiyah di Mina, wukuf di Arafah, mabit di Muzdalifah, hari nahr di Mina, lalu hari-hari tasyriq. Lihat layar Timeline Haji untuk rincian per hari.",
+   "poin": [
+    "8 Dzulhijjah (Tarwiyah): ihram haji dari penginapan, ke Mina, shalat qashar tanpa jamak.",
+    "9 Dzulhijjah (Arafah): wukuf dari tergelincir matahari hingga terbenam — haji adalah Arafah (Tirmidzi 889).",
+    "Malam 10: mabit di Muzdalifah; yang lemah boleh berangkat setelah tengah malam (Bukhari 1680).",
+    "10 Dzulhijjah (Nahr/Idul Adha): lempar 'Aqabah, sembelih hadyu, cukur, thawaf ifadhah & sa'i — urutan boleh berbeda tanpa dosa (Bukhari 1736).",
+    "11–13 Dzulhijjah (Tasyriq): mabit di Mina dan melempar tiga jumrah setelah zawal (Bukhari 1746, 1751).",
+    "Nafar awal (12 sebelum Maghrib) atau nafar tsani (13) — QS Al-Baqarah 203."
+   ],
+   "dalil": [
+    "t889",
+    "q2_198",
+    "q2_200",
+    "q2_203",
+    "b1673",
+    "b1680",
+    "b1684",
+    "b1736",
+    "b1746",
+    "b1751"
+   ]
+  },
+  {
+   "id": "rukun-wajib",
+   "ikon": "📋",
+   "judul": "Rukun, Wajib & Sunnah",
+   "ringkas": "Rukun tidak bisa diganti dam; wajib bisa diganti dam bila ditinggalkan; sunnah tidak ada konsekuensi. Lihat tabel di layar Manasik.",
+   "poin": [
+    "Rukun haji (Hanbali, dipilih Ibnu Baz): ihram (niat), wukuf di Arafah, thawaf ifadhah, sa'i. Syafi'iyah menambah mencukur dan tertib.",
+    "Wajib haji: ihram dari miqat, wukuf sampai terbenam (bagi yang wukuf siang), mabit Muzdalifah, mabit Mina malam tasyriq, melempar jumrah, mencukur/memendekkan, thawaf wada'.",
+    "Rukun umrah: ihram, thawaf, sa'i. Wajib umrah: ihram dari miqat, mencukur/memendekkan.",
+    "Meninggalkan wajib: dam seekor kambing disembelih di tanah haram untuk fakir miskin Makkah (atsar Ibnu 'Abbas, dipegang jumhur). Tidak mampu → puasa 10 hari (dikiaskan dengan dam tamattu').",
+    "Meninggalkan rukun: haji/umrah tidak sah sampai rukun itu dikerjakan; wukuf Arafah yang terlewat berarti tidak mendapat haji."
+   ],
+   "dalil": [
+    "t889",
+    "m1297",
+    "q2_196"
+   ]
+  },
+  {
+   "id": "dam",
+   "ikon": "🐑",
+   "judul": "Hadyu & Dam",
+   "ringkas": "Haji tamattu' dan qiran wajib menyembelih hadyu: seekor kambing atau 1/7 unta/sapi. Tidak mampu → puasa 3 hari saat haji + 7 hari setelah pulang.",
+   "poin": [
+    "Hadyu tamattu'/qiran adalah dam syukur, boleh dimakan sebagian (QS Al-Hajj 28, 36).",
+    "Waktu menyembelih: hari nahr sampai akhir hari tasyriq (13 Dzulhijjah); tempat: tanah haram (Mina/Makkah).",
+    "Syarat hewan sama dengan kurban: cukup umur dan tidak cacat.",
+    "Tidak mampu: puasa 3 hari di masa haji (boleh pada hari tasyriq) dan 7 hari setelah pulang ke keluarga, tidak wajib berturut-turut (QS Al-Baqarah 196).",
+    "Lebih baik berpuasa daripada meminta-minta untuk membeli hadyu (Ibnu Baz).",
+    "Membayar hadyu lewat bank/lembaga resmi yang menyembelih di tanah haram dibolehkan (wakalah)."
+   ],
+   "dalil": [
+    "q2_196",
+    "q22_36",
+    "q22_27",
+    "m1218i"
+   ]
+  },
+  {
+   "id": "wanita",
+   "ikon": "🧕",
+   "judul": "Wanita dalam Haji & Umrah",
+   "ringkas": "Wajib bersama mahram; boleh berihram saat haid/nifas dan melakukan semua manasik kecuali thawaf sampai suci; thawaf wada' gugur bagi yang haid.",
+   "poin": [
+    "Wanita tidak bersafar tanpa mahram (Muslim 1338); suami diperintahkan menemani istrinya berhaji (Bukhari 1862).",
+    "Haji tanpa mahram dengan rombongan wanita terpercaya: diperselisihkan — sebagian Syafi'iyah & Malikiyah membolehkan untuk haji wajib; Ibnu Baz & Lajnah Daimah tidak membolehkan. Paling hati-hati: bersama mahram.",
+    "Haid/nifas saat di miqat: tetap mandi dan berihram (Muslim 1209).",
+    "Haid sebelum thawaf umrah (tamattu'): tunggu suci; jika waktu tidak cukup sebelum 8 Dzulhijjah, ubah menjadi qiran (kisah 'Aisyah — Bukhari 1556).",
+    "Melakukan semua manasik kecuali thawaf sampai suci (Bukhari 1650).",
+    "Haid setelah thawaf ifadhah: boleh pulang tanpa thawaf wada' (Bukhari 1757, 1755).",
+    "Pil penunda haid boleh bila aman bagi kesehatan (fatwa Lajnah Daimah).",
+    "Wanita tidak ramal, tidak lari kecil saat sa'i, tidak mengeraskan talbiyah, dan memotong rambut seujung jari."
+   ],
+   "dalil": [
+    "m1338",
+    "b1862",
+    "m1209",
+    "b1556",
+    "b1650",
+    "b1757",
+    "b1755",
+    "b1838",
+    "d1833"
+   ]
+  },
+  {
+   "id": "badal",
+   "ikon": "🤝",
+   "judul": "Badal Haji & Haji Anak",
+   "ringkas": "Boleh menghajikan orang yang wafat atau tidak mampu fisik secara permanen, dengan syarat pembadal sudah berhaji untuk dirinya. Haji anak sah tetapi belum menggugurkan kewajiban.",
+   "poin": [
+    "Badal untuk yang wafat dalam keadaan wajib haji atau bernazar haji (Bukhari 1852).",
+    "Badal untuk yang hidup tetapi tidak mampu fisik secara permanen (Bukhari 1513; Abu Dawud 1810).",
+    "Pembadal harus sudah berhaji untuk dirinya sendiri (hadits Syubrumah — Abu Dawud 1811, dishahihkan Al-Albani).",
+    "Laki-laki boleh membadalkan wanita dan sebaliknya (Bukhari bab 'Haji wanita untuk laki-laki').",
+    "Satu pembadal untuk satu orang dalam satu musim haji.",
+    "Haji anak kecil sah dan walinya mendapat pahala (Muslim 1336); wali berniat dan bertalbiyah untuk anak yang belum mumayyiz, dan melempar jumrah untuknya. Setelah baligh tetap wajib haji Islam."
+   ],
+   "dalil": [
+    "b1852",
+    "b1513",
+    "d1810",
+    "m1336",
+    "b1858",
+    "i3038"
+   ]
+  },
+  {
+   "id": "haram-madinah",
+   "ikon": "🕌",
+   "judul": "Tanah Haram & Ziarah Madinah",
+   "ringkas": "Makkah dan Madinah tanah haram: tidak boleh menebang pohon dan mengusir buruannya. Ziarah Madinah disunnahkan dengan niat ke Masjid Nabawi; bukan bagian dari manasik.",
+   "poin": [
+    "Makkah haram sejak penciptaan langit dan bumi; dosa niat zalim di dalamnya pun diancam (QS Al-Hajj 25; Bukhari 1834).",
+    "Shalat di Masjidil Haram lebih baik dari 100.000 shalat; di Masjid Nabawi lebih baik dari 1.000 shalat (Ibnu Majah 1406; Bukhari 1190).",
+    "Safar ibadah hanya ke tiga masjid (Bukhari 1189): niatkan ke Masjid Nabawi; dari sana mengucapkan salam kepada Nabi ﷺ, Abu Bakar, dan Umar dengan suara pelan (Abu Dawud 2041).",
+    "Raudhah adalah taman dari taman surga (Bukhari 1195); shalat di sana bila mudah tanpa menyakiti orang lain.",
+    "Disunnahkan ke Masjid Quba (shalat di sana seperti umrah — Tirmidzi 324, Ibnu Majah 1412) dan ziarah Baqi' serta syuhada Uhud bagi laki-laki.",
+    "Tidak mengusap/mencium dinding kamar Nabi, tidak meminta hajat atau syafaat kepada beliau, tidak thawaf di kuburan, dan tidak bersafar khusus ke kuburan (Ibnu Baz).",
+    "Madinah tanah haram; tidak boleh mengadakan perkara baru di dalamnya (Bukhari 1867)."
+   ],
+   "dalil": [
+    "q22_25",
+    "q5_2",
+    "b1834",
+    "i1406",
+    "b1190",
+    "b1189",
+    "b1195",
+    "d2041",
+    "b1867"
+   ]
+  },
+  {
+   "id": "kesalahan",
+   "ikon": "⚠️",
+   "judul": "Kesalahan & Bid'ah Seputar Haji",
+   "ringkas": "Kesalahan yang sering terjadi dari keberangkatan hingga pulang, dirangkum dari Ibnu Baz, Al-'Utsaimin, Rumaysho, Almanhaj, dan muslim.or.id. Lihat daftar lengkap di layar Kesalahan.",
+   "poin": [
+    "Prinsip: ambillah manasik dari Nabi ﷺ (Muslim 1297); amalan yang tidak beliau contohkan dalam ibadah tertolak.",
+    "Mencium Hajar Aswad semata ittiba', bukan mencari berkah batu (Bukhari 1597)."
+   ],
+   "dalil": [
+    "m1297",
+    "b1597",
+    "b1609",
+    "q33_21"
+   ]
+  },
+  {
+   "id": "adab",
+   "ikon": "🧳",
+   "judul": "Persiapan, Adab Safar & Pulang",
+   "ringkas": "Taubat, ikhlas, harta halal, melunasi hak orang, belajar manasik, teman saleh, doa safar, dan dzikir saat pulang.",
+   "poin": [
+    "Bertaubat, menulis wasiat, melunasi atau mencatat utang, mengembalikan hak orang (Ibnu Baz).",
+    "Biaya dari harta halal — Allah tidak menerima kecuali yang baik (Muslim 1015).",
+    "Ikhlas karena Allah, bukan gelar atau pujian; jauhi rafats, fusuq, dan jidal (QS Al-Baqarah 197).",
+    "Bekal terbaik adalah takwa; bawa bekal secukupnya agar tidak meminta-minta (QS Al-Baqarah 197).",
+    "Belajar manasik sebelum berangkat; bawa buku panduan dari ulama terpercaya.",
+    "Menjaga shalat berjamaah, akhlak, sabar menghadapi keramaian, dan tidak menyakiti jamaah lain.",
+    "Membaca doa safar (Muslim 1342) dan dzikir pulang (Bukhari 1797).",
+    "Tidak ada tradisi khusus 'walimatus safar' atau 'tasyakuran haji' yang diwajibkan; menjamu tamu boleh sebagai kebiasaan, bukan ibadah."
+   ],
+   "dalil": [
+    "q2_197",
+    "m1342",
+    "b1797",
+    "b1521"
+   ]
+  }
+ ],
+ "manasikUmrah": [
+  {
+   "judul": "Persiapan di miqat",
+   "isi": "Mandi, merapikan kuku dan bulu, memakai wewangian di badan. Pria memakai izar & rida' putih; wanita pakaian syar'i tanpa niqab dan sarung tangan.",
+   "dalil": [
+    "b1539",
+    "b1542",
+    "b1838"
+   ]
+  },
+  {
+   "judul": "Niat & talbiyah",
+   "isi": "Di miqat (atau saat sejajar miqat di pesawat): Labbaika 'umratan. Bila khawatir terhalang: Allahumma mahilli haitsu habastani. Lalu perbanyak talbiyah sepanjang perjalanan.",
+   "dalil": [
+    "b1549",
+    "b5089"
+   ]
+  },
+  {
+   "judul": "Masuk Masjidil Haram",
+   "isi": "Dahulukan kaki kanan dan baca doa masuk masjid seperti biasa (tidak ada doa khusus). Hentikan talbiyah ketika memulai thawaf.",
+   "dalil": []
+  },
+  {
+   "judul": "Thawaf 7 putaran",
+   "isi": "Idhthiba' (pria). Mulai dari Hajar Aswad: usap/cium atau isyarat sambil Bismillah Allahu akbar. Ramal 3 putaran pertama (pria). Usap Rukun Yamani bila mudah. Antara dua rukun: Rabbana atina... Berdzikir dan berdoa bebas.",
+   "dalil": [
+    "m1218c",
+    "b1603",
+    "b1613",
+    "d1892"
+   ]
+  },
+  {
+   "judul": "Shalat 2 rakaat & Zamzam",
+   "isi": "Tutup bahu kanan, shalat dua rakaat di belakang Maqam Ibrahim (atau di mana saja), baca Al-Kafirun & Al-Ikhlas. Minum Zamzam. Kembali mengusap Hajar Aswad bila mudah.",
+   "dalil": [
+    "b1627",
+    "b1637",
+    "i3062"
+   ]
+  },
+  {
+   "judul": "Sa'i 7 kali",
+   "isi": "Naik Shafa, baca QS 2:158 dan Abda-u bima bada-allahu bih, menghadap Ka'bah, dzikir & doa 3×. Berjalan ke Marwah, pria lari kecil di antara lampu hijau. Di Marwah lakukan seperti di Shafa. Berakhir di Marwah.",
+   "dalil": [
+    "m1218d",
+    "q2_158"
+   ]
+  },
+  {
+   "judul": "Mencukur / memendekkan",
+   "isi": "Pria gundul (lebih utama) atau memendekkan merata; wanita seujung jari. Selesai — semua larangan ihram menjadi halal kembali.",
+   "dalil": [
+    "b1728"
+   ]
+  }
+ ],
+ "hariHaji": [
+  {
+   "tanggal": "8 Dzulhijjah",
+   "nama": "Hari Tarwiyah",
+   "tempat": "Mina",
+   "amalan": [
+    "Jamaah tamattu' berihram haji dari penginapan pada pagi hari (mandi, wewangian, talbiyah: Labbaika hajjan).",
+    "Berangkat ke Mina sebelum Zhuhur.",
+    "Shalat Zhuhur, Ashar, Maghrib, Isya, dan Subuh di Mina — qashar tanpa jamak.",
+    "Bermalam di Mina (sunnah)."
+   ],
+   "dalil": [
+    "m1218f"
+   ]
+  },
+  {
+   "tanggal": "9 Dzulhijjah",
+   "nama": "Hari Arafah",
+   "tempat": "Arafah",
+   "amalan": [
+    "Setelah matahari terbit berangkat ke Arafah (singgah di Namirah bila mudah).",
+    "Setelah zawal: khutbah, lalu Zhuhur & Ashar jamak taqdim qashar dengan satu adzan dua iqamah.",
+    "Wukuf di area Arafah (tidak sah di lembah 'Uranah), menghadap kiblat, memperbanyak doa, dzikir, talbiyah — tidak harus naik Jabal Rahmah.",
+    "Jamaah haji tidak berpuasa Arafah (Bukhari 1658).",
+    "Tetap di Arafah sampai matahari terbenam."
+   ],
+   "dalil": [
+    "m1218g",
+    "m1348",
+    "t3585",
+    "b1658",
+    "t889"
+   ]
+  },
+  {
+   "tanggal": "Malam 10 Dzulhijjah",
+   "nama": "Mabit Muzdalifah",
+   "tempat": "Muzdalifah",
+   "amalan": [
+    "Bertolak dengan tenang setelah terbenam matahari.",
+    "Shalat Maghrib & Isya jamak ta'khir (Isya diqashar) dengan satu adzan dua iqamah, tanpa shalat sunnah.",
+    "Tidur sampai fajar; yang lemah (wanita, lansia, anak) boleh berangkat ke Mina setelah tengah malam / bulan terbenam.",
+    "Shalat Subuh di awal waktu, berdzikir dan berdoa menghadap kiblat sampai langit menguning, lalu bertolak sebelum matahari terbit.",
+    "Kerikil boleh dipungut di mana saja, tidak perlu dicuci."
+   ],
+   "dalil": [
+    "m1218h",
+    "b1673",
+    "b1680",
+    "b1684",
+    "q2_198"
+   ]
+  },
+  {
+   "tanggal": "10 Dzulhijjah",
+   "nama": "Hari Nahr (Idul Adha)",
+   "tempat": "Mina – Makkah",
+   "amalan": [
+    "Melempar jumrah 'Aqabah 7 kerikil sebesar kacang, bertakbir setiap lemparan; talbiyah dihentikan.",
+    "Menyembelih hadyu (tamattu'/qiran).",
+    "Mencukur atau memendekkan → tahallul awal (boleh memakai pakaian biasa dan wewangian).",
+    "Thawaf ifadhah dan sa'i (tamattu') — boleh diakhirkan sampai hari tasyriq atau setelahnya.",
+    "Urutan amalan hari ini boleh berbeda — tidak mengapa."
+   ],
+   "dalil": [
+    "m1218i",
+    "b1685",
+    "b1728",
+    "b1736",
+    "b1741"
+   ]
+  },
+  {
+   "tanggal": "11 Dzulhijjah",
+   "nama": "Hari Tasyriq 1",
+   "tempat": "Mina",
+   "amalan": [
+    "Mabit di Mina (wajib) sebagian besar malam.",
+    "Setelah zawal: melempar jumrah Ula (Shughra) → Wustha → 'Aqabah, masing-masing 7 kerikil dengan takbir.",
+    "Berdoa panjang menghadap kiblat setelah Ula dan Wustha; tidak berhenti setelah 'Aqabah.",
+    "Yang lemah/sakit boleh mewakilkan lemparannya."
+   ],
+   "dalil": [
+    "b1746",
+    "b1751",
+    "q2_203"
+   ]
+  },
+  {
+   "tanggal": "12 Dzulhijjah",
+   "nama": "Hari Tasyriq 2 (Nafar Awal)",
+   "tempat": "Mina",
+   "amalan": [
+    "Melempar tiga jumrah setelah zawal seperti kemarin.",
+    "Yang ingin nafar awal harus keluar dari Mina sebelum matahari terbenam; jika masih di Mina saat terbenam, wajib mabit dan melempar besok (Ibnu Baz)."
+   ],
+   "dalil": [
+    "q2_203",
+    "t889"
+   ]
+  },
+  {
+   "tanggal": "13 Dzulhijjah",
+   "nama": "Hari Tasyriq 3 (Nafar Tsani)",
+   "tempat": "Mina – Makkah",
+   "amalan": [
+    "Melempar tiga jumrah setelah zawal, lalu meninggalkan Mina (lebih utama, mengikuti Nabi ﷺ).",
+    "Thawaf wada' sebagai amalan terakhir sebelum meninggalkan Makkah (gugur bagi wanita haid/nifas).",
+    "Keluar dari masjid seperti biasa — tidak berjalan mundur."
+   ],
+   "dalil": [
+    "b1755",
+    "b1757",
+    "q2_203"
+   ]
+  }
+ ],
+ "rukun": {
+  "haji": {
+   "rukun": [
+    "Ihram (niat masuk manasik)",
+    "Wukuf di Arafah",
+    "Thawaf ifadhah",
+    "Sa'i"
+   ],
+   "wajib": [
+    "Ihram dari miqat",
+    "Wukuf sampai matahari terbenam (bagi yang wukuf siang)",
+    "Mabit di Muzdalifah",
+    "Mabit di Mina malam-malam tasyriq",
+    "Melempar jumrah",
+    "Mencukur/memendekkan rambut",
+    "Thawaf wada'"
+   ],
+   "sunnah": [
+    "Mandi & wewangian sebelum ihram",
+    "Talbiyah",
+    "Thawaf qudum (ifrad/qiran)",
+    "Ramal & idhthiba'",
+    "Bermalam di Mina malam 9",
+    "Mengusap/mencium Hajar Aswad",
+    "Berdoa setelah jumrah Ula & Wustha",
+    "Minum Zamzam"
+   ]
+  },
+  "umrah": {
+   "rukun": [
+    "Ihram",
+    "Thawaf",
+    "Sa'i"
+   ],
+   "wajib": [
+    "Ihram dari miqat",
+    "Mencukur/memendekkan rambut"
+   ],
+   "sunnah": [
+    "Mandi & wewangian",
+    "Talbiyah",
+    "Ramal & idhthiba'",
+    "Shalat 2 rakaat di belakang Maqam",
+    "Zamzam",
+    "Dzikir di Shafa & Marwah"
+   ]
+  },
+  "catatan": "Mengikuti mazhab Hanbali sebagaimana dipilih Ibnu Baz. Mazhab Syafi'i menjadikan mencukur dan tertib sebagai rukun; Hanafiyah menjadikan sa'i wajib, bukan rukun."
+ },
+ "larangan": [
+  {
+   "larangan": "Mencukur, mencabut, atau memotong rambut/bulu badan",
+   "untuk": "Pria & wanita",
+   "akibat": "Fidyah al-adza: pilih puasa 3 hari / beri makan 6 miskin @ ½ sha' / sembelih kambing"
+  },
+  {
+   "larangan": "Memotong kuku",
+   "untuk": "Pria & wanita",
+   "akibat": "Fidyah al-adza (dikiaskan dengan rambut — jumhur)"
+  },
+  {
+   "larangan": "Memakai wewangian pada badan, pakaian, makanan/minuman",
+   "untuk": "Pria & wanita",
+   "akibat": "Fidyah al-adza (bila sengaja)"
+  },
+  {
+   "larangan": "Memakai pakaian yang membentuk badan/anggota tubuh (gamis, celana, kaos, khuf)",
+   "untuk": "Pria",
+   "akibat": "Fidyah al-adza (bila sengaja)"
+  },
+  {
+   "larangan": "Menutup kepala dengan sesuatu yang menempel (peci, sorban)",
+   "untuk": "Pria",
+   "akibat": "Fidyah al-adza (payung, tenda, dan atap mobil boleh)"
+  },
+  {
+   "larangan": "Memakai niqab dan sarung tangan",
+   "untuk": "Wanita",
+   "akibat": "Fidyah al-adza (bila sengaja); menjulurkan kain ke wajah saat ada laki-laki asing boleh"
+  },
+  {
+   "larangan": "Berburu hewan darat atau membantu berburu",
+   "untuk": "Pria & wanita",
+   "akibat": "Denda hewan sepadan / senilai makanan / puasa (QS Al-Ma'idah 95)"
+  },
+  {
+   "larangan": "Akad nikah, menikahkan, melamar",
+   "untuk": "Pria & wanita",
+   "akibat": "Akad tidak sah; tanpa fidyah"
+  },
+  {
+   "larangan": "Bercumbu dengan syahwat (mubasyarah)",
+   "untuk": "Pria & wanita",
+   "akibat": "Berdosa; fidyah menurut banyak ulama; haji tidak batal"
+  },
+  {
+   "larangan": "Jima' (hubungan suami-istri)",
+   "untuk": "Pria & wanita",
+   "akibat": "Sebelum tahallul awal: haji rusak, wajib diselesaikan + qadha tahun depan + unta. Setelah tahallul awal: kambing"
+  }
+ ],
+ "dam": [
+  {
+   "sebab": "Haji tamattu' atau qiran",
+   "jenis": "Dam syukur (hadyu)",
+   "isi": "1 kambing / 1/7 unta / 1/7 sapi. Tidak mampu: puasa 3 hari di masa haji + 7 hari setelah pulang.",
+   "dalil": "QS Al-Baqarah 196"
+  },
+  {
+   "sebab": "Pelanggaran: rambut, kuku, wewangian, pakaian, penutup kepala",
+   "jenis": "Fidyah al-adza (pilihan)",
+   "isi": "Puasa 3 hari, ATAU memberi makan 6 miskin @ ½ sha' (±1,5 kg), ATAU menyembelih 1 kambing.",
+   "dalil": "QS Al-Baqarah 196; Bukhari 1814"
+  },
+  {
+   "sebab": "Meninggalkan salah satu wajib haji/umrah",
+   "jenis": "Dam isa'ah",
+   "isi": "1 kambing disembelih di tanah haram untuk fakir Makkah. Tidak mampu: puasa 10 hari (kias dam tamattu').",
+   "dalil": "Atsar Ibnu 'Abbas (jumhur)"
+  },
+  {
+   "sebab": "Membunuh hewan buruan darat",
+   "jenis": "Jaza' ash-shaid",
+   "isi": "Hewan ternak yang sepadan, atau nilainya dalam makanan untuk fakir, atau puasa sebanding.",
+   "dalil": "QS Al-Ma'idah 95"
+  },
+  {
+   "sebab": "Jima' sebelum tahallul awal",
+   "jenis": "Kafarat berat",
+   "isi": "Haji rusak tetapi tetap diselesaikan, qadha tahun berikutnya, dan menyembelih unta (badanah).",
+   "dalil": "Fatwa Umar, Ali, Abu Hurairah, Ibnu 'Abbas"
+  },
+  {
+   "sebab": "Terhalang (ihshar) setelah berihram",
+   "jenis": "Dam ihshar",
+   "isi": "Menyembelih hadyu di tempat terhalang lalu mencukur dan tahallul; jika telah isytirath, tahallul tanpa dam.",
+   "dalil": "QS Al-Baqarah 196; Bukhari 1809, 5089"
+  }
+ ],
+ "doa": [
+  "b1549",
+  "m1342",
+  "d1892",
+  "m1218d",
+  "t3585",
+  "b1797",
+  "b5089",
+  "d2041",
+  "i3062",
+  "q2_200",
+  "q14_37",
+  "q2_127"
+ ],
+ "kesalahan": [
+  {
+   "fase": "Ihram",
+   "salah": "Melewati miqat tanpa ihram lalu baru berihram di Jeddah/Makkah.",
+   "benar": "Berihram di miqat atau saat sejajar miqat di pesawat; jika terlanjur, kembali ke miqat atau membayar dam."
+  },
+  {
+   "fase": "Ihram",
+   "salah": "Meyakini wajib shalat sunnah ihram dua rakaat.",
+   "benar": "Tidak ada shalat khusus ihram; ihram setelah shalat wajib atau shalat sunnah lain bila ada."
+  },
+  {
+   "fase": "Ihram",
+   "salah": "Membuka bahu kanan (idhthiba') sepanjang ihram, bahkan saat shalat.",
+   "benar": "Idhthiba' hanya selama thawaf qudum/umrah; saat shalat bahu ditutup."
+  },
+  {
+   "fase": "Ihram",
+   "salah": "Talbiyah berjamaah dengan satu suara dipimpin seseorang.",
+   "benar": "Setiap orang bertalbiyah sendiri-sendiri."
+  },
+  {
+   "fase": "Thawaf",
+   "salah": "Berdesakan dan menyakiti orang demi mencium Hajar Aswad.",
+   "benar": "Cukup berisyarat dan bertakbir bila sulit; menyakiti muslim haram, sedangkan mencium sunnah."
+  },
+  {
+   "fase": "Thawaf",
+   "salah": "Mengusap Hajar Aswad atau dinding Ka'bah untuk mencari berkah, mengusap Maqam Ibrahim, Hijir Isma'il, dan kiswah.",
+   "benar": "Yang diusap hanya Hajar Aswad dan Rukun Yamani, semata ittiba'."
+  },
+  {
+   "fase": "Thawaf",
+   "salah": "Membaca doa khusus setiap putaran dari buku, apalagi berjamaah dengan suara keras.",
+   "benar": "Tidak ada doa khusus tiap putaran; berdoa sendiri dengan suara pelan, kecuali Rabbana atina antara dua rukun."
+  },
+  {
+   "fase": "Thawaf",
+   "salah": "Ramal di seluruh putaran atau pada setiap thawaf.",
+   "benar": "Ramal hanya tiga putaran pertama thawaf qudum/umrah, khusus pria."
+  },
+  {
+   "fase": "Thawaf",
+   "salah": "Memaksakan shalat dua rakaat tepat di belakang Maqam saat padat.",
+   "benar": "Boleh shalat di mana saja di masjid."
+  },
+  {
+   "fase": "Sa'i",
+   "salah": "Mengangkat tangan seperti takbiratul ihram di Shafa dan Marwah; lari di seluruh jalur sa'i; menghitung bolak-balik sebagai satu.",
+   "benar": "Mengangkat tangan untuk berdoa; lari kecil hanya di antara lampu hijau (pria); Shafa→Marwah dihitung satu."
+  },
+  {
+   "fase": "Tahallul",
+   "salah": "Mencukur hanya beberapa helai rambut.",
+   "benar": "Mencukur gundul atau memendekkan merata di seluruh kepala."
+  },
+  {
+   "fase": "Arafah",
+   "salah": "Bersusah payah naik Jabal Rahmah, mengusap batunya, atau menghadap bukit saat berdoa.",
+   "benar": "Wukuf di mana saja di Arafah dan menghadap kiblat."
+  },
+  {
+   "fase": "Arafah",
+   "salah": "Wukuf di luar batas Arafah (misalnya di Namirah/'Uranah) atau meninggalkan Arafah sebelum matahari terbenam.",
+   "benar": "Pastikan berada di dalam batas Arafah dan bertahan sampai terbenam."
+  },
+  {
+   "fase": "Arafah",
+   "salah": "Menyibukkan diri dengan foto, obrolan, dan tidur pada siang Arafah.",
+   "benar": "Hari terbaik untuk berdoa — perbanyak dzikir, doa, dan talbiyah."
+  },
+  {
+   "fase": "Muzdalifah",
+   "salah": "Sibuk memungut kerikil saat tiba sebelum shalat, mencucinya, atau meyakini wajib dari Muzdalifah.",
+   "benar": "Shalat Maghrib-Isya dulu; kerikil boleh dari mana saja dan tidak dicuci."
+  },
+  {
+   "fase": "Jumrah",
+   "salah": "Meyakini melempar setan, lalu melempar dengan sandal, batu besar, atau caci maki.",
+   "benar": "Melempar jumrah adalah menegakkan dzikir dan ittiba'; kerikil sebesar kacang dengan takbir."
+  },
+  {
+   "fase": "Jumrah",
+   "salah": "Melempar tujuh kerikil sekaligus atau melempar hari tasyriq sebelum zawal.",
+   "benar": "Satu per satu dengan takbir; hari tasyriq setelah tergelincir matahari."
+  },
+  {
+   "fase": "Jumrah",
+   "salah": "Mewakilkan lemparan padahal mampu.",
+   "benar": "Mewakilkan hanya bagi yang lemah, sakit, lansia, hamil, atau anak."
+  },
+  {
+   "fase": "Wada'",
+   "salah": "Melakukan thawaf wada' lalu masih tinggal lama di Makkah, atau keluar masjid berjalan mundur.",
+   "benar": "Thawaf wada' amalan terakhir sebelum berangkat; keluar seperti biasa."
+  },
+  {
+   "fase": "Madinah",
+   "salah": "Meyakini ziarah kubur Nabi bagian dari haji; berdoa meminta kepada beliau; mengusap kamar dan mimbar; mengejar shalat 40 waktu (Arba'in) sebagai keharusan.",
+   "benar": "Ziarah Madinah sunnah tersendiri; berdoa hanya kepada Allah; hadits shalat 40 waktu di Masjid Nabawi lemah (Al-Albani)."
+  },
+  {
+   "fase": "Umum",
+   "salah": "Berulang-ulang umrah dari Tan'im di satu perjalanan (khususnya setelah haji) tanpa uzur.",
+   "benar": "Tidak dikenal dari para sahabat kecuali 'Aisyah yang punya sebab; memperbanyak thawaf lebih utama (khilaf; dipilih Ibnu Taimiyyah & Al-'Utsaimin)."
+  }
+ ],
+ "jabir": [
+  "m1218a",
+  "m1218b",
+  "m1218c",
+  "m1218d",
+  "m1218e",
+  "m1218f",
+  "m1218g",
+  "m1218h",
+  "m1218i"
+ ],
+ "sumber": [
+  {
+   "judul": "Panduan Praktis Haji, Umrah & Ziarah (At-Tahqiq wal Idhah) — Syaikh Ibnu Baz",
+   "situs": "risala.prh.gov.sa (terjemahan resmi)",
+   "url": "https://risala.prh.gov.sa/storage/contents/120/id-attahqiq_walidoh_.pdf"
+  },
+  {
+   "judul": "Bimbingan Manasik Haji",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/82486-bimbingan-manasik-haji.html"
+  },
+  {
+   "judul": "Keutamaan Haji dan Umrah",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/1538-keutamaan-haji-dan-umrah.html"
+  },
+  {
+   "judul": "Beberapa Kesalahan Pelaksanaan Ibadah Haji",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/35902-beberapa-kesalahan-pelaksanaan-ibadah-haji.html"
+  },
+  {
+   "judul": "Tata Cara Umrah",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/2252-tata-cara-umrah.html"
+  },
+  {
+   "judul": "6 Keutamaan Ibadah Haji",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/2017-6-keutamaan-ibadah-haji.html"
+  },
+  {
+   "judul": "5 Tanda Haji Mabrur dan Keutamaan Umrah",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/36783-5-tanda-haji-mabrur-dan-keutamaan-umrah-sebagai-penebus-dosa.html"
+  },
+  {
+   "judul": "Ringkasan Panduan Haji (8): Kesalahan-Kesalahan Seputar Haji",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/2897-ringkasan-panduan-haji-8-kesalahan-kesalahan-seputar-haji.html"
+  },
+  {
+   "judul": "Hadits Keutamaan Ibadah Haji dan Umrah",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/27810-hadits-keutamaan-ibadah-haji-dan-umrah.html"
+  },
+  {
+   "judul": "Kesalahan Seputar Haji yang Harus Anda Ketahui",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/10209-fikih-haji-8-kesalahan-kesalahan-seputar-haji.html"
+  },
+  {
+   "judul": "Aplikasi Bekal Haji & Umroh — Ustadz Firanda Andirja",
+   "situs": "firanda.com",
+   "url": "https://firanda.com"
+  }
+ ],
+ "ebook": [
+  {
+   "judul": "At-Tahqiq wal Idhah li Katsir min Masa'il al-Hajj wal 'Umrah waz Ziyarah",
+   "penulis": "Syaikh 'Abdul 'Aziz bin Baz",
+   "penerbit": "Terjemahan resmi Kementerian Urusan Islam Saudi (rujukan utama modul ini)"
+  },
+  {
+   "judul": "Al-Manhaj li Muridil 'Umrah wal Hajj",
+   "penulis": "Syaikh Muhammad bin Shalih Al-'Utsaimin",
+   "penerbit": "Diterjemahkan: Panduan Lengkap Haji & Umrah"
+  },
+  {
+   "judul": "Hajjatun Nabi ﷺ kama Rawaha 'anhu Jabir",
+   "penulis": "Syaikh Muhammad Nashiruddin Al-Albani",
+   "penerbit": "Diterjemahkan: Haji Nabi ﷺ Seperti Diriwayatkan Jabir"
+  },
+  {
+   "judul": "Manasik Al-Hajj wal 'Umrah",
+   "penulis": "Syaikh Muhammad Nashiruddin Al-Albani",
+   "penerbit": "Diterjemahkan Media Hidayah"
+  },
+  {
+   "judul": "Bekal Haji & Umroh",
+   "penulis": "Dr. Firanda Andirja",
+   "penerbit": "Buku & aplikasi resmi Ustadz Firanda"
+  },
+  {
+   "judul": "Al-Wajiz fi Fiqhis Sunnah — Kitab Al-Hajj",
+   "penulis": "Syaikh 'Abdul 'Azhim Badawi",
+   "penerbit": "Pustaka As-Sunnah"
+  },
+  {
+   "judul": "Shahih Fiqhis Sunnah — Kitab Al-Hajj",
+   "penulis": "Abu Malik Kamal bin As-Sayyid Salim",
+   "penerbit": "Pustaka Azzam"
+  },
+  {
+   "judul": "Al-Mulakhkhash Al-Fiqhi — Kitab Al-Manasik",
+   "penulis": "Syaikh Shalih Al-Fauzan",
+   "penerbit": "Ringkasan Fikih Lengkap"
+  },
+  {
+   "judul": "Asy-Syarhul Mumti' — Kitab Al-Manasik (jilid 7)",
+   "penulis": "Syaikh Muhammad bin Shalih Al-'Utsaimin",
+   "penerbit": "Dar Ibnil Jauzi"
+  },
+  {
+   "judul": "Shifat Hajjatin Nabi ﷺ",
+   "penulis": "Syaikh Muhammad bin Shalih Al-'Utsaimin",
+   "penerbit": "Risalah ringkas manasik"
+  }
+ ],
+ "video": [
+  {
+   "judul": "Tata Cara Umroh dan Bacaannya yang Benar: Cara Umroh Sesuai Sunnah 2019 (LENGKAP)",
+   "ustadz": "Yufid TV",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=XJBibv9_FBI",
+   "bab": "Manasik Umrah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tata Cara Umrah Langsung Praktek di Masjidil Haram - Vlog Ustadz Muhammad Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=ciiQQzXih9E",
+   "bab": "Manasik Umrah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Cara Umrah Ringkas & Praktis - Ustadz Dr. Muhammad Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=xuY_GLQjILY",
+   "bab": "Manasik Umrah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tata Cara Umrah Sesuai Sunnah | Ustadz Ammi Nur Baits",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "anb channel",
+   "url": "https://www.youtube.com/watch?v=sYaaOTvxvew",
+   "bab": "Manasik Umrah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tata Cara Umroh Sesuai Sunnah (Edisi Lengkap)",
+   "ustadz": "Rodja TV",
+   "kanal": "RodjaTV",
+   "url": "https://www.youtube.com/watch?v=Mw004-RePqs",
+   "bab": "Manasik Umrah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Vlog Haji: Tata Cara Umrah-Haji Lengkap (Langsung Dari Mekah) - Ustadz M Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=y2IfwzbTak4",
+   "bab": "Manasik Haji",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Munatour Travel - Manasik Haji Sesuai Sunnah Ustadz Firanda Andirja, MA Part 1",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Munatour Travel",
+   "url": "https://www.youtube.com/watch?v=I3KYJslSRd0",
+   "bab": "Manasik Haji",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Munatour Travel - Manasik Haji Sesuai Sunnah Ustadz Firanda Andirja, MA Part 2",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Munatour Travel",
+   "url": "https://www.youtube.com/watch?v=cN2dgO9zDPM",
+   "bab": "Manasik Haji",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Bekal Haji & Umroh : Dr. Firanda Andirja, MA",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Halo Ustadz",
+   "url": "https://www.youtube.com/watch?v=Guly9pu4Yc4",
+   "bab": "Persiapan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Kajian Tematik: Tuntunan Haji Ala Rasulullah Shalallahu Alaihi Wa Sallam - Khalid Basalamah",
+   "ustadz": "Dr. Khalid Basalamah",
+   "kanal": "Khalid Basalamah Official",
+   "url": "https://www.youtube.com/watch?v=MWgyus5fhoQ",
+   "bab": "Haji Nabi ﷺ",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Kajian Spesial: Dahsyatnya Ibadah Haji & Umroh - Khalid Basalamah",
+   "ustadz": "Dr. Khalid Basalamah",
+   "kanal": "Khalid Basalamah Official",
+   "url": "https://www.youtube.com/watch?v=vGIXRQZhLFA",
+   "bab": "Keutamaan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Minhajul Muslim #98: Bab Ibadah, Pasal Ke-12, Rukun Haji (Part 1)",
+   "ustadz": "Dr. Khalid Basalamah",
+   "kanal": "Khalid Basalamah Official",
+   "url": "https://www.youtube.com/watch?v=8qBESgmbkTk",
+   "bab": "Rukun & Wajib",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Fiqih Ringkas Haji dan Umroh Bagian 1 - Ustadz Johan Saputra Halim, M.H.I. - Ceramah Agama",
+   "ustadz": "Johan Saputra Halim",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=LBbo_xYlcLA",
+   "bab": "Fikih Haji",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Fiqih Ringkas Haji dan Umroh Bagian 2 - Ustadz Johan Saputra Halim, M.H.I. - Ceramah Agama",
+   "ustadz": "Johan Saputra Halim",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=VCDEir1oKe4",
+   "bab": "Fikih Haji",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Panduan Haji dan Umrah Part 1 (Matan Abu Syuja Eps 26) - Ustadz Ammi Nur Baits",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "Yufid EDU",
+   "url": "https://www.youtube.com/watch?v=GRt9cmNcNJw",
+   "bab": "Fikih Haji",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Serial Fikih Islam 2 - Episode 08: Menggapai Haji Mabrur - Ustadz Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=aw8u87U8FxA",
+   "bab": "Keutamaan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Larangan Ihram : Dr. Firanda Andirja, MA",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Halo Ustadz",
+   "url": "https://www.youtube.com/watch?v=UhfwPVSIU8Y",
+   "bab": "Larangan Ihram",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tata Cara Haji dan Umroh: Hukum Miqat di Yalamlam Mendarat di Jeddah - Poster Dakwah Yufid TV",
+   "ustadz": "Yufid TV",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=fH7VwZ3kaKg",
+   "bab": "Miqat",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Solusi Wanita Haid Saat Haji - Panduan Haji & Umrah | Ustadz Ammi Nur Baits",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "anb channel",
+   "url": "https://www.youtube.com/watch?v=4_r_XrbL5dQ",
+   "bab": "Wanita",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Hukum Badal Haji & Umroh - Ustadz Abdul Hakim bin Amir Abdat",
+   "ustadz": "Abdul Hakim bin Amir Abdat",
+   "kanal": "RodjaTV",
+   "url": "https://www.youtube.com/watch?v=uLWuPxdIM4k",
+   "bab": "Badal Haji",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Minhajul Muslim #105: Bab Ibadah, Pasal Ke-13, Ziarah ke Masjid Nabawi",
+   "ustadz": "Dr. Khalid Basalamah",
+   "kanal": "Khalid Basalamah Official",
+   "url": "https://www.youtube.com/watch?v=039q0xZMSpY",
+   "bab": "Ziarah Madinah",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Aneka Kesalahan Saat Umrah | Ustadz Ammi Nur Baits",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "anb channel",
+   "url": "https://www.youtube.com/watch?v=TCalFERzu6c",
+   "bab": "Kesalahan",
+   "status": "judul_terverifikasi"
+  }
+ ]
+}

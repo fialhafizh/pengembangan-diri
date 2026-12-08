@@ -1,0 +1,2799 @@
+{
+ "versi": 1,
+ "catatan": "Teks Arab dan penilaian dari Ensiklopedia Hadits Dorar.net; yang ada di Kutubus Sittah dicek di sunnah.com (18 Okt 2026). Terjemah disusun sendiri. Hadits yang diperselisihkan ditampilkan dengan semua pendapat.",
+ "kategori": [
+  {
+   "id": "akidah",
+   "judul": "Akidah & Nabi ﷺ",
+   "ikon": "☝️"
+  },
+  {
+   "id": "ilmu",
+   "judul": "Ilmu & Ulama",
+   "ikon": "📚"
+  },
+  {
+   "id": "thaharah",
+   "judul": "Thaharah & Wudhu",
+   "ikon": "💧"
+  },
+  {
+   "id": "shalat",
+   "judul": "Shalat",
+   "ikon": "🕌"
+  },
+  {
+   "id": "jumat",
+   "judul": "Jumat",
+   "ikon": "🗓️"
+  },
+  {
+   "id": "quran",
+   "judul": "Keutamaan Surat",
+   "ikon": "📖"
+  },
+  {
+   "id": "doa",
+   "judul": "Doa & Dzikir",
+   "ikon": "🤲"
+  },
+  {
+   "id": "jenazah",
+   "judul": "Jenazah & Kubur",
+   "ikon": "🪦"
+  },
+  {
+   "id": "puasa",
+   "judul": "Ramadhan & Puasa",
+   "ikon": "🌙"
+  },
+  {
+   "id": "bulan",
+   "judul": "Rajab, Sya'ban & Muharram",
+   "ikon": "📅"
+  },
+  {
+   "id": "haji",
+   "judul": "Haji, Kurban & Ziarah",
+   "ikon": "🕋"
+  },
+  {
+   "id": "kesehatan",
+   "judul": "Kesehatan & Pengobatan",
+   "ikon": "🩺"
+  },
+  {
+   "id": "keluarga",
+   "judul": "Nikah, Wanita & Keluarga",
+   "ikon": "👨‍👩‍👧"
+  },
+  {
+   "id": "akhlak",
+   "judul": "Akhlak & Adab",
+   "ikon": "🤝"
+  },
+  {
+   "id": "ungkapan",
+   "judul": "Ungkapan Populer (Bukan Hadits)",
+   "ikon": "💬"
+  }
+ ],
+ "hadits": [
+  {
+   "id": "nur-muhammad",
+   "kategori": "akidah",
+   "judul": "Yang pertama Allah ciptakan adalah cahaya Nabimu, wahai Jabir",
+   "arab": "أولُ ما خلق اللهُ نورُ نبيِّكَ يا جابرُ",
+   "arti": "Yang pertama kali Allah ciptakan adalah cahaya nabimu, wahai Jabir.",
+   "derajat": "Batil",
+   "penilaian": [
+    "Al-Albani: batil — As-Silsilah Ash-Shahihah 1/820"
+   ],
+   "penjelasan": "Sering dibaca dalam maulid dan kitab tasawuf. Tidak ada sanadnya di kitab-kitab hadits. Nabi ﷺ adalah manusia yang dilahirkan dari ayah dan ibu; yang shahih: yang pertama Allah ciptakan (dari makhluk yang disebut) adalah pena (Abu Dawud 4700) — dan Allah berfirman: 'Katakanlah, aku hanyalah manusia seperti kalian' (Al-Kahfi 110).",
+   "terkait": [
+    "syahadat:landasan-3"
+   ],
+   "gantinya": [
+    "syahadat:b3445"
+   ]
+  },
+  {
+   "id": "laulaka",
+   "kategori": "akidah",
+   "judul": "Kalau bukan karena engkau (Muhammad), tidak Aku ciptakan alam semesta",
+   "arab": "لولاكَ لما خلقتُ الأفلاكَ",
+   "arti": "Seandainya bukan karena engkau, tidaklah Aku ciptakan falak-falak (alam semesta).",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 282",
+    "Ash-Shaghani: palsu — Al-Maudhu'at 52",
+    "Mulla 'Ali Al-Qari: dikatakan tidak ada asalnya — Al-Asrar Al-Marfu'ah 288"
+   ],
+   "penjelasan": "Bertentangan dengan Al-Qur'an: Allah menciptakan jin dan manusia agar beribadah kepada-Nya (Adz-Dzariyat 56), bukan karena seorang makhluk.",
+   "terkait": [
+    "syahadat:landasan-3",
+    "syahadat:landasan-1"
+   ],
+   "gantinya": [
+    "syahadat:q51_56",
+    "syahadat:b3445"
+   ]
+  },
+  {
+   "id": "arafa-nafsahu",
+   "kategori": "akidah",
+   "judul": "Siapa mengenal dirinya, ia mengenal Rabbnya",
+   "arab": "من عرفَ نفسَهُ فقد عرفَ ربَّهُ",
+   "arti": "Barangsiapa mengenal dirinya, sungguh ia telah mengenal Rabbnya.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — As-Silsilah Adh-Dha'ifah 66",
+    "An-Nawawi: tidak tsabit — Al-Mantsurat 286",
+    "As-Suyuthi: batil tidak ada asalnya — Tadribur Rawi 2/167"
+   ],
+   "penjelasan": "Ucapan sebagian sufi, bukan sabda Nabi ﷺ. Jalan mengenal Allah adalah lewat ayat-ayat-Nya, nama dan sifat-Nya, serta wahyu.",
+   "terkait": [
+    "syahadat:landasan-1"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "ikhtilaf-rahmah",
+   "kategori": "ilmu",
+   "judul": "Perbedaan pendapat umatku adalah rahmat",
+   "arab": "اختلافُ أمَّتي رحمةٌ",
+   "arti": "Perselisihan umatku adalah rahmat.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: batil tidak ada asalnya — Shifatush Shalah 58",
+    "As-Suyuthi: lemah — Tadribur Rawi 2/167",
+    "Ash-Shan'ani: selain tidak sahih jalannya, juga menyelisihi ayat-ayat Al-Qur'an — At-Tanwir 1/449"
+   ],
+   "penjelasan": "Allah justru mencela perpecahan: 'Janganlah kalian berselisih, nanti kalian gentar' (Al-Anfal 46). Khilaf ijtihadi dalam fikih memang dimaklumi, tetapi bukan berarti setiap perselisihan itu rahmat; kembalikan kepada Al-Qur'an dan Sunnah (An-Nisa' 59).",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:q4_59",
+    "syahadat:d4607"
+   ]
+  },
+  {
+   "id": "cina",
+   "kategori": "ilmu",
+   "judul": "Tuntutlah ilmu walau sampai ke negeri Cina",
+   "arab": "اطلُبُوا العِلْمَ ولو بالصِّينِ",
+   "arti": "Tuntutlah ilmu walaupun ke negeri Cina.",
+   "derajat": "Batil",
+   "penilaian": [
+    "Al-Albani: batil — As-Silsilah Adh-Dha'ifah 416",
+    "Ibnu Hibban: batil tidak ada asalnya — Al-Majruhin 1/489",
+    "Az-Zarqani: lemah — Mukhtasharul Maqashid 109"
+   ],
+   "penjelasan": "Semangat menuntut ilmu cukup dengan yang shahih: 'Siapa menempuh jalan untuk mencari ilmu, Allah mudahkan baginya jalan ke surga' (Muslim 2699) dan 'Ulama adalah pewaris para nabi' (Abu Dawud 3641).",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:d3641"
+   ]
+  },
+  {
+   "id": "mahdi-lahd",
+   "kategori": "ilmu",
+   "judul": "Tuntutlah ilmu dari buaian sampai liang lahat",
+   "arab": "اطلُبوا العلمَ من المهدِ إلى اللَّحدِ",
+   "arti": "Tuntutlah ilmu dari buaian hingga liang lahat.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Ibnu Baz: lemah, bahkan sebagian ulama memasukkannya dalam hadits palsu — Al-Fawa'id Al-'Ilmiyyah 6/113"
+   ],
+   "penjelasan": "Maknanya baik (menuntut ilmu sepanjang hayat), tetapi tidak boleh disandarkan kepada Nabi ﷺ. Sebutlah sebagai nasihat, bukan hadits.",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:q39_9"
+   ]
+  },
+  {
+   "id": "madinah-ilmu",
+   "kategori": "ilmu",
+   "judul": "Aku kota ilmu dan Ali pintunya",
+   "arab": "أنا مدينةُ العِلمِ وعليٌّ بابُها، فمن أراد مدينةَ العلمِ فليأْتِها من بابِها",
+   "arti": "Aku adalah kota ilmu dan Ali adalah pintunya. Siapa menginginkan kota ilmu, hendaklah ia mendatanginya dari pintunya.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnu Taimiyah: palsu lagi dusta — Al-Fatawa Al-Kubra 4/438",
+    "Ibnul Jauzi: tidak sahih dari semua jalan — Al-Maudhu'at 2/114",
+    "Imam Ahmad: tidak ada asalnya, dusta — Al-'Ilal 9/3",
+    "Syu'aib Al-Arna'uth: lemah"
+   ],
+   "penjelasan": "Keutamaan 'Ali radhiyallahu 'anhu banyak yang shahih (misalnya Bukhari 3706), tidak perlu memakai riwayat palsu. Ilmu Nabi ﷺ diwarisi seluruh sahabat.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "ulama-anbiya",
+   "kategori": "ilmu",
+   "judul": "Ulama umatku seperti para nabi Bani Israil",
+   "arab": "عُلماءُ أُمَّتي كأنبياءِ بني إسرائيلَ",
+   "arti": "Ulama umatku seperti para nabi Bani Israil.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — As-Silsilah Ash-Shahihah 6/369",
+    "Ibnu Muflih: tidak kudapati asalnya — Al-Adab Asy-Syar'iyyah 2/37",
+    "Az-Zarkasyi: tidak diketahui asalnya — Al-La'ali Al-Mantsurah 167"
+   ],
+   "penjelasan": "Yang shahih: 'Ulama adalah pewaris para nabi' (Abu Dawud 3641).",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:d3641"
+   ]
+  },
+  {
+   "id": "tafakkur",
+   "kategori": "ilmu",
+   "judul": "Tafakur sesaat lebih baik dari ibadah setahun (60/80 tahun)",
+   "arab": "تَفكُّرُ ساعةٍ خيرٌ من عبادةِ ستِّينَ سنةٍ",
+   "arti": "Bertafakur sesaat lebih baik daripada beribadah enam puluh tahun.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-'Iraqi: sanadnya lemah; dengan lafaz 'delapan puluh tahun' sangat lemah — Takhrijul Ihya' 5/161",
+    "As-Safarini: sanadnya rapuh bahkan palsu — Syarh Tsulatsiyyat Al-Musnad 1/557",
+    "Al-Qawuqji: ucapan sebagian salaf — Al-Lu'lu' Al-Marshu' 66"
+   ],
+   "penjelasan": "Tafakur diperintahkan Al-Qur'an (Ali 'Imran 190–191), tetapi angka pahalanya tidak sahih dari Nabi ﷺ.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "din-aql",
+   "kategori": "ilmu",
+   "judul": "Agama itu akal; tidak beragama orang yang tidak berakal",
+   "arab": "الدِّينُ هو العَقلُ، ومَن لا دينَ لهُ، لا عقلَ له",
+   "arti": "Agama adalah akal; siapa yang tidak beragama, ia tidak berakal.",
+   "derajat": "Batil",
+   "penilaian": [
+    "Al-Albani: batil — As-Silsilah Adh-Dha'ifah no. 1",
+    "Ibnu 'Adi: munkar — Al-Kamil 3/574",
+    "Al-Baihaqi: diriwayatkan sendirian oleh Hamid bin Adam yang tertuduh dusta — Syu'abul Iman 4/1684"
+   ],
+   "penjelasan": "Hadits pertama yang dibahas Al-Albani dalam Silsilah Adh-Dha'ifah. Akal penting, tetapi agama dibangun di atas wahyu.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "balaghahu",
+   "kategori": "ilmu",
+   "judul": "Siapa yang sampai kepadanya keutamaan lalu mengamalkannya, ia diberi pahala walau tidak benar",
+   "arab": "مَن بَلَغَهُ عنِ اللهِ شيءٌ فيه فضيلةٌ، فأخذ به إيمانًا به، ورجاءَ ثَوَابِهِ، أعطاه اللهُ ذلك، وإن لم يَكُنْ كذلك",
+   "arti": "Siapa yang sampai kepadanya dari Allah sesuatu yang mengandung keutamaan, lalu ia mengamalkannya karena iman dan mengharap pahala, Allah memberinya pahala itu walaupun kenyataannya tidak demikian.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 451",
+    "Ibnul Jauzi: tidak sahih — Al-Maudhu'at 1/422"
+   ],
+   "penjelasan": "Hadits ini sering dijadikan alasan mengamalkan hadits palsu. Padahal Nabi ﷺ mengancam: 'Siapa berdusta atas namaku dengan sengaja, siapkan tempat duduknya di neraka' (Bukhari 110, Muslim 3). Ibadah harus berdasar dalil yang sahih.",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:d4607",
+    "shalat:b1"
+   ]
+  },
+  {
+   "id": "nujum",
+   "kategori": "ilmu",
+   "judul": "Sahabatku seperti bintang; siapa pun yang kalian ikuti, kalian mendapat petunjuk",
+   "arab": "أصحابي كالنُّجومِ، بأيِّهم اقتَدَيْتم اهتَدَيْتُم.",
+   "arti": "Para sahabatku seperti bintang-bintang; dengan siapa pun dari mereka kalian meneladani, kalian akan mendapat petunjuk.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Imam Ahmad: hadits ini tidak sahih — Al-Muntakhab min Al-'Ilal 119",
+    "Ibnu Hazm: palsu, batil lagi dusta — Al-Ihkam 2/251",
+    "Ibnu 'Abdil Barr: sanadnya tidak bisa dijadikan hujah — Jami' Bayanil 'Ilmi 2/925",
+    "Ibnul Mulaqqin: semua sanadnya lemah"
+   ],
+   "penjelasan": "Keutamaan sahabat dan kewajiban mengikuti sunnah khulafa'ur rasyidin datang dengan hadits shahih (Abu Dawud 4607).",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:d4607"
+   ]
+  },
+  {
+   "id": "jihad-akbar",
+   "kategori": "ungkapan",
+   "judul": "Kita kembali dari jihad kecil menuju jihad besar (melawan hawa nafsu)",
+   "arab": "رجعنا من الجهادِ الأصغرِ إلى الجهادِ الأكبرِ",
+   "arti": "Kita kembali dari jihad yang kecil menuju jihad yang besar.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: munkar — As-Silsilah Adh-Dha'ifah 2460",
+    "Ibnu Taimiyah: tidak ada asalnya — Majmu' Al-Fatawa 11/197",
+    "Ibnu Baz: sanadnya lemah — At-Tuhfah Al-Karimah 19",
+    "Ibnu 'Utsaimin: sangat lemah atau palsu"
+   ],
+   "penjelasan": "Melawan hawa nafsu memang jihad, tetapi ungkapan ini tidak sahih dari Nabi ﷺ.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "hubbul-wathan",
+   "kategori": "ungkapan",
+   "judul": "Cinta tanah air sebagian dari iman",
+   "arab": "حبُّ الوطنِ منَ الإيمانِ",
+   "arti": "Cinta tanah air adalah bagian dari iman.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 36",
+    "Ibnu 'Utsaimin: tidak sahih — Syarh Riyadhish Shalihin 5/330",
+    "Al-Wadi'i: tidak tsabit dari Nabi ﷺ — Al-Fatawa Al-Haditsiyyah 1/56",
+    "Ash-Shaghani: palsu — Al-Maudhu'at 53"
+   ],
+   "penjelasan": "Mencintai negeri sendiri adalah fitrah dan boleh, tetapi kalimat ini bukan hadits. Jangan disandarkan kepada Nabi ﷺ.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "nazhafah",
+   "kategori": "ungkapan",
+   "judul": "Kebersihan sebagian dari iman (an-nazhafatu minal iman)",
+   "arab": "تخلَّلوا؛ فإنه نظافةٌ، والنظافةُ تدعو إلى الإيمانِ، والإيمانُ مع صاحبِه في الجنَّةِ",
+   "arti": "Bersihkan sela-sela gigi kalian, karena itu kebersihan; kebersihan mengajak kepada iman, dan iman bersama pemiliknya di surga.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sangat lemah — Dha'if At-Targhib 153; palsu — As-Silsilah Adh-Dha'ifah 5277",
+    "Ibnu 'Utsaimin: lemah tidak sahih; ungkapan 'an-nazhafah minal iman' bukan hadits tetapi maknanya benar — Fatawa Nur 'alad Darb 2/536–537",
+    "Al-Haitsami: di dalamnya ada Ibrahim bin Hayyan yang hadits-haditsnya palsu"
+   ],
+   "penjelasan": "Gantinya yang shahih: 'Ath-thuhur syathrul iman' — bersuci adalah separuh iman (Muslim 223).",
+   "terkait": [
+    "shalat:t1-air-najis",
+    "shalat:t3-keutamaan-wudhu"
+   ],
+   "gantinya": [
+    "hl:m223"
+   ]
+  },
+  {
+   "id": "dunyaka",
+   "kategori": "ungkapan",
+   "judul": "Bekerjalah untuk duniamu seakan hidup selamanya, untuk akhiratmu seakan mati besok",
+   "arab": "اعمل لدنياك كأنك تعيشُ أبدًا، واعمل لآخرتِك كأنك تموتُ غدًا",
+   "arti": "Bekerjalah untuk duniamu seakan-akan engkau hidup selamanya, dan beramallah untuk akhiratmu seakan-akan engkau mati besok.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya sebagai sabda Nabi — As-Silsilah Adh-Dha'ifah 8",
+    "Ibnu 'Utsaimin: ucapan masyhur ini tidak sahih dari Nabi ﷺ, termasuk hadits palsu — Fatawa Nur 'alad Darb 2/575"
+   ],
+   "penjelasan": "Separuh pertamanya bahkan bisa disalahpahami sebagai ajakan cinta dunia. Nabi ﷺ bersabda: 'Jadilah di dunia seperti orang asing atau musafir' (Bukhari 6416).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "ausath",
+   "kategori": "ungkapan",
+   "judul": "Sebaik-baik perkara adalah yang pertengahan",
+   "arab": "أمرًا بينَ أمرينِ، وخيرُ الأُمورِ أَوْسَطُها.",
+   "arti": "(Ambillah) perkara di antara dua perkara; sebaik-baik urusan adalah yang pertengahan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 1252",
+    "Al-'Iraqi: mursal — Takhrijul Ihya' 3/209",
+    "Asy-Syaukani: mu'dhal — Al-Fawa'id Al-Majmu'ah 251"
+   ],
+   "penjelasan": "Prinsip pertengahan (wasathiyyah) ada dalam Al-Qur'an (Al-Baqarah 143), tetapi lafaz ini tidak sahih sebagai sabda Nabi ﷺ.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "mazraah",
+   "kategori": "ungkapan",
+   "judul": "Dunia adalah ladang akhirat",
+   "arab": "الدُّنيا مَزرَعَةُ الآخِرَةِ",
+   "arti": "Dunia adalah ladang (tempat menanam untuk) akhirat.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Ash-Shaghani: palsu — Al-Maudhu'at 64",
+    "Al-'Iraqi: tidak kudapati dengan lafaz ini secara marfu' — Takhrijul Ihya' 4/24",
+    "As-Sakhawi: aku tidak menemukannya — Al-Maqashid Al-Hasanah 260"
+   ],
+   "penjelasan": "Maknanya benar, tetapi sebutlah sebagai nasihat ulama, bukan hadits.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "abrar",
+   "kategori": "ungkapan",
+   "judul": "Kebaikan orang-orang baik adalah keburukan bagi orang yang didekatkan (muqarrabin)",
+   "arab": "حسناتُ الأبرارِ سيئاتُ المقربين",
+   "arti": "Kebaikan-kebaikan orang abrar adalah keburukan bagi orang-orang muqarrabin.",
+   "derajat": "Bukan hadits",
+   "penilaian": [
+    "Al-Albani: batil tidak ada asalnya — As-Silsilah Adh-Dha'ifah 100",
+    "Ibnu Taimiyah: ini ucapan sebagian orang, bukan sabda Nabi ﷺ — Majmu' Al-Fatawa 18/383",
+    "Az-Zarqani: bukan hadits"
+   ],
+   "penjelasan": "Ungkapan kalangan sufi. Jangan disandarkan kepada Nabi ﷺ.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "addaba",
+   "kategori": "akhlak",
+   "judul": "Rabbku telah mendidikku, maka Ia mendidikku dengan sebaik-baiknya",
+   "arab": "أَدَّبَنِي ربي فأَحْسَنَ تَأْدِيبِي",
+   "arti": "Rabbku telah mendidikku dan memperbagus didikanku.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 249",
+    "As-Sakhawi: tidak diketahui sanadnya yang tsabit — Al-Ajwibah Al-Mardhiyyah 1/245",
+    "Asy-Syaukani: tidak diketahui sanadnya yang tsabit"
+   ],
+   "penjelasan": "Akhlak Nabi ﷺ dipuji langsung oleh Allah: 'Sungguh engkau berada di atas akhlak yang agung' (Al-Qalam 4).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "sayyidul-qaum",
+   "kategori": "akhlak",
+   "judul": "Pemimpin suatu kaum adalah pelayan mereka",
+   "arab": "سَيِّدُ القومِ خادمُهم.",
+   "arti": "Pemimpin suatu kaum adalah pelayan mereka.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 1502",
+    "As-Sakhawi: sanadnya lemah dan terputus — Al-Maqashid Al-Hasanah 293",
+    "Az-Zarqani: lemah"
+   ],
+   "penjelasan": "Maknanya baik, tetapi sanadnya lemah. Sebut sebagai pepatah, bukan hadits.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "arba-saadah",
+   "kategori": "keluarga",
+   "judul": "Empat kebahagiaan seseorang: istri shalihah, anak berbakti, teman shalih, rezeki di negerinya",
+   "arab": "أَربعٌ مِن سَعادةِ المَرءِ: زَوجةٌ صالحَةٌ، ووُلْدٌ أَبرارٌ، وَخُلَطاءُ صالِحونَ، وَمَعيشةٌ في بَلدِه.",
+   "arti": "Empat hal termasuk kebahagiaan seseorang: istri yang shalihah, anak-anak yang berbakti, teman-teman yang shalih, dan penghidupan di negerinya sendiri.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 1148",
+    "As-Suyuthi: lemah — Al-Jami' Ash-Shaghir 914",
+    "Al-Munawi: di dalamnya ada Sahl bin 'Amir yang didustakan Abu Hatim — Faidhul Qadir 920"
+   ],
+   "penjelasan": "Sering dikutip dalam undangan pernikahan. Yang shahih: 'Dunia adalah perhiasan, sebaik-baik perhiasannya adalah wanita shalihah' (Nasa'i 3232; diriwayatkan juga oleh Muslim — Misykat 3083).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "jannah-ummahat",
+   "kategori": "keluarga",
+   "judul": "Surga di bawah telapak kaki ibu",
+   "arab": "الجنَّةُ تحْتَ أقدامِ الأمَّهاتِ",
+   "arti": "Surga berada di bawah telapak kaki para ibu.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 2666; tidak tsabit — Huququn Nisa' 194",
+    "Ibnul Qaisarani: munkar — Dzakhiratul Huffazh 2/1232",
+    "Az-Zarqani: sahih — Mukhtasharul Maqashid 348 (pendapat minoritas)"
+   ],
+   "penjelasan": "Lafaz yang populer ini lemah, tetapi maknanya datang dengan lafaz shahih: seorang sahabat ingin berjihad, Nabi ﷺ bertanya 'Engkau punya ibu?' 'Ya.' 'Tetaplah bersamanya, karena surga di bawah kedua kakinya' (Nasa'i 3104, shahih).",
+   "terkait": [],
+   "gantinya": [
+    "hl:n3104"
+   ]
+  },
+  {
+   "id": "syawiruhunna",
+   "kategori": "keluarga",
+   "judul": "Mintalah pendapat wanita, lalu selisihilah",
+   "arab": "شاورُوهنَّ وخالفوهنَّ",
+   "arti": "Mintalah pendapat mereka (para wanita), lalu selisihilah mereka.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "As-Suyuthi: batil tidak ada asalnya — Ad-Durar Al-Muntatsirah 85",
+    "As-Sakhawi: aku tidak melihatnya sebagai sabda Nabi — Al-Maqashid Al-Hasanah 297",
+    "Az-Zarqani: batil tidak ada asalnya"
+   ],
+   "penjelasan": "Justru Nabi ﷺ menerima saran Ummu Salamah pada peristiwa Hudaibiyah (Bukhari 2731–2732).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "laulan-nisa",
+   "kategori": "keluarga",
+   "judul": "Kalau bukan karena wanita, Allah akan disembah dengan sebenar-benarnya",
+   "arab": "لولا النساءُ لعُبِدَ اللهُ حقًّا حقًّا",
+   "arti": "Seandainya bukan karena wanita, niscaya Allah disembah dengan sebenar-benarnya.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 56",
+    "Ibnu 'Adi: munkar — Al-Kamil 6/495",
+    "Ibnul Jauzi: tidak ada asalnya — Al-Maudhu'at 3/38"
+   ],
+   "penjelasan": "Merendahkan wanita tanpa dasar. Allah menjanjikan pahala yang sama bagi laki-laki dan wanita yang beriman (Al-Ahzab 35).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "midah",
+   "kategori": "kesehatan",
+   "judul": "Perut adalah sarang penyakit, diet adalah pokok obat",
+   "arab": "المعدةُ بيتُ الدَّاءِ",
+   "arti": "Lambung adalah rumah penyakit.",
+   "derajat": "Bukan hadits",
+   "penilaian": [
+    "As-Samhudi: itu ucapan Al-Harits bin Kaladah, tabib Arab — Al-Ghammaz 267",
+    "As-Sakhawi: tidak sahih disandarkan kepada Nabi — Fathul Mughits 1/265",
+    "As-Suyuthi: tidak ada asalnya dari sabda Nabi — Tadribur Rawi 1/485"
+   ],
+   "penjelasan": "Yang shahih tentang adab makan: 'Tidaklah anak Adam memenuhi wadah yang lebih buruk daripada perutnya… sepertiga untuk makanan, sepertiga minuman, sepertiga napas' (Tirmidzi 2380).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "najuu",
+   "kategori": "kesehatan",
+   "judul": "Kami kaum yang tidak makan sebelum lapar dan berhenti sebelum kenyang",
+   "arab": "نحنُ قومٌ لا نأكُلُ حتى نجوعُ وإذا أكَلنا لا نشبَعُ",
+   "arti": "Kami adalah kaum yang tidak makan sampai lapar, dan bila makan kami tidak sampai kenyang.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — As-Silsilah Ash-Shahihah 7/1651",
+    "Ibnu Baz: sanadnya lemah, diriwayatkan dari sebagian utusan — Majmu' Fatawa 25/274"
+   ],
+   "penjelasan": "Lihat juga hadits shahih Tirmidzi 2380 tentang sepertiga perut.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "mukh-ibadah",
+   "kategori": "doa",
+   "judul": "Doa adalah otaknya ibadah",
+   "arab": "الدُّعاءُ مخُّ العبادةِ.",
+   "arti": "Doa adalah inti (otak) ibadah.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 3371",
+    "Al-Albani: lemah — Dha'if At-Tirmidzi 3371",
+    "Ibnu 'Utsaimin: dengan lafaz ini tidak sahih; yang sahih 'doa adalah ibadah'"
+   ],
+   "penjelasan": "Gantinya yang shahih: 'Ad-du'a'u huwal 'ibadah' — doa itu ibadah (Tirmidzi 3372, hasan shahih).",
+   "terkait": [
+    "shalat:6-dzikir-sesudah-shalat"
+   ],
+   "gantinya": [
+    "hl:t3372"
+   ]
+  },
+  {
+   "id": "silah-mukmin",
+   "kategori": "doa",
+   "judul": "Doa adalah senjata orang beriman, tiang agama, dan cahaya langit dan bumi",
+   "arab": "الدُّعاءُ سلاحُ المؤمنِ، و عمادُ الدِّينِ، و نورُ السَّماواتِ و الأرضِ",
+   "arti": "Doa adalah senjata orang beriman, tiang agama, dan cahaya langit dan bumi.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 179",
+    "Adz-Dzahabi: munkar — Mizanul I'tidal 3/513",
+    "Al-Bushiri: sanadnya lemah"
+   ],
+   "penjelasan": "Gantinya yang shahih: doa adalah ibadah (Tirmidzi 3372).",
+   "terkait": [],
+   "gantinya": [
+    "hl:t3372"
+   ]
+  },
+  {
+   "id": "thair-lailaha",
+   "kategori": "doa",
+   "judul": "Siapa mengucapkan La ilaha illallah, Allah ciptakan seekor burung dengan 70.000 lisan",
+   "arab": "من قال لا إله إلا اللهُ خلق اللهُ من كلِّ كلمةٍ طائرًا له سبعون لسانًا في كلِّ لسانٍ ألفَ لغةٍ يستغفرون اللهَ له",
+   "arti": "Siapa mengucapkan La ilaha illallah, Allah ciptakan dari setiap kalimatnya seekor burung yang memiliki tujuh puluh lisan, setiap lisan seribu bahasa, memintakan ampun untuknya.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnul Qayyim: dusta — Al-Manarul Munif 43",
+    "Al-'Ajluni: dusta — Kasyful Khafa' 2/557",
+    "Al-Qawuqji: palsu"
+   ],
+   "penjelasan": "Ibnul Qayyim menjadikannya contoh tanda hadits palsu: pahala yang dilebih-lebihkan secara tidak masuk akal. Keutamaan tauhid yang shahih sudah sangat banyak (lihat bab Keutamaan Tauhid).",
+   "terkait": [
+    "syahadat:keutamaan-tauhid"
+   ],
+   "gantinya": [
+    "syahadat:b99"
+   ]
+  },
+  {
+   "id": "mash-wajah",
+   "kategori": "doa",
+   "judul": "Mengusap wajah dengan kedua tangan setelah berdoa",
+   "arab": "كان إذا رفع يدَيه في الدُّعاءِ لم يَحُطَّهما حتى يمسحَ بهما وجهَه",
+   "arti": "Beliau ﷺ bila mengangkat kedua tangannya dalam doa, tidak menurunkannya sampai mengusapkannya ke wajah.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 3386; Al-Albani: lemah — Abu Dawud 1492",
+    "Al-Albani: di dalamnya ada perawi tertuduh memalsukan — As-Silsilah Ash-Shahihah 2/144",
+    "An-Nawawi: lemah — Khulashatul Ahkam 1/462",
+    "Ibnu Taimiyah: hanya ada satu-dua hadits yang tidak bisa dijadikan hujah"
+   ],
+   "penjelasan": "Khilaf: sebagian ulama (misalnya Ibnu Hajar dalam Bulughul Maram) menghasankannya karena banyak jalur. Pilihan paling hati-hati: tidak mengusap wajah, karena hadits-hadits mengangkat tangan dalam doa yang shahih tidak menyebutnya; bila ada yang mengamalkannya, jangan diingkari keras.",
+   "terkait": [
+    "shalat:6-dzikir-sesudah-shalat"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "wudhu-nur",
+   "kategori": "thaharah",
+   "judul": "Wudhu di atas wudhu adalah cahaya di atas cahaya",
+   "arab": "الوضوءُ على الوضوءِ نورٌ على نورٍ",
+   "arti": "Wudhu di atas wudhu adalah cahaya di atas cahaya.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — Dha'if At-Targhib 140",
+    "Al-Mundziri: tidak kudapati asalnya dari Nabi ﷺ, mungkin ucapan sebagian salaf — At-Targhib 1/131",
+    "Al-'Iraqi: tidak kudapati asalnya — Takhrijul Ihya' 1/186"
+   ],
+   "penjelasan": "Memperbarui wudhu tetap disyariatkan: Nabi ﷺ biasa berwudhu setiap akan shalat (Bukhari 214). Yang tidak sahih hanya lafaz 'nur 'ala nur'.",
+   "terkait": [
+    "shalat:t3-keutamaan-wudhu"
+   ],
+   "gantinya": [
+    "shalat:m244"
+   ]
+  },
+  {
+   "id": "mash-raqabah",
+   "kategori": "thaharah",
+   "judul": "Mengusap tengkuk (leher) saat wudhu adalah pengaman dari belenggu",
+   "arab": "مسح الرقبةِ آمانٌ من الغُلِّ",
+   "arti": "Mengusap leher adalah pengaman dari belenggu (pada hari kiamat).",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 69",
+    "An-Nawawi: palsu, bukan sabda Nabi ﷺ — Al-Majmu' 1/465",
+    "Al-'Iraqi: sanadnya lemah — Takhrijul Ihya' 1/184"
+   ],
+   "penjelasan": "Sifat wudhu Nabi ﷺ dalam hadits 'Utsman dan 'Abdullah bin Zaid (Bukhari 159, 185) tidak menyebut mengusap leher. Cukup mengusap kepala dan telinga.",
+   "terkait": [
+    "shalat:t4-tata-cara-wudhu"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "pandang-langit",
+   "kategori": "thaharah",
+   "judul": "Menengadah ke langit ketika membaca doa setelah wudhu",
+   "arab": "مَن تَوضَّأَ فأَحسَنَ وُضوءَه، ثمَّ رفَعَ نظَرَه إلى السماءِ فقال: أَشهَدُ أنْ لا إلهَ إلَّا اللهُ وحْدَه لا شَريكَ له، وأنَّ محمَّدًا عبْدُه ورسولُه، فُتِحَتْ له ثمانيةُ أبوابٍ مِنَ الجَنَّةِ يَدخُلُ مِن أَيِّها شاءَ.",
+   "arti": "Siapa berwudhu dan membaguskan wudhunya, lalu mengangkat pandangannya ke langit seraya mengucapkan: Asyhadu alla ilaha illallah… dibukakan baginya delapan pintu surga.",
+   "derajat": "Lemah (tambahan)",
+   "penilaian": [
+    "Syu'aib Al-Arna'uth: shahih tanpa tambahan 'lalu mengangkat pandangan ke langit' — Takhrij Al-Musnad 17363",
+    "Ahmad Syakir: sanadnya lemah — Takhrij Al-Musnad 1/76"
+   ],
+   "penjelasan": "Doa setelah wudhu shahih (Muslim 234), tetapi tambahan 'menengadah ke langit' lemah. Bacalah doanya tanpa menengadah dan tanpa mengangkat jari ke langit.",
+   "terkait": [
+    "shalat:t4-tata-cara-wudhu"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "jafani",
+   "kategori": "thaharah",
+   "judul": "Siapa berhadats dan tidak berwudhu, ia telah meremehkanku",
+   "arab": "من أحدث ولم يتوضأْ فقد جفاني، ومن توضأ ولم يصلِّ فقد جفاني، ومن صلى ولم يدعني فقد جفاني، ومن دعاني فلم أجبْه فقد جفيته، ولستُ بربٍّ جافٍ",
+   "arti": "Siapa berhadats lalu tidak berwudhu, sungguh ia telah berpaling dariku; siapa berwudhu lalu tidak shalat, ia telah berpaling dariku…",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 44",
+    "Ash-Shaghani: palsu — Al-Maudhu'at 43"
+   ],
+   "penjelasan": "Menjaga wudhu itu sunnah, tetapi ancaman ini dusta atas nama Nabi ﷺ.",
+   "terkait": [
+    "shalat:t3-keutamaan-wudhu"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "siwak-70",
+   "kategori": "thaharah",
+   "judul": "Shalat dengan bersiwak lebih baik dari 70 shalat tanpa siwak",
+   "arab": "صلاةٌ بسواكٍ خيرٌ من سبعين صلاةً بغيرِ سواكٍ",
+   "arti": "Satu shalat dengan bersiwak lebih baik daripada tujuh puluh shalat tanpa bersiwak.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "An-Nawawi: lemah — Al-Majmu' 1/268",
+    "Ibnul Qayyim: sanadnya tidak kuat — Al-Manarul Munif 17",
+    "Ibnu Baz: lemah, tidak sahih — Majmu' Fatawa 26/291",
+    "Al-Baihaqi: lemah, sanadnya tidak kuat"
+   ],
+   "penjelasan": "Siwak tetap sunnah muakkadah: 'Seandainya tidak memberatkan umatku, akan kuperintahkan bersiwak setiap shalat' (Bukhari 887). Yang lemah hanya angka 70 kali lipat.",
+   "terkait": [
+    "shalat:t4-tata-cara-wudhu"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "imadud-din",
+   "kategori": "shalat",
+   "judul": "Shalat adalah tiang agama",
+   "arab": "الصلاةُ عمادُ الدينِ",
+   "arti": "Shalat adalah tiang agama.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 3566",
+    "As-Sakhawi: sanadnya lemah — Al-Maqashid Al-Hasanah 316",
+    "Ibnu Hajar: ada syahid (penguat) — Al-Kafi Asy-Syaf 11"
+   ],
+   "penjelasan": "Lafaz ini lemah, tetapi maknanya ada dalam hadits Mu'adz yang dishahihkan: 'Pokok urusan adalah Islam, tiangnya shalat' (Tirmidzi 2616). Kedudukan shalat juga ditegaskan Muslim 82 dan Tirmidzi 2621.",
+   "terkait": [
+    "shalat:1-keutamaan-kewajiban"
+   ],
+   "gantinya": [
+    "shalat:m82",
+    "shalat:t2621"
+   ]
+  },
+  {
+   "id": "tanhahu",
+   "kategori": "shalat",
+   "judul": "Siapa yang shalatnya tidak mencegah dari keji dan mungkar, hanya bertambah jauh dari Allah",
+   "arab": "مَن لم تَنْهَهُ صلاتُه عن الفحشاءِ و المُنْكَرِ، لم يَزْدَدْ من اللهِ إلا بُعْدًا",
+   "arti": "Siapa yang shalatnya tidak mencegahnya dari perbuatan keji dan mungkar, ia tidak bertambah dari Allah kecuali semakin jauh.",
+   "derajat": "Batil",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 5834; batil — As-Silsilah Adh-Dha'ifah no. 2",
+    "Al-'Iraqi: mursal dengan sanad sahih (ucapan Al-Hasan) — Takhrijul Ihya' 1/205"
+   ],
+   "penjelasan": "Berbahaya bila dipahami 'tidak usah shalat kalau masih bermaksiat'. Yang benar: shalat tetap wajib, dan shalat yang benar akan mencegah kemungkaran (Al-'Ankabut 45).",
+   "terkait": [
+    "shalat:1-keutamaan-kewajiban",
+    "shalat:8-khusyu"
+   ],
+   "gantinya": [
+    "shalat:q29_45"
+   ]
+  },
+  {
+   "id": "jar-masjid",
+   "kategori": "shalat",
+   "judul": "Tidak ada shalat bagi tetangga masjid kecuali di masjid",
+   "arab": "لا صلاةَ لجارِ المسجدِ إلا في المسجدِ",
+   "arti": "Tidak sah shalat tetangga masjid kecuali di masjid.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Ibnul Jauzi: tidak sahih — Al-'Ilal Al-Mutanahiyah 1/410",
+    "Ibnu Hibban: perawinya 'Umar bin Rasyid memalsukan hadits — Al-Majruhin 2/67",
+    "Adh-Dhiya' Al-Maqdisi: sanadnya lemah, sahih sebagai ucapan 'Ali"
+   ],
+   "penjelasan": "Kewajiban shalat berjamaah bagi laki-laki cukup dengan hadits shahih: orang buta yang mendengar adzan tetap diperintah datang (Muslim 653).",
+   "terkait": [
+    "shalat:11-shalat-berjamaah"
+   ],
+   "gantinya": [
+    "shalat:m653"
+   ]
+  },
+  {
+   "id": "itiyad-masjid",
+   "kategori": "shalat",
+   "judul": "Bila melihat orang biasa ke masjid, persaksikanlah ia beriman",
+   "arab": "إذا رأيتُمُ الرَّجلَ يعتادُ المساجدَ فاشهدوا لَهُ بالإيِمانِ",
+   "arti": "Jika kalian melihat seseorang terbiasa mendatangi masjid, persaksikanlah bahwa ia beriman.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 2617",
+    "Al-Albani: lemah — Dha'iful Jami' 509",
+    "Ibnu 'Utsaimin: lemah"
+   ],
+   "penjelasan": "Perawinya Darraj Abus Samh lemah bila meriwayatkan dari Abul Haitsam. Keutamaan memakmurkan masjid cukup dengan At-Taubah 18 dan hadits tujuh golongan dalam naungan Allah (Bukhari 660).",
+   "terkait": [
+    "shalat:11-shalat-berjamaah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "arbain-nabawi",
+   "kategori": "shalat",
+   "judul": "Shalat 40 waktu di Masjid Nabawi tanpa tertinggal, bebas dari neraka dan nifak",
+   "arab": "مَن صلَّى في مَسجدِي أربعينَ صَلاةً لا تَفوتُه صلاةٌ؛ كُتِبَتْ له بَراءةٌ من النَّارِ ، وبَراءةٌ من العَذابِ، وبَرِئَ من النِّفاقِ",
+   "arti": "Siapa shalat di masjidku empat puluh shalat tanpa tertinggal satu pun, dicatat baginya kebebasan dari neraka, dari azab, dan ia bebas dari kemunafikan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: munkar — Dha'if At-Targhib 755",
+    "Ibnu Baz: lemah — Majmu' Fatawa 26/288"
+   ],
+   "penjelasan": "Jamaah haji tidak wajib mengejar 'arba'in'. Yang shahih umum: siapa shalat 40 hari berjamaah mendapati takbiratul ihram, dicatat bebas dari neraka dan nifak (Tirmidzi 241 — diperselisihkan: dihasankan Al-Albani, dilemahkan Darussalam), berlaku di masjid mana pun.",
+   "terkait": [
+    "shalat:11-shalat-berjamaah",
+    "haji:haram-madinah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "pejam-mata",
+   "kategori": "shalat",
+   "judul": "Jika salah seorang dari kalian shalat, jangan memejamkan mata",
+   "arab": "إذا قام أحدُكم في الصلاةِ فلا يُغْمِضْ عيْنَيْهِ",
+   "arti": "Jika salah seorang dari kalian berdiri shalat, janganlah ia memejamkan kedua matanya.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 617",
+    "Adz-Dzahabi: munkar — Mizanul I'tidal 4/119"
+   ],
+   "penjelasan": "Haditsnya lemah, tetapi para ulama tetap memandang makruh memejamkan mata tanpa kebutuhan karena menyelisihi petunjuk Nabi ﷺ yang memandang tempat sujud. Bila memejamkan mata justru membantu khusyu' (misalnya ada gambar di depan), sebagian ulama membolehkannya.",
+   "terkait": [
+    "shalat:8-khusyu"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "tahta-surrah",
+   "kategori": "shalat",
+   "judul": "Sunnahnya meletakkan tangan di bawah pusar ketika shalat",
+   "arab": "عن عليٍّ رضي الله عنه قال : من السنةِ وضعُ الكفِّ على الكفِّ في الصلاةِ تحت السرةِ",
+   "arti": "Dari 'Ali radhiyallahu 'anhu: termasuk sunnah meletakkan telapak tangan di atas telapak tangan dalam shalat di bawah pusar.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'if Abi Dawud 756 (dicek di sunnah.com)",
+    "Ibnu Hajar: perawinya 'Abdurrahman bin Ishaq Al-Wasithi matruk — At-Talkhish Al-Habir 1/445",
+    "Ibnu Katsir: 'Abdurrahman Al-Wasithi lemah menurut Ahmad, Ibnu Ma'in, Al-Bukhari"
+   ],
+   "penjelasan": "Khilaf letak tangan: di dada (hadits Wa'il bin Hujr, Ibnu Khuzaimah), di atas pusar, atau di bawah pusar (Hanafiyah dan Hanabilah). Yang disepakati shahih: tangan kanan di atas tangan kiri (Bukhari 740). Semua pendapat dibahas di bab Sifat Shalat.",
+   "terkait": [
+    "shalat:3-sifat-shalat"
+   ],
+   "gantinya": [
+    "shalat:b740"
+   ]
+  },
+  {
+   "id": "qunut-subuh",
+   "kategori": "shalat",
+   "judul": "Nabi ﷺ terus berqunut pada shalat Subuh sampai meninggal dunia",
+   "arab": "ما زال رسولُ اللهِ صلَّى اللهُ عليه وسلم يقنتُ في الفجرِ حتَّى فارق الدنيا",
+   "arti": "Rasulullah ﷺ senantiasa berqunut dalam shalat Subuh sampai beliau meninggalkan dunia.",
+   "derajat": "Diperselisihkan",
+   "penilaian": [
+    "Al-Albani: lemah — Ashlu Shifatish Shalah 3/966",
+    "Ibnul Qayyim: perawinya Abu Ja'far Ar-Razi dilemahkan Ahmad dan lainnya — Zadul Ma'ad 1/266",
+    "Syu'aib Al-Arna'uth: sanadnya lemah",
+    "An-Nawawi dan ulama Syafi'iyah: menshahihkannya (dasar qunut Subuh dalam mazhab Syafi'i)"
+   ],
+   "penjelasan": "Khilaf: mazhab Syafi'i berqunut Subuh terus-menerus; mayoritas ahli hadits melemahkan riwayat ini dan berpendapat qunut Subuh hanya ketika nazilah. Pilihan paling hati-hati: ikuti imam — bila imam berqunut, makmum mengaminkan dan tidak memisahkan diri (lihat bab Qunut).",
+   "terkait": [
+    "shalat:9-qunut"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "dhuha-12",
+   "kategori": "shalat",
+   "judul": "Siapa shalat dhuha 12 rakaat, dibangunkan istana emas di surga",
+   "arab": "من صلى الضُّحَى ثِنْتَيْ عَشْرةَ ركعةً؛ بَنَى اللهُ له قَصْرًا من ذهبٍ في الجنةِ",
+   "arti": "Siapa shalat dhuha dua belas rakaat, Allah bangunkan untuknya istana dari emas di surga.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 473",
+    "Al-Albani: cacatnya ada Musa bin Fulan bin Anas yang majhul — Hidayatur Ruwah 1267",
+    "An-Nawawi: lemah"
+   ],
+   "penjelasan": "Yang shahih: dhuha 2 rakaat mencukupi sedekah 360 persendian (Muslim 720), dan Nabi ﷺ pernah dhuha 8 rakaat (Bukhari 1176). Boleh menambah tanpa meyakini pahala khusus 12 rakaat.",
+   "terkait": [
+    "shalat:15-shalat-sunnah"
+   ],
+   "gantinya": [
+    "shalat:o15_25",
+    "shalat:o15_26"
+   ]
+  },
+  {
+   "id": "tarawih-20",
+   "kategori": "shalat",
+   "judul": "Nabi ﷺ shalat tarawih 20 rakaat ditambah witir",
+   "arab": "كان رسولُ اللهِ صلَّى اللهُ عليه وسلَّم يُصلِّي في رمضانَ عشرين ركعةً والوِترَ.",
+   "arti": "Rasulullah ﷺ shalat di bulan Ramadhan dua puluh rakaat dan witir.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sangat lemah — Shalatut Tarawih 22",
+    "Ibnu 'Abdil Barr: perawinya Abu Syaibah tidak kuat — Al-Istidzkar 2/70",
+    "Ibnu Baththal: Ibrahim kakek Bani Syaibah lemah, tidak bisa dijadikan hujah"
+   ],
+   "penjelasan": "Yang shahih dari Nabi ﷺ: tidak lebih dari 11 rakaat (Bukhari 1147). Khilaf: 20 rakaat diamalkan di masa 'Umar dan dipegang jumhur; Al-Albani dan sebagian ulama memilih 11. Shalat malam tidak dibatasi jumlahnya (Bukhari 990: dua-dua), jadi keduanya boleh — yang tidak boleh hanya menyandarkan 20 rakaat kepada Nabi ﷺ dengan riwayat ini.",
+   "terkait": [
+    "shalat:15-shalat-sunnah",
+    "puasa"
+   ],
+   "gantinya": [
+    "shalat:o15_20",
+    "shalat:b990"
+   ]
+  },
+  {
+   "id": "shalat-hajat",
+   "kategori": "shalat",
+   "judul": "Shalat hajat dengan doa 'La ilaha illallahul Halimul Karim…'",
+   "arab": "من كانت له إلى اللهِ حاجةٌ أو إلى أحدٍ من بني آدمَ فلْيتوضَّأْ، ولْيُحسِنِ الوضوءَ، ولْيُصلِّ ركعتَين، ثم لِيُثْنِ على اللهِ، ولْيُصَلِّ على النَّبيِّ، ثم ليقلْ : لا إله إلا اللهُ الحليمُ الكريمُ ، سبحان اللهِ ربِّ العرشِ العظيمِ ، الحمدُ لله ربِّ العالمين…",
+   "arti": "Siapa memiliki hajat kepada Allah atau kepada seseorang, hendaklah berwudhu dengan baik, shalat dua rakaat, memuji Allah, bershalawat kepada Nabi, lalu mengucapkan: La ilaha illallahul Halimul Karim…",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 479; At-Tirmidzi sendiri: 'dalam sanadnya ada pembicaraan, Fa'id bin 'Abdirrahman dilemahkan'",
+    "Al-Albani: sangat lemah — Dha'if At-Targhib 416",
+    "Ahmad Syakir: Fa'id sangat lemah"
+   ],
+   "penjelasan": "Berdoa setelah shalat sunnah apa pun tetap boleh. Yang shahih untuk urusan yang membingungkan adalah shalat istikharah (Bukhari 6382), dan untuk dosa: shalat taubat (Abu Dawud 1521).",
+   "terkait": [
+    "shalat:16-shalat-sunnah-lain"
+   ],
+   "gantinya": [
+    "shalat:o16_5",
+    "shalat:o16_6"
+   ]
+  },
+  {
+   "id": "shalat-tasbih",
+   "kategori": "shalat",
+   "judul": "Shalat tasbih: 4 rakaat dengan 300 tasbih",
+   "arab": "يَا عَبَّاسُ يَا عَمَّاهُ أَلاَ أُعْطِيكَ أَلاَ أَمْنَحُكَ أَلاَ أَحْبُوكَ أَلاَ أَفْعَلُ بِكَ عَشْرَ خِصَالٍ إِذَا أَنْتَ فَعَلْتَ ذَلِكَ غَفَرَ اللَّهُ لَكَ ذَنْبَكَ أَوَّلَهُ وَآخِرَهُ قَدِيمَهُ وَحَدِيثَهُ خَطَأَهُ وَعَمْدَهُ صَغِيرَهُ وَكَبِيرَهُ سِرَّهُ وَعَلاَنِيَتَهُ…",
+   "arti": "Wahai 'Abbas, wahai pamanku, maukah aku beri, aku hadiahkan… sepuluh perkara yang bila engkau lakukan, Allah ampuni dosamu yang awal dan akhir, lama dan baru, sengaja dan tidak, kecil dan besar, tersembunyi dan terang-terangan… (lalu disebut shalat empat rakaat dengan 75 tasbih tiap rakaat).",
+   "derajat": "Diperselisihkan",
+   "penilaian": [
+    "Al-Albani: shahih — Abu Dawud 1297 (dicek di sunnah.com)",
+    "Ibnu Hajar & Ibnu Nashiruddin: hasan karena banyak jalur",
+    "Imam Ahmad: sanadnya lemah, tidak tsabit menurutku",
+    "Ibnu Baz: tidak tsabit, syadz munkar; Ibnu 'Utsaimin: tidak sahih; Ibnul Jauzi memasukkannya ke Al-Maudhu'at"
+   ],
+   "penjelasan": "Khilaf kuat di antara ulama hadits. Yang menshahihkan menganjurkannya sesekali; yang melemahkan memandangnya tidak disyariatkan karena tata caranya menyelisihi shalat-shalat yang dikenal. Pilihan paling hati-hati: memperbanyak shalat sunnah yang disepakati (rawatib, dhuha, malam); bagi yang mengikuti pendapat penshahihan, kerjakan tanpa mengingkari yang tidak mengerjakan.",
+   "terkait": [
+    "shalat:16-shalat-sunnah-lain"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "ihya-id",
+   "kategori": "shalat",
+   "judul": "Siapa menghidupkan malam dua hari raya, hatinya tidak mati",
+   "arab": "مَنْ قَامَ لَيْلَتَىِ الْعِيدَيْنِ لِلَّهِ مُحْتَسِبًا لَمْ يَمُتْ قَلْبُهُ يَوْمَ تَمُوتُ الْقُلُوبُ",
+   "arti": "Siapa menghidupkan dua malam hari raya karena Allah dengan mengharap pahala, hatinya tidak akan mati pada hari ketika hati-hati mati.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Ibnu Majah 1782",
+    "Ibnu Hajar: dari jalur Bisyr bin Rafi' yang tertuduh memalsukan — At-Talkhish Al-Habir 2/606",
+    "Ad-Daruquthni: yang benar ini ucapan Makhul (tabi'in)",
+    "An-Nawawi: lemah — Al-Adzkar 224"
+   ],
+   "penjelasan": "Tidak ada ibadah khusus malam Id. Shalat malam seperti malam-malam lain tetap boleh; yang disyariatkan di malam Idul Fitri adalah takbir (Al-Baqarah 185).",
+   "terkait": [
+    "shalat:17-shalat-id"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "khutbah-diam",
+   "kategori": "jumat",
+   "judul": "Jika masuk masjid saat imam berkhutbah, tidak ada shalat dan tidak ada bicara",
+   "arab": "إذا دخل أحدُكم المسجدَ والإمامُ يخطبُ فلا صلاةَ ولا كلامَ حتَّى يفرَغَ الإمامُ",
+   "arti": "Bila salah seorang dari kalian masuk masjid sementara imam sedang berkhutbah, tidak ada shalat dan tidak ada bicara sampai imam selesai.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Ash-Shan'ani: lemah; di dalamnya Ayyub bin Nuhaik matruk — Subulus Salam 2/82",
+    "Shiddiq Hasan Khan: sanadnya lemah"
+   ],
+   "penjelasan": "Bertentangan dengan hadits shahih: Nabi ﷺ memerintahkan Sulaik yang datang saat khutbah untuk shalat dua rakaat yang ringan (Muslim 875). Larangan berbicara saat khutbah memang shahih (Bukhari 934).",
+   "terkait": [
+    "shalat:14-jumat",
+    "shalat:16-shalat-sunnah-lain"
+   ],
+   "gantinya": [
+    "shalat:o16_2",
+    "shalat:b934"
+   ]
+  },
+  {
+   "id": "hajj-masakin",
+   "kategori": "jumat",
+   "judul": "Shalat Jumat adalah hajinya orang-orang miskin",
+   "arab": "الجمُعةُ حجُّ المساكينِ، وفي لفظٍ : حَجُّ فقراءِ أُمَّتي",
+   "arti": "Shalat Jumat adalah hajinya orang-orang miskin; dalam lafaz lain: hajinya orang fakir dari umatku.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ash-Shaghani: palsu — Al-Maudhu'at 50",
+    "Asy-Syaukani: tidak ada asalnya — Al-Fawa'id Al-Majmu'ah 437",
+    "Ibnu Rajab & Al-'Iraqi: lemah"
+   ],
+   "penjelasan": "Keutamaan Jumat yang shahih banyak, misalnya 'Sebaik-baik hari terbitnya matahari adalah hari Jumat' (Muslim 854).",
+   "terkait": [
+    "shalat:14-jumat"
+   ],
+   "gantinya": [
+    "shalat:m854"
+   ]
+  },
+  {
+   "id": "shalawat-80",
+   "kategori": "jumat",
+   "judul": "Shalawat 80 kali di hari Jumat menghapus dosa 80 tahun",
+   "arab": "الصلاةُ عليَّ نورٌ على الصراطِ، فمن صلَّى علَيَّ يومَ الجمعةِ ثمانين مرةً غُفِرَتْ له ذنوبُ ثمانينَ عامًا",
+   "arti": "Shalawat kepadaku adalah cahaya di atas shirath; siapa bershalawat kepadaku pada hari Jumat delapan puluh kali, diampuni dosanya delapan puluh tahun.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sangat lemah — Dha'iful Jami' 3564",
+    "Ibnu Hajar: munkar — Lisanul Mizan 2/563",
+    "As-Sakhawi: sanadnya lemah — Al-Qaulul Badi' 284"
+   ],
+   "penjelasan": "Memperbanyak shalawat di hari Jumat shahih (Abu Dawud 1047); yang lemah hanya bilangan 80 dan pahalanya.",
+   "terkait": [
+    "shalat:14-jumat"
+   ],
+   "gantinya": [
+    "shalat:d1047"
+   ]
+  },
+  {
+   "id": "qalbul-quran",
+   "kategori": "quran",
+   "judul": "Segala sesuatu punya hati, dan hati Al-Qur'an adalah Yasin",
+   "arab": "إِنَّ لِكُلِّ شَيْءٍ قَلْبًا وَقَلْبُ الْقُرْآنِ يس وَمَنْ قَرَأَ يس كَتَبَ اللَّهُ لَهُ بِقِرَاءَتِهَا قِرَاءَةَ الْقُرْآنِ عَشْرَ مَرَّاتٍ",
+   "arti": "Sesungguhnya segala sesuatu memiliki hati, dan hati Al-Qur'an adalah Yasin. Siapa membaca Yasin, Allah catat baginya seperti membaca Al-Qur'an sepuluh kali.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 2887; At-Tirmidzi: gharib, perawinya Harun Abu Muhammad majhul",
+    "Al-Albani: palsu — Dha'if At-Tirmidzi 2887",
+    "Imam Ahmad: ucapan palsu — Al-Muntakhab min Al-'Ilal 97"
+   ],
+   "penjelasan": "Membaca Yasin tetap berpahala seperti surat lain (setiap huruf sepuluh kebaikan, Tirmidzi 2910). Keutamaan surat yang shahih antara lain Al-Fatihah, Al-Baqarah, Ali 'Imran, Al-Kahfi, Al-Mulk, Al-Ikhlas.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "yasin-malam",
+   "kategori": "quran",
+   "judul": "Siapa membaca Yasin di malam hari karena Allah, diampuni dosanya",
+   "arab": "من قرأَ { يس } في ليلةٍ ابتغاءَ وجهِ اللهِ، غُفرَ له",
+   "arti": "Siapa membaca Yasin pada suatu malam karena mengharap wajah Allah, ia diampuni.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 6623",
+    "Adz-Dzahabi: batil — Mizanul I'tidal 3/137",
+    "Ibnu 'Adi: tidak mahfuzh"
+   ],
+   "penjelasan": "Tidak ada keutamaan khusus Yasin pada malam tertentu (termasuk malam Jumat atau nisfu Sya'ban) yang sahih.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "waqiah-faqah",
+   "kategori": "quran",
+   "judul": "Siapa membaca Al-Waqi'ah setiap malam, tidak akan tertimpa kefakiran",
+   "arab": "مَن قرأ سورةَ الواقعةِ كلَّ ليلةٍ لم تُصِبْهُ فاقةٌ أبدًا",
+   "arti": "Siapa membaca surat Al-Waqi'ah setiap malam, ia tidak akan tertimpa kefakiran selamanya.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 289",
+    "Imam Ahmad: munkar — Al-Muntakhab min Al-'Ilal 95",
+    "Ibnu Hajar: sanadnya sangat lemah — Nata'ijul Afkar 3/264",
+    "Abu Hatim Ar-Razi: lemah"
+   ],
+   "penjelasan": "Membaca Al-Waqi'ah tetap baik, tetapi jangan diyakini sebagai 'wirid penarik rezeki'. Kunci rezeki yang shahih: takwa dan istighfar (Ath-Thalaq 2–3, Nuh 10–12).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "yasin-mayit",
+   "kategori": "jenazah",
+   "judul": "Bacakan Yasin kepada orang yang akan/telah meninggal",
+   "arab": "اقْرَءُوا يس عَلَى مَوْتَاكُمْ",
+   "arti": "Bacakanlah Yasin kepada orang-orang yang akan meninggal di antara kalian.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Abu Dawud 3121 (dicek di sunnah.com)",
+    "Ibnu Baz: lemah — Majmu' Asy-Syuruh 14/15",
+    "Ibnu Hajar: hasan (pendapat yang menerima)",
+    "Ad-Daruquthni & Ibnul Qaththan: sanadnya mudhtharib dan perawinya majhul"
+   ],
+   "penjelasan": "Yang shahih untuk orang yang menjelang wafat: talqinkan 'La ilaha illallah' (Muslim 916). Membacakan Yasin di sisinya diperselisihkan; menjadikannya ritual tahlilan di malam-malam tertentu tidak ada contohnya.",
+   "terkait": [
+    "shalat:19-jenazah"
+   ],
+   "gantinya": [
+    "shalat:m916"
+   ]
+  },
+  {
+   "id": "baqarah-kubur",
+   "kategori": "jenazah",
+   "judul": "Jangan tahan jenazah, bacakan awal dan akhir Al-Baqarah di kuburnya",
+   "arab": "إذا مات أحدُكم فلا تَحْبِسُوهُ، وأَسْرِعُوا به إلى قبرِهِ، وَلْيَقْرَأْ عند رأسِه فاتحةَ البقرةِ، وعندَ رِجْلَيْهِ بخاتمةِ البقرةِ",
+   "arti": "Jika salah seorang dari kalian meninggal, jangan kalian tahan, segerakan ke kuburnya, dan hendaklah dibacakan pembuka Al-Baqarah di sisi kepalanya dan penutupnya di sisi kakinya.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sanadnya sangat lemah — Ahkamul Jana'iz 23; As-Silsilah Adh-Dha'ifah 4140",
+    "Al-Haitsami: di dalamnya Yahya Al-Babilti yang lemah — Majma' Az-Zawa'id 3/47",
+    "Ibnu Hajar: sanadnya hasan — Fathul Bari 3/219 (pendapat yang menerima)"
+   ],
+   "penjelasan": "Menyegerakan jenazah shahih (Bukhari 1315). Membaca Al-Qur'an di kubur tidak ada contoh shahihnya; yang dituntunkan setelah dikubur adalah mendoakan keteguhan mayit (Abu Dawud 3221).",
+   "terkait": [
+    "shalat:19-jenazah"
+   ],
+   "gantinya": [
+    "shalat:b1315"
+   ]
+  },
+  {
+   "id": "talqin-kubur",
+   "kategori": "jenazah",
+   "judul": "Talqin mayit setelah dikubur: 'Wahai Fulan bin Fulanah…'",
+   "arab": "إذا مات أحدٌ من إخوانكم فسَوَّيْتُمُ الترابَ على قبرِهِ فليَقُمْ أحدكم على رأسِ قبرِهِ ثم ليقل يا فلانُ بنَ فلانٍ فإنَّهُ يسمعُهُ ولا يُجيبُهُ…",
+   "arti": "Jika salah seorang saudara kalian meninggal dan kalian telah meratakan tanah di atas kuburnya, hendaklah salah seorang berdiri di sisi kepalanya lalu berkata: Wahai Fulan bin Fulanah…",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Ibnul Qayyim: tidak sahih, lemah menurut kesepakatan ahli hadits — Tuhfatul Maudud 103",
+    "An-Nawawi: sanadnya lemah — Al-Majmu' 5/304",
+    "Ibnu 'Utsaimin: diperselisihkan, yang benar lemah — Al-Manahi Al-Lafzhiyyah 189"
+   ],
+   "penjelasan": "Khilaf: sebagian Syafi'iyah menganjurkan talqin setelah dikubur. Yang shahih: talqin 'La ilaha illallah' sebelum wafat (Muslim 916), dan setelah dikubur Nabi ﷺ bersabda 'Mintakan ampun untuk saudara kalian dan mohonkan keteguhan, karena ia sekarang sedang ditanya' (Abu Dawud 3221).",
+   "terkait": [
+    "shalat:19-jenazah"
+   ],
+   "gantinya": [
+    "shalat:m916"
+   ]
+  },
+  {
+   "id": "ziarah-jumat",
+   "kategori": "jenazah",
+   "judul": "Ziarah kubur orang tua setiap Jumat dan membaca Yasin, diampuni dosanya",
+   "arab": "مَن زار قَبْرَ والِدَيْهِ، أو أحدِهما، يومَ الجُمُعَةِ، فقرأ عنده ( يس ) غُفِرَ له",
+   "arti": "Siapa menziarahi kubur kedua orang tuanya atau salah satunya pada hari Jumat lalu membaca Yasin di sisinya, ia diampuni.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — Dha'iful Jami' 5606",
+    "Ibnu 'Adi: dengan sanad ini batil, tidak ada asalnya — Al-Kamil 6/260",
+    "Ibnul Qaisarani: batil"
+   ],
+   "penjelasan": "Ziarah kubur disyariatkan kapan saja untuk mengingat akhirat (Muslim 976), tanpa mengkhususkan hari Jumat atau bacaan tertentu.",
+   "terkait": [
+    "shalat:19-jenazah"
+   ],
+   "gantinya": [
+    "shalat:m976"
+   ]
+  },
+  {
+   "id": "shumu-tashihhu",
+   "kategori": "puasa",
+   "judul": "Berpuasalah, niscaya kalian sehat",
+   "arab": "سافِروا تصحُّوا وصوموا تصحُّوا واغزوا تَغْنَمُوا",
+   "arti": "Bepergianlah, niscaya kalian sehat; berpuasalah, niscaya kalian sehat; berperanglah, niscaya kalian mendapat ghanimah.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sanadnya binasa (sangat lemah) — As-Silsilah Ash-Shahihah 7/1066",
+    "Al-'Iraqi: sanadnya lemah — Takhrijul Ihya' 3/108",
+    "Ibnul Qaisarani: Nahsyal bin Sa'id matruk"
+   ],
+   "penjelasan": "Manfaat kesehatan puasa boleh disebut sebagai temuan medis, bukan sebagai sabda Nabi ﷺ. Niat puasa adalah karena Allah (Bukhari 38: 'karena iman dan mengharap pahala').",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "naum-shaim",
+   "kategori": "puasa",
+   "judul": "Tidurnya orang berpuasa adalah ibadah",
+   "arab": "صَمتُ الصَّائمِ تَسبيحٌ، ونومُه عِبادةٌ، ودعاؤٌه مُستَجابٌ، وعملُهُ مضاعَفٌ",
+   "arti": "Diamnya orang berpuasa adalah tasbih, tidurnya ibadah, doanya dikabulkan, dan amalnya dilipatgandakan.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sangat lemah — As-Silsilah Adh-Dha'ifah 3784",
+    "Ibnu Hajar: tidak tsabit — Fathul Bari 7/186",
+    "Al-'Iraqi: sanadnya lemah"
+   ],
+   "penjelasan": "Sering dijadikan alasan tidur seharian di bulan Ramadhan. Tidur bisa bernilai ibadah bila diniatkan untuk menguatkan ketaatan, tetapi lafaz ini bukan hadits. Doa orang berpuasa mustajab memang ada dalil lain yang dihasankan.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "awwaluhu-rahmah",
+   "kategori": "puasa",
+   "judul": "Awal Ramadhan rahmat, tengahnya ampunan, akhirnya pembebasan dari neraka",
+   "arab": "أولُ شهرِ رمضانَ رحمةٌ، وأَوْسَطُهُ مغفرةٌ، وآخِرُهُ عِتْقٌ من النارِ",
+   "arti": "Awal bulan Ramadhan adalah rahmat, pertengahannya ampunan, dan akhirnya pembebasan dari neraka.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: munkar — As-Silsilah Adh-Dha'ifah 1569",
+    "Al-'Uqaili: tidak ada asalnya dari hadits Az-Zuhri — Adh-Dhu'afa' 2/162",
+    "Ibnu 'Adi: Maslamah bin Ash-Shalt tidak dikenal"
+   ],
+   "penjelasan": "Rahmat, ampunan, dan pembebasan dari neraka ada di sepanjang Ramadhan, tidak dibagi tiga. 'Allah memiliki orang-orang yang dibebaskan dari neraka setiap malam (Ramadhan)' (Tirmidzi 682, dihasankan).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "azhallakum",
+   "kategori": "puasa",
+   "judul": "Khutbah 'Wahai manusia, telah menaungi kalian bulan yang agung…' (hadits Salman)",
+   "arab": "يا أَيُّها الناسُ ! قد أَظَلَّكم شهرٌ عظيمٌ، شهرٌ مبارَكٌ، شهرٌ فيه ليلةٌ خيرٌ من ألفِ شَهْرٍ، جعل اللهُ صيامَه فريضةً، وقيامَ ليلِه تَطَوُّعًا، من تَقَرَّبَ فيه بخَصْلَةٍ من الخيرِ؛ كان كَمَنْ أَدَّى فريضةً فيما سواه، ومن أَدَّى فريضةً فيه؛ كان كَمَنْ أَدَّى سبعين فريضةً فيما سواه…",
+   "arti": "Wahai manusia, telah menaungi kalian bulan yang agung lagi diberkahi… siapa mendekatkan diri dengan satu kebaikan di dalamnya seperti menunaikan kewajiban di bulan lain, dan siapa menunaikan kewajiban di dalamnya seperti menunaikan tujuh puluh kewajiban di bulan lain…",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sanadnya sangat lemah — Hidayatur Ruwah 1906; munkar — Dha'if At-Targhib 589",
+    "Al-'Aini: sanadnya tidak sahih — 'Umdatul Qari 10/383",
+    "Ibnu Hajar: porosnya pada 'Ali bin Zaid yang lemah dan Yusuf bin Ziyad yang sangat lemah — Ithaful Maharah 5/560"
+   ],
+   "penjelasan": "Hadits panjang ini sering dibaca di mimbar awal Ramadhan. Gantinya yang shahih: 'Jika masuk Ramadhan, pintu-pintu surga dibuka, pintu neraka ditutup, dan setan-setan dibelenggu' (Bukhari 1899, Muslim 1079).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "lau-yalam",
+   "kategori": "puasa",
+   "judul": "Seandainya para hamba tahu keutamaan Ramadhan, mereka ingin setahun penuh Ramadhan",
+   "arab": "لَو يَعلمُ العِبادُ ما رَمضانَ لتَمنَّتْ أُمَّتِي أن تَكونَ السَّنَةُ كُلُّها رَمضانَ…",
+   "arti": "Seandainya para hamba mengetahui apa itu Ramadhan, niscaya umatku berharap sepanjang tahun adalah Ramadhan… (lalu disebut perhiasan surga dan bidadari secara berlebihan).",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — Dha'if At-Targhib 596",
+    "Ibnul Jauzi: palsu — Al-Maudhu'at 2/547",
+    "Ibnu Hajar: Jarir bin Ayyub sangat lemah; Al-Bukhari: munkarul hadits"
+   ],
+   "penjelasan": "",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "zukhruf-jannah",
+   "kategori": "puasa",
+   "judul": "Surga dihias untuk Ramadhan dari awal tahun sampai akhir tahun",
+   "arab": "إن الجنةَ لَتُزَخْرَفُ لرمضانَ من رأسِ الحَوْلِ إلى الحَوْلِ، فإذا كان أولُ ليلةٍ من رمضانَ هَبَّتْ ريحٌ من تحتِ العرشِ فصَفَقَتْ ورقَ الجنةِ عن الحُورِ العِينِ…",
+   "arti": "Sesungguhnya surga dihias untuk Ramadhan dari awal tahun hingga tahun berikutnya; bila tiba malam pertama Ramadhan, berhembus angin dari bawah 'Arsy…",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: munkar — As-Silsilah Adh-Dha'ifah 1325",
+    "Al-Baihaqi: dalam sanadnya ada kelemahan — Syu'abul Iman 3/1340"
+   ],
+   "penjelasan": "",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "muallaq-fitrah",
+   "kategori": "puasa",
+   "judul": "Puasa Ramadhan tergantung antara langit dan bumi sampai dibayar zakat fitrah",
+   "arab": "شهرُ رمضانَ مُعلَّقٌ بين السماءِ والأرضِ، لا يُرفَعُ إلا بزكاةِ الفطرِ",
+   "arti": "Bulan Ramadhan tergantung antara langit dan bumi, tidak diangkat kecuali dengan zakat fitrah.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'if At-Targhib 664; Dha'iful Jami' 1868",
+    "Ibnul Jauzi: tidak sahih — Al-'Ilal Al-Mutanahiyah 2/499"
+   ],
+   "penjelasan": "Puasa sah walaupun zakat fitrah belum dibayar; zakat fitrah adalah kewajiban tersendiri yang berfungsi menyucikan orang berpuasa (Abu Dawud 1609, hasan).",
+   "terkait": [
+    "puasa",
+    "zakat:fitri"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "afthara-dahr",
+   "kategori": "puasa",
+   "judul": "Siapa berbuka sehari di Ramadhan tanpa uzur, tidak tergantikan dengan puasa setahun",
+   "arab": "مَنْ أَفْطَرَ يَوْمًا مِنْ رَمَضَانَ مِنْ غَيْرِ رُخْصَةٍ وَلاَ مَرَضٍ لَمْ يَقْضِ عَنْهُ صَوْمُ الدَّهْرِ كُلِّهِ وَإِنْ صَامَهُ",
+   "arti": "Siapa tidak berpuasa sehari di bulan Ramadhan tanpa keringanan dan tanpa sakit, tidak akan tergantikan oleh puasa sepanjang masa walaupun ia melakukannya.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 723; Al-Bukhari: Abul Muthawwis tidak dikenal kecuali dengan hadits ini",
+    "Al-Albani: lemah — Dha'if At-Tirmidzi 723",
+    "Ibnu Hajar: hasan (pendapat yang menerima)"
+   ],
+   "penjelasan": "Meninggalkan puasa Ramadhan tanpa uzur adalah dosa besar, wajib taubat dan qadha.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "laka-shumtu",
+   "kategori": "puasa",
+   "judul": "Doa berbuka 'Allahumma laka shumtu wa bika amantu wa 'ala rizqika afthartu'",
+   "arab": "كَانَ إِذَا أَفْطَرَ قَالَ اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+   "arti": "Beliau bila berbuka mengucapkan: Ya Allah, untuk-Mu aku berpuasa dan dengan rezeki-Mu aku berbuka.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Abu Dawud 2358 (dicek di sunnah.com)",
+    "Syu'aib Al-Arna'uth: mursal (Mu'adz bin Zuhrah tabi'in)",
+    "Ibnu 'Utsaimin & Ibnu Baz: ada kelemahan; tambahan 'wa bika amantu' tidak ada asalnya"
+   ],
+   "penjelasan": "Gantinya yang hasan: 'Dzahabazh zhama'u wabtallatil 'uruqu wa tsabatal ajru insya Allah' (Abu Dawud 2357). Berdoa apa saja ketika berbuka juga baik.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": [
+    "hl:d2357"
+   ]
+  },
+  {
+   "id": "fathara-halal",
+   "kategori": "puasa",
+   "judul": "Siapa memberi buka dari harta halal, malaikat bershalawat untuknya sepanjang Ramadhan",
+   "arab": "مَن فَطَّرَ صائِمًا على طَعامٍ وشَرَابٍ من حلالٍ؛ صَلَّتْ عليه المَلائِكةُ في ساعاتِ شهرِ رمضانَ، وصَافَحَهُ جِبرائِيلُ ليلةَ القدْرِ",
+   "arti": "Siapa memberi buka orang berpuasa dengan makanan dan minuman yang halal, malaikat bershalawat kepadanya sepanjang waktu Ramadhan dan Jibril menjabat tangannya pada malam Lailatul Qadar.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sangat lemah — Dha'if At-Targhib 654",
+    "As-Sakhawi: lemah — Al-Maqashid Al-Hasanah 495"
+   ],
+   "penjelasan": "Gantinya yang shahih: 'Siapa memberi buka orang berpuasa, ia mendapat pahala seperti pahalanya tanpa mengurangi pahala orang itu sedikit pun' (Tirmidzi 807).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": [
+    "hl:t807"
+   ]
+  },
+  {
+   "id": "athama-mukmin",
+   "kategori": "puasa",
+   "judul": "Mukmin yang memberi makan mukmin yang lapar diberi buah surga",
+   "arab": "أَيُّمَا مُؤْمِنٍ أَطْعَمَ مُؤْمِنًا عَلَى جُوعٍ أَطْعَمَهُ اللَّهُ يَوْمَ الْقِيَامَةِ مِنْ ثِمَارِ الْجَنَّةِ وَأَيُّمَا مُؤْمِنٍ سَقَى مُؤْمِنًا عَلَى ظَمَإٍ سَقَاهُ اللَّهُ يَوْمَ الْقِيَامَةِ مِنَ الرَّحِيقِ الْمَخْتُومِ",
+   "arti": "Mukmin mana pun yang memberi makan mukmin yang lapar, Allah beri ia makan buah-buahan surga pada hari kiamat; dan mukmin mana pun yang memberi minum mukmin yang haus, Allah beri ia minum dari minuman surga yang dilak.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 2449; At-Tirmidzi: riwayat mauquf (ucapan Abu Sa'id) lebih sahih",
+    "Al-Albani: lemah — Dha'if At-Tirmidzi 2449",
+    "Syu'aib Al-Arna'uth: sanadnya lemah, yang benar mauquf"
+   ],
+   "penjelasan": "Memberi makan orang lain tetap amal mulia: 'Islam yang paling baik: memberi makan dan mengucapkan salam' (Bukhari 12).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "shadaqah-ramadhan",
+   "kategori": "puasa",
+   "judul": "Puasa paling utama setelah Ramadhan adalah Sya'ban, sedekah paling utama di Ramadhan",
+   "arab": "سُئِلَ النَّبِيُّ صلى الله عليه وسلم أَىُّ الصَّوْمِ أَفْضَلُ بَعْدَ رَمَضَانَ فَقَالَ شَعْبَانُ لِتَعْظِيمِ رَمَضَانَ قِيلَ فَأَىُّ الصَّدَقَةِ أَفْضَلُ قَالَ صَدَقَةٌ فِي رَمَضَانَ",
+   "arti": "Nabi ﷺ ditanya puasa apa yang paling utama setelah Ramadhan. Beliau menjawab: Sya'ban, untuk mengagungkan Ramadhan. Ditanya sedekah apa yang paling utama, beliau menjawab: sedekah di bulan Ramadhan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 663; At-Tirmidzi: Shadaqah bin Musa tidak kuat",
+    "Al-Albani: lemah — Dha'iful Jami' 1023"
+   ],
+   "penjelasan": "Yang shahih: puasa paling utama setelah Ramadhan adalah puasa di bulan Allah, Muharram (Muslim 1163). Nabi ﷺ paling dermawan di bulan Ramadhan (Bukhari 6) — itu cukup sebagai dorongan bersedekah.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "syita-ghanimah",
+   "kategori": "puasa",
+   "judul": "Puasa di musim dingin adalah ghanimah yang mudah",
+   "arab": "الْغَنِيمَةُ الْبَارِدَةُ الصَّوْمُ فِي الشِّتَاءِ",
+   "arti": "Ghanimah yang dingin (mudah didapat) adalah puasa di musim dingin.",
+   "derajat": "Lemah (mursal)",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 797; At-Tirmidzi & Al-Bukhari: mursal, 'Amir bin Mas'ud tidak bertemu Nabi ﷺ",
+    "Al-Baihaqi: mursal"
+   ],
+   "penjelasan": "Maknanya benar sebagai ucapan sebagian salaf (siang pendek, tidak terlalu haus), tetapi sanadnya tidak bersambung kepada Nabi ﷺ.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "ghibah-shaim",
+   "kategori": "puasa",
+   "judul": "Orang berpuasa senantiasa dalam ibadah selama tidak menggunjing",
+   "arab": "الصائمُ في عبادةٍ، ما لم يَغْتَبْ",
+   "arti": "Orang yang berpuasa berada dalam ibadah selama ia tidak menggunjing.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: munkar — As-Silsilah Adh-Dha'ifah 1829",
+    "Ibnu 'Adi: munkar — Al-Kamil 6/496"
+   ],
+   "penjelasan": "Yang shahih: 'Siapa tidak meninggalkan ucapan dusta dan mengamalkannya, Allah tidak butuh ia meninggalkan makan dan minumnya' (Bukhari 1903).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "khamsun-yufthirna",
+   "kategori": "puasa",
+   "judul": "Lima hal membatalkan puasa dan wudhu: dusta, ghibah, namimah, memandang dengan syahwat, sumpah palsu",
+   "arab": "خَمْسُ خِصالٍ يُفَطِّرْنَ الصائمَ، ويَنْقُضْنَ الوُضوءَ : الكَذِبُ، والغِيبةُ، والنميمةُ، والنظرُ بشهوةٍ، واليمينُ الكاذبةُ",
+   "arti": "Lima perkara membatalkan puasa dan wudhu: dusta, menggunjing, mengadu domba, memandang dengan syahwat, dan sumpah palsu.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — Dha'iful Jami' 2849",
+    "Ibnul Jauzi: palsu — Al-Maudhu'at 2/560",
+    "An-Nawawi: batil, tidak bisa dijadikan hujah — Al-Majmu' 6/356"
+   ],
+   "penjelasan": "Perbuatan-perbuatan itu dosa dan mengurangi pahala puasa, tetapi tidak membatalkan puasa maupun wudhu menurut kesepakatan ulama.",
+   "terkait": [
+    "puasa",
+    "shalat:t5-pembatal-wudhu"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "ismullah-ramadhan",
+   "kategori": "puasa",
+   "judul": "Jangan katakan 'Ramadhan' karena Ramadhan adalah nama Allah",
+   "arab": "لا تقولوا رمضانَ فإن رمضانَ اسمٌ من أسماءِ اللهِ.",
+   "arti": "Janganlah kalian mengatakan 'Ramadhan', karena Ramadhan adalah salah satu nama Allah.",
+   "derajat": "Batil",
+   "penilaian": [
+    "Ibnu 'Utsaimin: munkar batil — Syarh Muslim 4/20",
+    "Al-Baihaqi: Abu Ma'syar Najih dilemahkan Ibnu Ma'in",
+    "Ibnul Qaisarani: Abu Ma'syar sangat lemah"
+   ],
+   "penjelasan": "Nabi ﷺ sendiri bersabda 'Siapa berpuasa Ramadhan…' (Bukhari 38). Ramadhan bukan nama Allah.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "akhir-dzulhijjah",
+   "kategori": "bulan",
+   "judul": "Puasa hari terakhir Dzulhijjah dan awal Muharram menghapus dosa 50 tahun",
+   "arab": "من صام آخرَ يومٍ من ذي الحجَّةِ، وأوَّلَ يومٍ من المحرَّمِ فقد ختم السَّنةَ الماضيةَ بصومٍ، وافتتح السَّنةَ المستقبَلةَ بصومٍ، جعل اللهُ له كفَّارةَ خمسين سنةٍ",
+   "arti": "Siapa berpuasa pada hari terakhir Dzulhijjah dan hari pertama Muharram, ia telah menutup tahun lalu dan membuka tahun baru dengan puasa; Allah jadikan baginya penghapus dosa lima puluh tahun.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnul Jauzi: di dalamnya Al-Juwaibari dan Wahb, keduanya pendusta pemalsu — Al-Maudhu'at 2/566",
+    "Asy-Syaukani: ada dua pendusta — Al-Fawa'id Al-Majmu'ah 96"
+   ],
+   "penjelasan": "Tidak ada amalan khusus akhir dan awal tahun hijriah. Yang shahih di Muharram: puasa 'Asyura menghapus dosa setahun lalu (Muslim 1162) dan puasa di bulan Muharram secara umum (Muslim 1163).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "tausiah-asyura",
+   "kategori": "bulan",
+   "judul": "Siapa melapangkan nafkah keluarga di hari 'Asyura, Allah lapangkan rezekinya setahun",
+   "arab": "من وَسَّعَ على عيالِهِ يومَ عاشوراءَ وَسَّعَ اللهُ عليهِ سائرَ سَنَتِه",
+   "arti": "Siapa melapangkan (nafkah) keluarganya pada hari 'Asyura, Allah lapangkan baginya sepanjang tahun.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 6824",
+    "Ad-Daruquthni: munkar; Al-'Uqaili: tidak tsabit dari Nabi ﷺ",
+    "Ibnu Hajar: gharib, Al-Haisham bin Asy-Syaddakh disepakati lemah"
+   ],
+   "penjelasan": "Amalan 'Asyura yang shahih hanya puasa (Muslim 1162), dianjurkan bersama tanggal 9 (Muslim 1134).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "kuhl-asyura",
+   "kategori": "bulan",
+   "judul": "Bercelak di hari 'Asyura tidak akan sakit mata setahun",
+   "arab": "من اكتحل بالإثمَدِ يومَ عاشوراءَ لم يرمَدْ أبدًا",
+   "arti": "Siapa bercelak dengan itsmid pada hari 'Asyura, ia tidak akan sakit mata selamanya.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnul Jauzi: palsu — Al-Maudhu'at 2/573",
+    "Al-Baihaqi: sangat lemah — Syu'abul Iman 3/1391",
+    "Ibnu Baz: palsu (beserta riwayat 'mandi di hari 'Asyura tidak sakit setahun')"
+   ],
+   "penjelasan": "Amalan 'Asyura yang shahih hanya puasa.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "rajab-syahrullah",
+   "kategori": "bulan",
+   "judul": "Rajab bulan Allah, Sya'ban bulanku, Ramadhan bulan umatku",
+   "arab": "رجبُ شهرُ اللهِ، وشعبانُ شهري، ورمضانُ شهرُ أُمَّتِي",
+   "arti": "Rajab adalah bulan Allah, Sya'ban bulanku, dan Ramadhan bulan umatku.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnul Qayyim: palsu — Al-Manarul Munif 76",
+    "Ibnu Hajar: batil — Tabyinul 'Ajab 20",
+    "Ash-Shaghani: palsu",
+    "Al-Albani: lemah (dengan sanad mursal Al-Hasan) — Dha'iful Jami' 3094"
+   ],
+   "penjelasan": "Yang disebut 'bulan Allah' dalam hadits shahih adalah Muharram (Muslim 1163). Rajab termasuk bulan haram (At-Taubah 36), tanpa amalan khusus yang sahih.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "puasa-rajab",
+   "kategori": "bulan",
+   "judul": "Siapa berpuasa tiga/tujuh hari di bulan Rajab ditutup pintu neraka…",
+   "arab": "من صام ثلاثةَ أيَّامٍ من رجبَ كتب اللهُ له صيامَ شهرٍ، ومن صام سبعةَ أيَّامٍ من رجبَ أُغلِق عنه سبعةُ أبوابٍ من النَّارِ",
+   "arti": "Siapa berpuasa tiga hari di bulan Rajab, Allah catat baginya puasa sebulan; siapa berpuasa tujuh hari, ditutup darinya tujuh pintu neraka…",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnul Jauzi: tidak sahih — Al-Maudhu'at 2/577",
+    "Adz-Dzahabi: di dalamnya 'Amr bin Al-Azhar, pendusta — Tartibul Maudhu'at 183",
+    "Ibnul Qayyim: semua hadits keutamaan puasa Rajab dusta"
+   ],
+   "penjelasan": "Ibnu Hajar menulis kitab Tabyinul 'Ajab khusus menjelaskan hadits-hadits Rajab: tidak ada satu pun yang sahih tentang keutamaan puasa atau shalat khusus Rajab. Puasa sunnah umum (Senin-Kamis, ayyamul bidh) tetap boleh di bulan Rajab.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "nahr-rajab",
+   "kategori": "bulan",
+   "judul": "Di surga ada sungai bernama Rajab bagi yang berpuasa Rajab",
+   "arab": "إنَّ في الجنةِ نهرًا يُقالُ له : رَجَبٌ، ماؤُه أَشَدُّ بياضًا من اللبنِ، وأحلَى من العسلِ، من صام من رَجَبٍ يومًا واحدًا، سقاهُ اللهُ من ذلك النهرِ",
+   "arti": "Di surga ada sungai bernama Rajab, airnya lebih putih dari susu dan lebih manis dari madu; siapa berpuasa sehari di bulan Rajab, Allah beri ia minum dari sungai itu.",
+   "derajat": "Batil",
+   "penilaian": [
+    "Al-Albani: batil — As-Silsilah Adh-Dha'ifah 1898",
+    "Ibnu Hajar: palsu — Tabyinul 'Ajab 18",
+    "Ibnul Jauzi: tidak sahih"
+   ],
+   "penjelasan": "",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "barik-rajab",
+   "kategori": "bulan",
+   "judul": "Doa 'Allahumma barik lana fi Rajab wa Sya'ban wa ballighna Ramadhan'",
+   "arab": "كان إذا دخل رجبٌ قال : اللهم بارِكْ لنا في رجبٍ وشعبانَ، وبلِّغنا رمضانَ",
+   "arti": "Beliau bila masuk bulan Rajab mengucapkan: Ya Allah, berkahilah kami di bulan Rajab dan Sya'ban, dan sampaikanlah kami ke Ramadhan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 4395",
+    "An-Nawawi: dalam sanadnya ada kelemahan — Al-Adzkar 245",
+    "Ibnu Baz: lemah",
+    "Adz-Dzahabi: Za'idah bin Abir Ruqad dan Ziyad An-Numairi keduanya lemah"
+   ],
+   "penjelasan": "Berdoa agar disampaikan ke Ramadhan dengan lafaz sendiri boleh, tetapi jangan meyakini lafaz ini sebagai sunnah Nabi ﷺ.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "nisfu-syaban",
+   "kategori": "bulan",
+   "judul": "Shalatlah di malam nisfu Sya'ban dan berpuasalah di siangnya",
+   "arab": "إِذَا كَانَتْ لَيْلَةُ النِّصْفِ مِنْ شَعْبَانَ فَقُومُوا لَيْلَهَا وَصُومُوا يَوْمَهَا ‏.‏ فَإِنَّ اللَّهَ يَنْزِلُ فِيهَا لِغُرُوبِ الشَّمْسِ إِلَى سَمَاءِ الدُّنْيَا",
+   "arti": "Jika tiba malam pertengahan Sya'ban, shalatlah di malamnya dan berpuasalah di siangnya, karena Allah turun ke langit dunia sejak terbenam matahari…",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Darussalam (sunnah.com): Maudhu' (palsu) — Ibnu Majah 1388; perawinya Ibnu Abi Sabrah dituduh memalsukan",
+    "Ibnu 'Utsaimin: sangat lemah — Majmu' Fatawa 20/28",
+    "Al-Mubarakfuri: sangat lemah — Tuhfatul Ahwadzi 3/163"
+   ],
+   "penjelasan": "Shalat khusus nisfu Sya'ban (shalat alfiyah 100 rakaat, Yasin tiga kali) tidak ada dasarnya. Catatan khilaf: hadits 'Allah melihat hamba-Nya di malam nisfu Sya'ban lalu mengampuni semua kecuali musyrik dan orang yang bermusuhan' (Ibnu Majah 1390) dilemahkan Darussalam tetapi dinilai kuat dengan penguat-penguatnya oleh Al-Albani — itu keutamaan malamnya, bukan perintah ibadah khusus. Pilihan paling hati-hati: jauhi syirik dan permusuhan, perbanyak amal yang biasa (shalat malam, puasa ayyamul bidh tanggal 13–15).",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "zara-qabri",
+   "kategori": "haji",
+   "judul": "Siapa berhaji lalu menziarahi kuburku seakan mengunjungiku semasa hidupku",
+   "arab": "من حجَّ فزار قبري بعد وفاتي فكأنما زارني في حياتي وفي روايةٍ من زار قبري وجبتْ له شفاعَتي",
+   "arti": "Siapa berhaji lalu menziarahi kuburku setelah wafatku, seakan ia mengunjungiku semasa hidupku; dalam riwayat lain: siapa menziarahi kuburku, wajib baginya syafaatku.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: munkar — Irwa'ul Ghalil 1128",
+    "Ibnu 'Utsaimin: palsu — Asy-Syarhul Mumti' 7/374",
+    "Shiddiq Hasan Khan: matannya munkar, sanadnya gugur"
+   ],
+   "penjelasan": "Ziarah ke Madinah disyariatkan dengan niat shalat di Masjid Nabawi (Bukhari 1189: tiga masjid), lalu mengucapkan salam di kubur Nabi ﷺ. Ziarah kubur bukan bagian dari manasik haji.",
+   "terkait": [
+    "haji:haram-madinah",
+    "haji:kesalahan"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "lam-yazurni",
+   "kategori": "haji",
+   "judul": "Siapa berhaji dan tidak menziarahiku, ia telah meremehkanku",
+   "arab": "من حجَّ البيتَ ولم يَزُرْنِي فقد جفانِي",
+   "arti": "Siapa berhaji ke Baitullah dan tidak menziarahiku, sungguh ia telah berpaling dariku.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — Difa' 'anil Hadits 107",
+    "Ibnul Jauzi: dimasukkan ke Al-Maudhu'at 2/597",
+    "Ash-Shaghani: palsu",
+    "Ibnu 'Abdil Hadi: palsu — Ash-Sharimul Munki 154"
+   ],
+   "penjelasan": "Haji sah dan sempurna tanpa ke Madinah.",
+   "terkait": [
+    "haji:haram-madinah",
+    "haji:kesalahan"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "terong",
+   "kategori": "kesehatan",
+   "judul": "Terong itu (berkhasiat) sesuai niat orang yang memakannya",
+   "arab": "الباذِنْجانُ لِما أُكِلَ له.",
+   "arti": "Terong itu (berkhasiat) sesuai tujuan ia dimakan.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ash-Shaghani: palsu — Al-Maudhu'at 71",
+    "Az-Zarkasyi: batil tidak ada asalnya — Al-La'ali Al-Mantsurah 150",
+    "As-Suyuthi: batil tidak ada asalnya — Tadribur Rawi 2/167"
+   ],
+   "penjelasan": "Ibnul Qayyim menyebutnya contoh hadits palsu yang menyandarkan khasiat ajaib pada makanan. Yang shahih: 'Allah tidak menurunkan penyakit kecuali menurunkan obatnya' (Bukhari 5678), artinya berobat dengan cara yang terbukti.",
+   "terkait": [],
+   "gantinya": [
+    "hl:b5678"
+   ]
+  },
+  {
+   "id": "adas",
+   "kategori": "kesehatan",
+   "judul": "Makanlah kacang adas, ia diberkahi 70 nabi dan melembutkan hati",
+   "arab": "عليْكم بالعَدَسِ فإنَّهُ مبارَكٌ فإنَّهُ يَرِقُّ لهُ القلبَ ويُكثِرُ الدَّمعةَ وفي لفظ قُدِّسَ العدَسُ على لسانِ سبعينَ نبيًّا.",
+   "arti": "Makanlah kacang adas karena ia diberkahi; ia melembutkan hati dan memperbanyak air mata. Dalam lafaz lain: adas disucikan melalui lisan tujuh puluh nabi.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnul Qayyim: palsu — Al-Manarul Munif 44",
+    "Ibnul Jauzi: palsu — Al-Maudhu'at 3/113",
+    "Asy-Syaukani: palsu — Al-Fawa'id Al-Majmu'ah 161"
+   ],
+   "penjelasan": "Ibnul Qayyim: semua hadits keutamaan adas, beras, terong, kacang, dan semangka tidak ada yang sahih.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "milh",
+   "kategori": "kesehatan",
+   "judul": "Pemimpin lauk kalian adalah garam",
+   "arab": "سَيِّدُ إِدَامِكُمُ الْمِلْحُ",
+   "arti": "Pemimpin lauk-pauk kalian adalah garam.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Ibnu Majah 3315 (perawi 'seorang laki-laki' tidak disebut namanya)",
+    "As-Sakhawi: lemah — Al-Maqashid Al-Hasanah 291",
+    "Al-Bushiri: lemah"
+   ],
+   "penjelasan": "Garam berlebih justru berisiko bagi tekanan darah. Yang shahih tentang lauk: 'Sebaik-baik lauk adalah cuka' (Muslim 2052).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "khitan-wanita",
+   "kategori": "kesehatan",
+   "judul": "Khitan sunnah bagi laki-laki dan kemuliaan bagi wanita",
+   "arab": "الخِتانُ سُنَّةٌ للرِّجالِ، مَكْرُمةٌ للنِّساءِ",
+   "arti": "Khitan adalah sunnah bagi laki-laki dan kemuliaan bagi perempuan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Baihaqi: sanadnya lemah — Al-Khilafiyat 5201",
+    "Ibnul Jauzi & Ibnu Katsir: perawinya Al-Hajjaj bin Artha'ah lemah",
+    "Ibnul Mulaqqin: lemah"
+   ],
+   "penjelasan": "Khilaf hukum khitan wanita: wajib (sebagian Syafi'iyah), sunnah/mustahab, atau kemuliaan (pendapat lain). Hadits yang membedakan lafaz 'sunnah' dan 'kemuliaan' ini lemah. Khitan lima fitrah yang shahih bersifat umum (Bukhari 5891). Bila dilakukan, sebatas kulit tipis tanpa melukai, dan praktik yang membahayakan dilarang.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "makan-tanah",
+   "kategori": "kesehatan",
+   "judul": "Siapa makan tanah seakan membantu membunuh dirinya",
+   "arab": "مَن أكل الطِّينَ، فكأنَّما أعان علَى قتلِ نفسِه",
+   "arti": "Siapa memakan tanah, seakan-akan ia membantu membunuh dirinya sendiri.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 5474",
+    "Ibnul Jauzi: tidak sahih — Al-Maudhu'at 3/185",
+    "Abu Hatim Ar-Razi: hadits batil, dua perawinya majhul — 'Ilal Ibni Abi Hatim 1487"
+   ],
+   "penjelasan": "Menghindari yang membahayakan diri sudah cukup dengan kaidah 'Tidak boleh membahayakan diri dan orang lain' dan larangan menjerumuskan diri ke dalam kebinasaan (Al-Baqarah 195).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "khadhrah",
+   "kategori": "kesehatan",
+   "judul": "Tiga hal menjernihkan mata: memandang hijau, air mengalir, dan wajah tampan",
+   "arab": "ثلاثٌ يُجْلِينَ البصرَ : النظرُ إلى الخُضرةِ، وإلى الماءِ الجاري، وإلى الوجهِ الحَسَنِ",
+   "arti": "Tiga hal yang menjernihkan pandangan: melihat yang hijau, air yang mengalir, dan wajah yang rupawan.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 3438",
+    "As-Suyuthi: perawinya Sulaiman bin 'Amr An-Nakha'i pendusta — Al-La'ali Al-Mashnu'ah 1/116",
+    "Asy-Syaukani: dalam sanadnya ada pendusta"
+   ],
+   "penjelasan": "",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "rumman",
+   "kategori": "kesehatan",
+   "judul": "Setiap delima mengandung satu biji dari surga",
+   "arab": "ما من رمانةٍ إلا فيها حبَّةٌ من رمّان الجنةِ، فإذا أكل أحدُكم رمانةً فلا يسقطْ منها شيئًا",
+   "arti": "Tidak ada sebuah delima pun kecuali di dalamnya ada satu biji dari delima surga; maka bila kalian memakannya, jangan ada yang jatuh.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Adz-Dzahabi: perawinya Mas'adah bin Al-Yasa' binasa (pendusta) — Mizanul I'tidal 4/98"
+   ],
+   "penjelasan": "",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "harisah",
+   "kategori": "kesehatan",
+   "judul": "Jibril memberiku makan harisah untuk menguatkan punggung (shalat malam)",
+   "arab": "أطعَمَني جِبريلُ الهَريسةَ.",
+   "arti": "Jibril memberiku makan harisah (bubur gandum dan daging).",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnul Qaisarani: palsu — Dzakhiratul Huffazh 1/413",
+    "Ibnul Jauzi: dibuat oleh Muhammad bin Al-Hajjaj — Al-Maudhu'at 3/158",
+    "Ibnu Katsir: sangat munkar"
+   ],
+   "penjelasan": "Contoh hadits palsu yang dibuat pedagang makanan, sebagaimana disebut Ibnul Jauzi.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "dik-putih",
+   "kategori": "kesehatan",
+   "judul": "Ayam jago putih adalah sahabatku",
+   "arab": "الديكُ الأبيضُ صديقي وصديقُ صديقي",
+   "arti": "Ayam jantan putih adalah sahabatku dan sahabat dari sahabatku.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Adz-Dzahabi: perawinya ayah 'Ali bin Al-Madini matruk — Tartibul Maudhu'at 217",
+    "Al-'Ajluni: tidak ada yang tsabit tentangnya — Kasyful Khafa' 2/567"
+   ],
+   "penjelasan": "Yang shahih: jangan mencela ayam jantan karena ia membangunkan untuk shalat (Abu Dawud 5101) — tanpa keistimewaan warna.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "hijamah-hari",
+   "kategori": "kesehatan",
+   "judul": "Bekam di hari Rabu atau Sabtu menyebabkan belang (penyakit kulit)",
+   "arab": "من احتجَم يومَ الأربعاءِ أو يومَ السبتِ فأصابه وضَحٌ، فلا يلومنَّ إلا نفسَه",
+   "arti": "Siapa berbekam pada hari Rabu atau Sabtu lalu terkena penyakit belang, janganlah ia mencela kecuali dirinya sendiri.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'if At-Targhib 2023",
+    "Abu Dawud: disanadkan dan tidak sahih — Al-Marasil 484",
+    "Ibnu Hibban: ini bukan hadits Rasulullah ﷺ"
+   ],
+   "penjelasan": "Bekam termasuk pengobatan yang shahih (Bukhari 5680), tetapi larangan hari-hari tertentu tidak tsabit. Ada hadits tanggal 17, 19, 21 hijriah (Abu Dawud 3861, dihasankan sebagian ulama) yang diperselisihkan.",
+   "terkait": [],
+   "gantinya": [
+    "hl:b5680"
+   ]
+  },
+  {
+   "id": "hasan-wajah",
+   "kategori": "kesehatan",
+   "judul": "Carilah kebaikan pada orang yang wajahnya rupawan",
+   "arab": "اطلبوا الخيرَ عند حسانِ الوجوهِ",
+   "arti": "Carilah kebaikan pada orang-orang yang berwajah rupawan.",
+   "derajat": "Batil",
+   "penilaian": [
+    "Adz-Dzahabi: batil — Mizanul I'tidal 4/251",
+    "Ibnu Hibban & Ibnu 'Adi: marfu' munkar",
+    "Ibnul Jauzi: tidak sahih — Al-Maudhu'at 2/493"
+   ],
+   "penjelasan": "Bertentangan dengan hadits shahih: 'Allah tidak melihat rupa dan harta kalian, tetapi melihat hati dan amal kalian' (Muslim 2564).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "thalaq-arsy",
+   "kategori": "keluarga",
+   "judul": "Menikahlah dan jangan bercerai, karena talak mengguncang 'Arsy",
+   "arab": "تزوَّجوا ولا تطلِّقوا، فإنَّ الطَّلاقَ يَهْتزُّ منه العرشُ",
+   "arti": "Menikahlah dan jangan bercerai, karena talak membuat 'Arsy berguncang.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: munkar — As-Silsilah Adh-Dha'ifah 5849",
+    "Ibnu 'Adi: munkar tidak mahfuzh — Al-Kamil 6/196",
+    "Ibnul Jauzi: tidak sahih — Al-Maudhu'at 3/80"
+   ],
+   "penjelasan": "Talak dibolehkan dengan aturan yang jelas dalam Al-Qur'an (Al-Baqarah 229–231, Ath-Thalaq 1), tidak dengan ancaman yang dibuat-buat.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "abghadh-thalaq",
+   "kategori": "keluarga",
+   "judul": "Perkara halal yang paling dibenci Allah adalah talak",
+   "arab": "أَبْغَضُ الْحَلاَلِ إِلَى اللَّهِ تَعَالَى الطَّلاَقُ",
+   "arti": "Perkara halal yang paling dibenci Allah Ta'ala adalah talak.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Abu Dawud 2178 (dicek di sunnah.com); Irwa'ul Ghalil, Ghayatul Maram 253",
+    "Abu Hatim Ar-Razi: yang kuat mursal",
+    "Al-Munawi: ada perawi matruk"
+   ],
+   "penjelasan": "Sangat populer di ceramah pernikahan. Maknanya (talak bukan hal yang disukai tanpa sebab) dibahas ulama, tetapi lafaz ini tidak sahih sebagai sabda Nabi ﷺ.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "istri-ridha",
+   "kategori": "keluarga",
+   "judul": "Wanita mana pun yang wafat sedangkan suaminya ridha, masuk surga",
+   "arab": "أَيُّمَا امْرَأَةٍ مَاتَتْ وَزَوْجُهَا عَنْهَا رَاضٍ دَخَلَتِ الْجَنَّةَ",
+   "arti": "Wanita mana pun yang meninggal dalam keadaan suaminya ridha kepadanya, ia masuk surga.",
+   "derajat": "Diperselisihkan",
+   "penilaian": [
+    "At-Tirmidzi: hasan gharib; Darussalam (sunnah.com): Hasan — Tirmidzi 1161",
+    "Al-Albani: dalam sanadnya dua perawi majhul (Musawir dan ibunya) — Riyadhush Shalihin 292",
+    "Ibnul Jauzi: Musawir majhul dan ibunya majhul — Al-'Ilal Al-Mutanahiyah 2/630"
+   ],
+   "penjelasan": "Khilaf derajat. Maknanya didukung hadits shahih tentang ketaatan istri dalam kebaikan, tetapi jaminan surga dengan lafaz ini sanadnya lemah menurut banyak ahli hadits. Pilihan paling hati-hati: sebutkan dengan menyebut perbedaan penilaiannya.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "larang-tulis",
+   "kategori": "keluarga",
+   "judul": "Jangan ajari wanita menulis dan jangan tempatkan mereka di kamar atas",
+   "arab": "لا تُعلِّموهنَّ الكتابةَ ولا تُسكنوهنَّ الغُرَفَ وعلِّموهنَّ سورةَ النُّورِ",
+   "arti": "Jangan ajari mereka (para wanita) menulis, jangan tempatkan mereka di kamar-kamar atas, dan ajarkan kepada mereka surat An-Nur.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Ash-Shahihah 1/346",
+    "Ibnul Jauzi: tidak sahih — Al-Maudhu'at 3/64",
+    "Al-'Azhim Abadi: lemah dan rapuh"
+   ],
+   "penjelasan": "Bertentangan dengan sejarah: Asy-Syifa' binti 'Abdillah mengajari Hafshah menulis atas persetujuan Nabi ﷺ (Abu Dawud 3887, dishahihkan Al-Albani), dan 'Aisyah adalah salah satu sahabat yang paling berilmu.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "taat-istri-sesal",
+   "kategori": "keluarga",
+   "judul": "Menaati wanita adalah penyesalan",
+   "arab": "طاعةُ المرأةِ ندامةٌ.",
+   "arti": "Menaati wanita adalah penyesalan.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — Dha'iful Jami' 3606",
+    "Ibnu 'Adi: perawinya 'Anbasah munkarul hadits",
+    "Ibnul Jauzi: tidak sahih — Al-Maudhu'at 3/71"
+   ],
+   "penjelasan": "Nabi ﷺ bermusyawarah dengan istrinya dan menerima saran Ummu Salamah di Hudaibiyah (Bukhari 2731).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "sauda-walud",
+   "kategori": "keluarga",
+   "judul": "Wanita hitam yang subur lebih baik daripada wanita cantik yang mandul",
+   "arab": "سَوداءُ وَلودٌ خَيرٌ مِن حَسناءَ لا تلدُ",
+   "arti": "Wanita berkulit hitam yang banyak anak lebih baik daripada wanita cantik yang tidak bisa melahirkan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 3291",
+    "Al-'Iraqi: tidak sahih — Takhrijul Ihya' 2/34",
+    "Ibnu Hibban: munkar tidak ada asalnya dari hadits Bahz bin Hakim"
+   ],
+   "penjelasan": "Anjuran menikahi wanita yang penyayang dan subur datang dengan hadits lain yang dishahihkan: 'Nikahilah wanita yang penyayang lagi subur' (Abu Dawud 2050).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "rizq-nikah",
+   "kategori": "keluarga",
+   "judul": "Carilah rezeki dengan menikah",
+   "arab": "التمِسوا الرِّزقَ بالنّكاحِ",
+   "arti": "Carilah rezeki dengan menikah.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 2487",
+    "Az-Zarqani: lemah",
+    "As-Sakhawi: Muslim bin Khalid ada kelemahan"
+   ],
+   "penjelasan": "Janji kecukupan bagi yang menikah ada dalam Al-Qur'an: 'Jika mereka miskin, Allah akan memampukan mereka dengan karunia-Nya' (An-Nur 32).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "kurban-kendaraan",
+   "kategori": "haji",
+   "judul": "Gemukkan hewan kurban kalian, karena ia kendaraan kalian di atas shirath",
+   "arab": "عَظِّموا ضحاياكم؛ فإنَّها على الصِّراطِ مَطاياكم",
+   "arti": "Besarkanlah (gemukkanlah) hewan kurban kalian, karena ia adalah kendaraan kalian di atas shirath.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya dengan lafaz ini — As-Silsilah Adh-Dha'ifah 74",
+    "Ibnu Hajar: aku tidak menemukannya — At-Talkhish Al-Habir 4/1484",
+    "Ibnul Mulaqqin: gharib (tidak diketahui siapa yang meriwayatkan)"
+   ],
+   "penjelasan": "Keutamaan kurban cukup dengan Al-Kautsar 2 dan sunnah Nabi ﷺ berkurban dua domba (Bukhari 5565).",
+   "terkait": [
+    "zakat:sedekah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "kurban-darah",
+   "kategori": "haji",
+   "judul": "Amal yang paling dicintai pada hari Nahr adalah mengalirkan darah kurban",
+   "arab": "مَا عَمِلَ آدَمِيٌّ مِنْ عَمَلٍ يَوْمَ النَّحْرِ أَحَبَّ إِلَى اللَّهِ مِنْ إِهْرَاقِ الدَّمِ إِنَّهَا لَتَأْتِي يَوْمَ الْقِيَامَةِ بِقُرُونِهَا وَأَشْعَارِهَا وَأَظْلاَفِهَا",
+   "arti": "Tidak ada amalan anak Adam pada hari Nahr yang lebih dicintai Allah daripada mengalirkan darah (hewan kurban); ia akan datang pada hari kiamat dengan tanduk, bulu, dan kukunya…",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 1493 (At-Tirmidzi sendiri: hasan gharib)",
+    "Al-Albani: lemah — Dha'if At-Targhib 671",
+    "Al-Bukhari: mursal"
+   ],
+   "penjelasan": "Termasuk riwayat 'setiap helai bulu kurban satu kebaikan' yang disebut At-Tirmidzi tanpa sanad sahih. Berkurban tetap sunnah muakkadah.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "kurban-fathimah",
+   "kategori": "haji",
+   "judul": "Wahai Fathimah, saksikan kurbanmu; tetes darah pertama menghapus dosamu",
+   "arab": "يا فاطمةُ ! قومي إلى أُضحيتِكِ فاشهَديها، فإنَّ لكِ بأولِ قطرةٍ تقطرُ من دمِها أن يُغفرَ لكِ ما سلف من ذنوبِك",
+   "arti": "Wahai Fathimah, bangkitlah menuju hewan kurbanmu dan saksikanlah, karena bagimu dengan tetes darah pertamanya diampuni dosa-dosamu yang telah lalu.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: munkar — Dha'if At-Targhib 674",
+    "Al-Haitsami: ada Abu Hamzah Ats-Tsumali yang lemah",
+    "Ibnul Mulaqqin: lemah"
+   ],
+   "penjelasan": "Disunnahkan pemilik kurban menyembelih sendiri atau menyaksikannya (Bukhari 5565), tanpa janji ampunan dengan tetes darah pertama.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "nabi-air-tanah",
+   "kategori": "akidah",
+   "judul": "Aku sudah menjadi nabi ketika Adam masih antara air dan tanah",
+   "arab": "كنت نبيًا وآدمُ بين الماءِ والطينِ، كنت نبيًا وآدمُ لا ماءَ ولا طينَ",
+   "arti": "Aku telah menjadi nabi ketika Adam masih di antara air dan tanah; aku telah menjadi nabi ketika Adam belum ada air dan belum ada tanah.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Ibnu Taimiyah: tidak ada asalnya, bahkan batil — Majmu' Al-Fatawa 2/147",
+    "Az-Zarkasyi: tidak ada asalnya",
+    "As-Sakhawi: palsu"
+   ],
+   "penjelasan": "Lafaz yang shahih: ketika ditanya kapan kenabian ditetapkan, beliau menjawab 'Ketika Adam antara ruh dan jasad' (Tirmidzi 3609) — artinya ditetapkan dalam takdir Allah, bukan beliau diciptakan sebelum Adam.",
+   "terkait": [
+    "syahadat:landasan-3"
+   ],
+   "gantinya": [
+    "hl:t3609"
+   ]
+  },
+  {
+   "id": "tawassul-adam",
+   "kategori": "akidah",
+   "judul": "Adam bertawasul dengan hak Muhammad lalu diampuni",
+   "arab": "لما اقترف آدمُ الخطيئةِ قال : يا ربِّ أسألُك بحقِّ محمدٍ لما غفرتَ لي…",
+   "arti": "Ketika Adam melakukan kesalahan, ia berkata: Wahai Rabbku, aku memohon kepada-Mu dengan hak Muhammad agar Engkau mengampuniku… (lalu disebut 'seandainya bukan karena Muhammad Aku tidak menciptakanmu').",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — At-Tawassul 103",
+    "Ibnu Baz: palsu — Majmu' Fatawa 26/332",
+    "Al-Baihaqi: diriwayatkan sendirian oleh 'Abdurrahman bin Zaid bin Aslam yang lemah; Ibnu Hajar: disepakati kelemahannya"
+   ],
+   "penjelasan": "Doa taubat Adam yang benar disebutkan Al-Qur'an: 'Rabbana zhalamna anfusana…' (Al-A'raf 23). Tawasul yang disyariatkan: dengan nama dan sifat Allah, amal shalih, dan doa orang shalih yang masih hidup.",
+   "terkait": [
+    "syahadat:syirik",
+    "syahadat:keutamaan-tauhid"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "tawassul-jah",
+   "kategori": "akidah",
+   "judul": "Bertawasullah dengan kedudukanku, karena kedudukanku agung di sisi Allah",
+   "arab": "توَسَّلوا بجاهي؛ فإنَّ جاهي عندَ اللهِ عَظيمٌ",
+   "arti": "Bertawasullah dengan kedudukanku, karena kedudukanku di sisi Allah sangat agung.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — As-Silsilah Adh-Dha'ifah 22",
+    "Ibnu Taimiyah: tidak diriwayatkan oleh seorang pun ahli ilmu (dinukil dalam Qa'idah Jalilah)"
+   ],
+   "penjelasan": "Kedudukan Nabi ﷺ memang agung, tetapi ibadah dan doa ditetapkan dengan dalil. Lihat bab Syirik dan Keutamaan Tauhid.",
+   "terkait": [
+    "syahadat:syirik"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "ahli-kubur",
+   "kategori": "akidah",
+   "judul": "Bila kalian bingung dengan urusan, mintalah tolong kepada ahli kubur",
+   "arab": "إذا أعيتكم الأمورُ فعليكم بأهلِ القبورِ، أو فاستعينوا بأهلِ القبورِ",
+   "arti": "Jika urusan menyulitkan kalian, datangilah ahli kubur — atau mintalah pertolongan kepada ahli kubur.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnu Taimiyah: dusta yang diada-adakan dengan kesepakatan ahli ilmu — Majmu' Al-Fatawa 1/356"
+   ],
+   "penjelasan": "Meminta pertolongan kepada orang mati dalam perkara yang hanya mampu dilakukan Allah termasuk syirik besar (lihat bab Nawaqidhul Islam). Ziarah kubur disyariatkan untuk mendoakan mayit dan mengingat akhirat.",
+   "terkait": [
+    "syahadat:nawaqidh",
+    "syahadat:syirik",
+    "shalat:19-jenazah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "raghaib",
+   "kategori": "bulan",
+   "judul": "Shalat Raghaib: puasa Kamis pertama Rajab lalu shalat 12 rakaat malam Jumat",
+   "arab": "ما مِن أحدٍ يصومُ أوَّلَ خميسٍ من رَجَبٍ ثمَّ يصلِّي ما بينَ العشاءِ والعتمةِ _ يعني ليلةَ الجمعةِ _ اثنتي عشرةَ رَكعةً…",
+   "arti": "Tidaklah seseorang berpuasa pada Kamis pertama bulan Rajab, lalu shalat antara Maghrib dan Isya pada malam Jumat dua belas rakaat… (lalu disebut bacaan-bacaan dan pahala yang berlebihan).",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Ibnu Hajar: batil — Tabyinul 'Ajab 31",
+    "Asy-Syaukani: palsu — Al-Fawa'id Al-Majmu'ah 47",
+    "As-Sakhawi: tidak sahih satu pun darinya",
+    "An-Nawawi: shalat Raghaib bid'ah yang sangat buruk (Al-Majmu')"
+   ],
+   "penjelasan": "Juga tidak ada shalat khusus malam Isra' Mi'raj (27 Rajab) yang sahih. Tanggal Isra' Mi'raj sendiri diperselisihkan ulama sejarah.",
+   "terkait": [
+    "puasa"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "dukhan-jumat",
+   "kategori": "quran",
+   "judul": "Siapa membaca Ad-Dukhan pada malam Jumat diampuni",
+   "arab": "من قرأَ حم الدُّخانَ في ليلةِ الجمعةِ غُفِرَ لَهُ",
+   "arti": "Siapa membaca Haa Miim Ad-Dukhan pada malam Jumat, ia diampuni.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 2889; At-Tirmidzi: Hisyam Abul Miqdam dilemahkan dan Al-Hasan tidak mendengar dari Abu Hurairah",
+    "Al-Albani: lemah — Dha'if At-Tirmidzi 2889"
+   ],
+   "penjelasan": "Yang dianjurkan pada hari Jumat dengan dalil yang dishahihkan Al-Albani: membaca Al-Kahfi dan memperbanyak shalawat.",
+   "terkait": [
+    "shalat:14-jumat"
+   ],
+   "gantinya": [
+    "shalat:d1047"
+   ]
+  },
+  {
+   "id": "hasyr-akhir",
+   "kategori": "quran",
+   "judul": "Membaca tiga ayat akhir Al-Hasyr pagi hari, dijaga 70.000 malaikat",
+   "arab": "من قال حين يصبحُ ثلاثَ مراتٍ : ( أعوذُ باللهِ السميعِ العليمِ من الشيطانِ الرَّجيمِ )، وقرأ ثلاثَ آياتٍ من آخرِ سورةِ الحشرِ؛ وكَّل اللهُ به سبعين ألفَ ملَكٍ، يصلُّون عليه حتى يُمسيَ…",
+   "arti": "Siapa mengucapkan di pagi hari tiga kali 'A'udzu billahis Sami'il 'Alim minasy syaithanir rajim' lalu membaca tiga ayat terakhir surat Al-Hasyr, Allah tugaskan tujuh puluh ribu malaikat bershalawat untuknya sampai sore…",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 2922",
+    "Al-Albani: lemah — Dha'if At-Targhib 379",
+    "Syu'aib Al-Arna'uth: sanadnya lemah (Khalid bin Thahman bercampur hafalannya)"
+   ],
+   "penjelasan": "Sering dibaca dalam rangkaian wirid. Dzikir pagi-petang yang shahih ada di menu Dzikir.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "ikhlas-200",
+   "kategori": "quran",
+   "judul": "Membaca Al-Ikhlas 200 kali diampuni dosa 200 tahun",
+   "arab": "من قرأَ قُلْ هُوَ اللهُ أَحَدٌ مائتَي مرَّةٍ، غُفِرتْ لهُ ذنوبَ مائتَي سنةٍ",
+   "arti": "Siapa membaca 'Qul huwallahu ahad' dua ratus kali, diampuni dosanya dua ratus tahun.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: munkar — As-Silsilah Adh-Dha'ifah 295",
+    "Asy-Syaukani: palsu — Al-Fawa'id Al-Majmu'ah 304",
+    "Darussalam (sunnah.com): lafaz serupa '50 tahun' Da'if — Tirmidzi 2898"
+   ],
+   "penjelasan": "Keutamaan Al-Ikhlas yang shahih: setara sepertiga Al-Qur'an (Bukhari 5013).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "zalzalah-separuh",
+   "kategori": "quran",
+   "judul": "Surat Az-Zalzalah setara separuh Al-Qur'an",
+   "arab": "{ إِذَا زُلْزِلَتِ } تعدِلُ نصفَ القرآنِ",
+   "arti": "(Surat) Idza zulzilat setara dengan separuh Al-Qur'an.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 2893",
+    "Al-Albani: lemah — Dha'if At-Targhib 889",
+    "Al-Baihaqi: Yaman bin Al-Mughirah tidak kuat"
+   ],
+   "penjelasan": "",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "yasin-lima",
+   "kategori": "quran",
+   "judul": "Yasin (berkhasiat) sesuai niat membacanya",
+   "arab": "{يس} لِمَا قُرِئتْ له.",
+   "arti": "Yasin (berkhasiat) sesuai tujuan ia dibaca.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "As-Sakhawi: tidak ada asalnya dengan lafaz ini — Al-Maqashid Al-Hasanah 556",
+    "Az-Zarqani: tidak ada asalnya",
+    "Mulla 'Ali Al-Qari: dikatakan tidak ada asalnya"
+   ],
+   "penjelasan": "Sering dijadikan alasan 'Yasin fadhilah' untuk hajat tertentu. Lihat juga hadits Yasin lainnya di kategori ini.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "arbain-hadits",
+   "kategori": "ilmu",
+   "judul": "Siapa menghafal 40 hadits untuk umatku, dibangkitkan sebagai ahli fikih",
+   "arab": "من حَفِظَ على أمَّتي أربعين حديثًا",
+   "arti": "Siapa yang menjaga (menghafal) untuk umatku empat puluh hadits… (dibangkitkan bersama para fuqaha dan ulama).",
+   "derajat": "Lemah",
+   "penilaian": [
+    "An-Nawawi: para hafizh sepakat hadits ini lemah walaupun jalurnya banyak — muqaddimah Al-Arba'in",
+    "Adz-Dzahabi: munkar",
+    "As-Sakhawi: lemah"
+   ],
+   "penjelasan": "Imam An-Nawawi tetap menyusun Al-Arba'in An-Nawawiyyah, bukan karena hadits ini, melainkan karena dorongan umum menyampaikan ilmu: 'Semoga Allah mencerahkan wajah orang yang mendengar sabdaku lalu menyampaikannya' (Tirmidzi 2657).",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:d3641"
+   ]
+  },
+  {
+   "id": "shalat-500",
+   "kategori": "shalat",
+   "judul": "Shalat di masjid jami' 500 kali lipat, di Masjid Aqsha 50.000",
+   "arab": "صلاةُ الرجلِ في بيتِه بصلاةٍ، وصلاتُه في مسجدِ القبائلِ بخمسٍ وعشرينَ صلاةً، وصلاتُه في المسجدِ الذي يُجَمِّعُ فيه بخَمْسِ مِئةِ صلاةٍ…",
+   "arti": "Shalat seseorang di rumahnya senilai satu shalat, di masjid kabilah dua puluh lima, di masjid jami' lima ratus, di Masjid Aqsha lima puluh ribu, di masjidku lima puluh ribu, dan di Masjidil Haram seratus ribu.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Ibnu Majah 1413",
+    "Al-Albani: sanadnya lemah — Hidayatur Ruwah 717",
+    "Ibnul Jauzi: tidak sahih"
+   ],
+   "penjelasan": "Yang shahih: shalat di Masjid Nabawi lebih baik dari seribu shalat di masjid lain kecuali Masjidil Haram (Bukhari 1190), dan shalat berjamaah 27 derajat (Bukhari 645).",
+   "terkait": [
+    "shalat:11-shalat-berjamaah",
+    "haji:haram-madinah"
+   ],
+   "gantinya": [
+    "shalat:b645"
+   ]
+  },
+  {
+   "id": "jami-haji",
+   "kategori": "shalat",
+   "judul": "Shalat fardhu di masjid jami' setara haji mabrur",
+   "arab": "الصلاةُ في المسجدِ الجامعِ؛ تَعْدِلُ الفريضةَ حَجَّةً مَبرُورَةً، والنافلةَ كحَجَّةٍ مُتَقَبَّلَةٍ",
+   "arti": "Shalat (fardhu) di masjid jami' setara dengan haji mabrur, dan shalat sunnahnya setara haji yang diterima.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sangat lemah — As-Silsilah Adh-Dha'ifah 3806",
+    "Al-Haitsami: Nuh bin Dzakwan dilemahkan Abu Hatim"
+   ],
+   "penjelasan": "",
+   "terkait": [
+    "shalat:11-shalat-berjamaah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "awwabin-6",
+   "kategori": "shalat",
+   "judul": "Shalat 6 rakaat setelah Maghrib (shalat awwabin) setara ibadah 12 tahun",
+   "arab": "من صلَّى بعد المغربِ ستَّ ركعاتٍ، لم يتكلَّمْ فيما بينهن بسوءٍ؛ عُدِلْن بعبادة ثنتي عشرَ سنةٍ",
+   "arti": "Siapa shalat enam rakaat setelah Maghrib tanpa berbicara buruk di antaranya, disamakan dengan ibadah dua belas tahun.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 435",
+    "Al-Albani: sangat lemah — Dha'if At-Targhib 331",
+    "Al-Bukhari (dinukil Al-Baghawi): 'Umar bin Abi Khats'am munkarul hadits"
+   ],
+   "penjelasan": "Shalat sunnah di antara Maghrib dan Isya boleh sebagai shalat mutlak. Nama 'awwabin' dalam hadits shahih justru untuk shalat dhuha ketika anak unta kepanasan (Muslim 748).",
+   "terkait": [
+    "shalat:16-shalat-sunnah-lain",
+    "shalat:15-shalat-sunnah"
+   ],
+   "gantinya": [
+    "shalat:o15_27"
+   ]
+  },
+  {
+   "id": "awwal-waqt",
+   "kategori": "shalat",
+   "judul": "Awal waktu ridha Allah, tengahnya rahmat, akhirnya ampunan",
+   "arab": "أوَّلُ الوقْتِ رضوانُ اللهِ، ووسَطُ الوقتِ رحمةُ اللهِ، وآخرُ الوقْتِ عفُوُ اللهِ",
+   "arti": "Awal waktu (shalat) adalah keridhaan Allah, pertengahannya rahmat Allah, dan akhirnya ampunan Allah.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 172 (lafaz 'awal waktu ridha, akhir waktu ampunan')",
+    "Al-Albani: lemah — Dha'iful Jami' 2131",
+    "Ibnul Jauzi: perawinya Al-Husain bin Humaid pendusta"
+   ],
+   "penjelasan": "Keutamaan shalat di awal waktu cukup dengan hadits shahih: amal paling dicintai Allah adalah shalat pada waktunya (Bukhari 527).",
+   "terkait": [
+    "shalat:4-waktu-shalat"
+   ],
+   "gantinya": [
+    "shalat:b527"
+   ]
+  },
+  {
+   "id": "barr-fajir",
+   "kategori": "shalat",
+   "judul": "Shalatlah di belakang setiap orang baik maupun fajir",
+   "arab": "صَلُّوا خلفَ كلِّ بَرٍّ وفاجرٍ، وصَلُّوا على كلِّ بَرٍّ وفاجرٍ، و جاهِدوا مع كلِّ بَرٍّ وفاجرٍ",
+   "arti": "Shalatlah di belakang setiap orang baik maupun fajir, shalatkanlah (jenazah) setiap orang baik maupun fajir, dan berjihadlah bersama setiap orang baik maupun fajir.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 3478",
+    "Ibnul Jauzi: tidak sahih — Al-'Ilal Al-Mutanahiyah 1/422",
+    "Ash-Shan'ani: lemah"
+   ],
+   "penjelasan": "Haditsnya lemah, tetapi maknanya (sahnya shalat di belakang imam muslim yang fasik) dipegang Ahlus Sunnah dengan hadits shahih tentang para imam: 'Mereka shalat mengimami kalian; bila benar, pahalanya untuk kalian, bila keliru, pahalanya untuk kalian dan kesalahannya atas mereka' (Bukhari 694). Lihat bab Shalat Berjamaah.",
+   "terkait": [
+    "shalat:11-shalat-berjamaah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "bicara-masjid",
+   "kategori": "shalat",
+   "judul": "Berbicara (urusan dunia) di masjid memakan kebaikan seperti api memakan kayu",
+   "arab": "الحديث في المسجدِ يأكلُ الحسناتِ كما تأكلُ البهائمُ الحشيشَ",
+   "arti": "Berbicara di masjid memakan kebaikan sebagaimana binatang ternak memakan rumput.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — As-Silsilah Adh-Dha'ifah no. 4",
+    "Al-'Iraqi (Takhrijul Ihya'): tidak menemukan asalnya"
+   ],
+   "penjelasan": "Para sahabat berbincang di masjid setelah Subuh tentang masa jahiliyah lalu tertawa, dan Nabi ﷺ tersenyum (Muslim 670). Yang dilarang adalah mengganggu orang shalat, jual beli, dan mengumumkan barang hilang.",
+   "terkait": [
+    "shalat:2b-tempat-sutrah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "haqq-sailin",
+   "kategori": "doa",
+   "judul": "Doa berangkat ke masjid 'Allahumma inni as-aluka bihaqqis sa-ilina 'alaik'",
+   "arab": "اللهمَّ إني أسألُك بحقِّ السائلين عليك، وأسألُك بحقِّ ممشايَ هذا، فإني لم أخرجُ أشَرًا ولا بطَرًا…",
+   "arti": "Ya Allah, aku memohon kepada-Mu dengan hak orang-orang yang meminta kepada-Mu dan dengan hak perjalananku ini; aku tidak keluar karena sombong dan angkuh…",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Ibnu Majah 778",
+    "Al-Albani: sanadnya lemah — At-Tawassul 92",
+    "Ibnu Taimiyah: ada 'Athiyyah Al-'Aufi yang lemah"
+   ],
+   "penjelasan": "Doa keluar rumah dan masuk masjid yang shahih ada di menu Doa Harian.",
+   "terkait": [
+    "shalat:11-shalat-berjamaah"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "ajirni-7",
+   "kategori": "doa",
+   "judul": "Membaca 'Allahumma ajirni minannar' 7 kali setelah Subuh dan Maghrib",
+   "arab": "إِذَا انْصَرَفْتَ مِنْ صَلاَةِ الْمَغْرِبِ فَقُلِ اللَّهُمَّ أَجِرْنِي مِنَ النَّارِ ‏.‏ سَبْعَ مَرَّاتٍ فَإِنَّكَ إِذَا قُلْتَ ذَلِكَ ثُمَّ مِتَّ فِي لَيْلَتِكَ كُتِبَ لَكَ جِوَارٌ مِنْهَا",
+   "arti": "Bila engkau selesai shalat Maghrib, ucapkanlah 'Ya Allah, lindungilah aku dari neraka' tujuh kali; bila engkau mengucapkannya lalu meninggal pada malam itu, dicatat bagimu perlindungan darinya.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Abu Dawud 5079 (dicek di sunnah.com); Dha'iful Jami' 571",
+    "Syu'aib Al-Arna'uth: lemah",
+    "Ad-Daruquthni (dinukil Al-Buhuti): Muslim bin Al-Harits tidak dikenal"
+   ],
+   "penjelasan": "Berdoa dilindungi dari neraka tetap baik kapan saja; yang tidak tsabit adalah bilangan 7 dan janji khususnya. Dzikir setelah shalat yang shahih ada di bab Dzikir Sesudah Shalat.",
+   "terkait": [
+    "shalat:6-dzikir-sesudah-shalat"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "khatam-doa",
+   "kategori": "doa",
+   "judul": "Setiap khatam Al-Qur'an ada doa yang mustajab",
+   "arab": "من صَلَّى صلاةَ فريضةٍ فله دعوةٌ مُسْتَجابةٌ، ومن ختم القرآنَ فله دعوةٌ مُسْتَجابةٌ",
+   "arti": "Siapa shalat fardhu, baginya satu doa yang dikabulkan; dan siapa mengkhatamkan Al-Qur'an, baginya satu doa yang dikabulkan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 3014",
+    "Ibnu Hajar: sanadnya lemah — Nata'ijul Afkar 3/174"
+   ],
+   "penjelasan": "Anas bin Malik radhiyallahu 'anhu mengumpulkan keluarganya dan berdoa saat khatam (atsar sahabat, Ad-Darimi) — boleh berdoa tanpa meyakini lafaz doa khatam tertentu dari Nabi ﷺ.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "hubb-dunya",
+   "kategori": "ungkapan",
+   "judul": "Cinta dunia adalah pangkal segala kesalahan",
+   "arab": "حبُّ الدنيا رأسِ كلِّ خطيئةٍ",
+   "arti": "Cinta dunia adalah pangkal setiap kesalahan.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 2682",
+    "Az-Zarkasyi: tidak ada asalnya dari Nabi ﷺ kecuali mursal Al-Hasan Al-Bashri",
+    "Ash-Shaghani: palsu"
+   ],
+   "penjelasan": "Ucapan Al-Hasan Al-Bashri atau ulama salaf. Peringatan dunia yang shahih: 'Dunia adalah penjara bagi mukmin dan surga bagi kafir' (Muslim 2956).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "walad-sirr",
+   "kategori": "ungkapan",
+   "judul": "Anak adalah rahasia ayahnya",
+   "arab": "الولدُ سرُّ أبيهِ",
+   "arti": "Anak adalah rahasia (cerminan) ayahnya.",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — As-Silsilah Adh-Dha'ifah 48",
+    "As-Sakhawi: tidak ada asalnya — Al-Maqashid Al-Hasanah 530",
+    "Ash-Shaghani: palsu"
+   ],
+   "penjelasan": "Pepatah, bukan hadits.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "syaithan-akhras",
+   "kategori": "ungkapan",
+   "judul": "Orang yang diam dari kebenaran adalah setan bisu",
+   "arab": "السَّاكِتُ عَنِ الحَقِّ شَيطانٌ أخرَسُ.",
+   "arti": "Orang yang diam dari (menyampaikan) kebenaran adalah setan yang bisu.",
+   "derajat": "Bukan hadits",
+   "penilaian": [
+    "Ibnu Baz: bukan hadits, ini ucapan sebagian salaf — Majmu' Tafsir Ibni Baz 6/241"
+   ],
+   "penjelasan": "Ucapan Abu 'Ali Ad-Daqqaq (dinukil An-Nawawi dalam Syarh Muslim). Perintah mengingkari kemungkaran sesuai kemampuan shahih: Muslim 49.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "nazhar-sahm",
+   "kategori": "akhlak",
+   "judul": "Pandangan adalah anak panah beracun dari panah-panah iblis",
+   "arab": "النَّظرُ سَهمٌ مسمومٌ من سِهامِ إبليسَ",
+   "arti": "Pandangan (yang haram) adalah anak panah beracun dari panah-panah iblis.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: sangat lemah — Hijabul Mar'ah 49",
+    "Al-Haitsami: 'Abdullah bin Ishaq Al-Wasithi lemah",
+    "Al-Mundziri: 'Abdurrahman bin Ishaq Al-Wasithi rapuh"
+   ],
+   "penjelasan": "Perintah menundukkan pandangan cukup dengan An-Nur 30–31, dan hadits shahih 'Pandangan pertama untukmu, yang kedua tidak' (Abu Dawud 2149, dihasankan).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "ihtimam-muslimin",
+   "kategori": "akhlak",
+   "judul": "Siapa yang tidak peduli urusan kaum muslimin, bukan golongan mereka",
+   "arab": "من لا يهتمَّ بأمرِ المسلمين؛ فليس منهم",
+   "arti": "Siapa yang tidak memperhatikan urusan kaum muslimin, ia bukan termasuk golongan mereka.",
+   "derajat": "Lemah sekali",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'if At-Targhib 1099",
+    "Al-Haitsami: ada Yazid bin Rabi'ah yang matruk"
+   ],
+   "penjelasan": "Kepedulian sesama muslim cukup dengan hadits shahih: 'Perumpamaan kaum mukminin dalam saling mencintai seperti satu tubuh' (Bukhari 6011, Muslim 2586).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "kama-takunu",
+   "kategori": "ungkapan",
+   "judul": "Sebagaimana keadaan kalian, demikianlah pemimpin kalian",
+   "arab": "كما تَكُونُوا يُوَلَّى عليكم",
+   "arti": "Sebagaimana keadaan kalian, demikian pula pemimpin yang diangkat atas kalian.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 4275",
+    "Asy-Syaukani: dalam sanadnya ada pemalsu dan terputus"
+   ],
+   "penjelasan": "Maknanya sering dikaitkan dengan Al-An'am 129, tetapi lafaz ini tidak sahih sebagai hadits.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "mudarah",
+   "kategori": "akhlak",
+   "judul": "Bersikap ramah (mudarah) kepada manusia adalah sedekah",
+   "arab": "مُداراةُ الناسِ صدقةٌ.",
+   "arti": "Bersikap lembut (mudarah) kepada manusia adalah sedekah.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — As-Silsilah Adh-Dha'ifah 4508",
+    "Ibnul Jauzi: tidak sahih",
+    "Ibnu Hajar: Yusuf bin Muhammad bin Al-Munkadir dilemahkan — Fathul Bari 10/545"
+   ],
+   "penjelasan": "Yang shahih: 'Senyummu di hadapan saudaramu adalah sedekah' (Tirmidzi 1956) dan 'Kalimat yang baik adalah sedekah' (Bukhari 2989).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "aada-aduww",
+   "kategori": "akhlak",
+   "judul": "Musuh terbesarmu adalah hawa nafsumu yang ada di antara kedua lambungmu",
+   "arab": "أَعْدَى عَدُوِّكَ نفسُكَ التى بين جَنْبَيْكَ",
+   "arti": "Musuhmu yang paling besar adalah dirimu sendiri yang berada di antara kedua lambungmu.",
+   "derajat": "Palsu",
+   "penilaian": [
+    "Al-Albani: palsu — As-Silsilah Adh-Dha'ifah 1164",
+    "Al-'Iraqi: ada Muhammad bin 'Abdirrahman bin Ghazwan, salah satu pemalsu",
+    "Ibnu Rajab & Al-'Ajluni: mursal"
+   ],
+   "penjelasan": "Musuh yang nyata disebut Al-Qur'an adalah setan (Fathir 6).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "husn-zhan",
+   "kategori": "akhlak",
+   "judul": "Berbaik sangka termasuk ibadah yang baik",
+   "arab": "حُسْنُ الظَّنِّ مِنْ حُسْنِ الْعِبَادَةِ",
+   "arti": "Berbaik sangka termasuk kebaikan ibadah.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Abu Dawud 4993 (dicek di sunnah.com)",
+    "Syu'aib Al-Arna'uth: sanadnya lemah",
+    "Ibnu 'Adi: dengan sanad ini tidak ada asalnya"
+   ],
+   "penjelasan": "Larangan berburuk sangka shahih: 'Jauhilah prasangka, karena prasangka adalah ucapan paling dusta' (Bukhari 6064).",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "din-ajaiz",
+   "kategori": "ungkapan",
+   "judul": "Berpeganglah dengan agamanya nenek-nenek",
+   "arab": "عليكُمْ بِدينِ العجائِزِ",
+   "arti": "Berpeganglah kalian dengan agama orang-orang tua (nenek-nenek).",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Al-Albani: tidak ada asalnya — Al-Qa'id ila Tashhihil 'Aqa'id 60",
+    "As-Sakhawi: tidak ada asalnya dengan lafaz ini",
+    "Ash-Shaghani: palsu"
+   ],
+   "penjelasan": "Sering dipakai untuk menolak belajar dalil. Islam memerintahkan beragama dengan ilmu (Muhammad 19; Bukhari 'Bab ilmu sebelum ucapan dan amal').",
+   "terkait": [],
+   "gantinya": [
+    "syahadat:d3641"
+   ]
+  },
+  {
+   "id": "ahabba-dzikr",
+   "kategori": "ungkapan",
+   "judul": "Siapa mencintai sesuatu, ia banyak menyebutnya",
+   "arab": "مَن أَحَبَّ شيئًا أَكْثَرَ من ذِكْرِه",
+   "arti": "Siapa mencintai sesuatu, ia akan banyak menyebutnya.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Dha'iful Jami' 5341",
+    "Ibnu 'Asakir: gharib",
+    "Abu Musa Al-Madini: shahih (pendapat minoritas)"
+   ],
+   "penjelasan": "Maknanya benar sebagai pengamatan, tetapi tidak sahih sebagai sabda Nabi ﷺ.",
+   "terkait": [],
+   "gantinya": []
+  },
+  {
+   "id": "khairul-asma",
+   "kategori": "ungkapan",
+   "judul": "Sebaik-baik nama adalah yang mengandung 'abd dan hamd",
+   "arab": "خيرُ الأسماءِ ما عُبِّدَ وحُمِّدَ",
+   "arti": "Sebaik-baik nama adalah yang mengandung penghambaan ('Abdu…) dan pujian (Muhammad, Ahmad…).",
+   "derajat": "Tidak ada asalnya",
+   "penilaian": [
+    "Ibnu 'Utsaimin: tidak sahih — Majmu' Fatawa 3/119",
+    "Mulla 'Ali Al-Qari: dikatakan tidak ada asalnya",
+    "Al-Ghazzi: tidak dikenal"
+   ],
+   "penjelasan": "Yang shahih: 'Nama yang paling dicintai Allah adalah 'Abdullah dan 'Abdurrahman' (Muslim 2132).",
+   "terkait": [],
+   "gantinya": [
+    "hl:m2132"
+   ]
+  },
+  {
+   "id": "haid-quran",
+   "kategori": "thaharah",
+   "judul": "Wanita haid dan orang junub tidak boleh membaca Al-Qur'an sedikit pun",
+   "arab": "لاَ يَقْرَأُ الْقُرْآنَ الْجُنُبُ وَلاَ الْحَائِضُ",
+   "arti": "Orang junub dan wanita haid tidak boleh membaca (sesuatu pun dari) Al-Qur'an.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Darussalam (sunnah.com): Da'if — Tirmidzi 131 dan Ibnu Majah 595 (riwayat Isma'il bin 'Ayyasy dari penduduk Hijaz, lemah)",
+    "Al-Bukhari & Ahmad (dinukil At-Tirmidzi): riwayat Isma'il bin 'Ayyasy dari selain penduduk Syam mungkar"
+   ],
+   "penjelasan": "Khilaf hukum membaca Al-Qur'an bagi wanita haid: (1) jumhur (Hanafiyah, Syafi'iyah, Hanabilah) melarang, sebagian berdalil dengan hadits ini; (2) Malikiyah, Ibnu Taimiyah, dan banyak ulama kontemporer membolehkan karena haditsnya lemah dan haid bisa lama (khawatir lupa hafalan). Menyentuh mushaf dibahas tersendiri (jumhur melarang). Pilihan paling hati-hati: membaca dari hafalan atau layar HP untuk murajaah, dzikir, dan belajar, tanpa menyentuh mushaf. Nabi ﷺ tetap membaca Al-Qur'an sambil bersandar di pangkuan 'Aisyah yang sedang haid (Bukhari 297).",
+   "terkait": [
+    "shalat:t9-haid-nifas",
+    "siklus"
+   ],
+   "gantinya": []
+  },
+  {
+   "id": "haid-masjid",
+   "kategori": "thaharah",
+   "judul": "Aku tidak menghalalkan masjid bagi wanita haid dan orang junub",
+   "arab": "وَجِّهُوا هَذِهِ الْبُيُوتَ عَنِ الْمَسْجِدِ فَإِنِّي لاَ أُحِلُّ الْمَسْجِدَ لِحَائِضٍ وَلاَ جُنُبٍ",
+   "arti": "Palingkanlah pintu rumah-rumah ini dari masjid, karena aku tidak menghalalkan masjid bagi wanita haid dan orang junub.",
+   "derajat": "Lemah",
+   "penilaian": [
+    "Al-Albani: lemah — Abu Dawud 232 (dicek di sunnah.com); poros sanadnya pada Jasrah binti Dijajah"
+   ],
+   "penjelasan": "Khilaf: jumhur melarang wanita haid berdiam di masjid (berdalil juga dengan An-Nisa' 43 untuk junub dan perintah agar wanita haid menjauhi tempat shalat Id, Bukhari 324); sebagian ulama (Azh-Zhahiriyah, Al-Muzani) membolehkan. Yang disepakati boleh: melintas atau mengambil sesuatu dari masjid — 'Haidmu tidak berada di tanganmu' (Muslim 298). Pilihan paling hati-hati: tidak berdiam di masjid, cukup melintas bila perlu, dan tetap hadir di tempat kajian di luar ruang shalat.",
+   "terkait": [
+    "shalat:t9-haid-nifas",
+    "siklus"
+   ],
+   "gantinya": []
+  }
+ ],
+ "dalil": {
+  "m223": {
+   "judul": "Bersuci adalah separuh iman",
+   "arab": "الطُّهُورُ شَطْرُ الإِيمَانِ وَالْحَمْدُ لِلَّهِ تَمْلأُ الْمِيزَانَ",
+   "arti": "Bersuci adalah separuh iman, dan Alhamdulillah memenuhi timbangan.",
+   "perawi": "Abu Malik Al-Asy'ari",
+   "rujukan": "Shahih Muslim 223",
+   "derajat": "Shahih"
+  },
+  "n3104": {
+   "judul": "Tetaplah bersama ibumu, surga di bawah kakinya",
+   "arab": "هَلْ لَكَ مِنْ أُمٍّ ‏\"‏ ‏.‏ قَالَ نَعَمْ ‏.‏ قَالَ ‏\"‏ فَالْزَمْهَا فَإِنَّ الْجَنَّةَ تَحْتَ رِجْلَيْهَا",
+   "arti": "“Apakah engkau masih punya ibu?” Ia menjawab: “Ya.” Beliau bersabda: “Tetaplah bersamanya, karena surga berada di bawah kedua kakinya.”",
+   "perawi": "Mu'awiyah bin Jahimah As-Sulami",
+   "rujukan": "Sunan An-Nasa'i 3104",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "t3372": {
+   "judul": "Doa adalah ibadah",
+   "arab": "الدُّعَاءُ هُوَ الْعِبَادَةُ",
+   "arti": "Doa itu adalah ibadah. (Lalu beliau membaca Ghafir 60: “Berdoalah kepada-Ku, niscaya Aku kabulkan…”)",
+   "perawi": "An-Nu'man bin Basyir",
+   "rujukan": "Jami' At-Tirmidzi 3372",
+   "derajat": "Shahih (Darussalam); At-Tirmidzi: hasan shahih"
+  },
+  "d2357": {
+   "judul": "Doa berbuka puasa",
+   "arab": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+   "arti": "Telah hilang rasa haus, urat-urat telah basah, dan pahala telah tetap, insya Allah.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Sunan Abi Dawud 2357",
+   "derajat": "Hasan (Al-Albani)",
+   "latin": "Dzahabazh zhama'u wabtallatil 'uruqu wa tsabatal ajru insya Allah"
+  },
+  "b5678": {
+   "judul": "Setiap penyakit ada obatnya",
+   "arab": "مَا أَنْزَلَ اللَّهُ دَاءً إِلاَّ أَنْزَلَ لَهُ شِفَاءً",
+   "arti": "Allah tidak menurunkan suatu penyakit kecuali Dia turunkan pula obatnya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 5678",
+   "derajat": "Shahih"
+  },
+  "m2204": {
+   "judul": "Obat yang tepat menyembuhkan dengan izin Allah",
+   "arab": "لِكُلِّ دَاءٍ دَوَاءٌ فَإِذَا أُصِيبَ دَوَاءُ الدَّاءِ بَرَأَ بِإِذْنِ اللَّهِ عَزَّ وَجَلَّ",
+   "arti": "Setiap penyakit ada obatnya; bila obat yang tepat mengenai penyakit itu, ia sembuh dengan izin Allah 'Azza wa Jalla.",
+   "perawi": "Jabir bin 'Abdillah",
+   "rujukan": "Shahih Muslim 2204",
+   "derajat": "Shahih"
+  },
+  "b5680": {
+   "judul": "Kesembuhan pada madu, bekam, dan kay",
+   "arab": "الشِّفَاءُ فِي ثَلاَثَةٍ شَرْبَةِ عَسَلٍ، وَشَرْطَةِ مِحْجَمٍ، وَكَيَّةِ نَارٍ، وَأَنْهَى أُمَّتِي عَنِ الْكَىِّ",
+   "arti": "Kesembuhan ada pada tiga hal: seteguk madu, sayatan alat bekam, dan sundutan api; dan aku melarang umatku dari sundutan api (kay).",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 5680",
+   "derajat": "Shahih"
+  },
+  "b5688": {
+   "judul": "Habbatus sauda obat segala penyakit kecuali mati",
+   "arab": "فِي الْحَبَّةِ السَّوْدَاءِ شِفَاءٌ مِنْ كُلِّ دَاءٍ إِلاَّ السَّامَ",
+   "arti": "Pada habbatus sauda (jintan hitam) terdapat kesembuhan dari segala penyakit kecuali kematian.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 5688",
+   "derajat": "Shahih"
+  },
+  "t3609": {
+   "judul": "Kenabian ditetapkan ketika Adam antara ruh dan jasad",
+   "arab": "وَآدَمُ بَيْنَ الرُّوحِ وَالْجَسَدِ",
+   "arti": "(Ditanya: kapan kenabian ditetapkan bagimu?) Beliau menjawab: Ketika Adam masih di antara ruh dan jasad.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 3609",
+   "derajat": "Shahih (Darussalam); At-Tirmidzi: hasan shahih gharib"
+  },
+  "m2132": {
+   "judul": "Nama yang paling dicintai Allah",
+   "arab": "إِنَّ أَحَبَّ أَسْمَائِكُمْ إِلَى اللَّهِ عَبْدُ اللَّهِ وَعَبْدُ الرَّحْمَنِ",
+   "arti": "Sesungguhnya nama kalian yang paling dicintai Allah adalah 'Abdullah dan 'Abdurrahman.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Muslim 2132",
+   "derajat": "Shahih"
+  },
+  "t807": {
+   "judul": "Pahala memberi buka orang berpuasa",
+   "arab": "مَنْ فَطَّرَ صَائِمًا كَانَ لَهُ مِثْلُ أَجْرِهِ غَيْرَ أَنَّهُ لاَ يَنْقُصُ مِنْ أَجْرِ الصَّائِمِ شَيْئًا",
+   "arti": "Siapa memberi buka orang yang berpuasa, ia mendapat pahala seperti pahalanya, tanpa mengurangi pahala orang yang berpuasa sedikit pun.",
+   "perawi": "Zaid bin Khalid Al-Juhani",
+   "rujukan": "Jami' At-Tirmidzi 807",
+   "derajat": "Shahih (Darussalam); At-Tirmidzi: hasan shahih"
+  }
+ },
+ "istilah": [
+  {
+   "istilah": "Palsu (maudhu')",
+   "arti": "Dibuat-buat dan didustakan atas nama Nabi ﷺ. Haram disebarkan kecuali untuk menjelaskan kepalsuannya."
+  },
+  {
+   "istilah": "Batil",
+   "arti": "Isinya bertentangan dengan yang shahih atau sanadnya berisi pendusta; sederajat dengan palsu."
+  },
+  {
+   "istilah": "Tidak ada asalnya (la ashla lahu)",
+   "arti": "Tidak ditemukan sanadnya sama sekali di kitab-kitab hadits."
+  },
+  {
+   "istilah": "Bukan hadits",
+   "arti": "Ucapan orang (tabib, sufi, ulama, pepatah) yang keliru disandarkan kepada Nabi ﷺ."
+  },
+  {
+   "istilah": "Lemah sekali / munkar",
+   "arti": "Perawinya sangat lemah atau tertuduh dusta, atau menyelisihi riwayat yang lebih kuat. Tidak bisa dikuatkan."
+  },
+  {
+   "istilah": "Lemah (dha'if)",
+   "arti": "Sanadnya ada cacat (perawi lemah, tidak dikenal, atau terputus)."
+  },
+  {
+   "istilah": "Mursal",
+   "arti": "Tabi'in langsung menyandarkan kepada Nabi ﷺ tanpa menyebut sahabat; termasuk lemah menurut ahli hadits."
+  },
+  {
+   "istilah": "Diperselisihkan",
+   "arti": "Para ahli hadits berbeda penilaian (sebagian menshahihkan/menghasankan, sebagian melemahkan). Semua pendapat ditampilkan."
+  }
+ ],
+ "kaidah": [
+  "Nabi ﷺ bersabda: 'Siapa berdusta atas namaku dengan sengaja, hendaklah ia menyiapkan tempat duduknya di neraka' (Bukhari 110, Muslim 3). Karena itu jangan menyebarkan hadits sebelum tahu derajatnya.",
+  "Bila ingin menyebut hadits lemah untuk menjelaskannya, katakan 'diriwayatkan' dan sebutkan kelemahannya; jangan memakai 'Rasulullah ﷺ bersabda' dengan pasti.",
+  "Khilaf memakai hadits lemah untuk fadha'ilul a'mal: jumhur membolehkan dengan tiga syarat (Ibnu Hajar): tidak sangat lemah, masuk di bawah pokok amalan yang shahih, dan tidak diyakini pasti dari Nabi ﷺ. Ulama lain (Ibnul 'Arabi, Asy-Syaukani, Al-Albani) melarang secara mutlak. Pilihan paling hati-hati: cukup dengan yang shahih — jumlahnya sudah sangat banyak.",
+  "Hadits palsu tidak boleh diamalkan sama sekali menurut kesepakatan ulama.",
+  "Banyak ungkapan populer maknanya benar (misalnya 'dunia ladang akhirat'). Boleh dipakai sebagai nasihat, asalkan tidak disebut sabda Nabi ﷺ."
+ ],
+ "sumber": [
+  {
+   "judul": "Ensiklopedia Hadits (Al-Mausu'ah Al-Haditsiyyah)",
+   "situs": "Dorar.net",
+   "url": "https://dorar.net/hadith"
+  },
+  {
+   "judul": "Pengecekan nomor & derajat Kutubus Sittah",
+   "situs": "Sunnah.com",
+   "url": "https://sunnah.com/"
+  },
+  {
+   "judul": "Hadits-Hadits Lemah dan Palsu Seputar Ilmu Syar'i",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/10977-hadits-hadits-lemah-dan-palsu-seputar-ilmu-syari.html"
+  },
+  {
+   "judul": "Hadits-hadits Dhaif yang Tersebar Seputar Bulan Ramadhan",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/1061-hadits-hadits-dhaif-yang-tersebar-seputar-bulan-ramadhan.html"
+  },
+  {
+   "judul": "Hadits-Hadits Palsu Tentang Keutamaan Shalat dan Puasa di Bulan Rajab",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/14409-hadits-hadits-palsu-tentang-keutamaan-shalat-dan-puasa-di-bulan-rajab.html"
+  },
+  {
+   "judul": "Hadits Dhaif Tentang Keutamaan Shalat di Masjid Nabawi 40 Hari",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/907-hadits-dhaif-tentang-keutamaan-shalat-di-masjid-nabawi-selama-empat-puluh-hari.html"
+  },
+  {
+   "judul": "Hadits Lemah dan Palsu Tentang Keutamaan Ziarah Kubur Hari Jum'at",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/69940-hadits-lemah-dan-palsu-tentang-keutamaan-ziarah-kubur-hari-jumat.html"
+  },
+  {
+   "judul": "12 Hadits Lemah dan Palsu Seputar Ramadhan",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/1334-12-hadits-lemah-dan-palsu-seputar-ramadhan.html"
+  },
+  {
+   "judul": "Awas Hadits-Hadits Palsu!",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/134-awas-hadits-hadits-palsu.html"
+  },
+  {
+   "judul": "Hadis-Hadis Lemah dan Palsu Tentang Keutamaan Hari ke-10 Muharram",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/28779-hadis-hadis-lemah-dan-palsu-tentang-keutamaan-hari-ke-10-muharram-1.html"
+  },
+  {
+   "judul": "Beberapa Hadits Lemah dan Palsu di Bulan Sya'ban",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/389-beberapa-hadits-lemah-dhoif-dan-palsu-maudhu-di-bulan-syaban.html"
+  },
+  {
+   "judul": "Meninjau Anjuran Shalat Tasbih",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/1153-meninjau-anjuran-shalat-tasbih.html"
+  },
+  {
+   "judul": "12 Hadis Dhaif (Lemah) Seputar Rajab",
+   "situs": "Konsultasisyariah.com",
+   "url": "https://konsultasisyariah.com/11545-hadis-dhaif-lemah-seputar-rajab.html"
+  },
+  {
+   "judul": "Hadis Maudhu (Palsu) dan Larangan Mengamalkannya",
+   "situs": "Konsultasisyariah.com",
+   "url": "https://konsultasisyariah.com/36006-hadis-maudhu-palsu-dan-larangan-mengamalkannya.html"
+  }
+ ],
+ "ebook": [
+  {
+   "judul": "Silsilatul Ahadits Adh-Dha'ifah wal Maudhu'ah",
+   "penulis": "Syaikh Muhammad Nashiruddin Al-Albani",
+   "penerbit": "14 jilid; terjemah: Silsilah Hadits Dha'if dan Maudhu'"
+  },
+  {
+   "judul": "Al-Manarul Munif fish Shahih wadh Dha'if",
+   "penulis": "Ibnul Qayyim Al-Jauziyyah",
+   "penerbit": "Kaidah mengenali hadits palsu dari matannya"
+  },
+  {
+   "judul": "Al-Maudhu'at",
+   "penulis": "Ibnul Jauzi",
+   "penerbit": "Kumpulan hadits palsu"
+  },
+  {
+   "judul": "Tabyinul 'Ajab bima Warada fi Fadhli Rajab",
+   "penulis": "Al-Hafizh Ibnu Hajar Al-'Asqalani",
+   "penerbit": "Khusus hadits-hadits Rajab"
+  },
+  {
+   "judul": "Al-Maqashid Al-Hasanah",
+   "penulis": "As-Sakhawi",
+   "penerbit": "Hadits-hadits yang masyhur di lisan orang"
+  },
+  {
+   "judul": "Al-Fawa'id Al-Majmu'ah fil Ahadits Al-Maudhu'ah",
+   "penulis": "Asy-Syaukani",
+   "penerbit": "Kumpulan hadits palsu dengan sanad dan penilaian"
+  },
+  {
+   "judul": "Kasyful Khafa' wa Muzilul Ilbas",
+   "penulis": "Al-'Ajluni",
+   "penerbit": "Ungkapan populer dan derajatnya"
+  }
+ ]
+}

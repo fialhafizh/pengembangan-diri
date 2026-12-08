@@ -1,0 +1,56 @@
+{
+  "judul": "Keutamaan dan Perintah Menjaga Hafalan",
+  "catatan": "Teks Arab disalin dari sunnah.com (dibuka 14 Okt 2026). Terjemahan disusun sendiri. Hanya matan (sabda Nabi) yang ditampilkan, sanad tidak.",
+  "dalil": [
+    {
+      "id": "bukhari-5027",
+      "judul": "Sebaik-baik kalian",
+      "arab": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+      "latin": "Khairukum man ta'allamal Qur'aana wa 'allamahu.",
+      "arti": "Sebaik-baik kalian adalah orang yang mempelajari Al-Qur'an dan mengajarkannya.",
+      "perawi": "Utsman bin 'Affan radhiyallahu 'anhu",
+      "rujukan": "Shahih Al-Bukhari 5027, Kitab Keutamaan Al-Qur'an, bab 21",
+      "derajat": "Shahih (Shahih Al-Bukhari)",
+      "sumber_cek": "https://sunnah.com/bukhari:5027"
+    },
+    {
+      "id": "bukhari-5033",
+      "judul": "Jagalah Al-Qur'an",
+      "arab": "تَعَاهَدُوا الْقُرْآنَ فَوَالَّذِي نَفْسِي بِيَدِهِ لَهُوَ أَشَدُّ تَفَصِّيًا مِنَ الإِبِلِ فِي عُقُلِهَا",
+      "latin": "Ta'aahadul Qur'aan, fawalladzii nafsii biyadihi lahuwa asyaddu tafashshiyan minal ibili fii 'uqulihaa.",
+      "arti": "Jagalah (hafalan) Al-Qur'an. Demi Dzat yang jiwaku berada di tangan-Nya, sungguh Al-Qur'an lebih cepat lepas daripada unta yang lepas dari ikatannya.",
+      "perawi": "Abu Musa Al-Asy'ari radhiyallahu 'anhu",
+      "rujukan": "Shahih Al-Bukhari 5033, Kitab Keutamaan Al-Qur'an, bab 23",
+      "derajat": "Shahih (Shahih Al-Bukhari)",
+      "sumber_cek": "https://sunnah.com/bukhari:5033"
+    },
+    {
+      "id": "bukhari-5032",
+      "judul": "Ulang-ulanglah Al-Qur'an",
+      "arab": "بِئْسَ مَا لأَحَدِهِمْ أَنْ يَقُولَ نَسِيتُ آيَةَ كَيْتَ وَكَيْتَ بَلْ نُسِّيَ، وَاسْتَذْكِرُوا الْقُرْآنَ فَإِنَّهُ أَشَدُّ تَفَصِّيًا مِنْ صُدُورِ الرِّجَالِ مِنَ النَّعَمِ",
+      "latin": "Bi'sa maa li-ahadihim an yaquula nasiitu aayata kaita wa kait, bal nussiya. Wastadzkirul Qur'aana fa-innahu asyaddu tafashshiyan min shuduurir rijaali minan na'am.",
+      "arti": "Alangkah buruknya ucapan salah seorang dari mereka, \"Aku lupa ayat ini dan itu.\" Bahkan ia telah dibuat lupa. Ulang-ulanglah Al-Qur'an, karena sungguh ia lebih cepat lepas dari dada manusia daripada unta (yang lepas dari ikatannya).",
+      "perawi": "'Abdullah bin Mas'ud radhiyallahu 'anhu",
+      "rujukan": "Shahih Al-Bukhari 5032, Kitab Keutamaan Al-Qur'an, bab 23. Diriwayatkan juga oleh Muslim 790a.",
+      "derajat": "Shahih (Shahih Al-Bukhari dan Shahih Muslim)",
+      "sumber_cek": "https://sunnah.com/bukhari:5032 dan https://sunnah.com/muslim:790a"
+    }
+  ],
+  "metode": {
+    "sumber": "Syaikh Dr. Abdul Muhsin bin Muhammad Al-Qasim (Imam dan Khatib Masjid Nabawi), Metode Termudah dalam Menghafal Al-Quran Al-Karim dan Menuntut Ilmu Syar'i, terjemahan Indonesia, hal. 240-255. https://files.a-alqasim.com/books/ID/ID_ashalatariqaqm.pdf",
+    "kaidah": [
+      "Menghafal dari mushaf dengan cetakan yang sama, supaya ingat letak ayat serta awal dan akhir halaman.",
+      "Menyetorkan hafalan kepada guru untuk membenarkan bacaan.",
+      "Menghafal setiap hari. Terputus dari rutinitas melemahkan semangat dan hafalan.",
+      "Pondasi hafalan adalah mengulang. Semakin sering diulang, semakin kokoh.",
+      "Menghafal dari An-Nas menuju Al-Baqarah karena lebih mudah.",
+      "Jika waktu sempit, dahulukan murajaah daripada menambah hafalan.",
+      "Jangan lanjut ke hafalan baru sebelum hafalan sebelumnya lancar, tanpa salah dan tanpa ragu.",
+      "Satu halaman sehari. Jika belum mampu, semampunya. Jangan lebih dari dua halaman sehari.",
+      "Setiap potongan (1-2 baris) dibaca 20 kali, digabung dengan potongan sebelumnya 10 kali, setengah halaman 10 kali, lalu satu halaman 10 kali.",
+      "Sebelum menambah hafalan, ulangi hafalan lima hari terakhir.",
+      "Selama hafalan masih di rentang An-Nas sampai Al-Ahqaf, ulangi setengah juz setiap hari.",
+      "Untuk ayat yang mirip, bandingkan di mushaf, buat catatan khusus, dan perhatikan perbedaannya setiap murajaah."
+    ]
+  }
+}

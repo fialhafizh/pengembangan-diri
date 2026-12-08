@@ -1,0 +1,596 @@
+{
+ "versi": 1,
+ "catatan": "Disusun dari e-book koleksi pemilik proyek dan artikel rujukan (lihat Sumber). Semua hadits dicek ulang di sunnah.com; teks Arab dari sunnah.com, terjemahan disusun sendiri.",
+ "bab": [
+  {
+   "id": "keutamaan",
+   "ikon": "🌙",
+   "judul": "Keutamaan Bulan Ramadhan",
+   "ringkas": "Bulan diturunkannya Al-Qur'an, dibukanya pintu surga, ditutupnya pintu neraka, dibelenggunya setan, ada Lailatul Qadar, dan ampunan dosa.",
+   "poin": [
+    "Bulan diturunkannya Al-Qur'an sebagai petunjuk (QS. Al-Baqarah: 185).",
+    "Pintu surga dibuka, pintu neraka ditutup, setan dibelenggu. Ibnu Taimiyah: setan dibelenggu tidak berarti mati; gangguannya tidak sebebas bulan lain.",
+    "Setiap malam ada penyeru: 'Wahai pencari kebaikan, majulah! Wahai pencari keburukan, berhentilah!' dan Allah membebaskan hamba-hamba dari neraka.",
+    "Ada Lailatul Qadar, lebih baik dari seribu bulan (±83 tahun 4 bulan), padahal umur umat ini umumnya 60–70 tahun.",
+    "Ramadhan ke Ramadhan menghapus dosa selama dosa besar dijauhi.",
+    "Puasa, qiyam, dan menghidupkan Lailatul Qadar masing-masing menghapus dosa yang lalu bila karena iman dan mengharap pahala.",
+    "Umrah di bulan Ramadhan senilai haji.",
+    "Celaka orang yang mendapati Ramadhan namun tidak diampuni. Qatadah: 'Siapa tidak diampuni di bulan Ramadhan, sulit diampuni di bulan lain' (Latha'if Al-Ma'arif).",
+    "Dua bulan hari raya (Ramadhan dan Dzulhijjah) tidak berkurang pahalanya walau 29 hari."
+   ],
+   "dalil": [
+    "n2106",
+    "b1899",
+    "t682",
+    "b1901",
+    "t3550",
+    "m233c",
+    "b2008",
+    "b1782",
+    "t3545",
+    "b1912"
+   ]
+  },
+  {
+   "id": "menyambut",
+   "ikon": "🤲",
+   "judul": "Menyambut Ramadhan",
+   "ringkas": "Gembira, berilmu, pemanasan di bulan Sya'ban, bertaubat, berdoa, dan membuat target amal.",
+   "poin": [
+    "Bergembira dan saling memberi kabar gembira. Ibnu Rajab: 'Bagaimana mungkin seorang mukmin tidak gembira dengan dibukanya pintu surga…'",
+    "Belajar fikih puasa dan zakat sebelum Ramadhan; berilmu sebelum berkata dan beramal (bab dalam Shahih Al-Bukhari).",
+    "Pemanasan di bulan Sya'ban: memperbanyak puasa dan tilawah. Sya'ban dikenal di kalangan tabi'in sebagai 'bulan para qari''. Kedudukan puasa Sya'ban bagi Ramadhan seperti rawatib bagi shalat wajib (Shalih Al-'Ushaimi).",
+    "Menuntaskan utang puasa Ramadhan lalu sebelum Ramadhan berikutnya; menundanya tanpa uzur haram.",
+    "Bertaubat dan memperbanyak istighfar: maksiat memanggil saudaranya, kebaikan juga memanggil saudaranya.",
+    "Berdoa dan bertawakal: ibadah adalah taufik dari Allah, bukan kekuatan otak dan otot.",
+    "Membuat target tertulis, misalnya khatam Al-Qur'an, sedekah harian, dan jumlah porsi buka yang dibagikan.",
+    "Menjauhi dosa sejak Sya'ban, karena dosa melemahkan jiwa untuk taat di Ramadhan.",
+    "Jangan mendahului Ramadhan dengan puasa sehari atau dua hari, kecuali yang terbiasa.",
+    "Niat yang lurus: gembira karena keutamaannya, bukan karena libur, THR, atau baju baru."
+   ],
+   "dalil": [
+    "n2106",
+    "b1970",
+    "n2357",
+    "b1950",
+    "b1914",
+    "t3451"
+   ]
+  },
+  {
+   "id": "puasa",
+   "ikon": "🍽️",
+   "judul": "Keutamaan Puasa Ramadhan",
+   "ringkas": "Rukun Islam, menghapus dosa, sebab masuk surga, doa terkabul, dan pahala berlipat tanpa batas.",
+   "poin": [
+    "Termasuk rukun Islam; puasa yang wajib hanya Ramadhan, selebihnya sunnah.",
+    "Menghapus dosa yang telah lalu bila karena iman (meyakini kewajiban dan keutamaannya) dan ihtisab (ikhlas mengharap pahala).",
+    "Sebab masuk surga: orang yang menjaga shalat wajib, puasa Ramadhan, menghalalkan yang halal dan mengharamkan yang haram dijanjikan surga (Muslim 15).",
+    "Pahalanya tanpa batas: semua amal dilipatgandakan sampai 700 kali kecuali puasa. Ibnu Rajab: puasa Ramadhan lebih berlipat lagi karena kemuliaan waktunya dan karena ia rukun Islam.",
+    "Al-Auza'i: 'Tidak ada timbangan dan takaran untuk pahala orang yang berpuasa.'",
+    "Doa orang yang berpuasa tidak ditolak; QS. Al-Baqarah: 186 diletakkan di tengah ayat-ayat puasa sebagai isyarat pentingnya doa.",
+    "Puasa yang hanya menahan lapar tidak cukup: tinggalkan dusta, ghibah, dan maksiat."
+   ],
+   "dalil": [
+    "b1891",
+    "b1901",
+    "m1151e",
+    "b1904",
+    "b1896",
+    "t3598",
+    "b1903",
+    "i1690"
+   ]
+  },
+  {
+   "id": "tarawih",
+   "ikon": "🕌",
+   "judul": "Qiyam Ramadhan (Tarawih) & Witir",
+   "ringkas": "Sunnah muakkadah; diampuni dosa yang lalu; bersama imam sampai selesai dicatat shalat semalam.",
+   "poin": [
+    "Qiyam Ramadhan adalah shalat tarawih menurut kesepakatan fuqaha (Mausu'ah Fiqhiyyah Kuwaitiyah).",
+    "Nabi shalat berjamaah beberapa malam lalu meninggalkannya karena khawatir diwajibkan; Umar mengumpulkan jamaah pada satu imam (Ubay bin Ka'b).",
+    "Jumlah rakaat: Nabi tidak lebih dari 11 rakaat di Ramadhan maupun di luarnya (Aisyah). Umar memerintahkan Ubay dan Tamim Ad-Dari mengimami 11 rakaat (Al-Muwaththa'). At-Tirmidzi menukil bahwa kebanyakan ulama (riwayat dari Umar, Ali; pendapat Ats-Tsauri, Ibnul Mubarak, Asy-Syafi'i) memilih 20 rakaat, penduduk Madinah 41 rakaat. Yang paling mengikuti sunnah: 11 rakaat dengan bacaan panjang; jumlah lain tetap dibolehkan banyak ulama karena shalat malam tidak dibatasi.",
+    "Waktu terbaik diperselisihkan: Hanafiyah dan Syafi'iyah — akhir sepertiga malam pertama atau setelah separuh malam; Hanabilah dan Imam Ahmad — awal malam setelah Isya seperti kebiasaan sejak zaman Umar. Umar berkata: 'Yang mereka tidur darinya (akhir malam) lebih utama.'",
+    "Imam hendaknya membaca sesuai kemampuan makmum; memperbanyak jamaah lebih utama daripada memanjangkan bacaan (Al-Kasani).",
+    "Wanita boleh tarawih di masjid dengan adab: pakaian syar'i, tanpa wewangian, tidak bercampur dengan laki-laki.",
+    "Witir: tiga rakaat dengan Al-A'la, Al-Kafirun, Al-Ikhlas; qunut sebelum ruku'; setelah salam 'Subhanal Malikil Quddus' tiga kali.",
+    "Tidak ada dua witir dalam satu malam: yang sudah witir bersama imam lalu bangun tahajud tidak mengulang witir.",
+    "Kultum di sela tarawih bukan sunnah, tetapi tidak bisa dikatakan bid'ah mutlak (Al-Albani) bila ada kebutuhan menyampaikan ilmu."
+   ],
+   "dalil": [
+    "b2008",
+    "b2012",
+    "b2010",
+    "b1147",
+    "t806",
+    "d1425",
+    "n1699",
+    "b1142"
+   ]
+  },
+  {
+   "id": "quran",
+   "ikon": "📖",
+   "judul": "Bulan Al-Qur'an",
+   "ringkas": "Jibril mengajarkan Al-Qur'an kepada Nabi setiap malam Ramadhan; para salaf memperbanyak khatam.",
+   "poin": [
+    "Jibril menemui Nabi setiap malam Ramadhan untuk saling membacakan Al-Qur'an.",
+    "Satu huruf dibalas sepuluh kebaikan.",
+    "Khatam: anjuran Nabi kepada Abdullah bin 'Amr sebulan, paling cepat tujuh hari; riwayat 'tidak paham yang khatam kurang dari tiga hari'. Ibnu Rajab: larangan kurang dari tiga hari berlaku sebagai kebiasaan; di waktu utama seperti Ramadhan dianjurkan memperbanyak (pendapat Ahmad, Ishaq).",
+    "Teladan salaf: Utsman khatam setiap hari; sebagian salaf khatam dalam tarawih tiap 3, 7, atau 10 malam; Asy-Syafi'i 60 kali di Ramadhan; Al-Aswad tiap 2 malam; Qatadah tiap 3 hari dan tiap malam di 10 terakhir; Az-Zuhri meliburkan majelis hadits; Sufyan Ats-Tsauri meninggalkan ibadah sunnah lain demi Al-Qur'an.",
+    "Adab: ikhlas, mengamalkan, rutin, mentadabburi, suci dari hadats, ta'awudz dan basmalah, tartil, memperindah suara (bukan dilagukan seperti nyanyian), menangis, mengeraskan suara bila aman dari riya' dan tidak mengganggu, berhenti bila mengantuk, sujud tilawah, tidak memutus bacaan tanpa keperluan.",
+    "Tidak ada doa khusus khatam Al-Qur'an yang shahih.",
+    "Target khatam: 1× sebulan = 1 juz/hari (±4 halaman tiap selesai shalat wajib); 2× = 2 juz/hari; 4× = 4 juz/hari."
+   ],
+   "dalil": [
+    "b1902",
+    "t2910",
+    "b5054",
+    "t2946"
+   ]
+  },
+  {
+   "id": "sedekah",
+   "ikon": "🤝",
+   "judul": "Kedermawanan, Sedekah & Memberi Buka",
+   "ringkas": "Nabi paling dermawan di bulan Ramadhan; memberi buka mendapat pahala seperti orang yang berpuasa.",
+   "poin": [
+    "Nabi lebih dermawan daripada angin yang berhembus, terutama di bulan Ramadhan.",
+    "Memberi buka: pahala seperti orang yang berpuasa tanpa mengurangi pahalanya. Bentuknya: mengundang makan, mengirim makanan, atau membelikan makanan.",
+    "Doa ketika diberi makan berbuka: Afthara 'indakumush sha-imun…",
+    "Sedekah walau separuh kurma; sedekah kecil dari harta halal dibesarkan Allah seperti gunung.",
+    "Sedekah kepada kerabat yang membutuhkan bernilai dua: sedekah dan silaturahmi.",
+    "Pilih harta yang baik dan dicintai, bukan sisa yang buruk (QS. Al-Baqarah 267, Ali Imran 92).",
+    "Teladan salaf: Ibnu Umar tidak berbuka kecuali bersama anak yatim dan orang miskin; Dawud Ath-Tha'i, Malik bin Dinar, Ahmad bin Hanbal memberikan makanan bukanya; Al-Hasan dan Ibnul Mubarak melayani teman-temannya yang berbuka; Bani 'Adiy tidak mau berbuka sendirian.",
+    "Sedekah jariyah (wakaf) terus mengalir setelah wafat.",
+    "Riwayat 'sedekah paling utama adalah di bulan Ramadhan' (Tirmidzi 663) dhaif; tetapi keutamaan bersedekah di Ramadhan tetap kuat dari teladan Nabi."
+   ],
+   "dalil": [
+    "b1902",
+    "t807",
+    "d3854",
+    "b1413",
+    "b1410",
+    "b1897",
+    "m1631"
+   ]
+  },
+  {
+   "id": "doa",
+   "ikon": "💬",
+   "judul": "Doa, Dzikir & Istighfar",
+   "ringkas": "Memperbanyak doa, terutama saat berbuka, di sepertiga malam terakhir, dan di akhir hari Jumat.",
+   "poin": [
+    "Doa orang yang berpuasa tidak ditolak sampai ia berbuka; doa ketika berbuka tidak ditolak.",
+    "Sepertiga malam terakhir (waktu sahur): Allah turun ke langit dunia.",
+    "Beristighfar di akhir malam (QS. Adz-Dzariyat: 18).",
+    "Sesaat di akhir hari Jumat setelah Ashar.",
+    "Doa berbuka yang shahih: Dzahabazh zhoma-u…; doa Lailatul Qadar: Allahumma innaka 'afuwwun…",
+    "Abdullah bin Mubarak tidak mau berdoa dengan doa yang tidak ia ketahui sanadnya; pilihlah doa yang shahih."
+   ],
+   "dalil": [
+    "t3598",
+    "i1753",
+    "b1145",
+    "d2357",
+    "t3513",
+    "m2720"
+   ]
+  },
+  {
+   "id": "sepuluh",
+   "ikon": "✨",
+   "judul": "Sepuluh Malam Terakhir",
+   "ringkas": "Nabi mengencangkan sarung, menghidupkan malam, membangunkan keluarga, dan beri'tikaf.",
+   "poin": [
+    "Bersungguh-sungguh melebihi malam-malam lainnya; jangan terbalik: semangat di awal, sibuk kue dan baju di akhir.",
+    "Menghidupkan malam mencakup shalat, membaca Al-Qur'an, dan dzikir (Aisyah meniadakan shalat semalam suntuk, sehingga keduanya tidak bertentangan).",
+    "Salaf mandi dan memakai wewangian pada malam-malam ini.",
+    "Membangunkan keluarga untuk shalat; Umar membangunkan keluarganya: 'Shalat, shalat.'",
+    "Tarawih di awal malam dan tahajud di akhir malam, sebagaimana kebiasaan salaf di 10 terakhir."
+   ],
+   "dalil": [
+    "b2024",
+    "m1175",
+    "b2020",
+    "b2026"
+   ]
+  },
+  {
+   "id": "lailatul-qadar",
+   "ikon": "🌌",
+   "judul": "Lailatul Qadar",
+   "ringkas": "Malam yang lebih baik dari seribu bulan; dicari di malam-malam ganjil sepuluh terakhir.",
+   "poin": [
+    "Makna: malam kemuliaan dan malam penetapan takdir setahun (QS. Ad-Dukhan: 3–6; tafsir Qatadah, Mujahid, Ikrimah).",
+    "Keutamaan (Al-'Utsaimin): diturunkannya Al-Qur'an; diagungkan dengan pertanyaan 'tahukah kamu'; lebih baik dari seribu bulan; malaikat turun membawa rahmat dan berkah; malam 'salam'; Allah menurunkan satu surat khusus tentangnya.",
+    "Waktu: di sepuluh terakhir, lebih diharapkan di malam ganjil, terutama tujuh malam terakhir. Pernah jatuh di malam 21 dan 23; Ubay bin Ka'b bersumpah malam 27. Yang kuat: berpindah-pindah setiap tahun (Abu Qilabah, Ibnu Hajar), maka hidupkan seluruh 10 malam.",
+    "Hikmah dirahasiakan: agar manusia bersungguh-sungguh di semua malam. Pengetahuannya diangkat karena dua orang bertengkar.",
+    "Tanda: pagi harinya matahari terbit putih tanpa sinar menyilaukan (Muslim 762); malamnya cerah, tidak panas tidak dingin (Ibnu Abbas, riwayat Ath-Thayalisi & Ibnu Khuzaimah, hasan menurut buku Panduan Lengkap Puasa — belum ada di sunnah.com); bulan terbit seperti separuh piring.",
+    "Amalan: shalat malam, Al-Qur'an, doa 'Allahumma innaka 'afuwwun…', sedekah, dzikir. Yang shalat tarawih setiap malam pasti mendapati qiyam di malam itu.",
+    "Tidak ada shalat khusus Lailatul Qadar; tata cara 'shalat Lailatul Qadar' 2 + 100 rakaat adalah bid'ah."
+   ],
+   "dalil": [
+    "b1901",
+    "t3550",
+    "b2017",
+    "b2021",
+    "b2015",
+    "b2018",
+    "m1168",
+    "m762a",
+    "m1170",
+    "m1166",
+    "b2023",
+    "t3513"
+   ]
+  },
+  {
+   "id": "itikaf",
+   "ikon": "🏠",
+   "judul": "I'tikaf",
+   "ringkas": "Berdiam di masjid untuk mendekatkan diri kepada Allah; sunnah, ditekankan di sepuluh terakhir.",
+   "poin": [
+    "Hikmah (Ibnul Qayyim): hati berdiam di hadapan Allah, terputus dari kesibukan dengan makhluk.",
+    "Hukum: sunnah; wajib bila dinazarkan. Nabi i'tikaf 10 hari setiap Ramadhan, dan 20 hari di tahun wafatnya.",
+    "Tempat: masjid (ijma', Al-Qurthubi); paling utama Masjidil Haram, Nabawi, Al-Aqsha. Hadits 'tidak ada i'tikaf kecuali di tiga masjid' diperselisihkan keshahihannya; atsar Aisyah menyebut 'masjid jami''.",
+    "Syarat puasa diperselisihkan: (1) disyaratkan berpuasa — atsar Aisyah 'tidak ada i'tikaf kecuali dengan puasa' (Abu Dawud 2473), pendapat Hanafiyah dan Malikiyah; (2) tidak disyaratkan — Umar i'tikaf semalam (Bukhari: bab i'tikaf tanpa puasa), pendapat Syafi'iyah dan Hanabilah, dikuatkan Ibnu Baz.",
+    "Batas minimal diperselisihkan: tidak ada batas minimal (Ibnu Baz); minimal sehari semalam (buku Panduan Lengkap Puasa Ramadhan). Yang hati-hati: tidak kurang dari semalam.",
+    "Waktu masuk diperselisihkan: jumhur — sebelum terbenam matahari malam ke-21; hadits Aisyah — Nabi masuk tempat i'tikaf setelah shalat Subuh (dimaknai sebagian ulama sebagai masuk ke tenda khusus). Keluar setelah terbenam matahari malam Id.",
+    "Syarat: Islam, berakal, tamyiz, niat, di masjid, suci dari junub/haid/nifas; wanita dengan izin suami/wali dan aman dari fitnah. Wanita istihadhah boleh i'tikaf.",
+    "Sunnah: memperbanyak shalat, Al-Qur'an, dzikir, ilmu; meninggalkan ucapan sia-sia; menetapi satu tempat.",
+    "Boleh: keluar untuk keperluan yang harus, makan-minum-tidur di masjid dengan menjaga kebersihan, bicara mubah, menyisir dan berwangi, mengantar keluarga sampai pintu masjid.",
+    "Makruh: jual beli, ucapan dosa, diam total yang diyakini ibadah. Pembatal: keluar tanpa keperluan, jima', hilang akal, haid/nifas, murtad, memutus niat.",
+    "Nabi pernah membatalkan i'tikaf lalu menggantinya di bulan Syawal."
+   ],
+   "dalil": [
+    "b2026",
+    "b2044",
+    "b2033",
+    "b2029",
+    "b2035",
+    "b2037",
+    "b2042",
+    "d2473"
+   ]
+  },
+  {
+   "id": "umrah",
+   "ikon": "🕋",
+   "judul": "Umrah di Bulan Ramadhan",
+   "ringkas": "Umrah di bulan Ramadhan pahalanya senilai haji.",
+   "poin": [
+    "Keutamaan ini tidak menggugurkan kewajiban haji bagi yang mampu.",
+    "Dalam satu riwayat: 'senilai haji bersamaku' (Kiat Menghidupkan Bulan Ramadan)."
+   ],
+   "dalil": [
+    "b1782"
+   ]
+  },
+  {
+   "id": "zakat-id",
+   "ikon": "🎉",
+   "judul": "Zakat Fitri & Idul Fitri",
+   "ringkas": "Zakat fitri sebelum shalat Id; sunnah-sunnah hari raya.",
+   "poin": [
+    "Zakat fitri: satu sha' makanan pokok (±2,5 kg; hasil penimbangan Abu Yusuf Sabiq 1426 H: ±2,33 kg beras), sebelum shalat Id, boleh 1–2 hari sebelumnya, untuk orang miskin.",
+    "Sunnah sebelum shalat Idul Fitri: mandi (atsar Ibnu Umar; hadits marfu' tentangnya tidak shahih), berpakaian terbaik, makan beberapa butir kurma ganjil, berjalan kaki bila mampu, menempuh jalan berbeda saat pulang.",
+    "Takbir dikeraskan sejak keluar rumah sampai shalat dimulai, tidak dikomando bersama satu suara (Al-Albani). Lafaz takbir dari para sahabat, misalnya Ibnu Mas'ud: Allahu akbar, Allahu akbar, la ilaha illallah, wallahu akbar, Allahu akbar wa lillahil hamd.",
+    "Shalat Id dua rakaat, tanpa adzan dan iqamah, tanpa shalat sunnah sebelum dan sesudahnya di lapangan.",
+    "Ucapan selamat: 'Taqabbalallahu minna wa minkum' — shahih sebagai atsar para sahabat (Jubair bin Nufair, sanad hasan menurut Ibnu Hajar), bukan hadits Nabi.",
+    "Hari raya dalam Islam hanya dua: Idul Fitri dan Idul Adha."
+   ],
+   "dalil": [
+    "b1503",
+    "b1510",
+    "b1511",
+    "d1609",
+    "b953",
+    "t542",
+    "b986",
+    "t530",
+    "d1134"
+   ]
+  },
+  {
+   "id": "salaf",
+   "ikon": "📜",
+   "judul": "Teladan Salaf di Bulan Ramadhan",
+   "ringkas": "Kisah para sahabat dan ulama salaf dalam menghidupkan Ramadhan.",
+   "poin": [
+    "Abu Hurairah dan para sahabat duduk di masjid ketika berpuasa: 'Mari membersihkan puasa kita.'",
+    "Jabir bin Abdillah: 'Jika engkau berpuasa, hendaklah pendengaran, penglihatan, dan lisanmu ikut berpuasa dari dusta dan dosa.'",
+    "Para sahabat paling cepat berbuka dan paling lambat sahur ('Amr bin Maimun; sanad shahih menurut Ibnu Hajar).",
+    "As-Saib bin Yazid: imam di zaman Umar membaca ratusan ayat, makmum bersandar pada tongkat, selesai menjelang Subuh.",
+    "Umar membangunkan keluarganya di tengah malam: 'Shalat, shalat', lalu membaca QS. Thaha: 132.",
+    "Ibnu Mas'ud shalat malam membaca tartil hingga menjelang Subuh, lalu witir.",
+    "Ibnu Umar tersungkur menangis ketika membaca Al-Muthaffifin ayat 6; Sufyan Ats-Tsauri menangis pada 'Iyyaka na'budu'; Fudhail mengulang-ulang QS. Muhammad: 31.",
+    "Para sahabat melatih anak berpuasa dengan mainan dari wol sampai waktu berbuka.",
+    "Menyembunyikan amal: Ayyub As-Sikhtiyani berpura-pura flu menutupi tangis; Dawud bin Abi Hind berpuasa 40 tahun tanpa diketahui keluarganya.",
+    "Bisyr Al-Hafi ditanya tentang kaum yang hanya bersungguh-sungguh di Ramadhan: 'Seburuk-buruk kaum adalah yang hanya mengenal Allah di bulan Ramadhan.' (Latha'if Al-Ma'arif)"
+   ],
+   "dalil": [
+    "b1960",
+    "b1957"
+   ]
+  },
+  {
+   "id": "bidah",
+   "ikon": "⚠️",
+   "judul": "Kesalahan & Bid'ah di Bulan Ramadhan",
+   "ringkas": "Amalan yang tidak ada contohnya, menurut ulama rujukan proyek.",
+   "poin": [
+    "Melafazhkan niat puasa bersama-sama setelah tarawih ('Nawaitu shauma ghadin…'): tidak ada asalnya; niat tempatnya di hati (Ibnu Abil 'Izz Al-Hanafi: tidak ada imam empat yang mensyaratkan pelafazhan).",
+    "Waktu imsak beberapa menit sebelum Subuh sebagai batas makan: menyelisihi sunnah mengakhirkan sahur (Ibnu Hajar menyebutnya bid'ah munkar di zamannya). Batas makan adalah adzan Subuh.",
+    "Membangunkan sahur dengan kentongan atau pengeras suara yang mengganggu.",
+    "Peringatan Nuzulul Qur'an 17 Ramadhan: tidak ada dalil penetapan tanggal maupun perayaannya.",
+    "Komando bacaan bersama di antara rakaat tarawih (misalnya 'Ash-shalatu sunnatat tarawih rahimakumullah').",
+    "Tadarus bersama dengan pengeras suara yang mengganggu dan bercampur laki-laki dan perempuan.",
+    "Mengkhususkan ziarah kubur menjelang/sesudah Ramadhan sebagai waktu istimewa.",
+    "Shalat khusus Lailatul Qadar (2 rakaat + 100 rakaat).",
+    "Doa berbuka 'Allahumma laka shumtu…' (dhaif) dan tambahan 'wa bika amantu' (tidak ada asalnya).",
+    "Berlebihan menyiapkan hidangan berbuka sampai meninggalkan Maghrib berjamaah; menghabiskan malam Ramadhan di jalanan dan tempat hiburan.",
+    "Semangat di awal Ramadhan lalu mengendur di sepuluh terakhir karena sibuk kue, baju, dan mudik."
+   ],
+   "dalil": [
+    "b1957",
+    "b1918"
+   ]
+  },
+  {
+   "id": "pelajaran",
+   "ikon": "🎓",
+   "judul": "Pelajaran dari Ramadhan",
+   "ringkas": "Sekolah keimanan dan bengkel akhlak.",
+   "poin": [
+    "Ikhlas: tiga orang pertama yang dilempar ke neraka adalah yang beramal agar dipuji.",
+    "Mutaba'ah: mengikuti sunnah, seperti mengakhirkan sahur dan menyegerakan berbuka.",
+    "Takwa dan muraqabah: tidak berbuka walau tidak ada yang melihat.",
+    "Persatuan: puasa dan hari raya bersama kaum muslimin.",
+    "Kembali kepada Al-Qur'an.",
+    "Kasih sayang kepada sesama: memberi buka dan bersedekah.",
+    "Akhlak yang baik: menahan lisan, mata, telinga, dan kaki dari maksiat.",
+    "Pendidikan anak: melatih anak berpuasa.",
+    "Melawan hawa nafsu.",
+    "Konsisten dalam ketaatan setelah Ramadhan."
+   ],
+   "dalil": [
+    "m1905a",
+    "t697",
+    "b1960",
+    "b1987"
+   ]
+  },
+  {
+   "id": "setelah",
+   "ikon": "🌱",
+   "judul": "Setelah Ramadhan Berakhir",
+   "ringkas": "Tanda amal diterima, istiqamah, dan puasa enam hari Syawal.",
+   "poin": [
+    "Tanda diterima (Abdurrazzaq Al-Badr): keadaan lebih baik daripada sebelum Ramadhan; ibadah penuh harap; istiqamah menjaga kewajiban dan shalat berjamaah; mencintai dan mendakwahkan kebaikan; membenci kemungkaran.",
+    "Tanda kerugian: kembali seperti sebelum Ramadhan atau lebih buruk, malas, menyia-nyiakan kewajiban.",
+    "Rabb di bulan Ramadhan adalah Rabb di semua bulan; sembahlah Rabbmu sampai datang ajal (QS. Al-Hijr: 99).",
+    "Setiap orang mati di atas kebiasaannya dan dibangkitkan di atasnya (Ibnu Katsir tentang QS. Ali Imran: 102).",
+    "Lanjutkan: shalat malam, puasa sunnah (enam hari Syawal, Senin-Kamis, ayyamul bidh), sedekah, Al-Qur'an, doa.",
+    "Amal yang paling dicintai Allah adalah yang kontinu walau sedikit.",
+    "Doa istiqamah: QS. Yusuf: 101 (Fathiras samawati wal ardh…) dan doa 'Allahumma ashlih li dini…'."
+   ],
+   "dalil": [
+    "m1164a",
+    "b6464",
+    "b1987",
+    "m2720"
+   ]
+  }
+ ],
+ "agenda": [
+  {
+   "waktu": "Sahur",
+   "ikon": "🌌",
+   "amalan": [
+    {
+     "id": "bangun",
+     "teks": "Bangun, berdzikir, berwudhu, dan shalat: lepas tiga ikatan setan",
+     "dalil": "b1142"
+    },
+    {
+     "id": "tahajud",
+     "teks": "Tahajud walau 2–4 rakaat; witir bila belum witir bersama imam",
+     "dalil": "b1147"
+    },
+    {
+     "id": "doa-sahur",
+     "teks": "Berdoa di sepertiga malam terakhir",
+     "dalil": "b1145"
+    },
+    {
+     "id": "sahur",
+     "teks": "Makan sahur (berkah), sebaiknya dengan kurma, diakhirkan mendekati Subuh",
+     "dalil": "b1923"
+    },
+    {
+     "id": "istighfar",
+     "teks": "Istighfar dan membaca Al-Qur'an sambil menunggu adzan",
+     "dalil": null
+    }
+   ]
+  },
+  {
+   "waktu": "Subuh",
+   "ikon": "🌅",
+   "amalan": [
+    {
+     "id": "adzan",
+     "teks": "Menjawab adzan, shalawat, doa wasilah, lalu berdoa",
+     "dalil": null
+    },
+    {
+     "id": "fajar",
+     "teks": "Dua rakaat sunnah fajar",
+     "dalil": null
+    },
+    {
+     "id": "subuh-jamaah",
+     "teks": "Subuh berjamaah di masjid (laki-laki); wanita di rumah",
+     "dalil": null
+    },
+    {
+     "id": "dzikir-pagi",
+     "teks": "Dzikir pagi dan tilawah sampai matahari meninggi",
+     "dalil": null
+    }
+   ]
+  },
+  {
+   "waktu": "Pagi–Siang",
+   "ikon": "☀️",
+   "amalan": [
+    {
+     "id": "jaga-lisan",
+     "teks": "Menjaga lisan dan anggota badan dari dusta, ghibah, namimah, pandangan haram",
+     "dalil": "b1903"
+    },
+    {
+     "id": "dhuha",
+     "teks": "Shalat dhuha minimal dua rakaat",
+     "dalil": "b1981"
+    },
+    {
+     "id": "kerja",
+     "teks": "Tetap bekerja dan beraktivitas seperti biasa",
+     "dalil": null
+    },
+    {
+     "id": "sedekah",
+     "teks": "Sedekah hari ini",
+     "dalil": "b1902"
+    },
+    {
+     "id": "tilawah-siang",
+     "teks": "Tilawah di waktu senggang (antrian, istirahat kerja)",
+     "dalil": "t2910"
+    },
+    {
+     "id": "qailulah",
+     "teks": "Tidur siang sejenak (qailulah) bila mampu",
+     "dalil": null
+    },
+    {
+     "id": "rawatib-zhuhur",
+     "teks": "Rawatib Zhuhur 4 rakaat sebelum dan 2 sesudah",
+     "dalil": null
+    }
+   ]
+  },
+  {
+   "waktu": "Ashar–Menjelang Berbuka",
+   "ikon": "🌇",
+   "amalan": [
+    {
+     "id": "qabliyah-ashar",
+     "teks": "Qabliyah Ashar 2 atau 4 rakaat (tidak ada shalat sunnah setelah Ashar)",
+     "dalil": null
+    },
+    {
+     "id": "beri-buka",
+     "teks": "Menyiapkan atau membagikan makanan berbuka untuk orang lain",
+     "dalil": "t807"
+    },
+    {
+     "id": "majelis",
+     "teks": "Menghadiri majelis ilmu menjelang berbuka",
+     "dalil": null
+    },
+    {
+     "id": "doa-buka",
+     "teks": "Menyibukkan diri dengan doa menjelang berbuka",
+     "dalil": "t3598"
+    }
+   ]
+  },
+  {
+   "waktu": "Maghrib",
+   "ikon": "🌆",
+   "amalan": [
+    {
+     "id": "segerakan",
+     "teks": "Menyegerakan berbuka dengan ruthab/kurma/air, membaca doa berbuka",
+     "dalil": "d2357"
+    },
+    {
+     "id": "maghrib-jamaah",
+     "teks": "Maghrib berjamaah dan ba'diyah Maghrib",
+     "dalil": null
+    },
+    {
+     "id": "dzikir-petang",
+     "teks": "Dzikir petang",
+     "dalil": null
+    },
+    {
+     "id": "makan-keluarga",
+     "teks": "Makan bersama keluarga, bersyukur, tidak mencela makanan",
+     "dalil": null
+    }
+   ]
+  },
+  {
+   "waktu": "Isya & Tarawih",
+   "ikon": "🕌",
+   "amalan": [
+    {
+     "id": "isya-jamaah",
+     "teks": "Isya berjamaah dan ba'diyah Isya",
+     "dalil": null
+    },
+    {
+     "id": "tarawih",
+     "teks": "Tarawih bersama imam sampai selesai",
+     "dalil": "t806"
+    },
+    {
+     "id": "witir-dzikir",
+     "teks": "Dzikir setelah witir: Subhanal Malikil Quddus 3×",
+     "dalil": "n1699"
+    }
+   ]
+  },
+  {
+   "waktu": "Menjelang Tidur",
+   "ikon": "🛏️",
+   "amalan": [
+    {
+     "id": "tadarus",
+     "teks": "Tadarus Al-Qur'an (target juz hari ini)",
+     "dalil": "b1902"
+    },
+    {
+     "id": "tidur-awal",
+     "teks": "Tidur lebih awal dengan adab tidur: wudhu, doa, ayat kursi, tiga Qul",
+     "dalil": null
+    }
+   ]
+  }
+ ],
+ "target": [
+  {
+   "id": "khatam",
+   "label": "Target khatam Al-Qur'an",
+   "satuan": "kali",
+   "bawaan": 1
+  },
+  {
+   "id": "sedekah",
+   "label": "Sedekah per hari",
+   "satuan": "rupiah",
+   "bawaan": 10000
+  },
+  {
+   "id": "buka",
+   "label": "Porsi buka yang dibagikan sebulan",
+   "satuan": "porsi",
+   "bawaan": 10
+  }
+ ]
+}

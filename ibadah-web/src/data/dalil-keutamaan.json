@@ -1,0 +1,40 @@
+{
+  "judul": "Dalil dan Keutamaan Dzikir Pagi dan Petang",
+  "catatan": "Setiap dalil punya rujukan dan penilaian. Penilaian mengikuti sumber yang dicantumkan.",
+  "dalil": [
+    {
+      "id": "ahzab-41-42",
+      "judul": "Perintah berdzikir sebanyak-banyaknya, pagi dan petang",
+      "arab": "يَا أَيُّهَا الَّذِينَ آمَنُوا اذْكُرُوا اللَّهَ ذِكْرًا كَثِيرًا ۝ وَسَبِّحُوهُ بُكْرَةً وَأَصِيلًا",
+      "latin": "Yaa ayyuhal ladziina aamanudzkurullaaha dzikran katsiiraa. Wa sabbihuuhu bukratan wa ashiilaa.",
+      "arti": "Wahai orang-orang yang beriman, berdzikirlah kepada Allah dengan dzikir yang banyak, dan bertasbihlah kepada-Nya di waktu pagi dan petang. (QS. Al-Ahzab: 41-42)",
+      "keutamaan": "Allah memerintahkan orang beriman untuk memperbanyak dzikir dan bertasbih di waktu pagi dan petang. Dzikir pagi dan petang adalah bagian dari perintah ini.",
+      "rujukan": [
+        { "sumber": "QS. Al-Ahzab: 41-42", "derajat": "Ayat Al-Qur'an", "cek": "Almanhaj" }
+      ]
+    },
+    {
+      "id": "thaha-130",
+      "judul": "Bertasbih sebelum terbit dan terbenam matahari",
+      "arab": "فَاصْبِرْ عَلَىٰ مَا يَقُولُونَ وَسَبِّحْ بِحَمْدِ رَبِّكَ قَبْلَ طُلُوعِ الشَّمْسِ وَقَبْلَ غُرُوبِهَا",
+      "latin": "Fashbir 'alaa maa yaquuluun, wa sabbih bihamdi rabbika qabla thuluu'isy syamsi wa qabla ghuruubihaa.",
+      "arti": "Maka bersabarlah atas apa yang mereka katakan, dan bertasbihlah dengan memuji Rabb-mu sebelum terbit matahari dan sebelum terbenamnya. (QS. Thaha: 130)",
+      "keutamaan": "Tasbih di waktu pagi dan petang disebut dalam ayat ini sebagai bagian dari ibadah yang dianjurkan.",
+      "rujukan": [
+        { "sumber": "QS. Thaha: 130", "derajat": "Ayat Al-Qur'an", "cek": "Rumaysho (Buletin MPD Edisi 42)" }
+      ]
+    },
+    {
+      "id": "abu-dawud-3667",
+      "judul": "Keutamaan duduk berdzikir antara Subuh dan terbit, serta antara Ashar dan terbenam",
+      "arab": "",
+      "latin": "",
+      "arti": "Hadits dari Anas bin Malik tentang keutamaan duduk berdzikir kepada Allah dari Subuh sampai terbit matahari, dan dari Ashar sampai terbenam matahari.",
+      "keutamaan": "Duduk berdzikir di waktu itu termasuk amalan yang sangat dianjurkan. Hadits ini dijadikan pembuka dalam riset dzikir.",
+      "rujukan": [
+        { "sumber": "HR. Abu Dawud no. 3667", "derajat": "Hasan (menurut Almanhaj)", "cek": "Almanhaj" }
+      ],
+      "catatan": "Teks Arab hadits ini belum dimasukkan. Perlu diambil dari kitab hadits sebelum rilis."
+    }
+  ]
+}

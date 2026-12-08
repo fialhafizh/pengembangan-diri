@@ -1,0 +1,237 @@
+{
+  "versi": 1,
+  "fase": [
+    {
+      "id": "menstruasi",
+      "nama": "Menstruasi",
+      "warna": "#F2577E",
+      "ringkas": "Lapisan rahim luruh. Estrogen dan progesteron sedang rendah.",
+      "tubuh": "Kram muncul karena prostaglandin membuat rahim berkontraksi. Darah paling deras biasanya di dua hari pertama. Energi bisa lebih rendah.",
+      "tips": [
+        "Kompres hangat di perut bawah",
+        "Gerak ringan: jalan, yoga, peregangan",
+        "Ganti produk haid sesuai anjuran",
+        "Makanan kaya zat besi bila haid deras"
+      ]
+    },
+    {
+      "id": "folikular",
+      "nama": "Folikular",
+      "warna": "#8E7CF0",
+      "ringkas": "Estrogen naik, folikel tumbuh, lapisan rahim menebal kembali.",
+      "tubuh": "Banyak wanita merasa energi dan suasana hati membaik setelah haid selesai. Panjang fase ini paling bervariasi, sehingga menentukan kapan ovulasi terjadi.",
+      "tips": [
+        "Waktu yang baik untuk memulai kebiasaan baru",
+        "Perhatikan perubahan lendir serviks menjelang ovulasi"
+      ]
+    },
+    {
+      "id": "ovulasi",
+      "nama": "Ovulasi",
+      "warna": "#2BB3A3",
+      "ringkas": "Lonjakan LH memicu pelepasan sel telur. Masa subur sekitar 6 hari berakhir di hari ini.",
+      "tubuh": "Lendir serviks bening, licin, dan elastis. Sebagian wanita merasakan nyeri ringan di satu sisi perut. Suhu basal naik setelah ovulasi.",
+      "tips": [
+        "Perkiraan masa subur bukan alat kontrasepsi",
+        "Catat lendir serviks dan hasil tes ovulasi bila ada"
+      ]
+    },
+    {
+      "id": "luteal",
+      "nama": "Luteal",
+      "warna": "#F0A23B",
+      "ringkas": "Progesteron naik dari korpus luteum. Menjelang haid, kedua hormon turun.",
+      "tubuh": "Gejala PMS seperti kembung, payudara nyeri, jerawat, ngidam, mudah marah, atau sulit tidur paling sering muncul di minggu terakhir fase ini.",
+      "tips": [
+        "Tidur cukup dan kamar yang sejuk",
+        "Makan porsi kecil tapi sering",
+        "Olahraga teratur membantu gejala PMS",
+        "Catat suasana hati untuk melihat pola"
+      ]
+    }
+  ],
+  "keDokter": [
+    {
+      "id": "siklusPendek",
+      "teks": "Siklus lebih pendek dari 24 hari (dewasa) secara berulang",
+      "segera": false
+    },
+    {
+      "id": "siklusPanjang",
+      "teks": "Siklus lebih panjang dari 38 hari (dewasa) atau 45 hari (remaja) secara berulang",
+      "segera": false
+    },
+    {
+      "id": "tidakHaid",
+      "teks": "Tidak haid 3 kali berturut-turut (tes kehamilan negatif), atau remaja belum haid di usia 15",
+      "segera": false
+    },
+    {
+      "id": "haidLama",
+      "teks": "Haid lebih dari 7–8 hari",
+      "segera": false
+    },
+    {
+      "id": "haidBerat",
+      "teks": "Ganti pembalut tiap 1–2 jam, gumpalan lebih dari 2,5 cm, tembus ke pakaian, sering lelah atau sesak. Tanyakan juga pemeriksaan ferritin (cadangan zat besi), bukan hanya Hb",
+      "segera": false
+    },
+    {
+      "id": "perdarahanLuar",
+      "teks": "Perdarahan di antara dua haid, setelah berhubungan, atau setelah menopause",
+      "segera": false
+    },
+    {
+      "id": "nyeriBerat",
+      "teks": "Nyeri haid yang berat, makin parah, atau tidak mempan obat",
+      "segera": true
+    },
+    {
+      "id": "nyeriLain",
+      "teks": "Nyeri saat berhubungan, buang air kecil, atau buang air besar",
+      "segera": false
+    },
+    {
+      "id": "tidakTeratur",
+      "teks": "Siklus jadi tidak teratur disertai berat naik, rambut wajah berlebih, kulit berminyak, atau lelah",
+      "segera": false
+    },
+    {
+      "id": "keputihan",
+      "teks": "Keputihan berubah warna, bau, atau tekstur, disertai gatal atau nyeri",
+      "segera": false
+    },
+    {
+      "id": "pmdd",
+      "teks": "Suasana hati sangat terganggu setiap menjelang haid sampai mengganggu kegiatan",
+      "segera": false
+    },
+    {
+      "id": "tss",
+      "teks": "Memakai tampon atau cawan lalu demam tinggi, ruam, muntah, pusing: lepas produk dan segera ke IGD",
+      "segera": true
+    },
+    {
+      "id": "menyakitiDiri",
+      "teks": "Muncul pikiran menyakiti diri: hubungi 112 atau datang ke IGD sekarang, dan beri tahu orang terdekat",
+      "segera": true
+    }
+  ],
+  "fikih": {
+    "catatan": "Teks Al-Qur'an dan terjemahan dari Kementerian Agama RI (equran.id). Teks hadits dari sunnah.com, dibuka 18 Okt 2026; terjemahan disusun sendiri. Hanya matan yang ditampilkan. Dalil tambahan diverifikasi di sunnah.com 19 Okt 2026; pembahasan lengkap ada di bab Thaharah › Haid, Nifas & Istihadhah dan menu Hadits Lemah.",
+    "dalil": [
+      {
+        "id": "baqarah-222",
+        "judul": "Larangan berhubungan intim saat haid",
+        "arab": "وَيَسْـَٔلُوْنَكَ عَنِ الْمَحِيْضِ ۗ  قُلْ هُوَ اَذًىۙ فَاعْتَزِلُوا النِّسَاۤءَ فِى الْمَحِيْضِۙ وَلَا تَقْرَبُوْهُنَّ حَتّٰى يَطْهُرْنَ ۚ فَاِذَا تَطَهَّرْنَ فَأْتُوْهُنَّ مِنْ حَيْثُ اَمَرَكُمُ اللّٰهُ ۗ اِنَّ اللّٰهَ يُحِبُّ التَّوَّابِيْنَ وَيُحِبُّ الْمُتَطَهِّرِيْنَ",
+        "arti": "Mereka bertanya kepadamu (Nabi Muhammad) tentang haid. Katakanlah, “Itu adalah suatu kotoran.” Maka, jauhilah para istri (dari melakukan hubungan intim) pada waktu haid dan jangan kamu dekati mereka (untuk melakukan hubungan intim) hingga mereka suci (habis masa haid). Apabila mereka benar-benar suci (setelah mandi wajib), campurilah mereka sesuai dengan (ketentuan) yang diperintahkan Allah kepadamu. Sesungguhnya Allah menyukai orang-orang yang bertobat dan menyukai orang-orang yang menyucikan diri.",
+        "rujukan": "QS Al-Baqarah: 222 (terjemahan Kemenag RI)"
+      },
+      {
+        "id": "muslim-335c",
+        "judul": "Qadha puasa, bukan shalat",
+        "arab": "كَانَ يُصِيبُنَا ذَلِكَ فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ",
+        "arti": "Aisyah radhiyallahu 'anha berkata: \"Kami mengalaminya (haid), lalu kami diperintahkan mengqadha puasa dan tidak diperintahkan mengqadha shalat.\"",
+        "rujukan": "Shahih Muslim 335c, Kitab Haid, bab 15. Shahih.",
+        "sumber_cek": "https://sunnah.com/muslim:335c"
+      },
+      {
+        "id": "bukhari-321",
+        "judul": "Wanita haid tidak mengqadha shalat",
+        "arab": "كُنَّا نَحِيضُ مَعَ النَّبِيِّ صلى الله عليه وسلم فَلاَ يَأْمُرُنَا بِهِ",
+        "arti": "Aisyah radhiyallahu 'anha berkata: \"Dahulu kami haid bersama Nabi ﷺ, dan beliau tidak memerintahkan kami (mengqadha shalat).\"",
+        "rujukan": "Shahih Al-Bukhari 321, Kitab Haid, bab 20. Shahih.",
+        "sumber_cek": "https://sunnah.com/bukhari:321"
+      },
+      {
+        "id": "muslim-302",
+        "judul": "Bergaul dengan istri yang haid: semua boleh kecuali jima'",
+        "arab": "اصْنَعُوا كُلَّ شَىْءٍ إِلاَّ النِّكَاحَ",
+        "arti": "(Orang Yahudi tidak mau makan bersama istri yang haid. Lalu turun QS Al-Baqarah 222, dan beliau bersabda:) Lakukanlah segala sesuatu kecuali jima'.",
+        "rujukan": "Shahih Muslim 302. Shahih."
+      },
+      {
+        "id": "abudawud-311",
+        "judul": "Masa nifas umumnya empat puluh hari",
+        "arab": "كَانَتِ النُّفَسَاءُ عَلَى عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم تَقْعُدُ بَعْدَ نِفَاسِهَا أَرْبَعِينَ يَوْمًا أَوْ أَرْبَعِينَ لَيْلَةً",
+        "arti": "Wanita yang nifas di masa Rasulullah ﷺ berdiam (tidak shalat) setelah melahirkan selama empat puluh hari atau empat puluh malam. (Jika suci sebelum 40 hari, ia mandi dan shalat.)",
+        "rujukan": "Sunan Abi Dawud 311. Hasan Shahih (Al-Albani)."
+      },
+      {
+        "id": "bukhari-306",
+        "judul": "Istihadhah: darah penyakit, bukan haid",
+        "arab": "إِنَّمَا ذَلِكِ عِرْقٌ وَلَيْسَ بِالْحَيْضَةِ، فَإِذَا أَقْبَلَتِ الْحَيْضَةُ فَاتْرُكِي الصَّلاَةَ، فَإِذَا ذَهَبَ قَدْرُهَا فَاغْسِلِي عَنْكِ الدَّمَ وَصَلِّي",
+        "arti": "(Fathimah binti Abi Hubaisy mengeluhkan darah yang terus keluar. Beliau bersabda:) Itu hanyalah darah dari urat, bukan haid. Apabila datang masa haidmu, tinggalkan shalat; apabila telah lewat masanya, bersihkan darah darimu (mandilah) lalu shalatlah.",
+        "rujukan": "Shahih Al-Bukhari 306; Muslim 333. Shahih."
+      },
+      {
+        "id": "bukhari-228",
+        "judul": "Wanita istihadhah berwudhu setiap akan shalat",
+        "arab": "لاَ، إِنَّمَا ذَلِكِ عِرْقٌ، وَلَيْسَ بِحَيْضٍ، فَإِذَا أَقْبَلَتْ حَيْضَتُكِ فَدَعِي الصَّلاَةَ، وَإِذَا أَدْبَرَتْ فَاغْسِلِي عَنْكِ الدَّمَ ثُمَّ صَلِّي . قَالَ وَقَالَ أَبِي ثُمَّ تَوَضَّئِي لِكُلِّ صَلاَةٍ، حَتَّى يَجِيءَ ذَلِكَ الْوَقْتُ",
+        "arti": "(Apakah aku tinggalkan shalat?) Tidak, itu hanyalah darah urat, bukan haid. Apabila datang haidmu, tinggalkan shalat; apabila telah berlalu, bersihkan darahmu lalu shalatlah. ('Urwah menambahkan:) Kemudian berwudhulah setiap kali akan shalat sampai datang waktu (haid) itu lagi.",
+        "rujukan": "Shahih Al-Bukhari 228. Shahih."
+      },
+      {
+        "id": "bukhari-326",
+        "judul": "Cairan kekuningan & keruh setelah suci bukan haid",
+        "arab": "كُنَّا لاَ نَعُدُّ الْكُدْرَةَ وَالصُّفْرَةَ شَيْئًا",
+        "arti": "Kami (para shahabiyah) tidak menganggap cairan keruh dan kekuningan sebagai apa-apa (bukan haid) — dalam riwayat lain: setelah suci.",
+        "rujukan": "Shahih Al-Bukhari 326 (Ummu 'Athiyyah). Shahih."
+      },
+      {
+        "id": "bukhari-305",
+        "judul": "Haid saat haji/umrah: lakukan semua manasik kecuali thawaf",
+        "arab": "فَإِنَّ ذَلِكَ شَىْءٌ كَتَبَهُ اللَّهُ عَلَى بَنَاتِ آدَمَ، فَافْعَلِي مَا يَفْعَلُ الْحَاجُّ، غَيْرَ أَنْ لاَ تَطُوفِي بِالْبَيْتِ حَتَّى تَطْهُرِي",
+        "arti": "Itu adalah sesuatu yang Allah tetapkan atas putri-putri Adam. Lakukanlah apa yang dilakukan orang berhaji, hanya saja jangan thawaf di Baitullah sampai engkau suci.",
+        "rujukan": "Shahih Al-Bukhari 305 ('Aisyah). Shahih."
+      },
+      {
+        "id": "bukhari-324",
+        "judul": "Wanita haid tetap menghadiri Id, menjauhi tempat shalat",
+        "arab": "يَخْرُجُ الْعَوَاتِقُ وَذَوَاتُ الْخُدُورِ، أَوِ الْعَوَاتِقُ ذَوَاتُ الْخُدُورِ وَالْحُيَّضُ، وَلْيَشْهَدْنَ الْخَيْرَ وَدَعْوَةَ الْمُؤْمِنِينَ، وَيَعْتَزِلُ الْحُيَّضُ الْمُصَلَّى",
+        "arti": "Gadis-gadis, wanita pingitan, dan wanita haid keluar (ke tempat shalat Id) untuk menyaksikan kebaikan dan doa kaum mukminin, sedangkan wanita haid menjauhi tempat shalat.",
+        "rujukan": "Shahih Al-Bukhari 324 (Ummu 'Athiyyah). Shahih."
+      },
+      {
+        "id": "muslim-298",
+        "judul": "Wanita haid boleh mengambil sesuatu dari masjid",
+        "arab": "نَاوِلِينِي الْخُمْرَةَ مِنَ الْمَسْجِدِ ‏\"‏ ‏.‏ قَالَتْ فَقُلْتُ إِنِّي حَائِضٌ ‏.‏ فَقَالَ ‏\"‏ إِنَّ حَيْضَتَكِ لَيْسَتْ فِي يَدِكِ",
+        "arti": "“Ambilkan untukku sajadah kecil dari masjid.” Aku berkata: “Aku sedang haid.” Beliau bersabda: “Sesungguhnya haidmu tidak berada di tanganmu.”",
+        "rujukan": "Shahih Muslim 298 ('Aisyah). Shahih."
+      },
+      {
+        "id": "bukhari-297",
+        "judul": "Nabi ﷺ membaca Al-Qur'an di pangkuan istri yang haid",
+        "arab": "كَانَ يَتَّكِئُ فِي حَجْرِي وَأَنَا حَائِضٌ، ثُمَّ يَقْرَأُ الْقُرْآنَ",
+        "arti": "Beliau bersandar di pangkuanku ketika aku sedang haid, lalu membaca Al-Qur'an.",
+        "rujukan": "Shahih Al-Bukhari 297 ('Aisyah). Shahih."
+      },
+      {
+        "id": "bukhari-314",
+        "judul": "Tata cara mandi haid: membersihkan bekas darah dengan wewangian",
+        "arab": "خُذِي فِرْصَةً مِنْ مِسْكٍ فَتَطَهَّرِي بِهَا",
+        "arti": "Ambillah sepotong kain/kapas yang diberi minyak kesturi, lalu bersucilah dengannya — ('Aisyah menjelaskan:) usapkan pada bekas darah.",
+        "rujukan": "Shahih Al-Bukhari 314 ('Aisyah). Shahih."
+      },
+      {
+        "id": "abudawud-264",
+        "judul": "Kafarat bagi suami yang menggauli istri saat haid (diperselisihkan)",
+        "arab": "يَتَصَدَّقُ بِدِينَارٍ أَوْ نِصْفِ دِينَارٍ",
+        "arti": "Ia bersedekah satu dinar atau setengah dinar.",
+        "rujukan": "Sunan Abi Dawud 264 (Ibnu 'Abbas). Dishahihkan Al-Albani; sebagian ulama menilainya mauquf (ucapan Ibnu 'Abbas), sehingga kafarat ini diperselisihkan — yang disepakati: wajib bertaubat."
+      }
+    ],
+    "poin": [
+      "Haid mencegah shalat, puasa, thawaf, dan jima'. Puasa diqadha, shalat tidak (Muslim 335, Bukhari 321).",
+      "Selain jima', suami boleh bermesraan dengan istri yang haid (Muslim 302).",
+      "Nifas umumnya paling lama 40 hari; bila suci lebih cepat, mandi lalu shalat (Abu Dawud 311).",
+      "Istihadhah (darah penyakit di luar kebiasaan haid): tetap shalat dan puasa, berwudhu setiap waktu shalat (Bukhari 306, 228).",
+      "Cairan keruh/kekuningan setelah suci tidak dianggap haid (Bukhari 326). Tanda suci: cairan putih (al-qashshah al-baidha') atau kering.",
+      "Saat haji/umrah: semua manasik boleh kecuali thawaf (Bukhari 305). Shalat Id: tetap hadir, menjauhi tempat shalat (Bukhari 324).",
+      "Khilaf membaca Al-Qur'an saat haid: jumhur melarang, sebagian ulama membolehkan karena hadits larangannya lemah (Tirmidzi 131). Paling hati-hati: dari hafalan/layar tanpa menyentuh mushaf.",
+      "Khilaf berdiam di masjid: jumhur melarang; melintas dan mengambil barang dari masjid boleh (Muslim 298). Hadits 'aku tidak menghalalkan masjid bagi wanita haid' lemah (Abu Dawud 232).",
+      "Mandi haid: niat, guyur seluruh badan, bersihkan bekas darah dengan pewangi (Bukhari 314)."
+    ]
+  },
+  "penafian": "Aplikasi ini membantu memahami pola tubuhmu. Ini bukan alat diagnosis dan bukan alat kontrasepsi. Untuk keputusan medis, konsultasikan dengan tenaga kesehatan."
+}

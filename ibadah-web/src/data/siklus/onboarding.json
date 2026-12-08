@@ -1,0 +1,405 @@
+{
+  "versi": 1,
+  "catatan": "Pertanyaan pembuka menu Siklus. Pola mengikuti Flo (kartu pilihan membuka penjelasan sebelum lanjut). Teks disusun sendiri dari riset di riset/siklus/01-riset-siklus-menstruasi.md.",
+  "langkah": [
+    {
+      "id": "sambutan",
+      "tipe": "info",
+      "bagian": "Mulai",
+      "judul": "Hai! Mari kenali siklusmu",
+      "sub": "Beberapa pertanyaan singkat membantu prediksi dan wawasan jadi lebih tepat. Semua boleh dilewati, dan semua jawaban hanya tersimpan di HP ini."
+    },
+    {
+      "id": "tujuan",
+      "tipe": "ganda",
+      "bagian": "Tentang kamu",
+      "judul": "Apa yang ingin kamu capai?",
+      "sub": "Boleh pilih lebih dari satu",
+      "pilihan": [
+        { "id": "prediksi", "label": "Tahu kapan haid berikutnya", "penjelasan": "Prediksi dihitung dari siklus-siklusmu sendiri. Makin rajin mencatat, makin tepat perkiraannya." },
+        { "id": "tubuh", "label": "Memahami tubuh dan gejalaku", "penjelasan": "Gejala yang dicatat setiap hari akan dipetakan ke fase siklus, sehingga terlihat polanya, misalnya kram selalu di hari pertama atau cemas di minggu sebelum haid." },
+        { "id": "kesehatan", "label": "Tahu kapan perlu ke dokter", "penjelasan": "Aplikasi membandingkan siklusmu dengan batas normal dari FIGO dan ACOG, lalu memberi tahu bila ada yang patut diperiksakan." },
+        { "id": "hamil", "label": "Merencanakan kehamilan", "penjelasan": "Masa subur berlangsung sekitar 6 hari dan berakhir di hari ovulasi. Perkiraannya akan ditampilkan, tetapi tetap perkiraan, karena waktu ovulasi bisa bergeser setiap bulan." },
+        { "id": "ibadah", "label": "Mengatur ibadah saat haid", "penjelasan": "Bila diaktifkan, hari haid yang kamu catat akan menandai shalat di checklist sebagai uzur, sehingga tidak dihitung terlewat." }
+      ]
+    },
+    {
+      "id": "usia",
+      "tipe": "angka",
+      "bagian": "Tentang kamu",
+      "judul": "Berapa usiamu?",
+      "sub": "Batas normal siklus berbeda untuk remaja, dewasa, dan menjelang menopause.",
+      "satuan": "tahun",
+      "min": 9,
+      "maks": 60,
+      "awal": 25
+    },
+    {
+      "id": "menarche",
+      "tipe": "tunggal",
+      "bagian": "Tentang kamu",
+      "judul": "Di usia berapa kamu pertama kali haid?",
+      "pilihan": [
+        { "id": "<10", "label": "Sebelum 10 tahun", "penjelasan": "Haid pertama sebelum usia 10 tergolong lebih awal dari rata-rata. Bila haid pertama terjadi sebelum usia 8, sebaiknya diperiksakan." },
+        { "id": "10-11", "label": "10–11 tahun", "penjelasan": "Masih dalam rentang wajar. Rata-rata remaja putri Indonesia mengalami haid pertama sekitar usia 12–13 tahun." },
+        { "id": "12-13", "label": "12–13 tahun", "penjelasan": "Ini rentang yang paling umum. Analisis data Riskesdas menunjukkan rata-rata usia haid pertama di Indonesia sekitar 12,4–12,7 tahun." },
+        { "id": "14-15", "label": "14–15 tahun", "penjelasan": "Masih wajar. Hampir semua (sekitar 98%) remaja putri sudah haid di usia 15." },
+        { "id": ">15", "label": "Setelah 15 tahun", "penjelasan": "Haid pertama setelah 15 tahun tergolong terlambat. Bila sekarang siklusmu juga jarang atau tidak teratur, ada baiknya dibicarakan dengan dokter." },
+        { "id": "lupa", "label": "Tidak ingat", "penjelasan": "Tidak apa-apa. Pertanyaan ini hanya membantu memperkirakan berapa lama siklusmu sudah berjalan." }
+      ]
+    },
+    {
+      "id": "haidTerakhir",
+      "tipe": "tanggal",
+      "bagian": "Siklusmu",
+      "judul": "Kapan hari pertama haid terakhirmu?",
+      "sub": "Ketuk tanggalnya. Perkiraan pun tidak apa-apa."
+    },
+    {
+      "id": "lamaHaid",
+      "tipe": "angka",
+      "bagian": "Siklusmu",
+      "judul": "Biasanya haidmu berlangsung berapa hari?",
+      "sub": "Rata-rata 5 hari. Normal bila tidak lebih dari 7–8 hari.",
+      "satuan": "hari",
+      "min": 1,
+      "maks": 15,
+      "awal": 5,
+      "bolehTidakTahu": true
+    },
+    {
+      "id": "panjangSiklus",
+      "tipe": "angka",
+      "bagian": "Siklusmu",
+      "judul": "Biasanya jarak dari haid ke haid berikutnya berapa hari?",
+      "sub": "Dihitung dari hari pertama haid sampai hari pertama haid berikutnya. Hanya sekitar 13% siklus yang tepat 28 hari.",
+      "satuan": "hari",
+      "min": 15,
+      "maks": 90,
+      "awal": 28,
+      "bolehTidakTahu": true
+    },
+    {
+      "id": "keteraturan",
+      "tipe": "tunggal",
+      "bagian": "Siklusmu",
+      "judul": "Seberapa teratur siklusmu?",
+      "pilihan": [
+        { "id": "teratur", "label": "Teratur", "penjelasan": "Siklus dianggap teratur bila selisih siklus terpendek dan terpanjang tidak lebih dari sekitar 7 hari. Prediksi untukmu bisa lebih tepat." },
+        { "id": "kadang", "label": "Kadang maju atau mundur", "penjelasan": "Ini sangat umum. Stres, kurang tidur, sakit, atau bepergian bisa menggeser ovulasi, sehingga haid ikut bergeser." },
+        { "id": "tidakTeratur", "label": "Sangat tidak teratur", "penjelasan": "Siklus yang sering berubah jauh bisa wajar pada remaja dan menjelang menopause. Pada usia lain, mencatat beberapa bulan akan membantu dokter menilai apakah ada penyebab seperti PMOS (dulu disebut PCOS) atau gangguan tiroid." },
+        { "id": "tidakTahu", "label": "Tidak tahu", "penjelasan": "Tidak masalah. Setelah 3 siklus tercatat, aplikasi akan menghitung keteraturanmu secara otomatis." }
+      ]
+    },
+    {
+      "id": "kontrasepsi",
+      "tipe": "tunggal",
+      "bagian": "Siklusmu",
+      "judul": "Apakah kamu memakai kontrasepsi hormonal?",
+      "pilihan": [
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Siklusmu mengikuti hormon alami, sehingga pola dan prediksinya bisa dihitung langsung." },
+        { "id": "pil", "label": "Pil KB", "penjelasan": "Perdarahan saat jeda pil KB kombinasi adalah perdarahan lepas pil, bukan haid alami. Prediksi masa subur tidak berlaku saat memakai pil." },
+        { "id": "suntik", "label": "Suntik KB", "penjelasan": "Suntik KB sering membuat haid jarang, tidak teratur, atau berhenti. Itu efek yang dikenal, tetapi tetap ceritakan ke bidan atau dokter bila mengganggu." },
+        { "id": "implan", "label": "Implan / susuk", "penjelasan": "Implan bisa membuat perdarahan tidak terduga atau justru berhenti. Catat saja yang terjadi, agar mudah dibicarakan saat kontrol." },
+        { "id": "iudHormonal", "label": "IUD hormonal", "penjelasan": "IUD hormonal biasanya membuat haid lebih sedikit, bahkan bisa berhenti." },
+        { "id": "iudTembaga", "label": "IUD tembaga (non-hormonal)", "penjelasan": "IUD tembaga tidak mengubah hormon, tetapi bisa membuat haid lebih banyak atau lebih nyeri, terutama 3–6 bulan pertama." },
+        { "id": "lain", "label": "Lainnya / tidak yakin", "penjelasan": "Kamu bisa mengubah jawaban ini nanti di Pengaturan Siklus." }
+      ]
+    },
+    {
+      "id": "pengetahuan",
+      "tipe": "tunggal",
+      "bagian": "Pengetahuan",
+      "judul": "Seberapa paham kamu tentang siklus menstruasi?",
+      "pilihan": [
+        { "id": "sangat", "label": "Sangat paham", "penjelasan": "Bagus! Kuis harian akan tetap menantangmu dengan fakta dari penelitian terbaru." },
+        { "id": "cukup", "label": "Cukup paham", "penjelasan": "Setiap hari ada satu pertanyaan kuis singkat. Setelah menjawab, kamu mendapat penjelasan lengkapnya." },
+        { "id": "sedikit", "label": "Sedikit", "penjelasan": "Tidak apa-apa. Banyak hal yang jarang diajarkan, misalnya bahwa ovulasi tidak selalu di hari ke-14." },
+        { "id": "belum", "label": "Belum sama sekali", "penjelasan": "Pas sekali. Mulai dari menu Edukasi untuk memahami empat fase siklus, lalu ikuti kuis harian pelan-pelan." }
+      ]
+    },
+    {
+      "id": "tahuSubur",
+      "tipe": "tunggal",
+      "bagian": "Pengetahuan",
+      "judul": "Apakah kamu tahu kapan masa suburmu?",
+      "pilihan": [
+        { "id": "ya", "label": "Ya", "penjelasan": "Masa subur sekitar 6 hari: 5 hari sebelum ovulasi ditambah hari ovulasi. Penelitian menunjukkan waktunya bisa berbeda setiap bulan, bahkan pada siklus teratur." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Masa subur berakhir di hari ovulasi, yaitu sekitar 12–14 hari sebelum haid berikutnya, bukan selalu hari ke-14 siklus. Aplikasi akan menandainya di kalender." },
+        { "id": "tidakYakin", "label": "Tidak yakin", "penjelasan": "Wajar. Hanya sekitar 30% wanita yang masa suburnya pas di hari 10–17 seperti yang sering diajarkan." }
+      ]
+    },
+    {
+      "id": "kondisi",
+      "tipe": "ganda",
+      "bagian": "Kesehatan",
+      "judul": "Apakah kamu pernah didiagnosis salah satu kondisi ini?",
+      "sub": "Boleh pilih lebih dari satu",
+      "pilihan": [
+        { "id": "tidakAda", "label": "Tidak ada", "penjelasan": "Baik. Aplikasi akan tetap memantau bila ada pola yang patut diperiksakan.", "tunggal": true },
+        { "id": "pmos", "label": "PMOS (dulu PCOS)", "penjelasan": "Sejak Mei 2026 namanya resmi menjadi PMOS. Kondisi ini mengenai lebih dari 1 dari 8 wanita dan sering membuat siklus panjang atau tidak teratur, jadi prediksi akan diberi rentang lebih lebar." },
+        { "id": "endometriosis", "label": "Endometriosis", "penjelasan": "Endometriosis mengenai sekitar 10% wanita usia reproduktif. Mencatat nyeri setiap hari membantu dokter menilai pengobatan." },
+        { "id": "mioma", "label": "Mioma (fibroid)", "penjelasan": "Mioma sangat umum dan sering tanpa gejala, tetapi bisa membuat haid lebih banyak. Catat derasnya haid agar perubahan mudah terlihat." },
+        { "id": "adenomiosis", "label": "Adenomiosis", "penjelasan": "Adenomiosis bisa menyebabkan haid berat dan nyeri. Pola nyeri dan deras haid akan dirangkum di laporan untuk dokter." },
+        { "id": "anemia", "label": "Anemia / kurang darah", "penjelasan": "Haid yang berat bisa memperparah kurang zat besi. Di Indonesia, sekitar 18% perempuan usia 15–24 tahun mengalami anemia (SKI 2023)." },
+        { "id": "tiroid", "label": "Gangguan tiroid", "penjelasan": "Kelenjar tiroid yang terlalu aktif atau kurang aktif bisa mengubah siklus. Perubahan pola akan ditandai." },
+        { "id": "pmdd", "label": "PMDD", "penjelasan": "PMDD adalah bentuk PMS yang berat dan dialami sekitar 3% wanita. Catatan suasana hati harian sangat membantu memantau pengobatan." },
+        { "id": "lain", "label": "Lainnya / tidak yakin", "penjelasan": "Kamu bisa menuliskan detailnya di catatan harian." }
+      ]
+    },
+    {
+      "id": "haidBerat",
+      "tipe": "tunggal",
+      "bagian": "Kesehatan",
+      "judul": "Apakah haidmu terasa sangat banyak?",
+      "sub": "Misalnya ganti pembalut tiap 1–2 jam, tembus ke pakaian, atau ada gumpalan lebih dari 2,5 cm.",
+      "pilihan": [
+        { "id": "ya", "label": "Ya", "penjelasan": "Haid dianggap berat bila mengganggu kegiatanmu. Ini umum dan bisa diobati. Catat derasnya setiap hari agar mudah dijelaskan ke dokter, dan perhatikan tanda kurang darah seperti mudah lelah atau sesak." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Baik. Normalnya darah haid sekitar 20–90 ml per siklus, paling deras di dua hari pertama." },
+        { "id": "tidakYakin", "label": "Tidak yakin", "penjelasan": "Ukurannya: bila sering harus ganti tiap 1–2 jam, memakai dua produk sekaligus, atau haid lebih dari 7 hari, itu tanda haid berat." }
+      ]
+    },
+    {
+      "id": "gejalaUmum",
+      "tipe": "ganda",
+      "bagian": "Gejala",
+      "judul": "Gejala apa yang biasanya kamu alami di sekitar haid?",
+      "sub": "Boleh pilih lebih dari satu",
+      "pilihan": [
+        { "id": "kram", "label": "Kram perut", "penjelasan": "Kram disebabkan prostaglandin yang membuat rahim berkontraksi. Dialami 45–93% wanita. Kompres hangat terbukti membantu, setara dengan obat pereda nyeri pada banyak penelitian." },
+        { "id": "punggung", "label": "Sakit punggung", "penjelasan": "Nyeri dari rahim bisa menjalar ke punggung bawah. Pijat ringan dan kompres hangat bisa membantu." },
+        { "id": "sakitKepala", "label": "Sakit kepala / migrain", "penjelasan": "Penurunan estrogen menjelang haid bisa memicu migrain. Lebih dari separuh wanita penderita migrain merasakan kaitannya dengan haid." },
+        { "id": "payudara", "label": "Payudara nyeri", "penjelasan": "Payudara terasa kencang atau nyeri sebelum haid adalah gejala PMS yang umum dan biasanya hilang saat haid mulai." },
+        { "id": "kembung", "label": "Kembung", "penjelasan": "Perubahan hormon membuat tubuh menahan air dan memengaruhi pencernaan. Makan dalam porsi kecil tapi sering bisa membantu." },
+        { "id": "jerawat", "label": "Jerawat", "penjelasan": "Sekitar 44–65% wanita mengalami jerawat yang kambuh menjelang haid, terutama di minggu sebelumnya." },
+        { "id": "lelah", "label": "Lelah", "penjelasan": "Kelelahan sering muncul sebelum dan saat haid. Bila terus-menerus dan disertai haid berat, cek kemungkinan anemia." },
+        { "id": "pencernaan", "label": "Diare atau sembelit", "penjelasan": "Prostaglandin juga bisa memengaruhi usus, sehingga sebagian wanita mengalami perubahan BAB di awal haid." },
+        { "id": "ngidam", "label": "Ngidam / lapar terus", "penjelasan": "Perubahan nafsu makan dan ngidam termasuk gejala PMS yang umum." },
+        { "id": "tidakAda", "label": "Hampir tidak ada", "penjelasan": "Beruntung! Tetap catat bila muncul gejala baru, karena perubahan pola itu sendiri informasi penting.", "tunggal": true }
+      ]
+    },
+    {
+      "id": "nyeri",
+      "tipe": "tunggal",
+      "bagian": "Gejala",
+      "judul": "Seberapa berat nyeri haidmu biasanya?",
+      "pilihan": [
+        { "id": "tidak", "label": "Tidak nyeri", "penjelasan": "Bagus. Sebagian wanita memang hampir tidak merasakan nyeri." },
+        { "id": "ringan", "label": "Ringan, tidak mengganggu", "penjelasan": "Nyeri ringan di awal haid itu umum. Gerak ringan dan kompres hangat biasanya cukup." },
+        { "id": "sedang", "label": "Sedang, perlu obat pereda nyeri", "penjelasan": "Masih umum. Obat pereda nyeri bekerja lebih baik bila diminum di awal nyeri sesuai aturan pakai. Catat nyerinya agar polanya terlihat." },
+        { "id": "berat", "label": "Berat, sampai tidak bisa beraktivitas", "penjelasan": "Nyeri yang membuatmu tidak bisa beraktivitas atau tidak mempan obat sebaiknya diperiksakan, karena bisa ada penyebab seperti endometriosis atau adenomiosis. Rata-rata diagnosis endometriosis tertunda 4–12 tahun, jadi jangan dipendam." }
+      ]
+    },
+    {
+      "id": "dampakTidur",
+      "tipe": "tunggal",
+      "bagian": "Dampak siklus",
+      "judul": "Apakah siklusmu memengaruhi tidurmu?",
+      "pilihan": [
+        { "id": "ya", "label": "Ya", "penjelasan": "Kamu tidak sendiri. Sekitar 25–33% wanita tidurnya terganggu di minggu sebelum atau selama haid. Setelah ovulasi, progesteron menaikkan suhu tubuh dan tidur REM cenderung berkurang. Catat tidurmu untuk melihat polanya." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Bagus. Tetap catat jam tidur sesekali, karena kurang tidur sendiri bisa memperberat gejala PMS." },
+        { "id": "tidakYakin", "label": "Tidak yakin", "penjelasan": "Coba catat jam dan kualitas tidur selama dua siklus. Aplikasi akan memperlihatkan apakah tidurmu berubah di fase tertentu." }
+      ]
+    },
+    {
+      "id": "dampakKulit",
+      "tipe": "tunggal",
+      "bagian": "Dampak siklus",
+      "judul": "Apakah siklusmu memengaruhi kulitmu?",
+      "pilihan": [
+        { "id": "ya", "label": "Ya", "penjelasan": "Jerawat yang kambuh menjelang haid dialami sekitar 44–65% wanita. Mengetahui kapan biasanya muncul membantumu menyiapkan perawatan lebih awal." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Baik. Bila suatu saat jerawat atau kulit berminyak muncul bersama siklus yang makin tidak teratur, itu layak diceritakan ke dokter." },
+        { "id": "tidakYakin", "label": "Tidak yakin", "penjelasan": "Catat kondisi kulit di menu harian. Setelah dua siklus, pola kulitmu akan terlihat di Pola Gejala." }
+      ]
+    },
+    {
+      "id": "dampakEnergi",
+      "tipe": "tunggal",
+      "bagian": "Dampak siklus",
+      "judul": "Apakah siklusmu memengaruhi tingkat energimu?",
+      "pilihan": [
+        { "id": "ya", "label": "Ya", "penjelasan": "Energi memang bisa naik-turun. Penelitian menemukan performa olahraga mungkin sedikit sekali lebih rendah saat haid, tetapi efeknya kecil dan berbeda tiap orang, jadi pola pribadimu yang paling penting." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Bagus. Tetap catat energimu sesekali untuk membandingkan antarbulan." },
+        { "id": "tidakYakin", "label": "Tidak yakin", "penjelasan": "Catat energi setiap hari dengan satu ketukan. Aplikasi akan menunjukkan di fase mana energimu biasanya tertinggi dan terendah." }
+      ]
+    },
+    {
+      "id": "dampakMakan",
+      "tipe": "tunggal",
+      "bagian": "Dampak siklus",
+      "judul": "Apakah siklusmu memengaruhi pola makanmu?",
+      "pilihan": [
+        { "id": "ya", "label": "Ya", "penjelasan": "Pernah merasa lebih lapar sebelum haid? Metabolisme istirahat sedikit naik setelah ovulasi, dan sebagian penelitian menemukan asupan makan ikut naik. Ngidam juga gejala PMS yang umum." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Baik. Pola makan teratur dengan porsi seimbang membantu menjaga gejala PMS tetap ringan." },
+        { "id": "tidakYakin", "label": "Tidak yakin", "penjelasan": "Catat bila ada ngidam atau nafsu makan berubah. Polanya akan muncul setelah beberapa siklus." }
+      ]
+    },
+    {
+      "id": "mental",
+      "tipe": "ganda",
+      "bagian": "Dampak siklus",
+      "judul": "Apakah siklusmu memengaruhi kesehatan mentalmu?",
+      "sub": "Boleh pilih lebih dari satu",
+      "pilihan": [
+        { "id": "moodSwing", "label": "Suasana hati naik-turun", "penjelasan": "Perubahan suasana hati adalah gejala siklus yang umum, sama seperti kram atau sakit punggung. Mencatatnya membantu melihat apakah ada pola menjelang haid." },
+        { "id": "cemas", "label": "Cemas", "penjelasan": "Perubahan hormon memengaruhi zat kimia otak yang mengatur suasana hati. Cemas yang muncul berulang di minggu sebelum haid termasuk gejala premenstruasi." },
+        { "id": "lelah", "label": "Lelah", "penjelasan": "Lelah termasuk gejala PMS yang sering. Tidur cukup dan olahraga teratur adalah langkah pertama yang dianjurkan." },
+        { "id": "mudahMarah", "label": "Mudah marah", "penjelasan": "Mudah tersinggung menjelang haid sangat umum. Mengetahui waktunya membantumu dan orang terdekat lebih siap." },
+        { "id": "murung", "label": "Sedih atau murung", "penjelasan": "Bila rasa murung muncul setiap bulan dan mengganggu kegiatan, itu layak dibicarakan dengan tenaga kesehatan. Ada penanganan yang efektif." },
+        { "id": "konsentrasi", "label": "Sulit konsentrasi", "penjelasan": "Sulit fokus termasuk salah satu dari 11 gejala yang dinilai pada PMDD. Catat agar polanya terlihat." },
+        { "id": "kritikDiri", "label": "Sangat mengkritik diri", "penjelasan": "Perasaan tidak berharga atau sangat mengkritik diri yang muncul menjelang haid termasuk gejala suasana hati premenstruasi. Kamu tidak sendirian." },
+        { "id": "pmdd", "label": "PMDD", "penjelasan": "PMDD dialami sekitar 3% wanita. Diagnosis memerlukan catatan harian minimal dua siklus, dan aplikasi ini bisa membantumu menyiapkannya." },
+        { "id": "tidakAda", "label": "Tidak ada", "penjelasan": "Bagus. Tetap catat suasana hati sesekali sebagai pembanding.", "tunggal": true }
+      ]
+    },
+    {
+      "id": "tahuSeks",
+      "tipe": "tunggal",
+      "bagian": "Keintiman",
+      "judul": "Apakah kamu tahu hubungan siklus dengan kehidupan seksual?",
+      "sub": "Bagian ini untuk yang sudah menikah. Boleh dilewati.",
+      "bolehLewatiBagian": true,
+      "pilihan": [
+        { "id": "ya", "label": "Ya", "penjelasan": "Penelitian menemukan estrogen berkaitan dengan naiknya gairah dan progesteron dengan turunnya gairah, walau polanya berbeda tiap orang. Dalam Islam, hubungan intim saat haid dilarang sampai suci (QS Al-Baqarah: 222)." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Gairah bisa berubah sepanjang siklus. Pada banyak wanita gairah menurun menjelang haid. Kalender aplikasi akan membantu memahami waktu-waktu ini. Dalam Islam, hubungan intim saat haid dilarang sampai suci (QS Al-Baqarah: 222)." },
+        { "id": "tidakYakin", "label": "Tidak yakin", "penjelasan": "Catat gairahmu sesekali. Setelah beberapa siklus, pola pribadimu akan terlihat." }
+      ]
+    },
+    {
+      "id": "seks",
+      "tipe": "ganda",
+      "bagian": "Keintiman",
+      "judul": "Apa yang ingin kamu tingkatkan dalam kehidupan intim?",
+      "sub": "Boleh pilih lebih dari satu, atau lewati.",
+      "bolehLewatiBagian": true,
+      "pilihan": [
+        { "id": "gairah", "label": "Gairah yang lebih baik", "penjelasan": "Gairah dipengaruhi hormon, tidur, stres, dan kedekatan emosional. Mencatat gairah membantu melihat kapan ia biasanya naik atau turun." },
+        { "id": "kepuasan", "label": "Kepuasan yang lebih baik", "penjelasan": "Komunikasi terbuka dengan pasangan dan suasana yang tenang adalah faktor penting. Kekeringan vagina atau cemas saat berhubungan bisa mengurangi kenikmatan dan bisa ditangani." },
+        { "id": "kedekatan", "label": "Kedekatan dengan pasangan", "penjelasan": "Memahami siklusmu dan berbagi informasinya dengan suami bisa membantu kalian saling memahami, terutama di hari-hari menjelang haid." },
+        { "id": "tidakNyeri", "label": "Mengurangi rasa nyeri", "penjelasan": "Hampir 1 dari 10 wanita mengalami nyeri saat berhubungan. Ini bukan hal yang harus ditahan. Penyebabnya bisa diperiksa dan diobati, misalnya kekeringan, otot dasar panggul yang tegang, atau endometriosis." },
+        { "id": "posisi", "label": "Posisi yang lebih nyaman", "penjelasan": "Posisi yang membuatmu bisa mengatur kedalaman dan kecepatan sering membantu bila ada rasa tidak nyaman. Bila nyeri menetap, periksakan." },
+        { "id": "subur", "label": "Memahami waktu subur", "penjelasan": "Masa subur sekitar 6 hari dan berakhir di hari ovulasi. Ingat, perkiraan aplikasi bukan alat kontrasepsi." },
+        { "id": "tidakSekarang", "label": "Tidak untuk sekarang", "penjelasan": "Tidak masalah. Kategori keintiman bisa disembunyikan dari catatan harian.", "tunggal": true }
+      ]
+    },
+    {
+      "id": "tubuh",
+      "tipe": "tinggiBerat",
+      "bagian": "Tubuh & aktivitas",
+      "judul": "Berapa tinggi dan berat badanmu?",
+      "sub": "Berat badan yang terlalu rendah atau terlalu tinggi bisa membuat siklus lebih panjang dan bervariasi."
+    },
+    {
+      "id": "aktivitas",
+      "tipe": "tunggal",
+      "bagian": "Tubuh & aktivitas",
+      "judul": "Seberapa aktif kamu dalam seminggu?",
+      "pilihan": [
+        { "id": "jarang", "label": "Jarang bergerak", "penjelasan": "WHO menganjurkan 150–300 menit aktivitas sedang per minggu. Mulai dari jalan kaki 10 menit setelah makan pun sudah bermanfaat, termasuk untuk nyeri haid." },
+        { "id": "ringan", "label": "Ringan (kurang dari 150 menit)", "penjelasan": "Sudah bagus! Tambahkan sedikit demi sedikit menuju 150 menit per minggu, misalnya 30 menit, 5 hari seminggu." },
+        { "id": "sedang", "label": "Cukup (150–300 menit)", "penjelasan": "Kamu sudah memenuhi anjuran WHO. Tambahkan latihan penguatan otot agar lebih lengkap." },
+        { "id": "tinggi", "label": "Sangat aktif / atlet", "penjelasan": "Luar biasa. Pastikan makanmu cukup. Olahraga berat tanpa asupan energi yang cukup bisa membuat haid jarang atau berhenti, dan itu berisiko bagi kesehatan tulang." }
+      ]
+    },
+    {
+      "id": "olahraga",
+      "tipe": "ganda",
+      "bagian": "Tubuh & aktivitas",
+      "judul": "Olahraga apa yang biasa kamu lakukan?",
+      "sub": "Boleh pilih lebih dari satu",
+      "pilihan": [
+        { "id": "jalan", "label": "Jalan kaki", "penjelasan": "Jalan kaki termasuk olahraga ringan yang dianjurkan untuk meredakan nyeri haid." },
+        { "id": "lari", "label": "Lari", "penjelasan": "Lari termasuk aktivitas intensitas sedang sampai berat. Dengarkan tubuhmu di hari-hari haid." },
+        { "id": "sepeda", "label": "Bersepeda", "penjelasan": "Bersepeda baik untuk jantung dan termasuk olahraga yang dianjurkan NHS untuk nyeri haid." },
+        { "id": "renang", "label": "Renang", "penjelasan": "Renang termasuk olahraga yang membantu meredakan nyeri haid." },
+        { "id": "yoga", "label": "Yoga / peregangan", "penjelasan": "Peregangan dan yoga membantu relaksasi dan meredakan kram." },
+        { "id": "beban", "label": "Angkat beban", "penjelasan": "Latihan kekuatan dianjurkan WHO minimal beberapa kali seminggu dan baik untuk tulang." },
+        { "id": "tim", "label": "Olahraga tim / bela diri", "penjelasan": "Bagus untuk kebugaran dan suasana hati." },
+        { "id": "tidak", "label": "Belum berolahraga", "penjelasan": "Mulai dari yang ringan saja. Gerak sedikit lebih baik daripada tidak sama sekali.", "tunggal": true }
+      ]
+    },
+    {
+      "id": "durasiTidur",
+      "tipe": "tunggal",
+      "bagian": "Tidur",
+      "judul": "Biasanya kamu tidur berapa jam semalam?",
+      "pilihan": [
+        { "id": "<5", "label": "Kurang dari 5 jam", "penjelasan": "Ini tergolong sangat kurang. Kurang tidur bisa memperberat gejala PMS, suasana hati, dan rasa nyeri." },
+        { "id": "5-6", "label": "5–6 jam", "penjelasan": "Masih di bawah anjuran umum untuk dewasa, yaitu 7 jam atau lebih." },
+        { "id": "6-7", "label": "6–7 jam", "penjelasan": "Hampir cukup. Tambahan 30 menit sering terasa bedanya." },
+        { "id": "7-9", "label": "7–9 jam", "penjelasan": "Ini durasi yang dianjurkan untuk dewasa. Pertahankan!" },
+        { "id": ">9", "label": "Lebih dari 9 jam", "penjelasan": "Tidur sangat lama bisa wajar sesekali. Bila terus-menerus dan tetap lelah, perhatikan kemungkinan anemia, gangguan tiroid, atau suasana hati." }
+      ]
+    },
+    {
+      "id": "kualitasTidur",
+      "tipe": "tunggal",
+      "bagian": "Tidur",
+      "judul": "Bagaimana kualitas tidurmu?",
+      "pilihan": [
+        { "id": "nyenyak", "label": "Nyenyak", "penjelasan": "Bagus. Tidur yang nyenyak membantu tubuh menghadapi perubahan hormon setiap bulan." },
+        { "id": "terbangun", "label": "Sering terbangun", "penjelasan": "Tidur yang terputus lebih sering terjadi di fase luteal (setelah ovulasi). Catat agar terlihat apakah ini mengikuti siklus." },
+        { "id": "sulitTidur", "label": "Sulit memulai tidur", "penjelasan": "Kebiasaan tidur teratur, kamar sejuk dan gelap, serta membatasi layar sebelum tidur bisa membantu." },
+        { "id": "tidakSegar", "label": "Bangun tidak segar", "penjelasan": "Bila sering bangun lelah walau jam tidur cukup, catat polanya. Bila disertai mendengkur keras, sebaiknya diperiksakan." }
+      ]
+    },
+    {
+      "id": "perbaikiTidur",
+      "tipe": "ganda",
+      "bagian": "Tidur",
+      "judul": "Apa yang ingin kamu perbaiki dari tidurmu?",
+      "sub": "Boleh pilih lebih dari satu",
+      "pilihan": [
+        { "id": "cepat", "label": "Lebih cepat tertidur", "penjelasan": "Rutinitas sebelum tidur yang sama setiap malam membantu tubuh mengenali waktunya tidur." },
+        { "id": "tidakTerbangun", "label": "Tidak sering terbangun", "penjelasan": "Suhu kamar yang sejuk penting, apalagi setelah ovulasi ketika suhu tubuh sedikit naik." },
+        { "id": "segar", "label": "Bangun lebih segar", "penjelasan": "Jam bangun yang konsisten, termasuk di akhir pekan, membantu ritme tubuh." },
+        { "id": "jadwal", "label": "Jadwal lebih teratur", "penjelasan": "Jadwal tidur teratur juga memudahkan bangun untuk shalat malam dan Subuh." },
+        { "id": "lebihLama", "label": "Tidur lebih lama", "penjelasan": "Targetkan 7 jam atau lebih untuk dewasa." },
+        { "id": "tidakAda", "label": "Sudah puas", "penjelasan": "Alhamdulillah. Tetap catat sesekali untuk melihat perubahan di sekitar haid.", "tunggal": true }
+      ]
+    },
+    {
+      "id": "stres",
+      "tipe": "tunggal",
+      "bagian": "Tidur",
+      "judul": "Bagaimana tingkat stresmu belakangan ini?",
+      "pilihan": [
+        { "id": "rendah", "label": "Rendah", "penjelasan": "Bagus. Stres yang rendah membantu siklus lebih stabil." },
+        { "id": "sedang", "label": "Sedang", "penjelasan": "Wajar. Stres bisa menunda ovulasi sehingga haid datang terlambat. Catat hari-hari stres untuk melihat dampaknya." },
+        { "id": "tinggi", "label": "Tinggi", "penjelasan": "Stres berat bisa membuat haid terlambat bahkan berhenti. Jaga makan dan tidur. Bila tidak haid 3 bulan berturut-turut, periksakan ke dokter." }
+      ]
+    },
+    {
+      "id": "uzur",
+      "tipe": "tunggal",
+      "bagian": "Ibadah",
+      "judul": "Tandai shalat sebagai uzur saat haid?",
+      "sub": "Aisyah radhiyallahu 'anha berkata: \"Kami mengalaminya (haid), lalu kami diperintahkan mengqadha puasa dan tidak diperintahkan mengqadha shalat.\" (HR. Muslim 335c)",
+      "pilihan": [
+        { "id": "ya", "label": "Ya, aktifkan", "penjelasan": "Pada hari haid yang kamu catat, tahajud, rawatib, dhuha, dan witir di checklist ditandai uzur: tidak dihitung terlewat, tidak masuk statistik, dan pengingatnya tidak dikirim. Dzikir pagi dan petang tetap berjalan." },
+        { "id": "tidak", "label": "Tidak", "penjelasan": "Checklist tidak berubah. Kamu bisa mengaktifkannya nanti di Pengaturan Siklus." }
+      ]
+    },
+    {
+      "id": "pengingat",
+      "tipe": "tunggal",
+      "bagian": "Ibadah",
+      "judul": "Kapan sebaiknya kami mengingatkanmu mencatat?",
+      "sub": "Satu pengingat sehari untuk mencatat gejala dan suasana hati. Makin lengkap catatan, makin tepat prediksinya.",
+      "pilihan": [
+        { "id": "08:00", "label": "Pagi, 08.00", "penjelasan": "Cocok bila kamu ingin mencatat tidur semalam dan rencana hari ini." },
+        { "id": "12:30", "label": "Siang, 12.30", "penjelasan": "Cocok sebagai jeda setelah Dzuhur." },
+        { "id": "20:00", "label": "Malam, 20.00", "penjelasan": "Paling umum: seluruh hari sudah terlewati, jadi gejala lebih mudah diingat." },
+        { "id": "21:30", "label": "Sebelum tidur, 21.30", "penjelasan": "Cocok untuk refleksi akhir hari." },
+        { "id": "tidak", "label": "Tidak perlu", "penjelasan": "Kamu tetap akan mendapat pengingat menjelang perkiraan haid." }
+      ]
+    },
+    {
+      "id": "ringkasan",
+      "tipe": "ringkasan",
+      "bagian": "Selesai",
+      "judul": "Profil siklusmu siap",
+      "sub": "Ini hasil analisis awal dari jawabanmu. Akan makin akurat setelah kamu mencatat beberapa siklus."
+    }
+  ]
+}

@@ -26,10 +26,23 @@ jobs:
         with:
           node-version: 22
           cache: npm
-          cache-dependency-path: web/package-lock.json
+          cache-dependency-path: |
+            web/package-lock.json
+            ibadah-web/package-lock.json
       - run: npm ci
       - run: npm test -- --run
       - run: npm run build
+      # Situs Ibadah & Produktif (Expo web) terbit di /pengembangan-diri/ibadah/
+      - name: Bangun situs Ibadah & Produktif
+        working-directory: ibadah-web
+        env:
+          EXPO_PUBLIC_TG_API: ${{ vars.TG_API }}
+          EXPO_PUBLIC_TG_BOT: ${{ vars.TG_BOT }}
+        run: |
+          npm ci
+          npx tsc --noEmit
+          npx expo export --platform web
+          node scripts/gabung-situs.mjs dist ../web/dist
       - uses: actions/upload-pages-artifact@v3
         with:
           path: web/dist

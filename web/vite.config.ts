@@ -34,6 +34,8 @@ export default defineConfig({
         globPatterns: ["**/*.{js,css,html,woff2}", "icon-*.png", "data/manifest.json"],
         globIgnores: ["data/bank/**", "data/cpns/**", "data/img/**", "data/personality/**"],
         navigateFallback: "index.html",
+        // Situs Ibadah & Produktif di /pengembangan-diri/ibadah/ punya service worker sendiri: jangan dibajak.
+        navigateFallbackDenylist: [/^\/pengembangan-diri\/ibadah(\/|$)/],
         runtimeCaching: [
           {
             urlPattern: ({ url }) => url.pathname.includes("/pengembangan-diri/data/"),

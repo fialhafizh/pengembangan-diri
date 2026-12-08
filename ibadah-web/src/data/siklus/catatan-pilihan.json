@@ -1,0 +1,201 @@
+{
+  "versi": 1,
+  "catatan": "Pilihan catatan harian menu Siklus. Kode 'pmdd' menandai pilihan yang dipakai skrining pola PMDD (11 gejala DSM-5): labil, marah, sedih, cemas, minat, konsentrasi, lesu, makan, tidur, kewalahan, fisik.",
+  "aliran": [
+    { "id": "bercak", "label": "Bercak", "ikon": "·" },
+    { "id": "ringan", "label": "Ringan", "ikon": "💧" },
+    { "id": "sedang", "label": "Sedang", "ikon": "💧💧" },
+    { "id": "deras", "label": "Deras", "ikon": "💧💧💧" },
+    { "id": "sangatDeras", "label": "Sangat deras / gumpalan", "ikon": "🩸" }
+  ],
+  "kelompok": [
+    {
+      "id": "gejala",
+      "judul": "Gejala hari ini",
+      "ikon": "🩺",
+      "pilihan": [
+        { "id": "baik", "label": "Semua baik-baik saja", "ikon": "👍", "tunggal": true },
+        { "id": "kram", "label": "Kram perut", "ikon": "🌀", "pmdd": "fisik" },
+        { "id": "nyeriPanggul", "label": "Nyeri panggul", "ikon": "⚡" },
+        { "id": "punggung", "label": "Sakit punggung", "ikon": "🔙", "pmdd": "fisik" },
+        { "id": "sakitKepala", "label": "Sakit kepala", "ikon": "🤕" },
+        { "id": "migrain", "label": "Migrain", "ikon": "💥" },
+        { "id": "payudara", "label": "Payudara nyeri", "ikon": "🎗️", "pmdd": "fisik" },
+        { "id": "nyeriOtot", "label": "Nyeri sendi / otot", "ikon": "🦴", "pmdd": "fisik" },
+        { "id": "lelah", "label": "Lelah", "ikon": "🥱", "pmdd": "lesu" },
+        { "id": "kembung", "label": "Kembung", "ikon": "🎈", "pmdd": "fisik" },
+        { "id": "mual", "label": "Mual", "ikon": "🤢" },
+        { "id": "muntah", "label": "Muntah", "ikon": "🤮" },
+        { "id": "diare", "label": "Diare", "ikon": "🚽" },
+        { "id": "sembelit", "label": "Sembelit", "ikon": "🧱" },
+        { "id": "gas", "label": "Banyak gas", "ikon": "💨" },
+        { "id": "jerawat", "label": "Jerawat", "ikon": "🔴" },
+        { "id": "kulitBerminyak", "label": "Kulit berminyak", "ikon": "✨" },
+        { "id": "kulitKering", "label": "Kulit kering", "ikon": "🏜️" },
+        { "id": "rambutBerminyak", "label": "Rambut berminyak", "ikon": "💇" },
+        { "id": "pusing", "label": "Pusing", "ikon": "😵" },
+        { "id": "hotFlash", "label": "Rasa panas tiba-tiba", "ikon": "🔥" },
+        { "id": "keringatMalam", "label": "Keringat malam", "ikon": "🌙" },
+        { "id": "menggigil", "label": "Menggigil", "ikon": "🥶" },
+        { "id": "ngidam", "label": "Ngidam", "ikon": "🍫", "pmdd": "makan" },
+        { "id": "laparTerus", "label": "Lapar terus", "ikon": "🍽️", "pmdd": "makan" },
+        { "id": "tidakNafsuMakan", "label": "Tidak nafsu makan", "ikon": "🥄" },
+        { "id": "bengkak", "label": "Tangan / kaki bengkak", "ikon": "🖐️", "pmdd": "fisik" },
+        { "id": "beratNaik", "label": "Berat terasa naik", "ikon": "⚖️", "pmdd": "fisik" },
+        { "id": "nyeriOvulasi", "label": "Nyeri di satu sisi perut", "ikon": "↔️" },
+        { "id": "perdarahanLuar", "label": "Bercak di luar haid", "ikon": "❗" },
+        { "id": "nyeriBak", "label": "Nyeri saat buang air kecil", "ikon": "🚻" },
+        { "id": "gatal", "label": "Gatal di area kewanitaan", "ikon": "🌿" },
+        { "id": "berdebar", "label": "Jantung berdebar", "ikon": "💓" },
+        { "id": "sesak", "label": "Mudah sesak", "ikon": "😮‍💨" }
+      ]
+    },
+    {
+      "id": "mood",
+      "judul": "Suasana hati",
+      "ikon": "😊",
+      "pilihan": [
+        { "id": "tenang", "label": "Tenang", "ikon": "😌" },
+        { "id": "bahagia", "label": "Bahagia", "ikon": "😊" },
+        { "id": "bersemangat", "label": "Bersemangat", "ikon": "🤩" },
+        { "id": "bersyukur", "label": "Bersyukur", "ikon": "🤲" },
+        { "id": "percayaDiri", "label": "Percaya diri", "ikon": "💪" },
+        { "id": "romantis", "label": "Romantis", "ikon": "💞" },
+        { "id": "moodSwing", "label": "Naik-turun", "ikon": "🎢", "pmdd": "labil" },
+        { "id": "sensitif", "label": "Mudah tersentuh", "ikon": "🥹", "pmdd": "labil" },
+        { "id": "menangis", "label": "Ingin menangis", "ikon": "😢", "pmdd": "labil" },
+        { "id": "sedih", "label": "Sedih", "ikon": "😞", "pmdd": "sedih" },
+        { "id": "murung", "label": "Murung", "ikon": "🌧️", "pmdd": "sedih" },
+        { "id": "putusAsa", "label": "Putus asa", "ikon": "🕳️", "pmdd": "sedih" },
+        { "id": "cemas", "label": "Cemas", "ikon": "😰", "pmdd": "cemas" },
+        { "id": "tegang", "label": "Tegang / gelisah", "ikon": "😬", "pmdd": "cemas" },
+        { "id": "panik", "label": "Panik", "ikon": "😱", "pmdd": "cemas" },
+        { "id": "mudahMarah", "label": "Mudah marah", "ikon": "😠", "pmdd": "marah" },
+        { "id": "frustrasi", "label": "Frustrasi", "ikon": "😤", "pmdd": "marah" },
+        { "id": "bersalah", "label": "Merasa bersalah", "ikon": "😔", "pmdd": "sedih" },
+        { "id": "kesepian", "label": "Kesepian", "ikon": "🫥" },
+        { "id": "kewalahan", "label": "Kewalahan", "ikon": "🌊", "pmdd": "kewalahan" },
+        { "id": "bosan", "label": "Bosan", "ikon": "😐" },
+        { "id": "datar", "label": "Datar / hampa", "ikon": "😶", "pmdd": "minat" }
+      ]
+    },
+    {
+      "id": "mental",
+      "judul": "Kondisi pikiran",
+      "ikon": "🧠",
+      "pilihan": [
+        { "id": "energiRendah", "label": "Energi rendah", "ikon": "🔋", "pmdd": "lesu" },
+        { "id": "apatis", "label": "Tidak peduli / apatis", "ikon": "🙈", "pmdd": "minat" },
+        { "id": "tidakTermotivasi", "label": "Tidak termotivasi", "ikon": "🛋️", "pmdd": "minat" },
+        { "id": "bingung", "label": "Bingung", "ikon": "😕", "pmdd": "konsentrasi" },
+        { "id": "sulitFokus", "label": "Sulit konsentrasi", "ikon": "🎯", "pmdd": "konsentrasi" },
+        { "id": "pelupa", "label": "Mudah lupa", "ikon": "❓", "pmdd": "konsentrasi" },
+        { "id": "kritikDiri", "label": "Sangat mengkritik diri", "ikon": "🪞", "pmdd": "sedih" },
+        { "id": "overthinking", "label": "Terlalu banyak berpikir", "ikon": "🌀", "pmdd": "cemas" },
+        { "id": "menarikDiri", "label": "Ingin menyendiri", "ikon": "🚪", "pmdd": "minat" },
+        { "id": "tidakBerharga", "label": "Merasa tidak berharga", "ikon": "🥀", "pmdd": "sedih" },
+        { "id": "hilangKendali", "label": "Merasa hilang kendali", "ikon": "🌪️", "pmdd": "kewalahan" },
+        { "id": "fokus", "label": "Fokus dan jernih", "ikon": "💡" },
+        { "id": "menyakitiDiri", "label": "Pikiran menyakiti diri", "ikon": "🆘", "darurat": true }
+      ]
+    },
+    {
+      "id": "energi",
+      "judul": "Energi",
+      "ikon": "⚡",
+      "tunggal": true,
+      "pilihan": [
+        { "id": "sangatRendah", "label": "Sangat rendah", "ikon": "🪫", "pmdd": "lesu" },
+        { "id": "rendah", "label": "Rendah", "ikon": "🔋" },
+        { "id": "normal", "label": "Normal", "ikon": "🙂" },
+        { "id": "tinggi", "label": "Tinggi", "ikon": "⚡" }
+      ]
+    },
+    {
+      "id": "tidur",
+      "judul": "Tidur semalam",
+      "ikon": "😴",
+      "pilihan": [
+        { "id": "nyenyak", "label": "Nyenyak", "ikon": "💤" },
+        { "id": "terbangun", "label": "Sering terbangun", "ikon": "⏰", "pmdd": "tidur" },
+        { "id": "sulitTidur", "label": "Sulit tidur", "ikon": "🌃", "pmdd": "tidur" },
+        { "id": "tidurBerlebih", "label": "Tidur berlebihan", "ikon": "🛌", "pmdd": "tidur" },
+        { "id": "mimpiBuruk", "label": "Mimpi buruk", "ikon": "👻" },
+        { "id": "bangunLelah", "label": "Bangun tetap lelah", "ikon": "🥱" },
+        { "id": "mengantukSiang", "label": "Mengantuk di siang hari", "ikon": "😪" }
+      ]
+    },
+    {
+      "id": "keputihan",
+      "judul": "Keputihan",
+      "ikon": "💧",
+      "tunggal": true,
+      "pilihan": [
+        { "id": "tidakAda", "label": "Tidak ada", "ikon": "⚪" },
+        { "id": "lengket", "label": "Lengket", "ikon": "🫧" },
+        { "id": "krim", "label": "Seperti krim", "ikon": "🥛" },
+        { "id": "putihTelur", "label": "Bening, licin, elastis", "ikon": "🥚" },
+        { "id": "berair", "label": "Berair", "ikon": "💦" },
+        { "id": "tidakBiasa", "label": "Warna / bau tidak biasa", "ikon": "⚠️" }
+      ]
+    },
+    {
+      "id": "aktivitas",
+      "judul": "Aktivitas fisik",
+      "ikon": "🏃‍♀️",
+      "pilihan": [
+        { "id": "tidakOlahraga", "label": "Tidak olahraga", "ikon": "🪑", "tunggal": true },
+        { "id": "jalan", "label": "Jalan kaki", "ikon": "🚶‍♀️" },
+        { "id": "lari", "label": "Lari", "ikon": "🏃‍♀️" },
+        { "id": "sepeda", "label": "Bersepeda", "ikon": "🚴‍♀️" },
+        { "id": "renang", "label": "Renang", "ikon": "🏊‍♀️" },
+        { "id": "yoga", "label": "Yoga / peregangan", "ikon": "🧘‍♀️" },
+        { "id": "beban", "label": "Angkat beban", "ikon": "🏋️‍♀️" },
+        { "id": "tim", "label": "Olahraga tim", "ikon": "🏐" },
+        { "id": "beladiri", "label": "Bela diri", "ikon": "🥋" }
+      ]
+    },
+    {
+      "id": "intim",
+      "judul": "Keintiman",
+      "ikon": "💗",
+      "opsional": true,
+      "pilihan": [
+        { "id": "tidakBerhubungan", "label": "Tidak berhubungan", "ikon": "⏸️", "tunggal": true },
+        { "id": "berhubungan", "label": "Berhubungan", "ikon": "💗" },
+        { "id": "pengaman", "label": "Dengan pengaman", "ikon": "🛡️" },
+        { "id": "gairahTinggi", "label": "Gairah tinggi", "ikon": "🔥" },
+        { "id": "gairahNormal", "label": "Gairah biasa", "ikon": "🙂" },
+        { "id": "gairahRendah", "label": "Gairah rendah", "ikon": "❄️" },
+        { "id": "nyeriBerhubungan", "label": "Nyeri saat berhubungan", "ikon": "⚠️" },
+        { "id": "kering", "label": "Terasa kering", "ikon": "🏜️" }
+      ]
+    },
+    {
+      "id": "tes",
+      "judul": "Tes",
+      "ikon": "🧪",
+      "pilihan": [
+        { "id": "hamilPositif", "label": "Tes kehamilan positif", "ikon": "➕" },
+        { "id": "hamilNegatif", "label": "Tes kehamilan negatif", "ikon": "➖" },
+        { "id": "ovulasiPositif", "label": "Tes ovulasi positif", "ikon": "🥚" },
+        { "id": "ovulasiNegatif", "label": "Tes ovulasi negatif", "ikon": "⭕" }
+      ]
+    },
+    {
+      "id": "lain",
+      "judul": "Lainnya",
+      "ikon": "📌",
+      "pilihan": [
+        { "id": "stres", "label": "Stres", "ikon": "😣" },
+        { "id": "bepergian", "label": "Bepergian", "ikon": "✈️" },
+        { "id": "sakit", "label": "Sedang sakit", "ikon": "🤒" },
+        { "id": "obatNyeri", "label": "Minum obat pereda nyeri", "ikon": "💊" },
+        { "id": "ttd", "label": "Minum tablet tambah darah", "ikon": "🩸" },
+        { "id": "kompres", "label": "Kompres hangat", "ikon": "♨️" },
+        { "id": "kafein", "label": "Banyak kafein", "ikon": "☕" },
+        { "id": "puasa", "label": "Berpuasa", "ikon": "🌙" }
+      ]
+    }
+  ]
+}

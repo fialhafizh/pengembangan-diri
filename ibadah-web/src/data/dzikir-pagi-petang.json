@@ -1,0 +1,870 @@
+{
+  "versi": "draft-1",
+  "catatan_status": "Teks Arab diambil dari screenshot aplikasi pembanding dan ditulis ulang. Latin dan arti disusun sendiri. Dua kandidat dicocokkan secara terpisah. Pencocokan dengan Hisnul Muslim cetak belum bisa dilakukan.",
+  "pagi": [
+    {
+      "id": "pagi-01",
+      "judul": "Ayat Kursi",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Dibaca pagi dan petang untuk perlindungan sampai waktu berikutnya.",
+      "catatan_kaki": "Kisah Abu Hurairah dan syaitan yang mencuri sedekah, serta kisah Ubay bin Ka'ab dengan jin. Keduanya dalam riwayat yang sama-sama dianggap shahih.",
+      "dalil": [
+        {
+          "rujukan": "HR. An-Nasa'i, As-Sunan Al-Kubra no. 7963; 'Amalul Yaum wal Lailah no. 958",
+          "derajat": "Shahih menurut Al-Albani (As-Shahihah 7/480 no. 3162)",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Al-Hakim 1/562",
+          "derajat": "Shahih menurut Al-Albani (Shahih At-Targhib wat Tarhib, nomor 655 atau 662 menurut dua sumber yang berbeda)",
+          "sumber_cek": "Rumaysho, Almanhaj"
+        },
+        {
+          "rujukan": "Kisah Ubay bin Ka'ab dengan jin, HR. An-Nasa'i dalam riwayat yang sama (As-Shahihah 7/738 no. 3245)",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      "latin": "Allaahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhu sinatuw walaa nauum. Lahu maa fis samaawaati wa maa fil ardh. Man dzal ladzii yasyfa'u 'indahu illaa bi idznih. Ya'lamu maa bayna aidiihim wa maa khalfahum, walaa yuhiithuuna bisyai-in min 'ilmihi illaa bimaa syaa'. Wasi'a kursiyyuhus samaawaati wal ardh, walaa ya'uuduhu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+      "arti": "Allah, tidak ada ilah yang berhak disembah selain Dia. Yang Maha Hidup, Yang terus-menerus mengurus makhluk-Nya. Tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Siapa yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya? Dia mengetahui apa yang di hadapan mereka dan apa yang di belakang mereka, dan mereka tidak mengetahui sesuatu dari ilmu-Nya melainkan apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi. Dan Dia tidak merasa berat memelihara keduanya. Dia Maha Tinggi lagi Maha Besar. (QS. Al-Baqarah: 255)"
+    },
+    {
+      "id": "pagi-02",
+      "judul": "Surat Al-Ikhlas",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Pembacaan tiga surat pelindung ini dianggap mencukupi pembacanya dari segala sesuatu.",
+      "catatan_kaki": "Surat Al-Ikhlas dibaca bersama Al-Falaq dan An-Naas, masing-masing 3 kali pagi dan 3 kali petang.",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5082",
+          "derajat": "Hasan (Al-Albani)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. At-Tirmidzi no. 3575",
+          "derajat": "Hasan (Al-Albani); Abu Thohir: hasan",
+          "sumber_cek": "Rumaysho, Almanhaj"
+        },
+        {
+          "rujukan": "HR. An-Nasa'i, As-Sunan Al-Kubra 8/250; Ahmad 5/312 (dari Abdullah bin Khubaib)",
+          "derajat": "Hasan shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+      "latin": "Bismillaahir rahmaanir rahiim. Qul huwallaahu ahad. Allaahush shamad. Lam yalid wa lam yuulad. Wa lam yakul lahu kufuwan ahad.",
+      "arti": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Katakanlah: \"Dialah Allah, Yang Maha Esa. Allah adalah Ilah tempat bergantung segala urusan. Dia tidak beranak dan tidak pula diperanakkan, dan tidak ada seorang pun yang setara dengan Dia.\" (QS. Al-Ikhlas: 1-4)"
+    },
+    {
+      "id": "pagi-03",
+      "judul": "Surat Al-Falaq",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Memohon perlindungan dari kejahatan makhluk, malam yang gelap, sihir, dan kedengkian.",
+      "catatan_kaki": "Dibaca bersama Al-Ikhlas dan An-Naas dalam riwayat yang sama.",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5082; At-Tirmidzi no. 3575",
+          "derajat": "Hasan (Al-Albani)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. An-Nasa'i, As-Sunan Al-Kubra 8/250; Ahmad 5/312",
+          "derajat": "Hasan shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "latin": "Bismillaahir rahmaanir rahiim. Qul a'uudzu birabbil falaq. Min syarri maa khalaq. Wa min syarri ghaasiqin idzaa waqab. Wa min syarrin naffaatsaati fil 'uqad. Wa min syarri haasidin idzaa hasad.",
+      "arti": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Katakanlah: \"Aku berlindung kepada Rabb yang menguasai subuh, dari kejahatan makhluk-Nya, dari kejahatan malam apabila telah gelap gulita, dari kejahatan wanita-wanita tukang sihir yang menghembus pada buhul-buhul, dan dari kejahatan orang yang dengki apabila ia dengki.\" (QS. Al-Falaq: 1-5)"
+    },
+    {
+      "id": "pagi-04",
+      "judul": "Surat An-Naas",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Memohon perlindungan dari bisikan setan yang masuk ke dalam dada manusia.",
+      "catatan_kaki": "Dibaca bersama Al-Ikhlas dan Al-Falaq dalam riwayat yang sama.",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5082; At-Tirmidzi no. 3575",
+          "derajat": "Hasan (Al-Albani)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. An-Nasa'i, As-Sunan Al-Kubra 8/250; Ahmad 5/312",
+          "derajat": "Hasan shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+      "latin": "Bismillaahir rahmaanir rahiim. Qul a'uudzu birabbin naas. Malikin naas. Ilaahin naas. Min syarril waswaasil khannaas. Alladzii yuwaswisu fii shuduurin naas. Minal jinnati wannaas.",
+      "arti": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Katakanlah: \"Aku berlindung kepada Rabb manusia, Raja manusia, Sembahan manusia, dari kejahatan (bisikan) setan yang biasa bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari golongan jin dan manusia.\" (QS. An-Naas: 1-6)"
+    },
+    {
+      "id": "pagi-05",
+      "judul": "Ashbahnaa 'ala Fithratil Islam",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Menegaskan keteguhan di atas fitrah Islam, kalimat ikhlas, agama Nabi Muhammad, dan agama Ibrahim.",
+      "catatan_kaki": "Dibaca di waktu pagi. Versi petang punya catatan penilaian tersendiri (lihat catatan akhir).",
+      "dalil": [
+        {
+          "rujukan": "HR. Ahmad 3/406, 407; Ad-Darimi 2/292; Ibnus Sunni no. 34",
+          "derajat": "Shahih menurut Syu'aib Al-Arna'uth (sesuai syarat Bukhari dan Muslim)",
+          "sumber_cek": "Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Ahmad no. 15360; An-Nasa'i As-Sunan Al-Kubra no. 9743; 'Amalul Yaum wal Lailah no. 1",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "أَصْبَحْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+      "latin": "Ashbahnaa 'alaa fithratil islaam, wa 'alaa kalimatil ikhlaash, wa 'alaa diini nabiyyinaa muhammadin shallallaahu 'alaihi wa sallam, wa 'alaa millati abiinaa ibraahiim haniifan muslimaw wa maa kaana minal musyrikiin.",
+      "arti": "Di waktu pagi kami berada di atas fitrah Islam, di atas kalimat ikhlas, di atas agama Nabi kami Muhammad shallallahu 'alaihi wa sallam, dan di atas agama ayah kami Ibrahim, yang lurus, seorang muslim, dan bukan termasuk orang-orang musyrik."
+    },
+    {
+      "id": "pagi-06",
+      "judul": "Sayyidul Istighfar",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Istighfar paling utama. Orang yang membacanya dengan yakin lalu meninggal di hari itu termasuk penghuni surga.",
+      "catatan_kaki": "Dibaca di pagi dan petang. Disebut 'Sayyidul Istighfar' karena pengakuan dan permohonannya menyeluruh.",
+      "dalil": [
+        {
+          "rujukan": "HR. Al-Bukhari no. 6306 (dan no. 6323 menurut Almanhaj)",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. An-Nasa'i As-Sunan Al-Kubra 8/279-280 dari Syaddad bin Aus; Ahmad 4/122-125",
+          "derajat": "Shahih menurut riwayat Bukhari",
+          "sumber_cek": "Rumaysho, Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "latin": "Allaahumma anta rabbii laa ilaaha illaa anta, khalaqtanii wa anaa 'abduka, wa anaa 'alaa 'ahdika wa wa'dika mastatha'tu. A'uudzu bika min syarri maa shana'tu, abuu-u laka bini'matika 'alayya, wa abuu-u bidzanbii faghfirlii fa innahu laa yaghfirudz dzunuuba illaa anta.",
+      "arti": "Ya Allah, Engkau adalah Rabb-ku, tidak ada ilah yang berhak disembah selain Engkau. Engkaulah yang menciptakanku, dan aku adalah hamba-Mu. Aku setia pada janjiku kepada-Mu semampuku. Aku berlindung kepada-Mu dari keburukan yang aku perbuat. Aku mengakui nikmat-Mu kepadaku dan aku mengakui dosaku, maka ampunilah aku, karena tidak ada yang mengampuni dosa selain Engkau."
+    },
+    {
+      "id": "pagi-07",
+      "judul": "Allahumma Bika Ashbahnaa",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Mengakui bahwa hidup, mati, dan kebangkitan hanya berada di tangan Allah.",
+      "catatan_kaki": "Diajarkan Nabi untuk pagi hari.",
+      "dalil": [
+        {
+          "rujukan": "HR. At-Tirmidzi no. 3391",
+          "derajat": "Shahih (Al-Albani)",
+          "sumber_cek": "Rumaysho, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Abu Dawud no. 5068",
+          "derajat": "Shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        },
+        {
+          "rujukan": "HR. Al-Bukhari dalam Al-Adabul Mufrad no. 1199; Ibnu Majah no. 3868 (dari Abu Hurairah)",
+          "derajat": "Shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ بِكَ أَصْبَحْنَا، وَبِكَ أَمْسَيْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ النُّشُورُ",
+      "latin": "Allaahumma bika ashbahnaa, wa bika amsainaa, wa bika nahyaa, wa bika namuutu, wa ilaikan nusyuur.",
+      "arti": "Ya Allah, dengan Engkaulah kami memasuki waktu pagi, dan dengan Engkaulah kami memasuki waktu petang. Dengan Engkaulah kami hidup dan dengan Engkaulah kami mati, dan kepada-Mulah kami dibangkitkan."
+    },
+    {
+      "id": "pagi-08",
+      "judul": "Ashbahnaa wa Ashbahal Mulku Lillah",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Memohon kebaikan hari ini dan perlindungan dari keburukannya, kemalasan, usia tua yang buruk, serta siksa neraka dan kubur.",
+      "catatan_kaki": "Dibaca di waktu pagi. Versi petangnya adalah Amsainaa wa amsal mulku lillah.",
+      "dalil": [
+        {
+          "rujukan": "HR. Muslim no. 2723",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Abu Dawud no. 5071; At-Tirmidzi no. 3390 (dari Abdullah bin Mas'ud)",
+          "derajat": "Shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "أَصْبَحْنَا وَأَصْبَحَ الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذَا الْيَوْمِ وَخَيْرَ مَا بَعْدَهُ، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذَا الْيَوْمِ وَشَرِّ مَا بَعْدَهُ، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+      "latin": "Ashbahnaa wa ashbahal mulku lillaah, walhamdu lillaah, laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku walahul hamdu wa huwa 'alaa kulli syai-in qadiir. Rabbi as-aluka khaira maa fii hadzal yaumi wa khaira maa ba'dahu, wa a'uudzu bika min syarri maa fii hadzal yaumi wa syarri maa ba'dahu. Rabbi a'uudzu bika minal kasali wa suu-il kibar. Rabbi a'uudzu bika min 'adzaabin fin naari wa 'adzaabin fil qabr.",
+      "arti": "Kami telah memasuki waktu pagi dan kerajaan hanya milik Allah, segala puji bagi Allah. Tidak ada ilah yang berhak disembah selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya pujian, dan Dia Maha Kuasa atas segala sesuatu. Ya Rabb, aku memohon kebaikan hari ini dan kebaikan sesudahnya, dan aku berlindung kepada-Mu dari kejahatan hari ini dan kejahatan sesudahnya. Ya Rabb, aku berlindung kepada-Mu dari kemalasan dan kejelekan di masa tua. Ya Rabb, aku berlindung kepada-Mu dari siksa neraka dan siksa kubur."
+    },
+    {
+      "id": "pagi-09",
+      "judul": "Keselamatan Badan, Pendengaran, dan Penglihatan",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Memohon keselamatan badan, pendengaran, dan penglihatan, serta perlindungan dari kekufuran, kefakiran, dan siksa kubur.",
+      "catatan_kaki": "Doa ini juga disebut mirip dengan doa Nabi yang lain: 'Allahumma mati'na bi sam'ina wa abshorina wa quwwatina'.",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5090; Ahmad no. 20430 (dari sahabat yang sama)",
+          "derajat": "Hasan (Al-Albani)",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Al-Bukhari dalam Al-Adabul Mufrad no. 701",
+          "derajat": "Hasan (Al-Albani); Shahih Al-Adabil Mufrad no. 539 menurut catatan aplikasi pembanding",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَٰهَ إِلَّا أَنْتَ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَٰهَ إِلَّا أَنْتَ",
+      "latin": "Allaahumma 'aafinii fii badanii. Allaahumma 'aafinii fii sam'ii. Allaahumma 'aafinii fii bashorii. Laa ilaaha illaa anta. Allaahumma innii a'uudzu bika minal kufri wal faqr. Allaahumma innii a'uudzu bika min 'adzaabil qabr. Laa ilaaha illaa anta.",
+      "arti": "Ya Allah, berilah keselamatan pada badanku. Ya Allah, berilah keselamatan pada pendengaranku. Ya Allah, berilah keselamatan pada penglihatanku. Tiada ilah yang berhak disembah selain Engkau. Ya Allah, sungguh aku berlindung kepada-Mu dari kekufuran dan kefakiran. Aku berlindung kepada-Mu dari siksa kubur. Tiada ilah yang berhak disembah selain Engkau."
+    },
+    {
+      "id": "pagi-10",
+      "judul": "Memohon Perlindungan dari Kejahatan Diri dan Setan (Allahumma Faathirassamawaati)",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Permohonan perlindungan dari kejahatan diri sendiri dan dari tipu daya setan, serta dari perbuatan buruk terhadap sesama Muslim.",
+      "catatan_kaki": "Doa ini diajarkan Nabi kepada Abu Bakar Ash-Shiddiq. Dalam screenshot aplikasi pembanding juga disebut dengan nama 'Allahumma 'alimal ghaibi wasy syahadah'.",
+      "dalil": [
+        {
+          "rujukan": "HR. At-Tirmidzi no. 3392; Abu Dawud no. 5067",
+          "derajat": "Shahih menurut Al-Albani dan Almanhaj",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Ahmad no. 51",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+      "latin": "Allaahumma faathiras samaawaati wal ardh, 'aalimal ghaibi wasy syahaadah, robba kulli syai-in wa maliikah. Asyhadu allaa ilaaha illaa anta. A'uudzu bika min syarri nafsii, wa min syarrisy syaithaani wa syirkih, wa an aqtarifa 'alaa nafsii suu-an au ajurrahu ilaa muslim.",
+      "arti": "Ya Allah, Pencipta langit dan bumi, Yang Mengetahui yang gaib dan yang nyata, Rabb dan Pemilik segala sesuatu. Aku bersaksi bahwa tiada ilah yang berhak disembah selain Engkau. Aku berlindung kepada-Mu dari kejahatan diriku, dari setan dan kesyirikannya, dan dari perbuatan buruk yang aku lakukan terhadap diriku atau yang aku bawa kepada seorang muslim."
+    },
+    {
+      "id": "pagi-11",
+      "judul": "Ya Hayyu Ya Qayyum",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Memohon pertolongan dengan rahmat Allah dan agar urusan diperbaiki tanpa diserahkan kepada diri sendiri walau sekejap.",
+      "catatan_kaki": "Diajarkan Nabi kepada Fathimah.",
+      "dalil": [
+        {
+          "rujukan": "HR. An-Nasa'i, 'Amalul Yaum wal Lailah no. 575; Al-Hakim 1/545",
+          "derajat": "Hasan (Al-Albani, As-Silsilah Ash-Shahihah 227)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Ibnu As-Sunni dalam 'Amalul Yaum wal Lailah no. 46; Al-Bazzar dalam Musnadnya",
+          "derajat": "Hasan menurut Al-Albani",
+          "sumber_cek": "Rumaysho"
+        },
+        {
+          "rujukan": "Shahih At-Targhib wat Tarhib no. 661",
+          "derajat": "Shahih menurut Al-Albani (dirujuk dalam screenshot aplikasi pembanding)",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+      "latin": "Yaa hayyu yaa qayyuumu birahmatika astaghiits, ashlih lii sya'nii kullahu wa laa takilnii ilaa nafsii tharfata 'ain.",
+      "arti": "Wahai Tuhan Yang Maha Hidup, wahai Tuhan Yang Maha Mengurus, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah seluruh urusanku dan jangan Engkau serahkan aku kepada diriku sendiri walau sekejap mata."
+    },
+    {
+      "id": "pagi-12",
+      "judul": "Bismillahilladzi laa Yadhurru Ma'asmihi Syai'un",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Dengan nama Allah, tidak ada sesuatu di bumi maupun di langit yang membahayakan pembacanya.",
+      "catatan_kaki": "Hadits ini menyebutkan bahwa barangsiapa membacanya 3 kali pagi dan 3 kali petang, ia tidak akan tertimpa musibah mendadak.",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5088 dan 5089; At-Tirmidzi no. 3388; Ibnu Majah no. 3869",
+          "derajat": "Hasan (Al-Albani dan Abu Thohir)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Al-Hakim 1/514; Ahmad no. 446 dan 474 (dari Utsman bin Affan)",
+          "derajat": "Sanadnya shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "latin": "Bismillaahil ladzii laa yadhurru ma'asmihi syai-un fil ardhi wa laa fis samaa'i wa huwas samii'ul 'aliim.",
+      "arti": "Dengan nama Allah yang dengan nama-Nya tidak ada sesuatu pun di bumi dan tidak pula di langit yang membahayakan, dan Dia Maha Mendengar lagi Maha Mengetahui."
+    },
+    {
+      "id": "pagi-13",
+      "judul": "Memohon Kebaikan Dunia dan Akhirat",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Memohon maaf dan keselamatan di dunia dan akhirat, dalam agama, keluarga, dan harta, serta perlindungan dari segala arah.",
+      "catatan_kaki": "Nabi bersabda: 'Mintalah kepada Allah maaf dan keselamatan, karena tidaklah seseorang diberikan sesuatu setelah keyakinan yang lebih baik daripada keselamatan.'",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5074; Ibnu Majah no. 3871",
+          "derajat": "Shahih menurut Al-Albani dan Almanhaj",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. At-Tirmidzi no. 3558",
+          "derajat": "Shahih menurut Al-Albani (Shahih Al-Jami' no. 3632)",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Al-Bukhari dalam Al-Adabul Mufrad no. 1200; An-Nasa'i VIII/282; Al-Hakim 1/517-518 (dari Ibnu Umar)",
+          "derajat": "Shahih menurut Almanhaj",
+          "sumber_cek": "Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+      "latin": "Allaahumma innii as-alukal 'aafiyata fid dunyaa wal aakhirah. Allaahumma innii as-alukal 'afwa wal 'aafiyata fii diinii wa dunyaaya wa ahlii wa maalii. Allaahummastur 'auraatii wa aamin rau'aatii. Allaahummahfazhnii min bayni yadayya, wa min khalfii, wa 'an yamiinii, wa 'an syimaalii, wa min fauqii, wa a'uudzu bi'azhamatika an ughtaala min tahtii.",
+      "arti": "Ya Allah, sungguh aku memohon keselamatan di dunia dan akhirat. Ya Allah, sungguh aku memohon maaf dan keselamatan dalam agamaku, duniaku, keluargaku, dan hartaku. Ya Allah, tutupilah auratku dan tenangkanlah rasa takutku. Ya Allah, peliharalah aku dari arah depan, belakang, kanan, kiri, dan atasku. Aku berlindung dengan keagungan-Mu agar tidak tertimpa bencana dari bawahku."
+    },
+    {
+      "id": "pagi-14",
+      "judul": "Ridha dengan Allah, Islam, dan Nabi Muhammad",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Ridha kepada Allah sebagai Rabb, Islam sebagai agama, dan Muhammad sebagai nabi. Orang yang mengucapkannya dengan yakin akan merasakan manisnya iman.",
+      "catatan_kaki": "Nabi bersabda: 'Barangsiapa ridha kepada Allah sebagai Rabb, Islam sebagai agama, dan Muhammad sebagai Rasul, maka wajib baginya surga.'",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5072 dan 1368 (dari Abu Sa'id Al-Khudri)",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Rumaysho, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. At-Tirmidzi no. 3389",
+          "derajat": "Hasan (Almanhaj, Rumaysho)",
+          "sumber_cek": "Rumaysho, Almanhaj"
+        },
+        {
+          "rujukan": "HR. Ahmad no. 18967; HR. Muslim no. 34 (hadits 'Dzaaqa tha'mal iman')",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "رَضِيتُ بِاللهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
+      "latin": "Radhiitu billaahi rabban, wa bil islaami diinan, wa bi muhammadin shallallaahu 'alaihi wa sallama nabiyyan.",
+      "arti": "Aku ridha Allah sebagai Rabb, Islam sebagai agama, dan Muhammad shallallahu 'alaihi wa sallam sebagai nabi."
+    },
+    {
+      "id": "pagi-15",
+      "judul": "Istighfar: Astaghfirullah wa Atubu Ilaih",
+      "jumlah_bacaan": 100,
+      "faedah_singkat": "Nabi beristighfar lebih dari 100 kali dalam sehari. Istighfar menutup dosa sekaligus menjaga dari akibat buruknya dosa.",
+      "catatan_kaki": "Aplikasi pembanding juga memuat lafal istighfar lain, seperti 'Robbighfirli watub 'alayya innaka antat tawwaabur rahiim'.",
+      "dalil": [
+        {
+          "rujukan": "HR. Al-Bukhari no. 6307; HR. Muslim no. 2702",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj"
+        },
+        {
+          "rujukan": "HR. An-Nasa'i As-Sunan Al-Kubra no. 10202; 'Amalul Yaum wal Lailah no. 441; Ath-Thabrani no. 3737",
+          "derajat": "Shahih menurut Al-Albani (As-Shahihah 4/130 no. 1600)",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Muslim no. 484; HR. Abu Dawud no. 1516",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "أَسْتَغْفِرُ اللهَ وَأَتُوبُ إِلَيْهِ",
+      "latin": "Astaghfirullaah wa atuubu ilaih.",
+      "arti": "Aku memohon ampun kepada Allah dan bertaubat kepada-Nya."
+    },
+    {
+      "id": "pagi-16",
+      "judul": "Tahlil: Laa Ilaaha Illallaah Wahdahu Laa Syariika Lah",
+      "jumlah_bacaan": "1x, 10x, atau 100x (atau lebih)",
+      "faedah_singkat": "Pahala setara memerdekakan budak, dihapus 100 keburukan, dan dilindungi dari setan sampai petang. Diulang lebih banyak bagi yang ingin lebih banyak pahala.",
+      "catatan_kaki": "Hadits ini menyebutkan tahlil 10x sebagai amalan yang bisa dibaca di pagi hari. Dibaca 100x sebagai dzikir yang dilakukan dalam sehari.",
+      "dalil": [
+        {
+          "rujukan": "HR. Al-Bukhari no. 3293; HR. Muslim no. 2691 (dari Abu Hurairah)",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Ahmad no. 6740; An-Nasa'i As-Sunan Al-Kubra no. 10335; 'Amalul Yaum wal Lailah no. 575; Ath-Thabrani di Ad-Du'a no. 333; Ibnus Sunni no. 75 (dari Abdullah bin 'Amr bin Al-'Ash)",
+          "derajat": "Sanadnya shahih menurut para pentahqiq Al-Musnad",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Ahmad no. 8719 (dari Abu Hurairah)",
+          "derajat": "Shahih menurut Al-Albani (As-Shahihah 6/134 no. 2563)",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. At-Tirmidzi no. 3585 (dari Abu Hurairah)",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Abu Dawud no. 5077; An-Nasa'i Al-Kubra no. 10335 (dari Abu 'Ayyasy Az-Zuraqi)",
+          "derajat": "Shahih menurut Al-Albani",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Muslim no. 2693",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj"
+        }
+      ],
+      "status": "siap",
+      "arab": "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "latin": "Laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku walahul hamdu wa huwa 'alaa kulli syai-in qadiir.",
+      "arti": "Tidak ada ilah yang berhak disembah selain Allah Yang Maha Esa, tidak ada sekutu bagi-Nya. Milik-Nya kerajaan dan bagi-Nya segala pujian. Dia Maha Kuasa atas segala sesuatu."
+    },
+    {
+      "id": "pagi-17",
+      "judul": "Subhanallah wa Bihamdih",
+      "jumlah_bacaan": 100,
+      "faedah_singkat": "Tidak ada amalan di hari kiamat yang lebih utama darinya, kecuali yang semisal atau lebih banyak.",
+      "catatan_kaki": "Dibaca 100 kali pagi dan petang. Menurut Almanhaj, riwayat yang menyebut 1000 kali dinilai munkar dan da'if.",
+      "dalil": [
+        {
+          "rujukan": "HR. Muslim no. 2692 (dari Abu Hurairah)",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Muslim no. 2691 (dari Abu Hurairah)",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+      "latin": "Subhaanallaahi wa bihamdih.",
+      "arti": "Maha Suci Allah dan aku memuji-Nya."
+    },
+    {
+      "id": "pagi-18",
+      "judul": "Subhanallahi wa Bihamdihi 'Adada Khalqihi",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Dzikir yang mencakup pujian sebanyak-banyaknya kepada Allah: sebanyak makhluk-Nya, sesuai keridhaan-Nya, seberat 'Arsy-Nya, dan sebanyak tinta kalimat-Nya.",
+      "catatan_kaki": "Nabi menyampaikan dzikir ini kepada Juwairiyah. Pahalanya dikatakan melebihi dzikir yang ia ucapkan dari setelah Subuh sampai Dhuha. Lihat catatan akhir tentang waktunya.",
+      "dalil": [
+        {
+          "rujukan": "HR. Muslim no. 2726 (hadits Juwairiyah binti Al-Harits)",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "سُبْحَانَ اللهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+      "latin": "Subhaanallaahi wa bihamdihi 'adada khalqihi, wa ridhaa nafsihi, wa zinata 'arsyihi, wa midaada kalimaatih.",
+      "arti": "Maha Suci Allah dan segala puji bagi-Nya, sebanyak bilangan makhluk-Nya, sesuai keridhaan-Nya, seberat 'Arsy-Nya, dan sebanyak tinta kalimat-Nya."
+    },
+    {
+      "id": "pagi-19",
+      "judul": "Doa Meminta Ilmu yang Bermanfaat, Rezeki yang Baik, dan Amal yang Diterima",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Memohon tiga hal pokok: ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima.",
+      "catatan_kaki": "Dalam riwayat lain, doa ini dibaca setelah salam shalat Subuh.",
+      "dalil": [
+        {
+          "rujukan": "HR. Ibnu Majah no. 925; Ahmad 6/294, 305, 318, 322 (dari Ummu Salamah)",
+          "derajat": "Shahih menurut Almanhaj dan Al-Albani (lafal setelah salam Subuh)",
+          "sumber_cek": "Almanhaj, screenshot aplikasi pembanding"
+        },
+        {
+          "rujukan": "HR. Ibnus Sunni no. 54 dan 110; Ibnu Hajar dalam Nataijul Afkar 2/312 (menilai hasan)",
+          "derajat": "Hasan menurut Ibnu Hajar",
+          "sumber_cek": "Screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ عِلْمًا نَافِعًا، وَرِزْقًا طَيِّبًا، وَعَمَلًا مُتَقَبَّلًا",
+      "latin": "Allaahumma innii as-aluka 'ilman naafi'aa, wa rizqan thayyiban, wa 'amalan mutaqabbalaa.",
+      "arti": "Ya Allah, sungguh aku memohon kepada-Mu ilmu yang bermanfaat, rezeki yang baik, dan amal yang diterima."
+    },
+    {
+      "id": "pagi-20-kandidat",
+      "judul": "Allahumma Inni Ashbahtu Usyhiduka (4x)",
+      "jumlah_bacaan": 4,
+      "faedah_singkat": "Persaksian kepada Allah dan malaikat-Nya bahwa tiada Ilah selain Allah, dan bahwa Muhammad adalah hamba dan rasul-Nya.",
+      "catatan_kaki": "Lihat catatan akhir: penilaian hadits belum sepakat.",
+      "dalil": [
+        {
+          "rujukan": "HR. Abu Dawud no. 5069 (dari Anas bin Malik)",
+          "derajat": "Diperselisihkan. Rumaysho dan Almanhaj menyebut hasan (Abu Thohir). Sunnah.com mencantumkan da'if menurut Al-Albani.",
+          "sumber_cek": "Rumaysho, Almanhaj, sunnah.com (via pencarian)"
+        }
+      ],
+      "status": "perlu_ditinjau",
+      "arab": "اللَّهُمَّ إِنِّي أَصْبَحْتُ أُشْهِدُكَ، وَأُشْهِدُ حَمَلَةَ عَرْشِكَ، وَمَلَائِكَتَكَ، وَجَمِيعَ خَلْقِكَ، أَنَّكَ أَنْتَ اللهُ لَا إِلَٰهَ إِلَّا أَنْتَ، وَحْدَكَ لَا شَرِيكَ لَكَ، وَأَنَّ مُحَمَّدًا عَبْدُكَ وَرَسُولُكَ",
+      "latin": "Allaahumma innii ashbahtu usyhiduka, wa usyhidu hamalata 'arsyika wa malaa-ikataka wa jamii'a khalqika, annaka antallaahu laa ilaaha illaa anta, wahdaka laa syariika lak, wa anna muhammadan 'abduka wa rasuuluk.",
+      "arti": "Ya Allah, sungguh aku di pagi ini mempersaksikan kepada-Mu, dan mempersaksikan pembawa 'Arsy-Mu, para malaikat-Mu, dan seluruh makhluk-Mu, bahwa Engkau adalah Allah, tidak ada ilah yang berhak disembah selain Engkau, Esa, tiada sekutu bagi-Mu, dan bahwa Muhammad adalah hamba dan rasul-Mu.",
+      "catatan_arab": "Teks Arab belum dicocokkan dengan sumber cetak berharakat. Penulisan ini dari hafalan lafal standar dan wajib dicek sebelum rilis."
+    }
+  ],
+  "petang": [
+    {
+      "id": "petang-01",
+      "judul": "Ayat Kursi",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Dibaca di petang untuk perlindungan sampai pagi.",
+      "catatan_kaki": "Lihat dalil di dzikir pagi (pagi-01).",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-01",
+          "derajat": "Lihat pagi-01",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ لَّهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ مَن ذَا الَّذِي يَشْفَعُ عِندَهُ إِلَّا بِإِذْنِهِ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ وَلَا يُحِيطُونَ بِشَيْءٍ مِّنْ عِلْمِهِ إِلَّا بِمَا شَاءَ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ وَلَا يَئُودُهُ حِفْظُهُمَا وَهُوَ الْعَلِيُّ الْعَظِيمُ",
+      "latin": "Allaahu laa ilaaha illaa huwal hayyul qayyuum, laa ta'khudzuhu sinatuw walaa nauum. Lahu maa fis samaawaati wa maa fil ardh. Man dzal ladzii yasyfa'u 'indahu illaa bi idznih. Ya'lamu maa bayna aidiihim wa maa khalfahum, walaa yuhiithuuna bisyai-in min 'ilmihi illaa bimaa syaa'. Wasi'a kursiyyuhus samaawaati wal ardh, walaa ya'uuduhu hifzhuhumaa, wa huwal 'aliyyul 'azhiim.",
+      "arti": "Allah, tidak ada ilah yang berhak disembah selain Dia. Yang Maha Hidup, Yang terus-menerus mengurus makhluk-Nya. Tidak mengantuk dan tidak tidur. Milik-Nya apa yang ada di langit dan di bumi. Siapa yang dapat memberi syafaat di sisi-Nya tanpa izin-Nya? Dia mengetahui apa yang di hadapan mereka dan apa yang di belakang mereka, dan mereka tidak mengetahui sesuatu dari ilmu-Nya melainkan apa yang Dia kehendaki. Kursi-Nya meliputi langit dan bumi. Dan Dia tidak merasa berat memelihara keduanya. Dia Maha Tinggi lagi Maha Besar. (QS. Al-Baqarah: 255)"
+    },
+    {
+      "id": "petang-02",
+      "judul": "Surat Al-Ikhlas",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Sama dengan pagi-02.",
+      "catatan_kaki": "Lihat dalil di pagi-02.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-02",
+          "derajat": "Lihat pagi-02",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ قُلْ هُوَ اللَّهُ أَحَدٌ ۝ اللَّهُ الصَّمَدُ ۝ لَمْ يَلِدْ وَلَمْ يُولَدْ ۝ وَلَمْ يَكُن لَّهُ كُفُوًا أَحَدٌ",
+      "latin": "Bismillaahir rahmaanir rahiim. Qul huwallaahu ahad. Allaahush shamad. Lam yalid wa lam yuulad. Wa lam yakul lahu kufuwan ahad.",
+      "arti": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Katakanlah: \"Dialah Allah, Yang Maha Esa. Allah adalah Ilah tempat bergantung segala urusan. Dia tidak beranak dan tidak pula diperanakkan, dan tidak ada seorang pun yang setara dengan Dia.\" (QS. Al-Ikhlas: 1-4)"
+    },
+    {
+      "id": "petang-03",
+      "judul": "Surat Al-Falaq",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Sama dengan pagi-03.",
+      "catatan_kaki": "Lihat dalil di pagi-03.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-03",
+          "derajat": "Lihat pagi-03",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ قُلْ أَعُوذُ بِرَبِّ الْفَلَقِ ۝ مِن شَرِّ مَا خَلَقَ ۝ وَمِن شَرِّ غَاسِقٍ إِذَا وَقَبَ ۝ وَمِن شَرِّ النَّفَّاثَاتِ فِي الْعُقَدِ ۝ وَمِن شَرِّ حَاسِدٍ إِذَا حَسَدَ",
+      "latin": "Bismillaahir rahmaanir rahiim. Qul a'uudzu birabbil falaq. Min syarri maa khalaq. Wa min syarri ghaasiqin idzaa waqab. Wa min syarrin naffaatsaati fil 'uqad. Wa min syarri haasidin idzaa hasad.",
+      "arti": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Katakanlah: \"Aku berlindung kepada Rabb yang menguasai subuh, dari kejahatan makhluk-Nya, dari kejahatan malam apabila telah gelap gulita, dari kejahatan wanita-wanita tukang sihir yang menghembus pada buhul-buhul, dan dari kejahatan orang yang dengki apabila ia dengki.\" (QS. Al-Falaq: 1-5)"
+    },
+    {
+      "id": "petang-04",
+      "judul": "Surat An-Naas",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Sama dengan pagi-04.",
+      "catatan_kaki": "Lihat dalil di pagi-04.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-04",
+          "derajat": "Lihat pagi-04",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ ۝ قُلْ أَعُوذُ بِرَبِّ النَّاسِ ۝ مَلِكِ النَّاسِ ۝ إِلَٰهِ النَّاسِ ۝ مِن شَرِّ الْوَسْوَاسِ الْخَنَّاسِ ۝ الَّذِي يُوَسْوِسُ فِي صُدُورِ النَّاسِ ۝ مِنَ الْجِنَّةِ وَالنَّاسِ",
+      "latin": "Bismillaahir rahmaanir rahiim. Qul a'uudzu birabbin naas. Malikin naas. Ilaahin naas. Min syarril waswaasil khannaas. Alladzii yuwaswisu fii shuduurin naas. Minal jinnati wannaas.",
+      "arti": "Dengan nama Allah Yang Maha Pengasih lagi Maha Penyayang. Katakanlah: \"Aku berlindung kepada Rabb manusia, Raja manusia, Sembahan manusia, dari kejahatan (bisikan) setan yang biasa bersembunyi, yang membisikkan (kejahatan) ke dalam dada manusia, dari golongan jin dan manusia.\" (QS. An-Naas: 1-6)"
+    },
+    {
+      "id": "petang-05",
+      "judul": "Amsainaa 'ala Fithratil Islam",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Versi petang dari dzikir fitrah Islam.",
+      "catatan_kaki": "Lihat catatan akhir: penilaian versi petang belum jelas.",
+      "dalil": [
+        {
+          "rujukan": "Aplikasi pembanding mengarahkan ke takhrij pagi (pagi-05). Rumaysho menyebut riwayat versi petang lemah menurut Syaikh 'Abdul 'Aziz Ath-Thorifi.",
+          "derajat": "Diperselisihkan untuk versi petang",
+          "sumber_cek": "Screenshot aplikasi pembanding, Rumaysho"
+        }
+      ],
+      "status": "aktif_dengan_catatan",
+      "arab": "أَمْسَيْنَا عَلَى فِطْرَةِ الْإِسْلَامِ، وَعَلَى كَلِمَةِ الْإِخْلَاصِ، وَعَلَى دِينِ نَبِيِّنَا مُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ، وَعَلَى مِلَّةِ أَبِينَا إِبْرَاهِيمَ حَنِيفًا مُسْلِمًا وَمَا كَانَ مِنَ الْمُشْرِكِينَ",
+      "latin": "Amsainaa 'alaa fithratil islaam, wa 'alaa kalimatil ikhlaash, wa 'alaa diini nabiyyinaa muhammadin shallallaahu 'alaihi wa sallam, wa 'alaa millati abiinaa ibraahiim haniifan muslimaw wa maa kaana minal musyrikiin.",
+      "arti": "Di waktu petang kami berada di atas fitrah Islam, di atas kalimat ikhlas, di atas agama Nabi kami Muhammad shallallahu 'alaihi wa sallam, dan di atas agama ayah kami Ibrahim, yang lurus, seorang muslim, dan bukan termasuk orang-orang musyrik."
+    },
+    {
+      "id": "petang-06",
+      "judul": "Sayyidul Istighfar",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Sama dengan pagi-06.",
+      "catatan_kaki": "Lihat dalil di pagi-06.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-06",
+          "derajat": "Lihat pagi-06",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ أَنْتَ رَبِّي لَا إِلَٰهَ إِلَّا أَنْتَ، خَلَقْتَنِي وَأَنَا عَبْدُكَ، وَأَنَا عَلَىٰ عَهْدِكَ وَوَعْدِكَ مَا اسْتَطَعْتُ، أَعُوذُ بِكَ مِنْ شَرِّ مَا صَنَعْتُ، أَبُوءُ لَكَ بِنِعْمَتِكَ عَلَيَّ، وَأَبُوءُ بِذَنْبِي فَاغْفِرْ لِي فَإِنَّهُ لَا يَغْفِرُ الذُّنُوبَ إِلَّا أَنْتَ",
+      "latin": "Allaahumma anta rabbii laa ilaaha illaa anta, khalaqtanii wa anaa 'abduka, wa anaa 'alaa 'ahdika wa wa'dika mastatha'tu. A'uudzu bika min syarri maa shana'tu, abuu-u laka bini'matika 'alayya, wa abuu-u bidzanbii faghfirlii fa innahu laa yaghfirudz dzunuuba illaa anta.",
+      "arti": "Ya Allah, Engkau adalah Rabb-ku, tidak ada ilah yang berhak disembah selain Engkau. Engkaulah yang menciptakanku, dan aku adalah hamba-Mu. Aku setia pada janjiku kepada-Mu semampuku. Aku berlindung kepada-Mu dari keburukan yang aku perbuat. Aku mengakui nikmat-Mu kepadaku dan aku mengakui dosaku, maka ampunilah aku, karena tidak ada yang mengampuni dosa selain Engkau."
+    },
+    {
+      "id": "petang-07",
+      "judul": "Allahumma Bika Amsaynaa",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Sama dengan pagi-07, untuk petang.",
+      "catatan_kaki": "Lihat dalil di pagi-07.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-07",
+          "derajat": "Lihat pagi-07",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ بِكَ أَمْسَيْنَا، وَبِكَ أَصْبَحْنَا، وَبِكَ نَحْيَا، وَبِكَ نَمُوتُ، وَإِلَيْكَ الْمَصِيرُ",
+      "latin": "Allaahumma bika amsainaa, wa bika ashbahnaa, wa bika nahyaa, wa bika namuutu, wa ilaikal mashiir.",
+      "arti": "Ya Allah, dengan Engkaulah kami memasuki waktu petang, dan dengan Engkaulah kami memasuki waktu pagi. Dengan Engkaulah kami hidup dan dengan Engkaulah kami mati, dan kepada-Mulah kami kembali."
+    },
+    {
+      "id": "petang-08",
+      "judul": "Amsainaa wa Amsal Mulku Lillah",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Versi petang dari dzikir pagi-08.",
+      "catatan_kaki": "Lihat dalil di pagi-08.",
+      "dalil": [
+        {
+          "rujukan": "HR. Muslim no. 2723 (versi petang dari pagi-08)",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "siap",
+      "arab": "أَمْسَيْنَا وَأَمْسَى الْمُلْكُ لِلَّهِ، وَالْحَمْدُ لِلَّهِ، لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ، رَبِّ أَسْأَلُكَ خَيْرَ مَا فِي هَذِهِ اللَّيْلَةِ وَخَيْرَ مَا بَعْدَهَا، وَأَعُوذُ بِكَ مِنْ شَرِّ مَا فِي هَذِهِ اللَّيْلَةِ وَشَرِّ مَا بَعْدَهَا، رَبِّ أَعُوذُ بِكَ مِنَ الْكَسَلِ وَسُوءِ الْكِبَرِ، رَبِّ أَعُوذُ بِكَ مِنْ عَذَابٍ فِي النَّارِ وَعَذَابٍ فِي الْقَبْرِ",
+      "latin": "Amsainaa wa amsal mulku lillaah, walhamdu lillaah, laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku walahul hamdu wa huwa 'alaa kulli syai-in qadiir. Rabbi as-aluka khaira maa fii hadzihil lailati wa khaira maa ba'dahaa, wa a'uudzu bika min syarri maa fii hadzihil lailati wa syarri maa ba'dahaa. Rabbi a'uudzu bika minal kasali wa suu-il kibar. Rabbi a'uudzu bika min 'adzaabin fin naari wa 'adzaabin fil qabr.",
+      "arti": "Kami telah memasuki waktu petang dan kerajaan hanya milik Allah, segala puji bagi Allah. Tidak ada ilah yang berhak disembah selain Allah Yang Maha Esa, tiada sekutu bagi-Nya. Bagi-Nya kerajaan dan bagi-Nya pujian, dan Dia Maha Kuasa atas segala sesuatu. Ya Rabb, aku memohon kebaikan malam ini dan kebaikan sesudahnya, dan aku berlindung kepada-Mu dari kejahatan malam ini dan kejahatan sesudahnya. Ya Rabb, aku berlindung kepada-Mu dari kemalasan dan kejelekan di masa tua. Ya Rabb, aku berlindung kepada-Mu dari siksa neraka dan siksa kubur."
+    },
+    {
+      "id": "petang-09",
+      "judul": "Keselamatan Badan, Pendengaran, dan Penglihatan",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Sama dengan pagi-09.",
+      "catatan_kaki": "Lihat dalil di pagi-09.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-09",
+          "derajat": "Lihat pagi-09",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ عَافِنِي فِي بَدَنِي، اللَّهُمَّ عَافِنِي فِي سَمْعِي، اللَّهُمَّ عَافِنِي فِي بَصَرِي، لَا إِلَٰهَ إِلَّا أَنْتَ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنَ الْكُفْرِ وَالْفَقْرِ، اللَّهُمَّ إِنِّي أَعُوذُ بِكَ مِنْ عَذَابِ الْقَبْرِ، لَا إِلَٰهَ إِلَّا أَنْتَ",
+      "latin": "Allaahumma 'aafinii fii badanii. Allaahumma 'aafinii fii sam'ii. Allaahumma 'aafinii fii bashorii. Laa ilaaha illaa anta. Allaahumma innii a'uudzu bika minal kufri wal faqr. Allaahumma innii a'uudzu bika min 'adzaabil qabr. Laa ilaaha illaa anta.",
+      "arti": "Ya Allah, berilah keselamatan pada badanku. Ya Allah, berilah keselamatan pada pendengaranku. Ya Allah, berilah keselamatan pada penglihatanku. Tiada ilah yang berhak disembah selain Engkau. Ya Allah, sungguh aku berlindung kepada-Mu dari kekufuran dan kefakiran. Aku berlindung kepada-Mu dari siksa kubur. Tiada ilah yang berhak disembah selain Engkau."
+    },
+    {
+      "id": "petang-10",
+      "judul": "Memohon Perlindungan dari Kejahatan Diri dan Setan",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Sama dengan pagi-10.",
+      "catatan_kaki": "Lihat dalil di pagi-10.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-10",
+          "derajat": "Lihat pagi-10",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ فَاطِرَ السَّمَاوَاتِ وَالْأَرْضِ، عَالِمَ الْغَيْبِ وَالشَّهَادَةِ، رَبَّ كُلِّ شَيْءٍ وَمَلِيكَهُ، أَشْهَدُ أَنْ لَا إِلَٰهَ إِلَّا أَنْتَ، أَعُوذُ بِكَ مِنْ شَرِّ نَفْسِي، وَمِنْ شَرِّ الشَّيْطَانِ وَشِرْكِهِ، وَأَنْ أَقْتَرِفَ عَلَى نَفْسِي سُوءًا أَوْ أَجُرَّهُ إِلَى مُسْلِمٍ",
+      "latin": "Allaahumma faathiras samaawaati wal ardh, 'aalimal ghaibi wasy syahaadah, robba kulli syai-in wa maliikah. Asyhadu allaa ilaaha illaa anta. A'uudzu bika min syarri nafsii, wa min syarrisy syaithaani wa syirkih, wa an aqtarifa 'alaa nafsii suu-an au ajurrahu ilaa muslim.",
+      "arti": "Ya Allah, Pencipta langit dan bumi, Yang Mengetahui yang gaib dan yang nyata, Rabb dan Pemilik segala sesuatu. Aku bersaksi bahwa tiada ilah yang berhak disembah selain Engkau. Aku berlindung kepada-Mu dari kejahatan diriku, dari setan dan kesyirikannya, dan dari perbuatan buruk yang aku lakukan terhadap diriku atau yang aku bawa kepada seorang muslim."
+    },
+    {
+      "id": "petang-11",
+      "judul": "Ya Hayyu Ya Qayyum",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Sama dengan pagi-11.",
+      "catatan_kaki": "Lihat dalil di pagi-11.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-11",
+          "derajat": "Lihat pagi-11",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "يَا حَيُّ يَا قَيُّومُ بِرَحْمَتِكَ أَسْتَغِيثُ، أَصْلِحْ لِي شَأْنِي كُلَّهُ وَلَا تَكِلْنِي إِلَى نَفْسِي طَرْفَةَ عَيْنٍ",
+      "latin": "Yaa hayyu yaa qayyuumu birahmatika astaghiits, ashlih lii sya'nii kullahu wa laa takilnii ilaa nafsii tharfata 'ain.",
+      "arti": "Wahai Tuhan Yang Maha Hidup, wahai Tuhan Yang Maha Mengurus, dengan rahmat-Mu aku memohon pertolongan. Perbaikilah seluruh urusanku dan jangan Engkau serahkan aku kepada diriku sendiri walau sekejap mata."
+    },
+    {
+      "id": "petang-12",
+      "judul": "Bismillahilladzi laa Yadhurru Ma'asmihi Syai'un",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Sama dengan pagi-12.",
+      "catatan_kaki": "Lihat dalil di pagi-12.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-12",
+          "derajat": "Lihat pagi-12",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "بِسْمِ اللَّهِ الَّذِي لَا يَضُرُّ مَعَ اسْمِهِ شَيْءٌ فِي الْأَرْضِ وَلَا فِي السَّمَاءِ وَهُوَ السَّمِيعُ الْعَلِيمُ",
+      "latin": "Bismillaahil ladzii laa yadhurru ma'asmihi syai-un fil ardhi wa laa fis samaa'i wa huwas samii'ul 'aliim.",
+      "arti": "Dengan nama Allah yang dengan nama-Nya tidak ada sesuatu pun di bumi dan tidak pula di langit yang membahayakan, dan Dia Maha Mendengar lagi Maha Mengetahui."
+    },
+    {
+      "id": "petang-13",
+      "judul": "Memohon Kebaikan Dunia dan Akhirat",
+      "jumlah_bacaan": 1,
+      "faedah_singkat": "Sama dengan pagi-13.",
+      "catatan_kaki": "Lihat dalil di pagi-13.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-13",
+          "derajat": "Lihat pagi-13",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَافِيَةَ فِي الدُّنْيَا وَالْآخِرَةِ، اللَّهُمَّ إِنِّي أَسْأَلُكَ الْعَفْوَ وَالْعَافِيَةَ فِي دِينِي وَدُنْيَايَ وَأَهْلِي وَمَالِي، اللَّهُمَّ اسْتُرْ عَوْرَاتِي وَآمِنْ رَوْعَاتِي، اللَّهُمَّ احْفَظْنِي مِنْ بَيْنِ يَدَيَّ، وَمِنْ خَلْفِي، وَعَنْ يَمِينِي، وَعَنْ شِمَالِي، وَمِنْ فَوْقِي، وَأَعُوذُ بِعَظَمَتِكَ أَنْ أُغْتَالَ مِنْ تَحْتِي",
+      "latin": "Allaahumma innii as-alukal 'aafiyata fid dunyaa wal aakhirah. Allaahumma innii as-alukal 'afwa wal 'aafiyata fii diinii wa dunyaaya wa ahlii wa maalii. Allaahummastur 'auraatii wa aamin rau'aatii. Allaahummahfazhnii min bayni yadayya, wa min khalfii, wa 'an yamiinii, wa 'an syimaalii, wa min fauqii, wa a'uudzu bi'azhamatika an ughtaala min tahtii.",
+      "arti": "Ya Allah, sungguh aku memohon keselamatan di dunia dan akhirat. Ya Allah, sungguh aku memohon maaf dan keselamatan dalam agamaku, duniaku, keluargaku, dan hartaku. Ya Allah, tutupilah auratku dan tenangkanlah rasa takutku. Ya Allah, peliharalah aku dari arah depan, belakang, kanan, kiri, dan atasku. Aku berlindung dengan keagungan-Mu agar tidak tertimpa bencana dari bawahku."
+    },
+    {
+      "id": "petang-14",
+      "judul": "Ridha dengan Allah, Islam, dan Nabi Muhammad",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Sama dengan pagi-14.",
+      "catatan_kaki": "Lihat dalil di pagi-14.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-14",
+          "derajat": "Lihat pagi-14",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "رَضِيتُ بِاللهِ رَبًّا، وَبِالْإِسْلَامِ دِينًا، وَبِمُحَمَّدٍ صَلَّى اللهُ عَلَيْهِ وَسَلَّمَ نَبِيًّا",
+      "latin": "Radhiitu billaahi rabban, wa bil islaami diinan, wa bi muhammadin shallallaahu 'alaihi wa sallama nabiyyan.",
+      "arti": "Aku ridha Allah sebagai Rabb, Islam sebagai agama, dan Muhammad shallallahu 'alaihi wa sallam sebagai nabi."
+    },
+    {
+      "id": "petang-15",
+      "judul": "Tahlil: Laa Ilaaha Illallaah Wahdahu Laa Syariika Lah",
+      "jumlah_bacaan": "1x, 10x, atau 100x (atau lebih)",
+      "faedah_singkat": "Sama dengan pagi-16.",
+      "catatan_kaki": "Lihat dalil di pagi-16.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-16",
+          "derajat": "Lihat pagi-16",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "لَا إِلَٰهَ إِلَّا اللهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ وَهُوَ عَلَىٰ كُلِّ شَيْءٍ قَدِيرٌ",
+      "latin": "Laa ilaaha illallaahu wahdahu laa syariika lah, lahul mulku walahul hamdu wa huwa 'alaa kulli syai-in qadiir.",
+      "arti": "Tidak ada ilah yang berhak disembah selain Allah Yang Maha Esa, tidak ada sekutu bagi-Nya. Milik-Nya kerajaan dan bagi-Nya segala pujian. Dia Maha Kuasa atas segala sesuatu."
+    },
+    {
+      "id": "petang-16",
+      "judul": "Subhanallah wa Bihamdih",
+      "jumlah_bacaan": 100,
+      "faedah_singkat": "Sama dengan pagi-17.",
+      "catatan_kaki": "Lihat dalil di pagi-17.",
+      "dalil": [
+        {
+          "rujukan": "Sama dengan pagi-17",
+          "derajat": "Lihat pagi-17",
+          "sumber_cek": "-"
+        }
+      ],
+      "status": "siap",
+      "arab": "سُبْحَانَ اللهِ وَبِحَمْدِهِ",
+      "latin": "Subhaanallaahi wa bihamdih.",
+      "arti": "Maha Suci Allah dan aku memuji-Nya."
+    },
+    {
+      "id": "petang-17",
+      "judul": "Subhanallahi wa Bihamdihi 'Adada Khalqihi",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Sama dengan pagi-18.",
+      "catatan_kaki": "Aplikasi pembanding menaruhnya di petang. Rumaysho dan Almanhaj menyebutnya di pagi. Lihat catatan akhir.",
+      "dalil": [
+        {
+          "rujukan": "HR. Muslim no. 2726",
+          "derajat": "Shahih (sepakat)",
+          "sumber_cek": "Rumaysho, Almanhaj, screenshot aplikasi pembanding"
+        }
+      ],
+      "status": "aktif_dengan_catatan",
+      "arab": "سُبْحَانَ اللهِ وَبِحَمْدِهِ عَدَدَ خَلْقِهِ، وَرِضَا نَفْسِهِ، وَزِنَةَ عَرْشِهِ، وَمِدَادَ كَلِمَاتِهِ",
+      "latin": "Subhaanallaahi wa bihamdihi 'adada khalqihi, wa ridhaa nafsihi, wa zinata 'arsyihi, wa midaada kalimaatih.",
+      "arti": "Maha Suci Allah dan segala puji bagi-Nya, sebanyak bilangan makhluk-Nya, sesuai keridhaan-Nya, seberat 'Arsy-Nya, dan sebanyak tinta kalimat-Nya."
+    },
+    {
+      "id": "petang-18-tambahan",
+      "judul": "A'udzu bi Kalimaatillaahit Taammaati min Syarri Maa Khalaq (3x)",
+      "jumlah_bacaan": 3,
+      "faedah_singkat": "Perlindungan dengan kalimat Allah yang sempurna dari kejahatan makhluk-Nya. Ada riwayat yang menyebut tidak ada racun atau binatang yang membahayakan pembacanya malam itu.",
+      "catatan_kaki": "Ditambahkan dari sumber Rumaysho dan Almanhaj, yang tidak ada di screenshot aplikasi pembanding. Dibaca di petang.",
+      "dalil": [
+        {
+          "rujukan": "HR. Ahmad 2/290",
+          "derajat": "Shahih menurut Syu'aib Al-Arna'uth (sesuai syarat Muslim)",
+          "sumber_cek": "Rumaysho"
+        },
+        {
+          "rujukan": "HR. An-Nasa'i, 'Amalul Yaum wal Lailah no. 596",
+          "derajat": "Shahih menurut Al-Albani (Shahih At-Targhib 1/412 no. 652)",
+          "sumber_cek": "Rumaysho"
+        }
+      ],
+      "status": "siap",
+      "arab": "أَعُوذُ بِكَلِمَاتِ اللهِ التَّامَّاتِ مِنْ شَرِّ مَا خَلَقَ",
+      "latin": "A'uudzu bikalimaatillaahit taammaati min syarri maa khalaq.",
+      "arti": "Aku berlindung dengan kalimat-kalimat Allah yang sempurna dari kejahatan makhluk-Nya."
+    }
+  ],
+  "catatan_akhir": [
+    {
+      "untuk": "pagi-20-kandidat",
+      "status": "perlu_ditinjau",
+      "penjelasan": "Abu Dawud 5069 dicek di sunnah.com: dinilai da'if menurut Al-Albani. Dzikir ini tidak boleh ditampilkan sebagai sunnah yang shahih."
+    },
+    {
+      "untuk": "pagi-21-kandidat",
+      "status": "dikeluarkan",
+      "penjelasan": "Dikeluarkan dari daftar. Abu Dawud 5081 (hasbiyallah 7x) dinilai mawdu' (palsu) oleh Al-Albani di sunnah.com, dan riwayatnya adalah perkataan Abu Darda' yang tidak bisa dijadikan dalil."
+    },
+    {
+      "untuk": "petang-05",
+      "status": "aktif_dengan_catatan",
+      "penjelasan": "Versi petang Amsainaa 'ala fithrah diragukan menurut Rumaysho (Syaikh Ath-Thorifi). Perlu dicek."
+    },
+    {
+      "untuk": "petang-17",
+      "status": "aktif_dengan_catatan",
+      "penjelasan": "Waktu bacaan belum jelas: pagi menurut Rumaysho dan Almanhaj, petang menurut screenshot."
+    },
+    {
+      "untuk": "petang-18-tambahan",
+      "status": "aktif",
+      "penjelasan": "Nomor hadits Khawlah binti Hakim di Shahih Muslim belum dipastikan, sehingga dalil yang dipakai adalah Ahmad 2/290 dan An-Nasa'i yang sudah dinilai shahih."
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Ibadah & Produktif",
+  "short_name": "Ibadah",
+  "description": "Pendamping ibadah dan produktivitas harian: jadwal shalat, kiblat, Juz 'Amma, dzikir, rukun Islam berdalil shahih, habit tracker, siklus, dan catatan keuangan.",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F8F7",
+  "theme_color": "#0F766E",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

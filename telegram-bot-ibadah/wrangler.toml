@@ -1,0 +1,22 @@
+# Layanan pengingat Telegram untuk situs Ibadah & Produktif (Cloudflare Workers, paket gratis).
+name = "ibadah-pengingat"
+main = "src/index.js"
+compatibility_date = "2026-11-01"
+
+# Setiap menit: kirim pengingat yang jatuh tempo pada menit itu.
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+# Asal situs yang boleh memanggil layanan ini.
+ASAL_SITUS = "https://fialhafizh.github.io"
+ALAMAT_SITUS = "https://fialhafizh.github.io/pengembangan-diri/ibadah"
+
+# Ganti "ISI_ID_KV" dengan id dari: npx wrangler kv namespace create DATA
+[[kv_namespaces]]
+binding = "DATA"
+id = "ISI_ID_KV"
+
+# Rahasia (JANGAN ditulis di sini), pasang dengan:
+#   npx wrangler secret put BOT_TOKEN       ← token dari @BotFather
+#   npx wrangler secret put WEBHOOK_SECRET  ← teks acak bebas, misal 40 huruf/angka

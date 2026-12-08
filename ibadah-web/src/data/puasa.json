@@ -1,0 +1,2786 @@
+{
+ "versi": 1,
+ "catatan": "Semua hadits dibuka di sunnah.com pada 18 Okt 2026; teks Arab disalin dari halaman itu, terjemahan disusun sendiri. Penjelasan fikih diringkas dari Rumaysho, Almanhaj, Muslim.or.id, Muslimah.or.id, dan Konsultasi Syariah (lihat riset/puasa/01-riset-puasa.md).",
+ "dalil": {
+  "b1894": {
+   "judul": "Puasa adalah perisai",
+   "arab": "الصِّيَامُ جُنَّةٌ، فَلاَ يَرْفُثْ وَلاَ يَجْهَلْ، وَإِنِ امْرُؤٌ قَاتَلَهُ أَوْ شَاتَمَهُ فَلْيَقُلْ إِنِّي صَائِمٌ‏.‏ مَرَّتَيْنِ، وَالَّذِي نَفْسِي بِيَدِهِ لَخُلُوفُ فَمِ الصَّائِمِ أَطْيَبُ عِنْدَ اللَّهِ تَعَالَى مِنْ رِيحِ الْمِسْكِ، يَتْرُكُ طَعَامَهُ وَشَرَابَهُ وَشَهْوَتَهُ مِنْ أَجْلِي، الصِّيَامُ لِي، وَأَنَا أَجْزِي بِهِ، وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا",
+   "arti": "Puasa adalah perisai. Maka janganlah berkata kotor dan jangan bertindak bodoh. Jika ada yang mengajaknya berkelahi atau mencacinya, katakanlah: 'Aku sedang berpuasa' (dua kali). Demi Dzat yang jiwaku di tangan-Nya, bau mulut orang yang berpuasa lebih harum di sisi Allah daripada wangi kesturi. (Allah berfirman:) Ia meninggalkan makan, minum, dan syahwatnya karena Aku. Puasa itu untuk-Ku dan Akulah yang membalasnya, dan satu kebaikan dibalas sepuluh kali lipat.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1894",
+   "derajat": "Shahih"
+  },
+  "b1904": {
+   "judul": "Dua kegembiraan orang yang berpuasa",
+   "arab": "قَالَ اللَّهُ كُلُّ عَمَلِ ابْنِ آدَمَ لَهُ إِلاَّ الصِّيَامَ، فَإِنَّهُ لِي، وَأَنَا أَجْزِي بِهِ‏.‏ وَالصِّيَامُ جُنَّةٌ، وَإِذَا كَانَ يَوْمُ صَوْمِ أَحَدِكُمْ، فَلاَ يَرْفُثْ وَلاَ يَصْخَبْ، فَإِنْ سَابَّهُ أَحَدٌ، أَوْ قَاتَلَهُ فَلْيَقُلْ إِنِّي امْرُؤٌ صَائِمٌ‏.‏ وَالَّذِي نَفْسُ مُحَمَّدٍ بِيَدِهِ لَخُلُوفُ فَمِ الصَّائِمِ أَطْيَبُ عِنْدَ اللَّهِ مِنْ رِيحِ الْمِسْكِ، لِلصَّائِمِ فَرْحَتَانِ يَفْرَحُهُمَا إِذَا أَفْطَرَ فَرِحَ، وَإِذَا لَقِيَ رَبَّهُ فَرِحَ بِصَوْمِهِ",
+   "arti": "Allah berfirman: 'Setiap amal anak Adam untuk dirinya kecuali puasa. Puasa itu untuk-Ku dan Akulah yang membalasnya.' Puasa adalah perisai. Bila salah seorang dari kalian berpuasa, janganlah berkata kotor dan jangan berteriak-teriak. Jika ada yang mencacinya atau mengajaknya berkelahi, katakanlah: 'Aku sedang berpuasa.' Demi Dzat yang jiwa Muhammad di tangan-Nya, bau mulut orang berpuasa lebih harum di sisi Allah daripada wangi kesturi. Orang yang berpuasa memiliki dua kegembiraan: ketika berbuka ia gembira, dan ketika berjumpa Rabbnya ia gembira karena puasanya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1904; semakna Shahih Muslim 1151d",
+   "derajat": "Shahih"
+  },
+  "b1901": {
+   "judul": "Puasa Ramadhan karena iman dan mengharap pahala",
+   "arab": "مَنْ قَامَ لَيْلَةَ الْقَدْرِ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ، وَمَنْ صَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+   "arti": "Barangsiapa menghidupkan malam Lailatul Qadar karena iman dan mengharap pahala, diampuni dosanya yang telah lalu. Dan barangsiapa berpuasa Ramadhan karena iman dan mengharap pahala, diampuni dosanya yang telah lalu.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1901",
+   "derajat": "Shahih"
+  },
+  "b1899": {
+   "judul": "Pintu langit dibuka saat Ramadhan",
+   "arab": "إِذَا دَخَلَ شَهْرُ رَمَضَانَ فُتِّحَتْ أَبْوَابُ السَّمَاءِ، وَغُلِّقَتْ أَبْوَابُ جَهَنَّمَ، وَسُلْسِلَتِ الشَّيَاطِينُ",
+   "arti": "Apabila bulan Ramadhan masuk, pintu-pintu langit dibuka, pintu-pintu Jahannam ditutup, dan setan-setan dibelenggu.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1899",
+   "derajat": "Shahih"
+  },
+  "b1896": {
+   "judul": "Pintu Ar-Rayyan",
+   "arab": "فِي الْجَنَّةِ بَابًا يُقَالُ لَهُ الرَّيَّانُ، يَدْخُلُ مِنْهُ الصَّائِمُونَ يَوْمَ الْقِيَامَةِ، لاَ يَدْخُلُ مِنْهُ أَحَدٌ غَيْرُهُمْ",
+   "arti": "Di surga ada sebuah pintu bernama Ar-Rayyan. Orang-orang yang berpuasa masuk melaluinya pada hari kiamat, dan tidak ada seorang pun selain mereka yang masuk melaluinya.",
+   "perawi": "Sahl bin Sa'd",
+   "rujukan": "Shahih Al-Bukhari 1896",
+   "derajat": "Shahih"
+  },
+  "b1903": {
+   "judul": "Meninggalkan perkataan dusta",
+   "arab": "مَنْ لَمْ يَدَعْ قَوْلَ الزُّورِ وَالْعَمَلَ بِهِ فَلَيْسَ لِلَّهِ حَاجَةٌ فِي أَنْ يَدَعَ طَعَامَهُ وَشَرَابَهُ",
+   "arti": "Barangsiapa tidak meninggalkan perkataan dusta dan mengamalkannya, maka Allah tidak butuh dengan ia meninggalkan makan dan minumnya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1903",
+   "derajat": "Shahih"
+  },
+  "b1902": {
+   "judul": "Nabi paling dermawan di bulan Ramadhan",
+   "arab": "أَجْوَدَ النَّاسِ بِالْخَيْرِ، وَكَانَ أَجْوَدُ مَا يَكُونُ فِي رَمَضَانَ، حِينَ يَلْقَاهُ جِبْرِيلُ",
+   "arti": "(Nabi ﷺ) adalah manusia yang paling dermawan dalam kebaikan, dan beliau paling dermawan di bulan Ramadhan ketika Jibril menemuinya (untuk saling membacakan Al-Qur'an).",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 1902",
+   "derajat": "Shahih"
+  },
+  "b2009": {
+   "judul": "Shalat malam di bulan Ramadhan",
+   "arab": "مَنْ قَامَ رَمَضَانَ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+   "arti": "Barangsiapa shalat malam di bulan Ramadhan karena iman dan mengharap pahala, diampuni dosanya yang telah lalu.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 2009",
+   "derajat": "Shahih"
+  },
+  "b1147": {
+   "judul": "Shalat malam Nabi tidak lebih dari 11 rakaat",
+   "arab": "مَا كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَزِيدُ فِي رَمَضَانَ وَلاَ فِي غَيْرِهِ عَلَى إِحْدَى عَشْرَةَ رَكْعَةً",
+   "arti": "Rasulullah ﷺ tidak pernah menambah (shalat malam), baik di bulan Ramadhan maupun di luarnya, lebih dari sebelas rakaat.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1147",
+   "derajat": "Shahih"
+  },
+  "b2017": {
+   "judul": "Carilah Lailatul Qadar di malam ganjil",
+   "arab": "تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْوِتْرِ مِنَ الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ",
+   "arti": "Carilah Lailatul Qadar pada malam-malam ganjil di sepuluh hari terakhir bulan Ramadhan.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2017",
+   "derajat": "Shahih"
+  },
+  "b2026": {
+   "judul": "I'tikaf di sepuluh hari terakhir",
+   "arab": "كَانَ يَعْتَكِفُ الْعَشْرَ الأَوَاخِرَ مِنْ رَمَضَانَ حَتَّى تَوَفَّاهُ اللَّهُ",
+   "arti": "Beliau (Nabi ﷺ) biasa beri'tikaf di sepuluh hari terakhir bulan Ramadhan sampai Allah mewafatkannya.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2026",
+   "derajat": "Shahih"
+  },
+  "b1503": {
+   "judul": "Zakat fitri satu sha'",
+   "arab": "فَرَضَ رَسُولُ اللَّهِ صلى الله عليه وسلم زَكَاةَ الْفِطْرِ صَاعًا مِنْ تَمْرٍ، أَوْ صَاعًا مِنْ شَعِيرٍ عَلَى الْعَبْدِ وَالْحُرِّ، وَالذَّكَرِ وَالأُنْثَى، وَالصَّغِيرِ وَالْكَبِيرِ مِنَ الْمُسْلِمِينَ، وَأَمَرَ بِهَا أَنْ تُؤَدَّى قَبْلَ خُرُوجِ النَّاسِ إِلَى الصَّلاَةِ",
+   "arti": "Rasulullah ﷺ mewajibkan zakat fitri satu sha' kurma atau satu sha' gandum atas setiap muslim, budak maupun merdeka, laki-laki maupun perempuan, kecil maupun besar, dan memerintahkan agar ditunaikan sebelum orang-orang keluar menuju shalat (Id).",
+   "perawi": "Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 1503",
+   "derajat": "Shahih"
+  },
+  "b1909": {
+   "judul": "Berpuasa karena melihat hilal",
+   "arab": "صُومُوا لِرُؤْيَتِهِ، وَأَفْطِرُوا لِرُؤْيَتِهِ، فَإِنْ غُبِّيَ عَلَيْكُمْ فَأَكْمِلُوا عِدَّةَ شَعْبَانَ ثَلاَثِينَ",
+   "arti": "Berpuasalah karena melihat hilal, dan berbukalah (berhari raya) karena melihatnya. Jika (hilal) tertutup dari kalian, sempurnakanlah bilangan Sya'ban menjadi tiga puluh hari.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1909",
+   "derajat": "Shahih"
+  },
+  "t697": {
+   "judul": "Puasa bersama jamaah kaum muslimin",
+   "arab": "الصَّوْمُ يَوْمَ تَصُومُونَ وَالْفِطْرُ يَوْمَ تُفْطِرُونَ وَالأَضْحَى يَوْمَ تُضَحُّونَ",
+   "arti": "Puasa adalah hari ketika kalian (bersama-sama) berpuasa, Idul Fitri adalah hari ketika kalian berbuka, dan Idul Adha adalah hari ketika kalian berkurban.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 697",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b1914": {
+   "judul": "Jangan mendahului Ramadhan sehari atau dua hari",
+   "arab": "لاَ يَتَقَدَّمَنَّ أَحَدُكُمْ رَمَضَانَ بِصَوْمِ يَوْمٍ أَوْ يَوْمَيْنِ، إِلاَّ أَنْ يَكُونَ رَجُلٌ كَانَ يَصُومُ صَوْمَهُ فَلْيَصُمْ ذَلِكَ الْيَوْمَ",
+   "arti": "Janganlah salah seorang dari kalian mendahului Ramadhan dengan puasa sehari atau dua hari, kecuali seseorang yang memang biasa berpuasa (sunnah pada hari itu), maka silakan ia berpuasa.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1914",
+   "derajat": "Shahih"
+  },
+  "d2454": {
+   "judul": "Niat puasa wajib sebelum fajar",
+   "arab": "مَنْ لَمْ يُجْمِعِ الصِّيَامَ قَبْلَ الْفَجْرِ فَلاَ صِيَامَ لَهُ",
+   "arti": "Barangsiapa tidak berniat puasa sebelum fajar, maka tidak ada puasa baginya.",
+   "perawi": "Hafshah Ummul Mukminin",
+   "rujukan": "Sunan Abi Dawud 2454",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "m1154a": {
+   "judul": "Niat puasa sunnah boleh di siang hari",
+   "arab": "يَا عَائِشَةُ هَلْ عِنْدَكُمْ شَىْءٌ ‏\"‏ ‏.‏ قَالَتْ فَقُلْتُ يَا رَسُولَ اللَّهِ مَا عِنْدَنَا شَىْءٌ ‏.‏ قَالَ ‏\"‏ فَإِنِّي صَائِمٌ",
+   "arti": "(Nabi bertanya:) 'Wahai Aisyah, apakah kalian punya sesuatu (untuk dimakan)?' Aku menjawab, 'Wahai Rasulullah, kami tidak punya apa-apa.' Beliau bersabda, 'Kalau begitu aku berpuasa.'",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Muslim 1154a",
+   "derajat": "Shahih"
+  },
+  "b1923": {
+   "judul": "Sahur itu berkah",
+   "arab": "تَسَحَّرُوا فَإِنَّ فِي السَّحُورِ بَرَكَةً",
+   "arti": "Makan sahurlah kalian, karena dalam sahur itu ada keberkahan.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1923",
+   "derajat": "Shahih"
+  },
+  "b1957": {
+   "judul": "Menyegerakan berbuka",
+   "arab": "لاَ يَزَالُ النَّاسُ بِخَيْرٍ مَا عَجَّلُوا الْفِطْرَ",
+   "arti": "Manusia senantiasa dalam kebaikan selama mereka menyegerakan berbuka.",
+   "perawi": "Sahl bin Sa'd",
+   "rujukan": "Shahih Al-Bukhari 1957",
+   "derajat": "Shahih"
+  },
+  "d2356": {
+   "judul": "Berbuka dengan ruthab, kurma, atau air",
+   "arab": "يُفْطِرُ عَلَى رُطَبَاتٍ قَبْلَ أَنْ يُصَلِّيَ فَإِنْ لَمْ تَكُنْ رُطَبَاتٌ فَعَلَى تَمَرَاتٍ فَإِنْ لَمْ تَكُنْ حَسَا حَسَوَاتٍ مِنْ مَاءٍ",
+   "arti": "Beliau berbuka dengan beberapa ruthab (kurma segar) sebelum shalat. Jika tidak ada ruthab, dengan beberapa tamr (kurma kering). Jika tidak ada, beliau meneguk beberapa teguk air.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Sunan Abi Dawud 2356",
+   "derajat": "Hasan Shahih (Al-Albani)"
+  },
+  "d2357": {
+   "judul": "Doa berbuka puasa",
+   "arab": "ذَهَبَ الظَّمَأُ وَابْتَلَّتِ الْعُرُوقُ وَثَبَتَ الأَجْرُ إِنْ شَاءَ اللَّهُ",
+   "latin": "Dzahabazh zhoma-u wabtallatil 'uruuqu wa tsabatal ajru insya Allah",
+   "arti": "Telah hilang rasa haus, urat-urat telah basah, dan pahala telah tetap, insya Allah.",
+   "perawi": "Ibnu Umar",
+   "rujukan": "Sunan Abi Dawud 2357",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "b1933": {
+   "judul": "Makan atau minum karena lupa",
+   "arab": "إِذَا نَسِيَ فَأَكَلَ وَشَرِبَ فَلْيُتِمَّ صَوْمَهُ، فَإِنَّمَا أَطْعَمَهُ اللَّهُ وَسَقَاهُ",
+   "arti": "Jika seseorang lupa lalu makan dan minum, hendaklah ia menyempurnakan puasanya, karena Allah-lah yang memberinya makan dan minum.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1933",
+   "derajat": "Shahih"
+  },
+  "d2380": {
+   "judul": "Muntah dengan sengaja",
+   "arab": "مَنْ ذَرَعَهُ قَىْءٌ وَهُوَ صَائِمٌ فَلَيْسَ عَلَيْهِ قَضَاءٌ وَإِنِ اسْتَقَاءَ فَلْيَقْضِ",
+   "arti": "Barangsiapa muntah tanpa sengaja saat berpuasa, ia tidak wajib qadha. Tetapi barangsiapa sengaja memuntahkan, hendaklah ia mengqadha.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan Abi Dawud 2380",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b1936": {
+   "judul": "Kafarat berhubungan intim di siang Ramadhan",
+   "arab": "وَقَعْتُ عَلَى امْرَأَتِي وَأَنَا صَائِمٌ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ هَلْ تَجِدُ رَقَبَةً تُعْتِقُهَا ‏\"‏‏.‏ قَالَ لاَ‏.‏ قَالَ ‏\"‏ فَهَلْ تَسْتَطِيعُ أَنْ تَصُومَ شَهْرَيْنِ مُتَتَابِعَيْنِ ‏\"‏‏.‏ قَالَ لاَ‏.‏ فَقَالَ ‏\"‏ فَهَلْ تَجِدُ إِطْعَامَ سِتِّينَ مِسْكِينًا",
+   "arti": "(Seorang lelaki berkata:) 'Aku menggauli istriku padahal aku sedang berpuasa.' Rasulullah ﷺ bertanya, 'Apakah engkau punya budak untuk dimerdekakan?' Ia menjawab, 'Tidak.' Beliau bertanya, 'Mampukah engkau berpuasa dua bulan berturut-turut?' Ia menjawab, 'Tidak.' Beliau bertanya, 'Apakah engkau mampu memberi makan enam puluh orang miskin?'",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1936",
+   "derajat": "Shahih"
+  },
+  "b1946": {
+   "judul": "Bukan kebaikan berpuasa saat safar (yang memberatkan)",
+   "arab": "لَيْسَ مِنَ الْبِرِّ الصَّوْمُ فِي السَّفَرِ",
+   "arti": "Bukanlah suatu kebaikan berpuasa dalam perjalanan. (Diucapkan ketika melihat seorang lelaki yang sampai dinaungi orang banyak karena berat berpuasa.)",
+   "perawi": "Jabir bin Abdillah",
+   "rujukan": "Shahih Al-Bukhari 1946",
+   "derajat": "Shahih"
+  },
+  "t715": {
+   "judul": "Keringanan bagi musafir, wanita hamil, dan menyusui",
+   "arab": "اللَّهَ تَعَالَى وَضَعَ عَنِ الْمُسَافِرِ الصَّوْمَ وَشَطْرَ الصَّلاَةِ وَعَنِ الْحَامِلِ أَوِ الْمُرْضِعِ الصَّوْمَ أَوِ الصِّيَامَ",
+   "arti": "Sesungguhnya Allah Ta'ala menggugurkan (kewajiban) puasa dan separuh shalat dari musafir, dan menggugurkan puasa dari wanita hamil atau menyusui.",
+   "perawi": "Anas bin Malik Al-Ka'bi",
+   "rujukan": "Jami' At-Tirmidzi 715; juga Sunan Abi Dawud 2408 (Hasan Shahih, Al-Albani)",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b4505": {
+   "judul": "Ayat fidyah untuk orang tua renta (tafsir Ibnu Abbas)",
+   "arab": "قَالَ ابْنُ عَبَّاسٍ لَيْسَتْ بِمَنْسُوخَةٍ، هُوَ الشَّيْخُ الْكَبِيرُ وَالْمَرْأَةُ الْكَبِيرَةُ لاَ يَسْتَطِيعَانِ أَنْ يَصُومَا، فَلْيُطْعِمَانِ مَكَانَ كُلِّ يَوْمٍ مِسْكِينًا",
+   "arti": "Ibnu Abbas berkata (tentang QS Al-Baqarah 184): 'Ayat ini tidak dihapus. Ia berlaku untuk lelaki dan perempuan yang sudah tua renta yang tidak mampu berpuasa; hendaklah keduanya memberi makan seorang miskin sebagai ganti setiap hari.'",
+   "perawi": "'Atha' dari Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 4505",
+   "derajat": "Shahih (atsar sahabat)"
+  },
+  "d2318": {
+   "judul": "Riwayat Ibnu Abbas: hamil dan menyusui membayar fidyah",
+   "arab": "رُخْصَةً لِلشَّيْخِ الْكَبِيرِ وَالْمَرْأَةِ الْكَبِيرَةِ وَهُمَا يُطِيقَانِ الصِّيَامَ أَنْ يُفْطِرَا وَيُطْعِمَا مَكَانَ كُلِّ يَوْمٍ مِسْكِينًا وَالْحُبْلَى وَالْمُرْضِعُ إِذَا خَافَتَا",
+   "arti": "(Ayat itu) adalah keringanan bagi lelaki dan perempuan tua yang (berat) berpuasa untuk berbuka dan memberi makan seorang miskin setiap hari, demikian pula wanita hamil dan menyusui bila keduanya khawatir.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Sunan Abi Dawud 2318",
+   "derajat": "Syadz (Al-Albani, di sunnah.com). Riwayat semakna di Al-Baihaqi (Sunan Ash-Shaghir 1351) dinilai shahih oleh Al-Albani menurut Almanhaj."
+  },
+  "m335c": {
+   "judul": "Wanita haid mengqadha puasa, tidak shalat",
+   "arab": "كَانَ يُصِيبُنَا ذَلِكَ فَنُؤْمَرُ بِقَضَاءِ الصَّوْمِ وَلاَ نُؤْمَرُ بِقَضَاءِ الصَّلاَةِ",
+   "arti": "Aisyah berkata: 'Kami mengalaminya (haid), lalu kami diperintahkan mengqadha puasa dan tidak diperintahkan mengqadha shalat.'",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Muslim 335c",
+   "derajat": "Shahih"
+  },
+  "b1950": {
+   "judul": "Aisyah mengqadha puasa di bulan Sya'ban",
+   "arab": "كَانَ يَكُونُ عَلَىَّ الصَّوْمُ مِنْ رَمَضَانَ، فَمَا أَسْتَطِيعُ أَنْ أَقْضِيَ إِلاَّ فِي شَعْبَانَ",
+   "arti": "Aku pernah memiliki utang puasa Ramadhan, dan aku tidak mampu mengqadhanya kecuali di bulan Sya'ban.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1950",
+   "derajat": "Shahih"
+  },
+  "m1162a": {
+   "judul": "Puasa tiga hari tiap bulan, Arafah, dan Asyura",
+   "arab": "ثَلاَثٌ مِنْ كُلِّ شَهْرٍ وَرَمَضَانُ إِلَى رَمَضَانَ فَهَذَا صِيَامُ الدَّهْرِ كُلِّهِ صِيَامُ يَوْمِ عَرَفَةَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ وَالسَّنَةَ الَّتِي بَعْدَهُ وَصِيَامُ يَوْمِ عَاشُورَاءَ أَحْتَسِبُ عَلَى اللَّهِ أَنْ يُكَفِّرَ السَّنَةَ الَّتِي قَبْلَهُ",
+   "arti": "Puasa tiga hari setiap bulan dan Ramadhan ke Ramadhan, itu seperti puasa sepanjang tahun. Puasa hari Arafah, aku berharap kepada Allah agar menghapus dosa setahun sebelumnya dan setahun sesudahnya. Puasa hari Asyura, aku berharap kepada Allah agar menghapus dosa setahun sebelumnya.",
+   "perawi": "Abu Qatadah",
+   "rujukan": "Shahih Muslim 1162a",
+   "derajat": "Shahih"
+  },
+  "m1162b": {
+   "judul": "Senin: hari lahir dan hari turunnya wahyu",
+   "arab": "وَسُئِلَ عَنْ صَوْمِ يَوْمِ الاِثْنَيْنِ قَالَ ‏\"‏ ذَاكَ يَوْمٌ وُلِدْتُ فِيهِ وَيَوْمٌ بُعِثْتُ أَوْ أُنْزِلَ عَلَىَّ فِيهِ",
+   "arti": "Beliau ditanya tentang puasa hari Senin, lalu bersabda: 'Itu adalah hari aku dilahirkan dan hari aku diutus (atau: diturunkan wahyu kepadaku).'",
+   "perawi": "Abu Qatadah",
+   "rujukan": "Shahih Muslim 1162b",
+   "derajat": "Shahih"
+  },
+  "t747": {
+   "judul": "Amal diperlihatkan pada Senin dan Kamis",
+   "arab": "تُعْرَضُ الأَعْمَالُ يَوْمَ الاِثْنَيْنِ وَالْخَمِيسِ فَأُحِبُّ أَنْ يُعْرَضَ عَمَلِي وَأَنَا صَائِمٌ",
+   "arti": "Amal-amal diperlihatkan (kepada Allah) pada hari Senin dan Kamis, maka aku suka amalku diperlihatkan ketika aku sedang berpuasa.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 747",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "m1134b": {
+   "judul": "Puasa Tasu'a (9 Muharram)",
+   "arab": "لَئِنْ بَقِيتُ إِلَى قَابِلٍ لأَصُومَنَّ التَّاسِعَ",
+   "arti": "Jika aku masih hidup sampai tahun depan, sungguh aku akan berpuasa pada hari kesembilan (Muharram).",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Muslim 1134b",
+   "derajat": "Shahih"
+  },
+  "m1163a": {
+   "judul": "Puasa terbaik setelah Ramadhan: bulan Muharram",
+   "arab": "أَفْضَلُ الصِّيَامِ بَعْدَ رَمَضَانَ شَهْرُ اللَّهِ الْمُحَرَّمُ وَأَفْضَلُ الصَّلاَةِ بَعْدَ الْفَرِيضَةِ صَلاَةُ اللَّيْلِ",
+   "arti": "Puasa paling utama setelah Ramadhan adalah (puasa di) bulan Allah, Muharram. Dan shalat paling utama setelah shalat wajib adalah shalat malam.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1163a",
+   "derajat": "Shahih"
+  },
+  "m1164a": {
+   "judul": "Enam hari di bulan Syawal",
+   "arab": "مَنْ صَامَ رَمَضَانَ ثُمَّ أَتْبَعَهُ سِتًّا مِنْ شَوَّالٍ كَانَ كَصِيَامِ الدَّهْرِ",
+   "arti": "Barangsiapa berpuasa Ramadhan lalu mengikutinya dengan enam hari di bulan Syawal, maka seperti berpuasa setahun penuh.",
+   "perawi": "Abu Ayyub Al-Anshari",
+   "rujukan": "Shahih Muslim 1164a",
+   "derajat": "Shahih"
+  },
+  "b1969": {
+   "judul": "Memperbanyak puasa di bulan Sya'ban",
+   "arab": "فَمَا رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم اسْتَكْمَلَ صِيَامَ شَهْرٍ إِلاَّ رَمَضَانَ، وَمَا رَأَيْتُهُ أَكْثَرَ صِيَامًا مِنْهُ فِي شَعْبَانَ",
+   "arti": "Aku tidak pernah melihat Rasulullah ﷺ menyempurnakan puasa sebulan penuh kecuali Ramadhan, dan aku tidak pernah melihat beliau lebih banyak berpuasa dalam satu bulan daripada di bulan Sya'ban.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1969",
+   "derajat": "Shahih"
+  },
+  "b1981": {
+   "judul": "Wasiat: puasa tiga hari, dua rakaat dhuha, witir sebelum tidur",
+   "arab": "صِيَامِ ثَلاَثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ، وَرَكْعَتَىِ الضُّحَى، وَأَنْ أُوتِرَ قَبْلَ أَنْ أَنَامَ",
+   "arti": "(Kekasihku ﷺ berwasiat kepadaku dengan tiga hal:) puasa tiga hari setiap bulan, dua rakaat dhuha, dan witir sebelum tidur.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1981",
+   "derajat": "Shahih"
+  },
+  "t761": {
+   "judul": "Ayyamul bidh: tanggal 13, 14, 15",
+   "arab": "إِذَا صُمْتَ مِنَ الشَّهْرِ ثَلاَثَةَ أَيَّامٍ فَصُمْ ثَلاَثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ عَشْرَةَ",
+   "arti": "Jika engkau berpuasa tiga hari dalam sebulan, berpuasalah pada tanggal tiga belas, empat belas, dan lima belas.",
+   "perawi": "Abu Dzar",
+   "rujukan": "Jami' At-Tirmidzi 761",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "n2420": {
+   "judul": "Puasa tiga hari = puasa sepanjang masa",
+   "arab": "صِيَامُ ثَلاَثَةِ أَيَّامٍ مِنْ كُلِّ شَهْرٍ صِيَامُ الدَّهْرِ وَأَيَّامُ الْبِيضِ صَبِيحَةَ ثَلاَثَ عَشْرَةَ وَأَرْبَعَ عَشْرَةَ وَخَمْسَ عَشْرَةَ",
+   "arti": "Puasa tiga hari setiap bulan adalah puasa sepanjang masa, dan hari-hari putih (ayyamul bidh) adalah pagi tanggal tiga belas, empat belas, dan lima belas.",
+   "perawi": "Jarir bin Abdillah",
+   "rujukan": "Sunan An-Nasa'i 2420",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "b1976": {
+   "judul": "Satu kebaikan dibalas sepuluh",
+   "arab": "وَصُمْ مِنَ الشَّهْرِ ثَلاَثَةَ أَيَّامٍ، فَإِنَّ الْحَسَنَةَ بِعَشْرِ أَمْثَالِهَا، وَذَلِكَ مِثْلُ صِيَامِ الدَّهْرِ",
+   "arti": "Berpuasalah tiga hari setiap bulan, karena satu kebaikan dibalas sepuluh kali lipat, dan itu seperti puasa sepanjang masa.",
+   "perawi": "Abdullah bin Amr",
+   "rujukan": "Shahih Al-Bukhari 1976",
+   "derajat": "Shahih"
+  },
+  "b1131": {
+   "judul": "Puasa Daud, puasa yang paling dicintai Allah",
+   "arab": "أَحَبُّ الصَّلاَةِ إِلَى اللَّهِ صَلاَةُ دَاوُدَ ـ عَلَيْهِ السَّلاَمُ ـ وَأَحَبُّ الصِّيَامِ إِلَى اللَّهِ صِيَامُ دَاوُدَ، وَكَانَ يَنَامُ نِصْفَ اللَّيْلِ وَيَقُومُ ثُلُثَهُ وَيَنَامُ سُدُسَهُ، وَيَصُومُ يَوْمًا وَيُفْطِرُ يَوْمًا",
+   "arti": "Shalat yang paling dicintai Allah adalah shalat Daud, dan puasa yang paling dicintai Allah adalah puasa Daud. Beliau tidur separuh malam, bangun sepertiganya, lalu tidur seperenamnya, dan beliau berpuasa sehari dan berbuka sehari.",
+   "perawi": "Abdullah bin Amr",
+   "rujukan": "Shahih Al-Bukhari 1131",
+   "derajat": "Shahih"
+  },
+  "b1988": {
+   "judul": "Nabi tidak berpuasa saat wukuf di Arafah",
+   "arab": "فَأَرْسَلَتْ إِلَيْهِ بِقَدَحِ لَبَنٍ وَهْوَ وَاقِفٌ عَلَى بَعِيرِهِ فَشَرِبَهُ",
+   "arti": "(Orang-orang berselisih apakah Nabi berpuasa pada hari Arafah.) Maka aku mengirim semangkuk susu kepada beliau yang sedang wukuf di atas untanya, lalu beliau meminumnya.",
+   "perawi": "Ummul Fadhl binti Al-Harits",
+   "rujukan": "Shahih Al-Bukhari 1988",
+   "derajat": "Shahih"
+  },
+  "b969": {
+   "judul": "Keutamaan amal di sepuluh hari pertama Dzulhijjah",
+   "arab": "مَا الْعَمَلُ فِي أَيَّامِ الْعَشْرِ أَفْضَلَ مِنَ الْعَمَلِ فِي هَذِهِ",
+   "arti": "Tidak ada amal di hari-hari lain yang lebih utama daripada amal di (sepuluh hari pertama Dzulhijjah) ini.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 969",
+   "derajat": "Shahih"
+  },
+  "d2437": {
+   "judul": "Nabi berpuasa sembilan hari pertama Dzulhijjah",
+   "arab": "يَصُومُ تِسْعَ ذِي الْحِجَّةِ وَيَوْمَ عَاشُورَاءَ وَثَلاَثَةَ أَيَّامٍ مِنْ كُلِّ شَهْرٍ أَوَّلَ اثْنَيْنِ مِنَ الشَّهْرِ وَالْخَمِيسَ",
+   "arti": "Rasulullah ﷺ biasa berpuasa sembilan hari (pertama) Dzulhijjah, hari Asyura, dan tiga hari setiap bulan: Senin pertama dalam bulan itu dan Kamis.",
+   "perawi": "Salah seorang istri Nabi",
+   "rujukan": "Sunan Abi Dawud 2437",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b1990": {
+   "judul": "Larangan puasa dua hari raya",
+   "arab": "هَذَانِ يَوْمَانِ نَهَى رَسُولُ اللَّهِ صلى الله عليه وسلم عَنْ صِيَامِهِمَا يَوْمُ فِطْرِكُمْ مِنْ صِيَامِكُمْ، وَالْيَوْمُ الآخَرُ تَأْكُلُونَ فِيهِ مِنْ نُسُكِكُمْ",
+   "arti": "(Umar berkata:) Inilah dua hari yang Rasulullah ﷺ larang berpuasa padanya: hari kalian berbuka dari puasa kalian (Idul Fitri), dan hari lain ketika kalian makan dari sembelihan kalian (Idul Adha).",
+   "perawi": "Umar bin Al-Khaththab",
+   "rujukan": "Shahih Al-Bukhari 1990",
+   "derajat": "Shahih"
+  },
+  "m1141a": {
+   "judul": "Hari tasyriq adalah hari makan dan minum",
+   "arab": "أَيَّامُ التَّشْرِيقِ أَيَّامُ أَكْلٍ وَشُرْبٍ",
+   "arti": "Hari-hari tasyriq adalah hari-hari makan dan minum.",
+   "perawi": "Nubaisyah Al-Hudzali",
+   "rujukan": "Shahih Muslim 1141a",
+   "derajat": "Shahih"
+  },
+  "b1985": {
+   "judul": "Larangan puasa hari Jumat saja",
+   "arab": "لاَ يَصُومَنَّ أَحَدُكُمْ يَوْمَ الْجُمُعَةِ، إِلاَّ يَوْمًا قَبْلَهُ أَوْ بَعْدَهُ",
+   "arti": "Janganlah salah seorang dari kalian berpuasa pada hari Jumat, kecuali disertai sehari sebelumnya atau sesudahnya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1985",
+   "derajat": "Shahih"
+  },
+  "m1162b-dahr": {
+   "judul": "Puasa sepanjang masa (dahr)",
+   "arab": "لاَ صَامَ وَلاَ أَفْطَرَ",
+   "arti": "(Ditanya tentang orang yang berpuasa terus-menerus, beliau bersabda:) Ia tidak berpuasa dan tidak (pula) berbuka.",
+   "perawi": "Abu Qatadah",
+   "rujukan": "Shahih Muslim 1162b; lihat juga Shahih Al-Bukhari 1979",
+   "derajat": "Shahih"
+  },
+  "b5192": {
+   "judul": "Istri berpuasa sunnah dengan izin suami",
+   "arab": "لاَ تَصُومُ الْمَرْأَةُ وَبَعْلُهَا شَاهِدٌ إِلاَّ بِإِذْنِهِ",
+   "arti": "Seorang wanita tidak boleh berpuasa (sunnah) sementara suaminya ada (di rumah), kecuali dengan izinnya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 5192",
+   "derajat": "Shahih"
+  },
+  "b2840": {
+   "judul": "Sehari berpuasa di jalan Allah, dijauhkan dari neraka 70 tahun",
+   "arab": "مَنْ صَامَ يَوْمًا فِي سَبِيلِ اللَّهِ بَعَّدَ اللَّهُ وَجْهَهُ عَنِ النَّارِ سَبْعِينَ خَرِيفًا",
+   "arti": "Barangsiapa berpuasa sehari di jalan Allah, Allah menjauhkan wajahnya dari neraka sejauh (perjalanan) tujuh puluh tahun.",
+   "perawi": "Abu Sa'id Al-Khudri",
+   "rujukan": "Shahih Al-Bukhari 2840; Shahih Muslim 1153a",
+   "derajat": "Shahih"
+  },
+  "t1624": {
+   "judul": "Parit antara orang berpuasa dan neraka",
+   "arab": "مَنْ صَامَ يَوْمًا فِي سَبِيلِ اللَّهِ جَعَلَ اللَّهُ بَيْنَهُ وَبَيْنَ النَّارِ خَنْدَقًا كَمَا بَيْنَ السَّمَاءِ وَالأَرْضِ",
+   "arti": "Barangsiapa berpuasa sehari di jalan Allah, Allah menjadikan di antara dia dan neraka sebuah parit seluas antara langit dan bumi.",
+   "perawi": "Abu Umamah Al-Bahili",
+   "rujukan": "Jami' At-Tirmidzi 1624",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "m233c": {
+   "judul": "Ramadhan ke Ramadhan menghapus dosa",
+   "arab": "الصَّلَوَاتُ الْخَمْسُ وَالْجُمُعَةُ إِلَى الْجُمُعَةِ وَرَمَضَانُ إِلَى رَمَضَانَ مُكَفِّرَاتٌ مَا بَيْنَهُنَّ إِذَا اجْتَنَبَ الْكَبَائِرَ",
+   "arti": "Shalat lima waktu, Jumat ke Jumat, dan Ramadhan ke Ramadhan menghapus dosa-dosa di antara keduanya selama dosa-dosa besar dijauhi.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 233c",
+   "derajat": "Shahih"
+  },
+  "b1895": {
+   "judul": "Puasa menghapus fitnah pada keluarga, harta, dan tetangga",
+   "arab": "فِتْنَةُ الرَّجُلِ فِي أَهْلِهِ وَمَالِهِ وَجَارِهِ تُكَفِّرُهَا الصَّلاَةُ وَالصِّيَامُ وَالصَّدَقَةُ",
+   "arti": "Fitnah (kesalahan) seseorang pada keluarga, harta, dan tetangganya dihapus oleh shalat, puasa, dan sedekah.",
+   "perawi": "Hudzaifah",
+   "rujukan": "Shahih Al-Bukhari 1895",
+   "derajat": "Shahih"
+  },
+  "n2220": {
+   "judul": "Puasa tidak ada tandingannya",
+   "arab": "عَلَيْكَ بِالصَّوْمِ فَإِنَّهُ لاَ مِثْلَ لَهُ",
+   "arti": "(Abu Umamah meminta satu amalan.) Beliau bersabda: 'Hendaklah engkau berpuasa, karena tidak ada (amalan) yang semisal dengannya.'",
+   "perawi": "Abu Umamah",
+   "rujukan": "Sunan An-Nasa'i 2220",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "b5066": {
+   "judul": "Puasa sebagai benteng bagi pemuda",
+   "arab": "يَا مَعْشَرَ الشَّبَابِ مَنِ اسْتَطَاعَ الْبَاءَةَ فَلْيَتَزَوَّجْ، فَإِنَّهُ أَغَضُّ لِلْبَصَرِ، وَأَحْصَنُ لِلْفَرْجِ، وَمَنْ لَمْ يَسْتَطِعْ فَعَلَيْهِ بِالصَّوْمِ، فَإِنَّهُ لَهُ وِجَاءٌ",
+   "arti": "Wahai para pemuda, barangsiapa di antara kalian yang mampu menikah, hendaklah menikah, karena itu lebih menundukkan pandangan dan lebih menjaga kemaluan. Barangsiapa belum mampu, hendaklah berpuasa, karena puasa itu menjadi tameng baginya.",
+   "perawi": "Abdullah bin Mas'ud",
+   "rujukan": "Shahih Al-Bukhari 5066",
+   "derajat": "Shahih"
+  },
+  "t3598": {
+   "judul": "Doa orang yang berpuasa tidak ditolak",
+   "arab": "ثَلاَثَةٌ لاَ تُرَدُّ دَعْوَتُهُمُ الصَّائِمُ حَتَّى يُفْطِرَ وَالإِمَامُ الْعَادِلُ وَدَعْوَةُ الْمَظْلُومِ",
+   "arti": "Tiga orang yang doanya tidak ditolak: orang yang berpuasa sampai ia berbuka, pemimpin yang adil, dan doa orang yang terzalimi.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 3598",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "i1753": {
+   "judul": "Doa ketika berbuka tidak ditolak",
+   "arab": "إِنَّ لِلصَّائِمِ عِنْدَ فِطْرِهِ لَدَعْوَةً مَا تُرَدُّ",
+   "arti": "Sesungguhnya orang yang berpuasa memiliki doa ketika berbuka yang tidak ditolak.",
+   "perawi": "Abdullah bin 'Amr bin Al-'Ash",
+   "rujukan": "Sunan Ibni Majah 1753",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "t682": {
+   "judul": "Setiap malam Ramadhan Allah membebaskan hamba dari neraka",
+   "arab": "إِذَا كَانَ أَوَّلُ لَيْلَةٍ مِنْ شَهْرِ رَمَضَانَ صُفِّدَتِ الشَّيَاطِينُ وَمَرَدَةُ الْجِنِّ وَغُلِّقَتْ أَبْوَابُ النَّارِ فَلَمْ يُفْتَحْ مِنْهَا بَابٌ. وَفُتِّحَتْ أَبْوَابُ الْجَنَّةِ فَلَمْ يُغْلَقْ مِنْهَا بَابٌ وَيُنَادِي مُنَادٍ يَا بَاغِيَ الْخَيْرِ أَقْبِلْ وَيَا بَاغِيَ الشَّرِّ أَقْصِرْ وَلِلَّهِ عُتَقَاءُ مِنَ النَّارِ وَذَلِكَ كُلَّ لَيْلَةٍ",
+   "arti": "Apabila tiba malam pertama bulan Ramadhan, setan-setan dan jin-jin yang durhaka dibelenggu, pintu-pintu neraka ditutup dan tidak satu pun dibuka, pintu-pintu surga dibuka dan tidak satu pun ditutup. Lalu ada penyeru yang berseru: 'Wahai pencari kebaikan, majulah! Wahai pencari keburukan, berhentilah!' Dan Allah memiliki hamba-hamba yang dibebaskan dari neraka, dan itu terjadi setiap malam.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 682; Sunan Ibni Majah 1642",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b1782": {
+   "judul": "Umrah di bulan Ramadhan senilai haji",
+   "arab": "فَإِذَا كَانَ رَمَضَانُ اعْتَمِرِي فِيهِ فَإِنَّ عُمْرَةً فِي رَمَضَانَ حَجَّةٌ",
+   "arti": "Apabila tiba bulan Ramadhan, berumrahlah, karena umrah di bulan Ramadhan (pahalanya) senilai haji.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 1782",
+   "derajat": "Shahih"
+  },
+  "t807": {
+   "judul": "Pahala memberi makan orang yang berbuka",
+   "arab": "مَنْ فَطَّرَ صَائِمًا كَانَ لَهُ مِثْلُ أَجْرِهِ غَيْرَ أَنَّهُ لاَ يَنْقُصُ مِنْ أَجْرِ الصَّائِمِ شَيْئًا",
+   "arti": "Barangsiapa memberi makan orang yang berpuasa untuk berbuka, ia mendapat pahala seperti pahala orang itu, tanpa mengurangi pahala orang yang berpuasa sedikit pun.",
+   "perawi": "Zaid bin Khalid Al-Juhani",
+   "rujukan": "Jami' At-Tirmidzi 807",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "i1690": {
+   "judul": "Puasa yang hanya menghasilkan lapar",
+   "arab": "رُبَّ صَائِمٍ لَيْسَ لَهُ مِنْ صِيَامِهِ إِلاَّ الْجُوعُ. وَرُبَّ قَائِمٍ لَيْسَ لَهُ مِنْ قِيَامِهِ إِلاَّ السَّهَرُ",
+   "arti": "Betapa banyak orang berpuasa yang tidak mendapat apa-apa dari puasanya kecuali lapar, dan betapa banyak orang shalat malam yang tidak mendapat apa-apa dari shalatnya kecuali begadang.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan Ibni Majah 1690",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b1906": {
+   "judul": "Jangan berpuasa sampai melihat hilal",
+   "arab": "لاَ تَصُومُوا حَتَّى تَرَوُا الْهِلاَلَ، وَلاَ تُفْطِرُوا حَتَّى تَرَوْهُ، فَإِنْ غُمَّ عَلَيْكُمْ فَاقْدُرُوا لَهُ",
+   "arti": "Janganlah kalian berpuasa sampai melihat hilal, dan janganlah berhari raya sampai melihatnya. Jika (hilal) tertutup awan, maka perkirakanlah (genapkan bulannya).",
+   "perawi": "Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 1906",
+   "derajat": "Shahih"
+  },
+  "d2342": {
+   "judul": "Persaksian satu orang melihat hilal",
+   "arab": "تَرَاءَى النَّاسُ الْهِلاَلَ فَأَخْبَرْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم أَنِّي رَأَيْتُهُ فَصَامَهُ وَأَمَرَ النَّاسَ بِصِيَامِهِ",
+   "arti": "Orang-orang berusaha melihat hilal, lalu aku mengabarkan kepada Rasulullah ﷺ bahwa aku telah melihatnya. Maka beliau berpuasa dan memerintahkan orang-orang untuk berpuasa.",
+   "perawi": "Ibnu Umar",
+   "rujukan": "Sunan Abi Dawud 2342",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b1918": {
+   "judul": "Makan sahur sampai adzan fajar",
+   "arab": "كُلُوا وَاشْرَبُوا حَتَّى يُؤَذِّنَ ابْنُ أُمِّ مَكْتُومٍ، فَإِنَّهُ لاَ يُؤَذِّنُ حَتَّى يَطْلُعَ الْفَجْرُ",
+   "arti": "(Bilal biasa adzan di malam hari.) Makan dan minumlah sampai Ibnu Ummi Maktum adzan, karena ia tidak adzan sampai terbit fajar.",
+   "perawi": "Aisyah dan Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 1918, 1919",
+   "derajat": "Shahih"
+  },
+  "b1921": {
+   "judul": "Jarak sahur dan adzan: sekitar 50 ayat",
+   "arab": "تَسَحَّرْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم ثُمَّ قَامَ إِلَى الصَّلاَةِ‏.‏ قُلْتُ كَمْ كَانَ بَيْنَ الأَذَانِ وَالسَّحُورِ قَالَ قَدْرُ خَمْسِينَ آيَةً",
+   "arti": "(Zaid bin Tsabit berkata:) Kami makan sahur bersama Nabi ﷺ, lalu beliau berdiri untuk shalat. (Anas bertanya:) Berapa jarak antara adzan dan sahur? Ia menjawab: Sekitar (bacaan) lima puluh ayat.",
+   "perawi": "Anas dari Zaid bin Tsabit",
+   "rujukan": "Shahih Al-Bukhari 1921",
+   "derajat": "Shahih"
+  },
+  "m1096": {
+   "judul": "Sahur pembeda puasa kita dengan Ahli Kitab",
+   "arab": "فَصْلُ مَا بَيْنَ صِيَامِنَا وَصِيَامِ أَهْلِ الْكِتَابِ أَكْلَةُ السَّحَرِ",
+   "arti": "Pembeda antara puasa kita dan puasa Ahli Kitab adalah makan sahur.",
+   "perawi": "'Amr bin Al-'Ash",
+   "rujukan": "Shahih Muslim 1096a",
+   "derajat": "Shahih"
+  },
+  "d2345": {
+   "judul": "Sebaik-baik sahur orang beriman adalah kurma",
+   "arab": "نِعْمَ سَحُورُ الْمُؤْمِنِ التَّمْرُ",
+   "arti": "Sebaik-baik makanan sahur orang beriman adalah kurma.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan Abi Dawud 2345",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "d2350": {
+   "judul": "Mendengar adzan saat bejana masih di tangan",
+   "arab": "إِذَا سَمِعَ أَحَدُكُمُ النِّدَاءَ وَالإِنَاءُ عَلَى يَدِهِ فَلاَ يَضَعْهُ حَتَّى يَقْضِيَ حَاجَتَهُ مِنْهُ",
+   "arti": "Apabila salah seorang dari kalian mendengar adzan sementara bejana (minum) ada di tangannya, janganlah ia meletakkannya sampai ia menyelesaikan hajatnya darinya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan Abi Dawud 2350",
+   "derajat": "Hasan Shahih (Al-Albani)"
+  },
+  "b1954": {
+   "judul": "Waktu berbuka: malam datang, matahari terbenam",
+   "arab": "إِذَا أَقْبَلَ اللَّيْلُ مِنْ هَا هُنَا، وَأَدْبَرَ النَّهَارُ مِنْ هَا هُنَا، وَغَرَبَتِ الشَّمْسُ، فَقَدْ أَفْطَرَ الصَّائِمُ",
+   "arti": "Apabila malam telah datang dari arah sini, siang telah pergi dari arah sini, dan matahari telah terbenam, maka orang yang berpuasa telah (boleh) berbuka.",
+   "perawi": "Umar bin Al-Khaththab",
+   "rujukan": "Shahih Al-Bukhari 1954",
+   "derajat": "Shahih"
+  },
+  "d2353": {
+   "judul": "Agama tetap jaya selama menyegerakan berbuka",
+   "arab": "لاَ يَزَالُ الدِّينُ ظَاهِرًا مَا عَجَّلَ النَّاسُ الْفِطْرَ لأَنَّ الْيَهُودَ وَالنَّصَارَى يُؤَخِّرُونَ",
+   "arti": "Agama ini akan senantiasa menang selama manusia menyegerakan berbuka, karena orang Yahudi dan Nasrani mengakhirkannya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan Abi Dawud 2353",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "b1925": {
+   "judul": "Masuk waktu Subuh dalam keadaan junub",
+   "arab": "أَنَّ رَسُولَ اللَّهِ صلى الله عليه وسلم كَانَ يُدْرِكُهُ الْفَجْرُ وَهُوَ جُنُبٌ مِنْ أَهْلِهِ، ثُمَّ يَغْتَسِلُ وَيَصُومُ",
+   "arti": "Rasulullah ﷺ pernah mendapati fajar dalam keadaan junub karena (menggauli) istrinya, kemudian beliau mandi dan berpuasa.",
+   "perawi": "Aisyah dan Ummu Salamah",
+   "rujukan": "Shahih Al-Bukhari 1925, 1926",
+   "derajat": "Shahih"
+  },
+  "b1927": {
+   "judul": "Mencium istri bagi yang mampu menahan diri",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم يُقَبِّلُ وَيُبَاشِرُ، وَهُوَ صَائِمٌ، وَكَانَ أَمْلَكَكُمْ لإِرْبِهِ",
+   "arti": "Nabi ﷺ pernah mencium dan bermesraan (dengan istrinya) dalam keadaan berpuasa, dan beliau adalah orang yang paling mampu menahan syahwatnya di antara kalian.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1927",
+   "derajat": "Shahih"
+  },
+  "d2366": {
+   "judul": "Tidak berlebihan memasukkan air ke hidung saat puasa",
+   "arab": "بَالِغْ فِي الاِسْتِنْشَاقِ إِلاَّ أَنْ تَكُونَ صَائِمًا",
+   "arti": "Bersungguh-sungguhlah dalam istinsyaq (memasukkan air ke hidung), kecuali jika engkau sedang berpuasa.",
+   "perawi": "Laqith bin Shabirah",
+   "rujukan": "Sunan Abi Dawud 2366",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "d2367": {
+   "judul": "Bekam membatalkan puasa (pendapat pertama)",
+   "arab": "أَفْطَرَ الْحَاجِمُ وَالْمَحْجُومُ",
+   "arti": "Orang yang membekam dan yang dibekam telah batal puasanya.",
+   "perawi": "Tsauban",
+   "rujukan": "Sunan Abi Dawud 2367",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "b1938": {
+   "judul": "Nabi berbekam saat berpuasa (pendapat kedua)",
+   "arab": "أَنَّ النَّبِيَّ صلى الله عليه وسلم احْتَجَمَ، وَهْوَ مُحْرِمٌ وَاحْتَجَمَ وَهْوَ صَائِمٌ",
+   "arti": "Nabi ﷺ berbekam ketika sedang ihram, dan berbekam ketika sedang berpuasa.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 1938",
+   "derajat": "Shahih"
+  },
+  "b1961": {
+   "judul": "Larangan puasa wishal",
+   "arab": "لاَ تُوَاصِلُوا ‏\"‏‏.‏ قَالُوا إِنَّكَ تُوَاصِلُ‏.‏ قَالَ ‏\"‏ لَسْتُ كَأَحَدٍ مِنْكُمْ، إِنِّي أُطْعَمُ وَأُسْقَى، أَوْ إِنِّي أَبِيتُ أُطْعَمُ وَأُسْقَى",
+   "arti": "'Janganlah kalian berpuasa wishal (menyambung tanpa berbuka).' Mereka berkata, 'Engkau sendiri melakukannya.' Beliau bersabda, 'Aku tidak seperti salah seorang dari kalian. Aku diberi makan dan minum (oleh Rabbku) di malam hari.'",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1961",
+   "derajat": "Shahih"
+  },
+  "b1963": {
+   "judul": "Batas wishal: sampai waktu sahur",
+   "arab": "لاَ تُوَاصِلُوا، فَأَيُّكُمْ إِذَا أَرَادَ أَنْ يُوَاصِلَ فَلْيُوَاصِلْ حَتَّى السَّحَرِ",
+   "arti": "Janganlah kalian berpuasa wishal. Siapa di antara kalian yang ingin menyambung, hendaklah ia menyambung sampai waktu sahur.",
+   "perawi": "Abu Sa'id Al-Khudri",
+   "rujukan": "Shahih Al-Bukhari 1963",
+   "derajat": "Shahih"
+  },
+  "b1943": {
+   "judul": "Musafir boleh memilih berpuasa atau berbuka",
+   "arab": "إِنْ شِئْتَ فَصُمْ، وَإِنْ شِئْتَ فَأَفْطِرْ",
+   "arti": "(Hamzah bin 'Amr Al-Aslami bertanya apakah ia berpuasa dalam safar. Beliau bersabda:) Jika engkau mau, berpuasalah; jika engkau mau, berbukalah.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1943",
+   "derajat": "Shahih"
+  },
+  "b1947": {
+   "judul": "Tidak saling mencela antara yang berpuasa dan yang berbuka dalam safar",
+   "arab": "كُنَّا نُسَافِرُ مَعَ النَّبِيِّ صلى الله عليه وسلم فَلَمْ يَعِبِ الصَّائِمُ عَلَى الْمُفْطِرِ، وَلاَ الْمُفْطِرُ عَلَى الصَّائِمِ",
+   "arti": "Kami biasa bepergian bersama Nabi ﷺ. Orang yang berpuasa tidak mencela yang berbuka, dan yang berbuka tidak mencela yang berpuasa.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1947",
+   "derajat": "Shahih"
+  },
+  "b1945": {
+   "judul": "Nabi tetap berpuasa dalam safar di hari yang sangat panas",
+   "arab": "خَرَجْنَا مَعَ النَّبِيِّ صلى الله عليه وسلم فِي بَعْضِ أَسْفَارِهِ فِي يَوْمٍ حَارٍّ حَتَّى يَضَعَ الرَّجُلُ يَدَهُ عَلَى رَأْسِهِ مِنْ شِدَّةِ الْحَرِّ، وَمَا فِينَا صَائِمٌ إِلاَّ مَا كَانَ مِنَ النَّبِيِّ صلى الله عليه وسلم وَابْنِ رَوَاحَةَ",
+   "arti": "Kami keluar bersama Nabi ﷺ dalam salah satu safar beliau di hari yang sangat panas, sampai seseorang meletakkan tangan di kepalanya karena panas. Tidak ada di antara kami yang berpuasa kecuali Nabi ﷺ dan Ibnu Rawahah.",
+   "perawi": "Abu Ad-Darda'",
+   "rujukan": "Shahih Al-Bukhari 1945",
+   "derajat": "Shahih"
+  },
+  "m1114a": {
+   "judul": "Yang tetap berpuasa padahal diperintah berbuka: 'mereka yang bermaksiat'",
+   "arab": "خَرَجَ عَامَ الْفَتْحِ إِلَى مَكَّةَ فِي رَمَضَانَ فَصَامَ حَتَّى بَلَغَ كُرَاعَ الْغَمِيمِ فَصَامَ النَّاسُ ثُمَّ دَعَا بِقَدَحٍ مِنْ مَاءٍ فَرَفَعَهُ حَتَّى نَظَرَ النَّاسُ إِلَيْهِ ثُمَّ شَرِبَ فَقِيلَ لَهُ بَعْدَ ذَلِكَ إِنَّ بَعْضَ النَّاسِ قَدْ صَامَ فَقَالَ ‏\"‏ أُولَئِكَ الْعُصَاةُ أُولَئِكَ الْعُصَاةُ",
+   "arti": "Pada tahun penaklukan Makkah, beliau keluar menuju Makkah di bulan Ramadhan dan berpuasa sampai Kura' Al-Ghamim, dan orang-orang pun berpuasa. Lalu beliau meminta segelas air, mengangkatnya hingga orang-orang melihatnya, lalu meminumnya. Setelah itu dikatakan kepada beliau bahwa sebagian orang tetap berpuasa. Beliau bersabda: 'Mereka itulah orang-orang yang bermaksiat, mereka itulah orang-orang yang bermaksiat.'",
+   "perawi": "Jabir bin Abdillah",
+   "rujukan": "Shahih Muslim 1114a",
+   "derajat": "Shahih"
+  },
+  "b1960": {
+   "judul": "Melatih anak-anak berpuasa",
+   "arab": "فَكُنَّا نَصُومُهُ بَعْدُ، وَنُصَوِّمُ صِبْيَانَنَا، وَنَجْعَلُ لَهُمُ اللُّعْبَةَ مِنَ الْعِهْنِ، فَإِذَا بَكَى أَحَدُهُمْ عَلَى الطَّعَامِ أَعْطَيْنَاهُ ذَاكَ، حَتَّى يَكُونَ عِنْدَ الإِفْطَارِ",
+   "arti": "(Tentang puasa Asyura:) Setelah itu kami berpuasa dan melatih anak-anak kecil kami berpuasa. Kami buatkan untuk mereka mainan dari wol; bila salah seorang menangis minta makan, kami beri mainan itu sampai tiba waktu berbuka.",
+   "perawi": "Ar-Rubayyi' binti Mu'awwidz",
+   "rujukan": "Shahih Al-Bukhari 1960",
+   "derajat": "Shahih"
+  },
+  "b1952": {
+   "judul": "Meninggal dunia masih punya utang puasa",
+   "arab": "مَنْ مَاتَ وَعَلَيْهِ صِيَامٌ صَامَ عَنْهُ وَلِيُّهُ",
+   "arti": "Barangsiapa meninggal dunia dan masih memiliki utang puasa, walinya berpuasa untuknya.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1952",
+   "derajat": "Shahih"
+  },
+  "b2024": {
+   "judul": "Sepuluh malam terakhir: mengencangkan sarung",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا دَخَلَ الْعَشْرُ شَدَّ مِئْزَرَهُ، وَأَحْيَا لَيْلَهُ، وَأَيْقَظَ أَهْلَهُ",
+   "arti": "Apabila memasuki sepuluh (malam terakhir Ramadhan), Nabi ﷺ mengencangkan sarungnya, menghidupkan malamnya, dan membangunkan keluarganya.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2024",
+   "derajat": "Shahih"
+  },
+  "m1175": {
+   "judul": "Bersungguh-sungguh di sepuluh malam terakhir",
+   "arab": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَجْتَهِدُ فِي الْعَشْرِ الأَوَاخِرِ مَا لاَ يَجْتَهِدُ فِي غَيْرِهِ",
+   "arti": "Rasulullah ﷺ bersungguh-sungguh (dalam ibadah) di sepuluh malam terakhir melebihi kesungguhan beliau di waktu lainnya.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Muslim 1175",
+   "derajat": "Shahih"
+  },
+  "t806": {
+   "judul": "Shalat bersama imam sampai selesai dicatat shalat semalam",
+   "arab": "إِنَّهُ مَنْ قَامَ مَعَ الإِمَامِ حَتَّى يَنْصَرِفَ كُتِبَ لَهُ قِيَامُ لَيْلَةٍ",
+   "arti": "Sesungguhnya siapa yang shalat (malam) bersama imam sampai imam selesai, dicatat baginya (pahala) shalat semalam suntuk.",
+   "perawi": "Abu Dzar",
+   "rujukan": "Jami' At-Tirmidzi 806",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "b2012": {
+   "judul": "Nabi shalat malam berjamaah lalu meninggalkannya karena khawatir diwajibkan",
+   "arab": "أَمَّا بَعْدُ، فَإِنَّهُ لَمْ يَخْفَ عَلَىَّ مَكَانُكُمْ، وَلَكِنِّي خَشِيتُ أَنْ تُفْتَرَضَ عَلَيْكُمْ فَتَعْجِزُوا عَنْهَا",
+   "arti": "(Setelah beberapa malam shalat berjamaah di masjid, beliau bersabda:) Amma ba'du, sesungguhnya keberadaan kalian tidak tersembunyi bagiku, tetapi aku khawatir shalat itu diwajibkan atas kalian lalu kalian tidak mampu melaksanakannya.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2012",
+   "derajat": "Shahih"
+  },
+  "b2010": {
+   "judul": "Umar mengumpulkan jamaah tarawih pada satu imam",
+   "arab": "إِنِّي أَرَى لَوْ جَمَعْتُ هَؤُلاَءِ عَلَى قَارِئٍ وَاحِدٍ لَكَانَ أَمْثَلَ‏.‏ ثُمَّ عَزَمَ فَجَمَعَهُمْ عَلَى أُبَىِّ بْنِ كَعْبٍ",
+   "arti": "(Umar berkata:) Menurutku, seandainya mereka kukumpulkan pada satu imam, tentu lebih baik. Lalu ia bertekad dan mengumpulkan mereka di belakang Ubay bin Ka'b.",
+   "perawi": "Abdurrahman bin Abdil Qari",
+   "rujukan": "Shahih Al-Bukhari 2010",
+   "derajat": "Shahih (atsar Umar)"
+  },
+  "b2020": {
+   "judul": "Carilah Lailatul Qadar di sepuluh malam terakhir",
+   "arab": "تَحَرَّوْا لَيْلَةَ الْقَدْرِ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ",
+   "arti": "Carilah Lailatul Qadar di sepuluh malam terakhir bulan Ramadhan.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2020",
+   "derajat": "Shahih"
+  },
+  "m762a": {
+   "judul": "Tanda Lailatul Qadar",
+   "arab": "هِيَ لَيْلَةُ صَبِيحَةِ سَبْعٍ وَعِشْرِينَ وَأَمَارَتُهَا أَنْ تَطْلُعَ الشَّمْسُ فِي صَبِيحَةِ يَوْمِهَا بَيْضَاءَ لاَ شُعَاعَ لَهَا",
+   "arti": "(Ubay bin Ka'b bersumpah:) Ia adalah malam yang paginya hari ke-27, dan tandanya matahari terbit pada pagi harinya berwarna putih tanpa sinar yang menyilaukan.",
+   "perawi": "Ubay bin Ka'b",
+   "rujukan": "Shahih Muslim 762a",
+   "derajat": "Shahih (ijtihad Ubay; malam lain tetap dicari)"
+  },
+  "t3513": {
+   "judul": "Doa di malam Lailatul Qadar",
+   "arab": "قُولِي اللَّهُمَّ إِنَّكَ عَفُوٌّ كَرِيمٌ تُحِبُّ الْعَفْوَ فَاعْفُ عَنِّي",
+   "arti": "(Aisyah bertanya apa yang diucapkan bila mendapati Lailatul Qadar. Beliau bersabda:) Ucapkanlah: 'Ya Allah, sesungguhnya Engkau Maha Pemaaf lagi Maha Mulia, Engkau menyukai pemaafan, maka maafkanlah aku.'",
+   "perawi": "Aisyah",
+   "rujukan": "Jami' At-Tirmidzi 3513",
+   "derajat": "Shahih (Darussalam)",
+   "latin": "Allahumma innaka 'afuwwun kariim, tuhibbul 'afwa fa'fu 'anni"
+  },
+  "b2029": {
+   "judul": "Orang yang i'tikaf hanya keluar untuk hajat",
+   "arab": "وَكَانَ لاَ يَدْخُلُ الْبَيْتَ إِلاَّ لِحَاجَةٍ، إِذَا كَانَ مُعْتَكِفًا",
+   "arti": "(Beliau memasukkan kepalanya kepadaku untuk kusisir saat di masjid,) dan beliau tidak masuk rumah kecuali untuk suatu hajat ketika sedang beri'tikaf.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2029",
+   "derajat": "Shahih"
+  },
+  "b1510": {
+   "judul": "Zakat fitri satu sha' makanan pokok",
+   "arab": "كُنَّا نُخْرِجُ فِي عَهْدِ رَسُولِ اللَّهِ صلى الله عليه وسلم يَوْمَ الْفِطْرِ صَاعًا مِنْ طَعَامٍ‏.‏ وَقَالَ أَبُو سَعِيدٍ وَكَانَ طَعَامَنَا الشَّعِيرُ وَالزَّبِيبُ وَالأَقِطُ وَالتَّمْرُ",
+   "arti": "Di masa Rasulullah ﷺ kami mengeluarkan (zakat) pada hari Idul Fitri satu sha' makanan. Abu Sa'id berkata: makanan kami ketika itu gandum, kismis, keju kering, dan kurma.",
+   "perawi": "Abu Sa'id Al-Khudri",
+   "rujukan": "Shahih Al-Bukhari 1510",
+   "derajat": "Shahih"
+  },
+  "b1511": {
+   "judul": "Zakat fitri boleh diberikan sehari atau dua hari sebelum Id",
+   "arab": "وَكَانُوا يُعْطُونَ قَبْلَ الْفِطْرِ بِيَوْمٍ أَوْ يَوْمَيْنِ",
+   "arti": "(Ibnu Umar memberikannya kepada yang berhak menerima,) dan mereka biasa memberikannya sehari atau dua hari sebelum Idul Fitri.",
+   "perawi": "Nafi' dari Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 1511",
+   "derajat": "Shahih"
+  },
+  "d1609": {
+   "judul": "Zakat fitri menyucikan orang yang berpuasa",
+   "arab": "فَرَضَ رَسُولُ اللَّهِ صلى الله عليه وسلم زَكَاةَ الْفِطْرِ طُهْرَةً لِلصَّائِمِ مِنَ اللَّغْوِ وَالرَّفَثِ وَطُعْمَةً لِلْمَسَاكِينِ مَنْ أَدَّاهَا قَبْلَ الصَّلاَةِ فَهِيَ زَكَاةٌ مَقْبُولَةٌ وَمَنْ أَدَّاهَا بَعْدَ الصَّلاَةِ فَهِيَ صَدَقَةٌ مِنَ الصَّدَقَاتِ",
+   "arti": "Rasulullah ﷺ mewajibkan zakat fitri sebagai penyuci bagi orang yang berpuasa dari perkataan sia-sia dan kotor, serta sebagai makanan bagi orang-orang miskin. Barangsiapa menunaikannya sebelum shalat (Id), itu zakat yang diterima. Barangsiapa menunaikannya setelah shalat, itu hanyalah sedekah biasa.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Sunan Abi Dawud 1609",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "b953": {
+   "judul": "Makan kurma sebelum berangkat shalat Idul Fitri",
+   "arab": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم لاَ يَغْدُو يَوْمَ الْفِطْرِ حَتَّى يَأْكُلَ تَمَرَاتٍ",
+   "arti": "Rasulullah ﷺ tidak berangkat (shalat) pada hari Idul Fitri sampai beliau makan beberapa butir kurma (dalam jumlah ganjil).",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 953",
+   "derajat": "Shahih"
+  },
+  "t745": {
+   "judul": "Nabi menjaga puasa Senin dan Kamis",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَتَحَرَّى صَوْمَ الاِثْنَيْنِ وَالْخَمِيسِ",
+   "arti": "Nabi ﷺ bersungguh-sungguh menjaga puasa hari Senin dan Kamis.",
+   "perawi": "Aisyah",
+   "rujukan": "Jami' At-Tirmidzi 745",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "d2436": {
+   "judul": "Amal hamba diperlihatkan pada Senin dan Kamis",
+   "arab": "إِنَّ أَعْمَالَ الْعِبَادِ تُعْرَضُ يَوْمَ الاِثْنَيْنِ وَيَوْمَ الْخَمِيسِ",
+   "arti": "(Usamah yang sudah tua tetap berpuasa Senin-Kamis karena Nabi melakukannya. Ketika ditanya, beliau bersabda:) Sesungguhnya amal-amal hamba diperlihatkan pada hari Senin dan Kamis.",
+   "perawi": "Usamah bin Zaid",
+   "rujukan": "Sunan Abi Dawud 2436",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "n2357": {
+   "judul": "Sya'ban: bulan diangkatnya amal",
+   "arab": "ذَلِكَ شَهْرٌ يَغْفُلُ النَّاسُ عَنْهُ بَيْنَ رَجَبٍ وَرَمَضَانَ وَهُوَ شَهْرٌ تُرْفَعُ فِيهِ الأَعْمَالُ إِلَى رَبِّ الْعَالَمِينَ فَأُحِبُّ أَنْ يُرْفَعَ عَمَلِي وَأَنَا صَائِمٌ",
+   "arti": "Itu adalah bulan yang dilalaikan manusia, antara Rajab dan Ramadhan. Ia adalah bulan diangkatnya amal-amal kepada Rabb semesta alam, maka aku suka amalku diangkat ketika aku sedang berpuasa.",
+   "perawi": "Usamah bin Zaid",
+   "rujukan": "Sunan An-Nasa'i 2357",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b1970": {
+   "judul": "Lakukan amal sesuai kemampuan",
+   "arab": "لَمْ يَكُنِ النَّبِيُّ صلى الله عليه وسلم يَصُومُ شَهْرًا أَكْثَرَ مِنْ شَعْبَانَ، فَإِنَّهُ كَانَ يَصُومُ شَعْبَانَ كُلَّهُ، وَكَانَ يَقُولُ ‏\"‏ خُذُوا مِنَ الْعَمَلِ مَا تُطِيقُونَ، فَإِنَّ اللَّهَ لاَ يَمَلُّ حَتَّى تَمَلُّوا",
+   "arti": "Nabi ﷺ tidak pernah berpuasa (sunnah) dalam satu bulan lebih banyak daripada Sya'ban; beliau berpuasa (hampir) seluruh Sya'ban. Beliau bersabda: 'Lakukanlah amal sesuai kemampuan kalian, karena Allah tidak bosan (memberi pahala) sampai kalian sendiri yang bosan.' (Riwayat Muslim 1156 menjelaskan 'seluruh' di sini maksudnya sebagian besar.)",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1970",
+   "derajat": "Shahih"
+  },
+  "m1156": {
+   "judul": "Nabi tidak pernah puasa sebulan penuh selain Ramadhan",
+   "arab": "وَاللَّهِ إِنْ صَامَ شَهْرًا مَعْلُومًا سِوَى رَمَضَانَ حَتَّى مَضَى لِوَجْهِهِ وَلاَ أَفْطَرَهُ حَتَّى يُصِيبَ مِنْهُ",
+   "arti": "(Aisyah berkata:) Demi Allah, beliau tidak pernah berpuasa sebulan penuh selain Ramadhan sampai wafatnya, dan tidak pula pernah tidak berpuasa sama sekali dalam satu bulan; beliau selalu berpuasa sebagian darinya.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Muslim 1156a",
+   "derajat": "Shahih"
+  },
+  "m1160": {
+   "judul": "Puasa tiga hari boleh di tanggal mana saja",
+   "arab": "أَكَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ مِنْ كُلِّ شَهْرٍ ثَلاَثَةَ أَيَّامٍ قَالَتْ نَعَمْ ‏.‏ فَقُلْتُ لَهَا مِنْ أَىِّ أَيَّامِ الشَّهْرِ كَانَ يَصُومُ قَالَتْ لَمْ يَكُنْ يُبَالِي مِنْ أَىِّ أَيَّامِ الشَّهْرِ يَصُومُ",
+   "arti": "(Mu'adzah bertanya:) Apakah Rasulullah ﷺ berpuasa tiga hari setiap bulan? Aisyah menjawab: Ya. Aku bertanya: Pada hari-hari apa? Ia menjawab: Beliau tidak mempedulikan pada hari apa dalam bulan itu beliau berpuasa.",
+   "perawi": "Mu'adzah Al-'Adawiyyah dari Aisyah",
+   "rujukan": "Shahih Muslim 1160",
+   "derajat": "Shahih"
+  },
+  "b2004": {
+   "judul": "Asal puasa Asyura: hari Allah menyelamatkan Musa",
+   "arab": "قَالُوا هَذَا يَوْمٌ صَالِحٌ، هَذَا يَوْمٌ نَجَّى اللَّهُ بَنِي إِسْرَائِيلَ مِنْ عَدُوِّهِمْ، فَصَامَهُ مُوسَى‏.‏ قَالَ ‏\"‏ فَأَنَا أَحَقُّ بِمُوسَى مِنْكُمْ ‏\"‏‏.‏ فَصَامَهُ وَأَمَرَ بِصِيَامِهِ",
+   "arti": "(Orang Yahudi Madinah berpuasa Asyura. Mereka berkata:) 'Ini hari yang baik, hari Allah menyelamatkan Bani Israil dari musuhnya, maka Musa berpuasa.' Beliau bersabda: 'Aku lebih berhak terhadap Musa daripada kalian.' Maka beliau berpuasa dan memerintahkan untuk berpuasa.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 2004",
+   "derajat": "Shahih"
+  },
+  "m1134a": {
+   "judul": "Menyelisihi Ahli Kitab dengan puasa tanggal 9",
+   "arab": "قَالُوا يَا رَسُولَ اللَّهِ إِنَّهُ يَوْمٌ تُعَظِّمُهُ الْيَهُودُ وَالنَّصَارَى ‏.‏ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ فَإِذَا كَانَ الْعَامُ الْمُقْبِلُ - إِنْ شَاءَ اللَّهُ - صُمْنَا الْيَوْمَ التَّاسِعَ",
+   "arti": "Mereka berkata: 'Wahai Rasulullah, ini hari yang diagungkan Yahudi dan Nasrani.' Rasulullah ﷺ bersabda: 'Tahun depan, insya Allah, kita berpuasa juga pada hari kesembilan.' Namun beliau wafat sebelum tahun berikutnya tiba.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Muslim 1134a",
+   "derajat": "Shahih"
+  },
+  "m1176a": {
+   "judul": "Aisyah tidak pernah melihat Nabi berpuasa sepuluh hari Dzulhijjah",
+   "arab": "مَا رَأَيْتُ رَسُولَ اللَّهِ صلى الله عليه وسلم صَائِمًا فِي الْعَشْرِ قَطُّ",
+   "arti": "Aku sama sekali tidak pernah melihat Rasulullah ﷺ berpuasa pada sepuluh hari (pertama Dzulhijjah).",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Muslim 1176a",
+   "derajat": "Shahih"
+  },
+  "b1975": {
+   "judul": "Puasa Daud: jangan lebih dari itu",
+   "arab": "فَصُمْ صِيَامَ نَبِيِّ اللَّهِ دَاوُدَ عَلَيْهِ السَّلاَمُ وَلاَ تَزِدْ عَلَيْهِ ‏\"‏‏.‏ قُلْتُ وَمَا كَانَ صِيَامُ نَبِيِّ اللَّهِ دَاوُدَ ـ عَلَيْهِ السَّلاَمُ ـ قَالَ ‏\"‏ نِصْفَ الدَّهْرِ",
+   "arti": "(Kepada Abdullah bin 'Amr yang merasa masih kuat:) 'Berpuasalah dengan puasa Nabi Allah Daud dan jangan lebih dari itu.' Aku bertanya, 'Bagaimana puasa Daud?' Beliau menjawab, 'Separuh masa (sehari puasa, sehari tidak).' Di masa tuanya Abdullah berkata: 'Andai dulu aku menerima keringanan Nabi ﷺ.'",
+   "perawi": "Abdullah bin 'Amr",
+   "rujukan": "Shahih Al-Bukhari 1975",
+   "derajat": "Shahih"
+  },
+  "b1977": {
+   "judul": "Tidak dianggap berpuasa orang yang berpuasa selamanya",
+   "arab": "لاَ صَامَ مَنْ صَامَ الأَبَدَ",
+   "arti": "Tidak (dianggap) berpuasa orang yang berpuasa selamanya. (Diucapkan dua kali.)",
+   "perawi": "Abdullah bin 'Amr",
+   "rujukan": "Shahih Al-Bukhari 1977",
+   "derajat": "Shahih"
+  },
+  "m1154b": {
+   "judul": "Membatalkan puasa sunnah tanpa qadha",
+   "arab": "ثُمَّ أَتَانَا يَوْمًا آخَرَ فَقُلْنَا يَا رَسُولَ اللَّهِ أُهْدِيَ لَنَا حَيْسٌ ‏.‏ فَقَالَ ‏\"‏ أَرِينِيهِ فَلَقَدْ أَصْبَحْتُ صَائِمًا ‏\"‏ ‏.‏ فَأَكَلَ",
+   "arti": "(Di hari lain) beliau datang lalu kami berkata: 'Wahai Rasulullah, kami diberi hadiah hais (makanan dari kurma).' Beliau bersabda: 'Perlihatkan kepadaku, padahal sejak pagi aku berpuasa.' Lalu beliau memakannya.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Muslim 1154b",
+   "derajat": "Shahih"
+  },
+  "m1150": {
+   "judul": "Bila diundang makan saat berpuasa",
+   "arab": "إِذَا دُعِيَ أَحَدُكُمْ إِلَى طَعَامٍ وَهُوَ صَائِمٌ فَلْيَقُلْ إِنِّي صَائِمٌ",
+   "arti": "Apabila salah seorang dari kalian diundang makan sementara ia berpuasa, hendaklah ia mengatakan: 'Aku sedang berpuasa.'",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1150",
+   "derajat": "Shahih"
+  },
+  "t732": {
+   "judul": "Orang yang berpuasa sunnah adalah pemimpin bagi dirinya",
+   "arab": "الصَّائِمُ الْمُتَطَوِّعُ أَمِينُ نَفْسِهِ إِنْ شَاءَ صَامَ وَإِنْ شَاءَ أَفْطَرَ",
+   "arti": "Orang yang berpuasa sunnah adalah pemegang amanah atas dirinya; jika mau ia melanjutkan puasa, jika mau ia berbuka.",
+   "perawi": "Ummu Hani'",
+   "rujukan": "Jami' At-Tirmidzi 732",
+   "derajat": "Dhaif (Darussalam); dishahihkan Al-Albani menurut Konsultasi Syariah. Maknanya didukung Shahih Muslim 1154b."
+  },
+  "m1144a": {
+   "judul": "Jangan puasa hari Jumat kecuali disertai sebelum atau sesudahnya",
+   "arab": "لاَ يَصُمْ أَحَدُكُمْ يَوْمَ الْجُمُعَةِ إِلاَّ أَنْ يَصُومَ قَبْلَهُ أَوْ يَصُومَ بَعْدَهُ",
+   "arti": "Janganlah salah seorang dari kalian berpuasa pada hari Jumat, kecuali ia berpuasa sehari sebelumnya atau sehari sesudahnya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1144a",
+   "derajat": "Shahih"
+  },
+  "b1986": {
+   "judul": "Juwairiyah diperintah berbuka karena puasa Jumat saja",
+   "arab": "أَنَّ النَّبِيَّ صلى الله عليه وسلم دَخَلَ عَلَيْهَا يَوْمَ الْجُمُعَةِ وَهْىَ صَائِمَةٌ فَقَالَ ‏\"‏ أَصُمْتِ أَمْسِ ‏\"‏‏.‏ قَالَتْ لاَ‏.‏ قَالَ ‏\"‏ تُرِيدِينَ أَنْ تَصُومِي غَدًا ‏\"‏‏.‏ قَالَتْ لاَ‏.‏ قَالَ ‏\"‏ فَأَفْطِرِي",
+   "arti": "Nabi ﷺ menemuinya pada hari Jumat saat ia berpuasa. Beliau bertanya, 'Apakah kemarin engkau berpuasa?' Ia menjawab, 'Tidak.' Beliau bertanya, 'Apakah besok engkau ingin berpuasa?' Ia menjawab, 'Tidak.' Beliau bersabda, 'Kalau begitu berbukalah.'",
+   "perawi": "Juwairiyah binti Al-Harits",
+   "rujukan": "Shahih Al-Bukhari 1986",
+   "derajat": "Shahih"
+  },
+  "b1993": {
+   "judul": "Dilarang puasa Idul Fitri dan Idul Adha",
+   "arab": "يُنْهَى عَنْ صِيَامَيْنِ، وَبَيْعَتَيْنِ الْفِطْرِ، وَالنَّحْرِ",
+   "arti": "Dilarang dua puasa (dan dua jual beli): puasa hari Idul Fitri dan hari Idul Adha.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1993",
+   "derajat": "Shahih"
+  },
+  "b1997": {
+   "judul": "Tidak ada keringanan puasa hari tasyriq kecuali bagi yang tidak mendapat hadyu",
+   "arab": "لَمْ يُرَخَّصْ فِي أَيَّامِ التَّشْرِيقِ أَنْ يُصَمْنَ، إِلاَّ لِمَنْ لَمْ يَجِدِ الْهَدْىَ",
+   "arti": "Tidak diberi keringanan berpuasa pada hari-hari tasyriq kecuali bagi (jamaah haji) yang tidak mendapatkan hewan hadyu.",
+   "perawi": "Aisyah dan Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 1997, 1998",
+   "derajat": "Shahih"
+  },
+  "t744": {
+   "judul": "Larangan puasa hari Sabtu (diperselisihkan)",
+   "arab": "لاَ تَصُومُوا يَوْمَ السَّبْتِ إِلاَّ فِيمَا افْتَرَضَ اللَّهُ عَلَيْكُمْ فَإِنْ لَمْ يَجِدْ أَحَدُكُمْ إِلاَّ لِحَاءَ عِنَبَةٍ أَوْ عُودَ شَجَرَةٍ فَلْيَمْضُغْهُ",
+   "arti": "Janganlah kalian berpuasa pada hari Sabtu kecuali puasa yang Allah wajibkan atas kalian. Jika salah seorang dari kalian tidak mendapati (makanan) kecuali kulit anggur atau ranting pohon, hendaklah ia mengunyahnya.",
+   "perawi": "Ash-Shamma' saudari Abdullah bin Busr",
+   "rujukan": "Jami' At-Tirmidzi 744; Sunan Abi Dawud 2421",
+   "derajat": "Hasan (Darussalam, Tirmidzi); Shahih (Al-Albani, Abu Dawud). Abu Dawud menyebutnya mansukh; ulama lain melemahkannya."
+  },
+  "t738": {
+   "judul": "Larangan puasa setelah pertengahan Sya'ban (diperselisihkan)",
+   "arab": "إِذَا بَقِيَ نِصْفٌ مِنْ شَعْبَانَ فَلاَ تَصُومُوا",
+   "arti": "Apabila tersisa separuh bulan Sya'ban, janganlah kalian berpuasa.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 738",
+   "derajat": "Shahih (Darussalam). Imam Ahmad dan sebagian ulama melemahkannya."
+  },
+  "t723": {
+   "judul": "Berbuka sehari Ramadhan tanpa uzur tidak tergantikan puasa setahun",
+   "arab": "مَنْ أَفْطَرَ يَوْمًا مِنْ رَمَضَانَ مِنْ غَيْرِ رُخْصَةٍ وَلاَ مَرَضٍ لَمْ يَقْضِ عَنْهُ صَوْمُ الدَّهْرِ كُلِّهِ وَإِنْ صَامَهُ",
+   "arti": "Barangsiapa berbuka sehari di bulan Ramadhan tanpa keringanan dan tanpa sakit, tidak akan bisa digantikan dengan puasa sepanjang masa walaupun ia melakukannya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 723",
+   "derajat": "Dhaif (Darussalam)"
+  },
+  "t797": {
+   "judul": "Puasa di musim dingin adalah ghanimah yang mudah",
+   "arab": "الْغَنِيمَةُ الْبَارِدَةُ الصَّوْمُ فِي الشِّتَاءِ",
+   "arti": "Ghanimah (keuntungan) yang mudah adalah puasa di musim dingin.",
+   "perawi": "'Amir bin Mas'ud",
+   "rujukan": "Jami' At-Tirmidzi 797",
+   "derajat": "Dhaif (Darussalam): mursal. Dihasankan Al-Albani (Ash-Shahihah 1922) menurut Konsultasi Syariah."
+  },
+  "d2358": {
+   "judul": "Doa 'Allahumma laka shumtu'",
+   "arab": "اللَّهُمَّ لَكَ صُمْتُ وَعَلَى رِزْقِكَ أَفْطَرْتُ",
+   "arti": "Ya Allah, untuk-Mu aku berpuasa dan dengan rezeki-Mu aku berbuka.",
+   "perawi": "Mu'adz bin Zuhrah (mursal)",
+   "rujukan": "Sunan Abi Dawud 2358",
+   "derajat": "Dhaif (Al-Albani)"
+  },
+  "b1891": {
+   "judul": "Puasa wajib hanya Ramadhan, selebihnya sunnah",
+   "arab": "فَقَالَ أَخْبِرْنِي مَا فَرَضَ اللَّهُ عَلَىَّ مِنَ الصِّيَامِ فَقَالَ ‏\"‏ شَهْرَ رَمَضَانَ، إِلاَّ أَنْ تَطَّوَّعَ شَيْئًا ‏\"‏",
+   "arti": "(Seorang Arab badui bertanya:) 'Kabarkan kepadaku puasa apa yang Allah wajibkan atasku.' Beliau menjawab: 'Bulan Ramadhan, kecuali jika engkau ingin menambah dengan yang sunnah.' (Di akhir hadits beliau bersabda: 'Ia beruntung jika jujur.')",
+   "perawi": "Thalhah bin 'Ubaidillah",
+   "rujukan": "Shahih Al-Bukhari 1891",
+   "derajat": "Shahih"
+  },
+  "b1897": {
+   "judul": "Ahli puasa dipanggil dari pintu Ar-Rayyan",
+   "arab": "فَمَنْ كَانَ مِنْ أَهْلِ الصَّلاَةِ دُعِيَ مِنْ باب الصَّلاَةِ، وَمَنْ كَانَ مِنْ أَهْلِ الْجِهَادِ دُعِيَ مِنْ باب الْجِهَادِ، وَمَنْ كَانَ مِنْ أَهْلِ الصِّيَامِ دُعِيَ مِنْ باب الرَّيَّانِ، وَمَنْ كَانَ مِنْ أَهْلِ الصَّدَقَةِ دُعِيَ مِنْ باب الصَّدَقَةِ",
+   "arti": "Siapa yang termasuk ahli shalat dipanggil dari pintu shalat, ahli jihad dari pintu jihad, ahli puasa dari pintu Ar-Rayyan, dan ahli sedekah dari pintu sedekah. (Abu Bakar bertanya apakah ada yang dipanggil dari semua pintu; beliau menjawab: 'Ya, dan aku berharap engkau termasuk mereka.')",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1897",
+   "derajat": "Shahih"
+  },
+  "b1912": {
+   "judul": "Dua bulan hari raya tidak berkurang (keutamaannya)",
+   "arab": "شَهْرَانِ لاَ يَنْقُصَانِ شَهْرَا عِيدٍ رَمَضَانُ وَذُو الْحَجَّةِ",
+   "arti": "Dua bulan yang tidak berkurang, yaitu dua bulan hari raya: Ramadhan dan Dzulhijjah. (Maknanya menurut ulama: pahalanya tetap sempurna walaupun bulannya 29 hari.)",
+   "perawi": "Abu Bakrah",
+   "rujukan": "Shahih Al-Bukhari 1912",
+   "derajat": "Shahih"
+  },
+  "b1913": {
+   "judul": "Kami umat yang tidak menulis dan tidak menghitung",
+   "arab": "إِنَّا أُمَّةٌ أُمِّيَّةٌ، لاَ نَكْتُبُ وَلاَ نَحْسُبُ الشَّهْرُ هَكَذَا وَهَكَذَا",
+   "arti": "Sesungguhnya kami adalah umat yang ummi, tidak menulis dan tidak menghitung. Bulan itu begini dan begini, yakni kadang 29 hari dan kadang 30 hari.",
+   "perawi": "Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 1913",
+   "derajat": "Shahih"
+  },
+  "b1915": {
+   "judul": "Fase awal: yang tertidur sebelum berbuka tidak boleh makan sampai esok",
+   "arab": "كَانَ أَصْحَابُ مُحَمَّدٍ صلى الله عليه وسلم إِذَا كَانَ الرَّجُلُ صَائِمًا، فَحَضَرَ الإِفْطَارُ، فَنَامَ قَبْلَ أَنْ يُفْطِرَ لَمْ يَأْكُلْ لَيْلَتَهُ وَلاَ يَوْمَهُ، حَتَّى يُمْسِيَ",
+   "arti": "Dahulu para sahabat Muhammad ﷺ, jika seseorang berpuasa lalu tiba waktu berbuka namun ia tertidur sebelum berbuka, ia tidak makan malam itu dan siang berikutnya sampai sore. (Lalu Qais bin Shirmah pingsan karenanya, maka turunlah QS Al-Baqarah 187 yang menghapus aturan ini, dan mereka sangat bergembira.)",
+   "perawi": "Al-Bara' bin 'Azib",
+   "rujukan": "Shahih Al-Bukhari 1915",
+   "derajat": "Shahih"
+  },
+  "b1916": {
+   "judul": "Benang putih dan benang hitam: terangnya siang dan gelapnya malam",
+   "arab": "إِنَّمَا ذَلِكَ سَوَادُ اللَّيْلِ وَبَيَاضُ النَّهَارِ",
+   "arti": "('Adi bin Hatim meletakkan tali hitam dan putih di bawah bantal untuk menunggu fajar. Nabi bersabda:) Yang dimaksud adalah gelapnya malam dan terangnya siang.",
+   "perawi": "'Adi bin Hatim",
+   "rujukan": "Shahih Al-Bukhari 1916",
+   "derajat": "Shahih"
+  },
+  "b1940": {
+   "judul": "Anas: bekam tidak dibenci kecuali karena membuat lemah",
+   "arab": "أَكُنْتُمْ تَكْرَهُونَ الْحِجَامَةَ لِلصَّائِمِ قَالَ لاَ‏.‏ إِلاَّ مِنْ أَجْلِ الضَّعْفِ",
+   "arti": "(Tsabit bertanya kepada Anas:) 'Apakah kalian dahulu membenci bekam bagi orang yang berpuasa?' Ia menjawab: 'Tidak, kecuali karena (khawatir) menjadi lemah.'",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1940",
+   "derajat": "Shahih (atsar sahabat)"
+  },
+  "b1944": {
+   "judul": "Nabi berpuasa dalam safar lalu berbuka di Al-Kadid",
+   "arab": "خَرَجَ إِلَى مَكَّةَ فِي رَمَضَانَ فَصَامَ حَتَّى بَلَغَ الْكَدِيدَ أَفْطَرَ، فَأَفْطَرَ النَّاسُ",
+   "arti": "Beliau keluar menuju Makkah di bulan Ramadhan dan berpuasa, sampai ketika tiba di Al-Kadid beliau berbuka, lalu orang-orang pun berbuka.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 1944",
+   "derajat": "Shahih"
+  },
+  "b1949": {
+   "judul": "Ibnu Umar: ayat pilihan fidyah telah dihapus",
+   "arab": "قَرَأَ فِدْيَةٌ طَعَامُ مَسَاكِينَ‏.‏ قَالَ هِيَ مَنْسُوخَةٌ",
+   "arti": "Ibnu Umar membaca (ayat) 'fidyah berupa memberi makan orang miskin', lalu berkata: 'Ayat ini telah dihapus (hukumnya).'",
+   "perawi": "Nafi' dari Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 1949",
+   "derajat": "Shahih (atsar sahabat)"
+  },
+  "b1953": {
+   "judul": "Utang kepada Allah lebih berhak dibayar",
+   "arab": "إِنَّ أُمِّي مَاتَتْ، وَعَلَيْهَا صَوْمُ شَهْرٍ، أَفَأَقْضِيهِ عَنْهَا قَالَ ‏\"‏ نَعَمْ ـ قَالَ ـ فَدَيْنُ اللَّهِ أَحَقُّ أَنْ يُقْضَى",
+   "arti": "(Seseorang berkata:) 'Ibuku meninggal dan ia punya utang puasa sebulan, apakah aku mengqadhanya untuknya?' Beliau menjawab: 'Ya, utang kepada Allah lebih berhak untuk dibayar.' (Dalam salah satu riwayatnya disebutkan: puasa nazar.)",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 1953",
+   "derajat": "Shahih"
+  },
+  "m1149a": {
+   "judul": "Berpuasalah untuk ibumu",
+   "arab": "يَا رَسُولَ اللَّهِ إِنَّهُ كَانَ عَلَيْهَا صَوْمُ شَهْرٍ أَفَأَصُومُ عَنْهَا قَالَ ‏\"‏ صُومِي عَنْهَا",
+   "arti": "(Seorang wanita bertanya:) 'Wahai Rasulullah, ibuku punya utang puasa sebulan, apakah aku berpuasa untuknya?' Beliau menjawab: 'Berpuasalah untuknya.'",
+   "perawi": "Buraidah",
+   "rujukan": "Shahih Muslim 1149a",
+   "derajat": "Shahih"
+  },
+  "b1959": {
+   "judul": "Berbuka karena mengira matahari sudah terbenam",
+   "arab": "أَفْطَرْنَا عَلَى عَهْدِ النَّبِيِّ صلى الله عليه وسلم يَوْمَ غَيْمٍ، ثُمَّ طَلَعَتِ الشَّمْسُ‏.‏ قِيلَ لِهِشَامٍ فَأُمِرُوا بِالْقَضَاءِ قَالَ بُدٌّ مِنْ قَضَاءٍ",
+   "arti": "Kami pernah berbuka di masa Nabi ﷺ pada hari mendung, kemudian matahari muncul. (Hisyam ditanya: apakah mereka diperintah mengqadha? Ia menjawab: harus mengqadha. Dalam riwayat lain Hisyam berkata: aku tidak tahu apakah mereka mengqadha.)",
+   "perawi": "Asma' binti Abi Bakr",
+   "rujukan": "Shahih Al-Bukhari 1959",
+   "derajat": "Shahih"
+  },
+  "b1968": {
+   "judul": "Rabbmu punya hak, dirimu punya hak, keluargamu punya hak",
+   "arab": "إِنَّ لِرَبِّكَ عَلَيْكَ حَقًّا، وَلِنَفْسِكَ عَلَيْكَ حَقًّا، وَلأَهْلِكَ عَلَيْكَ حَقًّا، فَأَعْطِ كُلَّ ذِي حَقٍّ حَقَّهُ‏.‏ فَأَتَى النَّبِيَّ صلى الله عليه وسلم فَذَكَرَ ذَلِكَ لَهُ، فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ صَدَقَ سَلْمَانُ",
+   "arti": "(Salman meminta Abu Ad-Darda' membatalkan puasa sunnahnya untuk makan bersamanya, dan menyuruhnya tidur lalu bangun di akhir malam, kemudian berkata:) 'Sesungguhnya Rabbmu punya hak atasmu, dirimu punya hak atasmu, keluargamu punya hak atasmu; berikanlah setiap pemilik hak akan haknya.' Nabi ﷺ bersabda: 'Salman benar.'",
+   "perawi": "Abu Juhaifah",
+   "rujukan": "Shahih Al-Bukhari 1968",
+   "derajat": "Shahih"
+  },
+  "b1982": {
+   "judul": "Bertamu tidak harus membatalkan puasa sunnah; mendoakan tuan rumah",
+   "arab": "أَعِيدُوا سَمْنَكُمْ فِي سِقَائِهِ، وَتَمْرَكُمْ فِي وِعَائِهِ، فَإِنِّي صَائِمٌ ‏\"‏‏.‏ ثُمَّ قَامَ إِلَى نَاحِيَةٍ مِنَ الْبَيْتِ، فَصَلَّى غَيْرَ الْمَكْتُوبَةِ، فَدَعَا لأُمِّ سُلَيْمٍ، وَأَهْلِ بَيْتِهَا",
+   "arti": "(Ummu Sulaim menyuguhkan kurma dan samin. Beliau bersabda:) 'Kembalikan saminmu ke wadahnya dan kurmamu ke tempatnya, karena aku sedang berpuasa.' Lalu beliau shalat sunnah di sudut rumah dan mendoakan Ummu Sulaim beserta keluarganya.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1982",
+   "derajat": "Shahih"
+  },
+  "b1987": {
+   "judul": "Amal Nabi kontinu, tidak mengkhususkan hari tertentu",
+   "arab": "هَلْ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَخْتَصُّ مِنَ الأَيَّامِ شَيْئًا قَالَتْ لاَ، كَانَ عَمَلُهُ دِيمَةً",
+   "arti": "('Alqamah bertanya kepada Aisyah:) 'Apakah Rasulullah ﷺ mengkhususkan hari-hari tertentu (untuk ibadah)?' Ia menjawab: 'Tidak, amal beliau terus-menerus (kontinu). Siapa di antara kalian yang mampu seperti yang beliau mampu?'",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 1987",
+   "derajat": "Shahih"
+  },
+  "b2001": {
+   "judul": "Asyura dulu diperintahkan, setelah Ramadhan diwajibkan menjadi pilihan",
+   "arab": "كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم أَمَرَ بِصِيَامِ يَوْمِ عَاشُورَاءَ، فَلَمَّا فُرِضَ رَمَضَانُ كَانَ مَنْ شَاءَ صَامَ، وَمَنْ شَاءَ أَفْطَرَ",
+   "arti": "Rasulullah ﷺ dahulu memerintahkan puasa hari Asyura. Ketika puasa Ramadhan diwajibkan, siapa yang mau boleh berpuasa (Asyura) dan siapa yang mau boleh tidak.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2001",
+   "derajat": "Shahih"
+  },
+  "b2006": {
+   "judul": "Hari dan bulan yang paling Nabi kejar puasanya: Asyura dan Ramadhan",
+   "arab": "مَا رَأَيْتُ النَّبِيَّ صلى الله عليه وسلم يَتَحَرَّى صِيَامَ يَوْمٍ فَضَّلَهُ عَلَى غَيْرِهِ، إِلاَّ هَذَا الْيَوْمَ يَوْمَ عَاشُورَاءَ وَهَذَا الشَّهْرَ‏.‏ يَعْنِي شَهْرَ رَمَضَانَ",
+   "arti": "Aku tidak pernah melihat Nabi ﷺ bersungguh-sungguh mengejar puasa suatu hari yang beliau utamakan atas yang lain selain hari ini, yaitu hari Asyura, dan bulan ini, yaitu bulan Ramadhan.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 2006",
+   "derajat": "Shahih"
+  },
+  "b2015": {
+   "judul": "Mimpi para sahabat: Lailatul Qadar di tujuh malam terakhir",
+   "arab": "أَرَى رُؤْيَاكُمْ قَدْ تَوَاطَأَتْ فِي السَّبْعِ الأَوَاخِرِ، فَمَنْ كَانَ مُتَحَرِّيَهَا فَلْيَتَحَرَّهَا فِي السَّبْعِ الأَوَاخِرِ",
+   "arti": "Aku melihat mimpi-mimpi kalian bersesuaian pada tujuh malam terakhir. Maka siapa yang ingin mencarinya, hendaklah ia mencarinya pada tujuh malam terakhir.",
+   "perawi": "Ibnu Umar",
+   "rujukan": "Shahih Al-Bukhari 2015",
+   "derajat": "Shahih"
+  },
+  "b2018": {
+   "judul": "Lailatul Qadar pernah jatuh di malam ke-21 (sujud di air dan tanah)",
+   "arab": "وَقَدْ أُرِيتُ هَذِهِ اللَّيْلَةَ ثُمَّ أُنْسِيتُهَا فَابْتَغُوهَا فِي الْعَشْرِ الأَوَاخِرِ وَابْتَغُوهَا فِي كُلِّ وِتْرٍ، وَقَدْ رَأَيْتُنِي أَسْجُدُ فِي مَاءٍ وَطِينٍ",
+   "arti": "Aku telah diperlihatkan malam itu, kemudian aku dibuat lupa. Maka carilah di sepuluh malam terakhir, dan carilah di setiap malam ganjil. Aku melihat diriku sujud di atas air dan tanah. (Abu Sa'id berkata: malam itu turun hujan dan masjid bocor, lalu aku melihat wajah beliau berlumur air dan tanah selepas Subuh malam ke-21.)",
+   "perawi": "Abu Sa'id Al-Khudri",
+   "rujukan": "Shahih Al-Bukhari 2018; Shahih Muslim 1167a",
+   "derajat": "Shahih"
+  },
+  "m1168": {
+   "judul": "Lailatul Qadar pernah jatuh di malam ke-23",
+   "arab": "أُرِيتُ لَيْلَةَ الْقَدْرِ ثُمَّ أُنْسِيتُهَا وَأَرَانِي صُبْحَهَا أَسْجُدُ فِي مَاءٍ وَطِينٍ ‏\"‏ ‏.‏ قَالَ فَمُطِرْنَا لَيْلَةَ ثَلاَثٍ وَعِشْرِينَ",
+   "arti": "Aku diperlihatkan Lailatul Qadar lalu dibuat lupa, dan aku melihat di pagi harinya aku sujud di air dan tanah. (Perawi berkata:) Lalu kami diguyur hujan pada malam ke-23.",
+   "perawi": "Abdullah bin Unais",
+   "rujukan": "Shahih Muslim 1168",
+   "derajat": "Shahih"
+  },
+  "b2021": {
+   "judul": "Carilah di malam yang tersisa sembilan, tujuh, lima",
+   "arab": "الْتَمِسُوهَا فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ لَيْلَةَ الْقَدْرِ فِي تَاسِعَةٍ تَبْقَى، فِي سَابِعَةٍ تَبْقَى، فِي خَامِسَةٍ تَبْقَى",
+   "arti": "Carilah Lailatul Qadar di sepuluh malam terakhir Ramadhan: pada malam yang tersisa sembilan, yang tersisa tujuh, dan yang tersisa lima.",
+   "perawi": "Ibnu Abbas",
+   "rujukan": "Shahih Al-Bukhari 2021",
+   "derajat": "Shahih"
+  },
+  "b2023": {
+   "judul": "Pengetahuan Lailatul Qadar diangkat karena pertengkaran",
+   "arab": "خَرَجْتُ لأُخْبِرَكُمْ بِلَيْلَةِ الْقَدْرِ، فَتَلاَحَى فُلاَنٌ وَفُلاَنٌ، فَرُفِعَتْ، وَعَسَى أَنْ يَكُونَ خَيْرًا لَكُمْ، فَالْتَمِسُوهَا فِي التَّاسِعَةِ وَالسَّابِعَةِ وَالْخَامِسَةِ",
+   "arti": "Aku keluar untuk mengabarkan kepada kalian tentang Lailatul Qadar, tetapi si fulan dan si fulan bertengkar, maka (pengetahuannya) diangkat. Semoga itu lebih baik bagi kalian. Carilah pada (malam) kesembilan, ketujuh, dan kelima (yang tersisa).",
+   "perawi": "'Ubadah bin Ash-Shamit",
+   "rujukan": "Shahih Al-Bukhari 2023",
+   "derajat": "Shahih"
+  },
+  "m1166": {
+   "judul": "Nabi dibuat lupa malam Lailatul Qadar",
+   "arab": "أُرِيتُ لَيْلَةَ الْقَدْرِ ثُمَّ أَيْقَظَنِي بَعْضُ أَهْلِي فَنُسِّيتُهَا فَالْتَمِسُوهَا فِي الْعَشْرِ الْغَوَابِرِ",
+   "arti": "Aku diperlihatkan Lailatul Qadar, kemudian salah seorang keluargaku membangunkanku, lalu aku dibuat lupa. Maka carilah di sepuluh malam terakhir.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1166",
+   "derajat": "Shahih"
+  },
+  "m1170": {
+   "judul": "Tanda: bulan terbit seperti separuh piring",
+   "arab": "أَيُّكُمْ يَذْكُرُ حِينَ طَلَعَ الْقَمَرُ وَهُوَ مِثْلُ شِقِّ جَفْنَةٍ",
+   "arti": "(Ketika para sahabat membicarakan Lailatul Qadar, beliau bersabda:) Siapa di antara kalian yang ingat ketika bulan terbit seperti separuh piring? (Isyarat malam-malam akhir bulan.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1170",
+   "derajat": "Shahih"
+  },
+  "b2033": {
+   "judul": "Tenda i'tikaf; masuk tempat i'tikaf setelah shalat Subuh",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَعْتَكِفُ فِي الْعَشْرِ الأَوَاخِرِ مِنْ رَمَضَانَ، فَكُنْتُ أَضْرِبُ لَهُ خِبَاءً فَيُصَلِّي الصُّبْحَ ثُمَّ يَدْخُلُهُ",
+   "arti": "Nabi ﷺ biasa beri'tikaf di sepuluh hari terakhir Ramadhan. Aku memasangkan tenda untuk beliau; beliau shalat Subuh lalu memasukinya. (Ketika istri-istri beliau ikut memasang tenda, beliau meninggalkan i'tikaf bulan itu lalu menggantinya sepuluh hari di bulan Syawal.)",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2033; Shahih Muslim 1173a",
+   "derajat": "Shahih"
+  },
+  "b2035": {
+   "judul": "Mengantar istri ke pintu masjid saat i'tikaf; menjauhi prasangka",
+   "arab": "عَلَى رِسْلِكُمَا إِنَّمَا هِيَ صَفِيَّةُ بِنْتُ حُيَىٍّ ‏\"‏‏.‏ فَقَالاَ سُبْحَانَ اللَّهِ يَا رَسُولَ اللَّهِ‏.‏ وَكَبُرَ عَلَيْهِمَا‏.‏ فَقَالَ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ إِنَّ الشَّيْطَانَ يَبْلُغُ مِنَ الإِنْسَانِ مَبْلَغَ الدَّمِ، وَإِنِّي خَشِيتُ أَنْ يَقْذِفَ فِي قُلُوبِكُمَا شَيْئًا",
+   "arti": "(Shafiyyah mengunjungi Nabi yang sedang i'tikaf, lalu beliau mengantarnya sampai pintu masjid. Dua orang Anshar lewat, beliau bersabda:) 'Pelan-pelan, ini adalah Shafiyyah binti Huyay.' Mereka berkata, 'Subhanallah, wahai Rasulullah.' Beliau bersabda: 'Sesungguhnya setan mengalir dalam diri manusia seperti aliran darah, dan aku khawatir ia membisikkan sesuatu di hati kalian.'",
+   "perawi": "Shafiyyah",
+   "rujukan": "Shahih Al-Bukhari 2035",
+   "derajat": "Shahih"
+  },
+  "b2037": {
+   "judul": "Wanita istihadhah boleh i'tikaf",
+   "arab": "اعْتَكَفَتْ مَعَ رَسُولِ اللَّهِ صلى الله عليه وسلم امْرَأَةٌ مِنْ أَزْوَاجِهِ مُسْتَحَاضَةٌ، فَكَانَتْ تَرَى الْحُمْرَةَ وَالصُّفْرَةَ، فَرُبَّمَا وَضَعْنَا الطَّسْتَ تَحْتَهَا وَهْىَ تُصَلِّي",
+   "arti": "Salah seorang istri Rasulullah ﷺ beri'tikaf bersama beliau dalam keadaan istihadhah. Ia melihat (darah) merah dan kekuningan, dan terkadang kami meletakkan baskom di bawahnya ketika ia shalat.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 2037",
+   "derajat": "Shahih"
+  },
+  "b2042": {
+   "judul": "I'tikaf semalam (dalil i'tikaf tanpa puasa)",
+   "arab": "إِنِّي نَذَرْتُ فِي الْجَاهِلِيَّةِ أَنْ أَعْتَكِفَ لَيْلَةً فِي الْمَسْجِدِ الْحَرَامِ‏.‏ فَقَالَ لَهُ النَّبِيُّ صلى الله عليه وسلم ‏\"‏ أَوْفِ نَذْرَكَ ‏\"‏‏.‏ فَاعْتَكَفَ لَيْلَةً",
+   "arti": "(Umar berkata:) 'Wahai Rasulullah, dahulu di masa jahiliyah aku bernazar untuk beri'tikaf semalam di Masjidil Haram.' Beliau bersabda: 'Tunaikanlah nazarmu.' Maka ia beri'tikaf semalam. (Al-Bukhari memberi judul bab: i'tikaf tanpa puasa.)",
+   "perawi": "Umar bin Al-Khaththab",
+   "rujukan": "Shahih Al-Bukhari 2042",
+   "derajat": "Shahih"
+  },
+  "b2044": {
+   "judul": "Tahun wafatnya, Nabi i'tikaf dua puluh hari",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم يَعْتَكِفُ فِي كُلِّ رَمَضَانَ عَشْرَةَ أَيَّامٍ، فَلَمَّا كَانَ الْعَامُ الَّذِي قُبِضَ فِيهِ اعْتَكَفَ عِشْرِينَ يَوْمًا",
+   "arti": "Nabi ﷺ biasa beri'tikaf setiap Ramadhan sepuluh hari. Pada tahun beliau wafat, beliau beri'tikaf dua puluh hari.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 2044",
+   "derajat": "Shahih"
+  },
+  "m1087": {
+   "judul": "Setiap negeri memiliki rukyatnya sendiri (hadits Kuraib)",
+   "arab": "فَقَالَ لَكِنَّا رَأَيْنَاهُ لَيْلَةَ السَّبْتِ فَلاَ نَزَالُ نَصُومُ حَتَّى نُكْمِلَ ثَلاَثِينَ أَوْ نَرَاهُ ‏.‏ فَقُلْتُ أَوَلاَ تَكْتَفِي بِرُؤْيَةِ مُعَاوِيَةَ وَصِيَامِهِ فَقَالَ لاَ هَكَذَا أَمَرَنَا رَسُولُ اللَّهِ صلى الله عليه وسلم",
+   "arti": "(Kuraib melihat hilal di Syam pada malam Jumat, sedangkan penduduk Madinah melihatnya malam Sabtu. Ibnu Abbas berkata:) 'Tetapi kami melihatnya malam Sabtu, maka kami terus berpuasa sampai menyempurnakan tiga puluh hari atau melihatnya.' Aku bertanya, 'Tidakkah cukup dengan rukyat Mu'awiyah dan puasanya?' Ia menjawab, 'Tidak, demikianlah Rasulullah ﷺ memerintahkan kami.'",
+   "perawi": "Kuraib dari Ibnu Abbas",
+   "rujukan": "Shahih Muslim 1087",
+   "derajat": "Shahih"
+  },
+  "m1119a": {
+   "judul": "Yang berbuka (karena safar) dan melayani mendapat seluruh pahala",
+   "arab": "فَسَقَطَ الصُّوَّامُ وَقَامَ الْمُفْطِرُونَ فَضَرَبُوا الأَبْنِيَةَ وَسَقَوُا الرِّكَابَ فَقَالَ رَسُولُ اللَّهِ صلى الله عليه وسلم ‏\"‏ ذَهَبَ الْمُفْطِرُونَ الْيَوْمَ بِالأَجْرِ",
+   "arti": "(Dalam safar di hari panas,) orang-orang yang berpuasa berjatuhan (lemas), sedangkan yang tidak berpuasa bangkit mendirikan tenda dan memberi minum tunggangan. Maka Rasulullah ﷺ bersabda: 'Hari ini orang-orang yang berbuka membawa pahala (yang besar).'",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Muslim 1119a",
+   "derajat": "Shahih"
+  },
+  "m1144b": {
+   "judul": "Jangan khususkan malam Jumat untuk qiyam dan siangnya untuk puasa",
+   "arab": "لاَ تَخْتَصُّوا لَيْلَةَ الْجُمُعَةِ بِقِيَامٍ مِنْ بَيْنِ اللَّيَالِي وَلاَ تَخُصُّوا يَوْمَ الْجُمُعَةِ بِصِيَامٍ مِنْ بَيْنِ الأَيَّامِ إِلاَّ أَنْ يَكُونَ فِي صَوْمٍ يَصُومُهُ أَحَدُكُمْ",
+   "arti": "Janganlah kalian mengkhususkan malam Jumat untuk shalat malam di antara malam-malam lainnya, dan jangan mengkhususkan hari Jumat untuk berpuasa di antara hari-hari lainnya, kecuali bertepatan dengan puasa yang biasa dilakukan salah seorang dari kalian.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1144b",
+   "derajat": "Shahih"
+  },
+  "m1151e": {
+   "judul": "Pahala dilipatgandakan sampai 700 kali kecuali puasa",
+   "arab": "كُلُّ عَمَلِ ابْنِ آدَمَ يُضَاعَفُ الْحَسَنَةُ عَشْرُ أَمْثَالِهَا إِلَى سَبْعِمِائَةِ ضِعْفٍ قَالَ اللَّهُ عَزَّ وَجَلَّ إِلاَّ الصَّوْمَ فَإِنَّهُ لِي وَأَنَا أَجْزِي بِهِ يَدَعُ شَهْوَتَهُ وَطَعَامَهُ مِنْ أَجْلِي",
+   "arti": "Setiap amal anak Adam dilipatgandakan: satu kebaikan menjadi sepuluh sampai tujuh ratus kali lipat. Allah 'Azza wa Jalla berfirman: 'Kecuali puasa, karena puasa itu untuk-Ku dan Akulah yang membalasnya. Ia meninggalkan syahwat dan makanannya karena Aku.'",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1151e",
+   "derajat": "Shahih"
+  },
+  "m1157c": {
+   "judul": "Ditanya puasa Rajab, Ibnu Abbas menyebut puasa Nabi secara umum",
+   "arab": "سَأَلْتُ سَعِيدَ بْنَ جُبَيْرٍ عَنْ صَوْمِ، رَجَبٍ - وَنَحْنُ يَوْمَئِذٍ فِي رَجَبٍ - فَقَالَ سَمِعْتُ ابْنَ عَبَّاسٍ - رضى الله عنهما - يَقُولُ كَانَ رَسُولُ اللَّهِ صلى الله عليه وسلم يَصُومُ حَتَّى نَقُولَ لاَ يُفْطِرُ ‏.‏ وَيُفْطِرُ حَتَّى نَقُولَ لاَ يَصُومُ",
+   "arti": "('Utsman bin Hakim bertanya kepada Sa'id bin Jubair tentang puasa Rajab, saat itu bulan Rajab. Ia menjawab: Aku mendengar Ibnu Abbas berkata:) Rasulullah ﷺ biasa berpuasa sampai kami mengira beliau tidak berbuka, dan berbuka sampai kami mengira beliau tidak berpuasa. (Tidak ada keutamaan khusus puasa Rajab yang disebutkan.)",
+   "perawi": "Sa'id bin Jubair dari Ibnu Abbas",
+   "rujukan": "Shahih Muslim 1157c",
+   "derajat": "Shahih"
+  },
+  "n2106": {
+   "judul": "Telah datang kepada kalian Ramadhan, bulan yang diberkahi",
+   "arab": "أَتَاكُمْ رَمَضَانُ شَهْرٌ مُبَارَكٌ فَرَضَ اللَّهُ عَزَّ وَجَلَّ عَلَيْكُمْ صِيَامَهُ تُفْتَحُ فِيهِ أَبْوَابُ السَّمَاءِ وَتُغْلَقُ فِيهِ أَبْوَابُ الْجَحِيمِ وَتُغَلُّ فِيهِ مَرَدَةُ الشَّيَاطِينِ لِلَّهِ فِيهِ لَيْلَةٌ خَيْرٌ مِنْ أَلْفِ شَهْرٍ مَنْ حُرِمَ خَيْرَهَا فَقَدْ حُرِمَ",
+   "arti": "Telah datang kepada kalian Ramadhan, bulan yang diberkahi. Allah 'Azza wa Jalla mewajibkan atas kalian puasanya. Di bulan itu pintu-pintu langit dibuka, pintu-pintu Jahim ditutup, dan setan-setan yang durhaka dibelenggu. Di dalamnya Allah memiliki satu malam yang lebih baik daripada seribu bulan. Siapa yang terhalang dari kebaikannya, sungguh ia telah terhalang (dari kebaikan).",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Sunan An-Nasa'i 2106",
+   "derajat": "Shahih lighairihi (Al-Albani, Shahih At-Targhib; dinukil buku Panduan Lengkap Puasa Ramadhan). Ibnu Rajab: dalil bolehnya saling memberi kabar gembira datangnya Ramadhan."
+  },
+  "t3545": {
+   "judul": "Celaka orang yang mendapati Ramadhan lalu tidak diampuni",
+   "arab": "رَغِمَ أَنْفُ رَجُلٍ ذُكِرْتُ عِنْدَهُ فَلَمْ يُصَلِّ عَلَىَّ وَرَغِمَ أَنْفُ رَجُلٍ دَخَلَ عَلَيْهِ رَمَضَانُ ثُمَّ انْسَلَخَ قَبْلَ أَنْ يُغْفَرَ لَهُ وَرَغِمَ أَنْفُ رَجُلٍ أَدْرَكَ عِنْدَهُ أَبَوَاهُ الْكِبَرَ فَلَمْ يُدْخِلاَهُ الْجَنَّةَ",
+   "arti": "Celaka seseorang yang namaku disebut di sisinya lalu ia tidak bershalawat kepadaku. Celaka seseorang yang mendapati Ramadhan lalu Ramadhan berlalu sebelum ia diampuni. Dan celaka seseorang yang mendapati kedua orang tuanya berusia lanjut, namun keduanya tidak menjadi sebab ia masuk surga.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 3545",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "t3451": {
+   "judul": "Doa ketika melihat hilal",
+   "arab": "اللَّهُمَّ أَهْلِلْهُ عَلَيْنَا بِالْيُمْنِ وَالإِيمَانِ وَالسَّلاَمَةِ وَالإِسْلاَمِ رَبِّي وَرَبُّكَ اللَّهُ",
+   "arti": "Ya Allah, terbitkanlah hilal ini atas kami dengan keberkahan, iman, keselamatan, dan Islam. Rabbku dan Rabbmu adalah Allah.",
+   "perawi": "Thalhah bin 'Ubaidillah",
+   "rujukan": "Jami' At-Tirmidzi 3451",
+   "derajat": "Diperselisihkan: Da'if (Darussalam, di sunnah.com); At-Tirmidzi menilainya hasan gharib; dikutip e-book Abdurrazzaq Al-Badr. Diamalkan sebagai doa umum, bukan khusus Ramadhan.",
+   "latin": "Allahumma ahlilhu 'alaina bil yumni wal iman, was salamati wal islam, rabbi wa rabbukallah"
+  },
+  "d3854": {
+   "judul": "Doa ketika diberi makan berbuka oleh orang lain",
+   "arab": "أَفْطَرَ عِنْدَكُمُ الصَّائِمُونَ وَأَكَلَ طَعَامَكُمُ الأَبْرَارُ وَصَلَّتْ عَلَيْكُمُ الْمَلاَئِكَةُ",
+   "arti": "Semoga orang-orang yang berpuasa berbuka di sisi kalian, orang-orang baik memakan makanan kalian, dan para malaikat mendoakan kalian.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Sunan Abi Dawud 3854",
+   "derajat": "Shahih (Al-Albani)",
+   "latin": "Afthara 'indakumush sha-imun, wa akala tha'amakumul abrar, wa shallat 'alaikumul mala-ikah"
+  },
+  "d1425": {
+   "judul": "Doa qunut witir",
+   "arab": "اللَّهُمَّ اهْدِنِي فِيمَنْ هَدَيْتَ وَعَافِنِي فِيمَنْ عَافَيْتَ وَتَوَلَّنِي فِيمَنْ تَوَلَّيْتَ وَبَارِكْ لِي فِيمَا أَعْطَيْتَ وَقِنِي شَرَّ مَا قَضَيْتَ إِنَّكَ تَقْضِي وَلاَ يُقْضَى عَلَيْكَ وَإِنَّهُ لاَ يَذِلُّ مَنْ وَالَيْتَ وَلاَ يَعِزُّ مَنْ عَادَيْتَ تَبَارَكْتَ رَبَّنَا وَتَعَالَيْتَ",
+   "arti": "Ya Allah, berilah aku petunjuk bersama orang-orang yang Engkau beri petunjuk, berilah aku keselamatan bersama orang-orang yang Engkau beri keselamatan, uruslah aku bersama orang-orang yang Engkau urus, berkahilah apa yang Engkau berikan kepadaku, dan lindungilah aku dari keburukan apa yang Engkau tetapkan. Sesungguhnya Engkau yang memutuskan dan tidak ada yang memutuskan atas-Mu. Tidak akan hina orang yang Engkau bela, dan tidak akan mulia orang yang Engkau musuhi. Mahaberkah Engkau, wahai Rabb kami, dan Mahatinggi.",
+   "perawi": "Al-Hasan bin 'Ali",
+   "rujukan": "Sunan Abi Dawud 1425",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "n1699": {
+   "judul": "Dzikir setelah witir: Subhanal Malikil Quddus",
+   "arab": "كَانَ يُوتِرُ بِثَلاَثِ رَكَعَاتٍ كَانَ يَقْرَأُ فِي الأُولَى بِـ ‏{‏ سَبِّحِ اسْمَ رَبِّكَ الأَعْلَى ‏}‏ وَفِي الثَّانِيَةِ بِـ ‏{‏ قُلْ يَا أَيُّهَا الْكَافِرُونَ ‏}‏ وَفِي الثَّالِثَةِ بِـ ‏{‏ قُلْ هُوَ اللَّهُ أَحَدٌ ‏}‏ وَيَقْنُتُ قَبْلَ الرُّكُوعِ فَإِذَا فَرَغَ قَالَ عِنْدَ فَرَاغِهِ ‏\"‏ سُبْحَانَ الْمَلِكِ الْقُدُّوسِ ‏\"‏ ‏.‏ ثَلاَثَ مَرَّاتٍ يُطِيلُ فِي آخِرِهِنَّ",
+   "arti": "Beliau berwitir tiga rakaat: rakaat pertama membaca Sabbihisma rabbikal a'la, rakaat kedua Qul ya ayyuhal kafirun, rakaat ketiga Qul huwallahu ahad. Beliau berqunut sebelum ruku', dan setelah selesai mengucapkan 'Subhanal Malikil Quddus' tiga kali, memanjangkan yang terakhir.",
+   "perawi": "Ubay bin Ka'b",
+   "rujukan": "Sunan An-Nasa'i 1699",
+   "derajat": "Shahih (Darussalam)",
+   "latin": "Subhanal Malikil Quddus (3×)"
+  },
+  "t3550": {
+   "judul": "Umur umatku antara 60 dan 70 tahun",
+   "arab": "أَعْمَارُ أُمَّتِي مَا بَيْنَ سِتِّينَ إِلَى سَبْعِينَ وَأَقَلُّهُمْ مَنْ يَجُوزُ ذَلِكَ",
+   "arti": "Umur umatku antara enam puluh sampai tujuh puluh tahun, dan sedikit di antara mereka yang melebihi itu. (Lailatul Qadar lebih baik dari seribu bulan = 83 tahun 4 bulan.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Jami' At-Tirmidzi 3550",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "d2473": {
+   "judul": "Atsar Aisyah: sunnah bagi orang yang i'tikaf",
+   "arab": "السُّنَّةُ عَلَى الْمُعْتَكِفِ أَنْ لاَ يَعُودَ مَرِيضًا وَلاَ يَشْهَدَ جَنَازَةً وَلاَ يَمَسَّ امْرَأَةً وَلاَ يُبَاشِرَهَا وَلاَ يَخْرُجَ لِحَاجَةٍ إِلاَّ لِمَا لاَ بُدَّ مِنْهُ وَلاَ اعْتِكَافَ إِلاَّ بِصَوْمٍ وَلاَ اعْتِكَافَ إِلاَّ فِي مَسْجِدٍ جَامِعٍ",
+   "arti": "Sunnah bagi orang yang beri'tikaf adalah tidak menjenguk orang sakit, tidak menghadiri jenazah, tidak menyentuh dan mencumbui istri, dan tidak keluar kecuali untuk keperluan yang harus. Tidak ada i'tikaf kecuali dengan puasa, dan tidak ada i'tikaf kecuali di masjid jami'. (Abu Dawud: sebagian perawi menjadikannya perkataan Aisyah.)",
+   "perawi": "Aisyah",
+   "rujukan": "Sunan Abi Dawud 2473",
+   "derajat": "Hasan Shahih (Al-Albani)"
+  },
+  "d1134": {
+   "judul": "Dua hari raya pengganti hari raya jahiliyah",
+   "arab": "إِنَّ اللَّهَ قَدْ أَبْدَلَكُمْ بِهِمَا خَيْرًا مِنْهُمَا يَوْمَ الأَضْحَى وَيَوْمَ الْفِطْرِ",
+   "arti": "(Penduduk Madinah punya dua hari untuk bermain di masa jahiliyah. Beliau bersabda:) Sesungguhnya Allah telah menggantikan keduanya untuk kalian dengan yang lebih baik: hari Idul Adha dan hari Idul Fitri.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Sunan Abi Dawud 1134",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "t542": {
+   "judul": "Makan sebelum Idul Fitri, tidak makan sebelum shalat Idul Adha",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم لاَ يَخْرُجُ يَوْمَ الْفِطْرِ حَتَّى يَطْعَمَ وَلاَ يَطْعَمُ يَوْمَ الأَضْحَى حَتَّى يُصَلِّيَ",
+   "arti": "Nabi ﷺ tidak keluar pada hari Idul Fitri sampai makan, dan tidak makan pada hari Idul Adha sampai shalat.",
+   "perawi": "Buraidah",
+   "rujukan": "Jami' At-Tirmidzi 542",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b986": {
+   "judul": "Pulang dari shalat Id melalui jalan yang berbeda",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا كَانَ يَوْمُ عِيدٍ خَالَفَ الطَّرِيقَ",
+   "arti": "Nabi ﷺ apabila hari raya, beliau mengambil jalan yang berbeda (antara berangkat dan pulang).",
+   "perawi": "Jabir bin Abdillah",
+   "rujukan": "Shahih Al-Bukhari 986",
+   "derajat": "Shahih"
+  },
+  "t530": {
+   "judul": "Atsar Ali: berjalan kaki ke shalat Id",
+   "arab": "مِنَ السُّنَّةِ أَنْ تَخْرُجَ، إِلَى الْعِيدِ مَاشِيًا وَأَنْ تَأْكُلَ شَيْئًا قَبْلَ أَنْ تَخْرُجَ",
+   "arti": "Termasuk sunnah engkau keluar menuju (shalat) Id dengan berjalan kaki, dan makan sesuatu sebelum keluar.",
+   "perawi": "'Ali bin Abi Thalib",
+   "rujukan": "Jami' At-Tirmidzi 530",
+   "derajat": "Da'if (Darussalam); At-Tirmidzi menilainya hasan dan menyebut mayoritas ulama mengamalkannya; dihasankan Al-Albani dengan penguatnya."
+  },
+  "b5054": {
+   "judul": "Khatam Al-Qur'an: sebulan, paling cepat tujuh hari",
+   "arab": "اقْرَإِ الْقُرْآنَ فِي شَهْرٍ ‏\"‏‏.‏ قُلْتُ إِنِّي أَجِدُ قُوَّةً حَتَّى قَالَ ‏\"‏ فَاقْرَأْهُ فِي سَبْعٍ وَلاَ تَزِدْ عَلَى ذَلِكَ",
+   "arti": "'Bacalah (khatamkan) Al-Qur'an dalam sebulan.' Aku berkata, 'Aku masih mampu lebih.' Hingga beliau bersabda: 'Bacalah dalam tujuh hari, dan jangan lebih (cepat) dari itu.'",
+   "perawi": "Abdullah bin 'Amr",
+   "rujukan": "Shahih Al-Bukhari 5054",
+   "derajat": "Shahih"
+  },
+  "t2946": {
+   "judul": "Tidak memahami orang yang khatam kurang dari tiga hari",
+   "arab": "لَمْ يَفْقَهْ مَنْ قَرَأَ الْقُرْآنَ فِي أَقَلَّ مِنْ ثَلاَثٍ",
+   "arti": "Tidak akan memahami (Al-Qur'an) orang yang mengkhatamkannya kurang dari tiga hari. (Disebutkan At-Tirmidzi dalam pembahasan hadits ini; ia juga menyebut Utsman mengkhatamkan dalam satu rakaat witir.)",
+   "perawi": "Abdullah bin 'Amr",
+   "rujukan": "Jami' At-Tirmidzi 2946 (riwayat yang disebutkan); Abu Dawud 1390",
+   "derajat": "Jalur di Tirmidzi 2946: Da'if (Darussalam). Lafaz 'kurang dari tiga hari' dishahihkan Al-Albani (Ash-Shahihah 1513) menurut buku Panduan Lengkap Puasa Ramadhan."
+  },
+  "t2910": {
+   "judul": "Satu huruf Al-Qur'an sepuluh kebaikan",
+   "arab": "مَنْ قَرَأَ حَرْفًا مِنْ كِتَابِ اللَّهِ فَلَهُ بِهِ حَسَنَةٌ وَالْحَسَنَةُ بِعَشْرِ أَمْثَالِهَا لاَ أَقُولُ الم حَرْفٌ وَلَكِنْ أَلِفٌ حَرْفٌ وَلاَمٌ حَرْفٌ وَمِيمٌ حَرْفٌ",
+   "arti": "Siapa yang membaca satu huruf dari Kitabullah, baginya satu kebaikan, dan satu kebaikan dibalas sepuluh kali lipat. Aku tidak mengatakan Alif Lam Mim satu huruf, tetapi Alif satu huruf, Lam satu huruf, dan Mim satu huruf.",
+   "perawi": "Abdullah bin Mas'ud",
+   "rujukan": "Jami' At-Tirmidzi 2910",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "b4507": {
+   "judul": "Fase awal: boleh memilih puasa atau fidyah, lalu dihapus",
+   "arab": "لَمَّا نَزَلَتْ ‏{‏وَعَلَى الَّذِينَ يُطِيقُونَهُ فِدْيَةٌ طَعَامُ مِسْكِينٍ‏}‏ كَانَ مَنْ أَرَادَ أَنْ يُفْطِرَ وَيَفْتَدِيَ حَتَّى نَزَلَتِ الآيَةُ الَّتِي بَعْدَهَا فَنَسَخَتْهَا",
+   "arti": "Ketika turun ayat 'Dan bagi orang-orang yang mampu berpuasa (boleh memilih) membayar fidyah memberi makan orang miskin', siapa yang ingin boleh berbuka dan membayar fidyah, sampai turun ayat sesudahnya yang menghapusnya.",
+   "perawi": "Salamah bin Al-Akwa'",
+   "rujukan": "Shahih Al-Bukhari 4507; Shahih Muslim 1145a",
+   "derajat": "Shahih"
+  },
+  "m1905a": {
+   "judul": "Tiga orang pertama yang dilempar ke neraka karena tidak ikhlas",
+   "arab": "وَرَجُلٌ تَعَلَّمَ الْعِلْمَ وَعَلَّمَهُ وَقَرَأَ الْقُرْآنَ فَأُتِيَ بِهِ فَعَرَّفَهُ نِعَمَهُ فَعَرَفَهَا قَالَ فَمَا عَمِلْتَ فِيهَا قَالَ تَعَلَّمْتُ الْعِلْمَ وَعَلَّمْتُهُ وَقَرَأْتُ فِيكَ الْقُرْآنَ ‏.‏ قَالَ كَذَبْتَ وَلَكِنَّكَ تَعَلَّمْتَ الْعِلْمَ لِيُقَالَ عَالِمٌ ‏.‏ وَقَرَأْتَ الْقُرْآنَ لِيُقَالَ هُوَ قَارِئٌ ‏.‏ فَقَدْ قِيلَ ثُمَّ أُمِرَ بِهِ فَسُحِبَ عَلَى وَجْهِهِ حَتَّى أُلْقِيَ فِي النَّارِ",
+   "arti": "(Di antara yang pertama diadili:) seseorang yang belajar ilmu, mengajarkannya, dan membaca Al-Qur'an. Ia didatangkan lalu Allah menyebutkan nikmat-nikmat-Nya. Allah bertanya, 'Apa yang kau lakukan dengannya?' Ia menjawab, 'Aku belajar dan mengajarkan ilmu serta membaca Al-Qur'an karena-Mu.' Allah berfirman, 'Engkau dusta. Engkau belajar agar disebut alim dan membaca Al-Qur'an agar disebut qari', dan itu sudah dikatakan.' Lalu ia diseret di atas wajahnya hingga dilempar ke neraka. (Demikian pula orang yang berperang agar disebut pemberani dan orang yang bersedekah agar disebut dermawan.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1905a",
+   "derajat": "Shahih"
+  },
+  "m2720": {
+   "judul": "Doa perbaikan agama, dunia, dan akhirat",
+   "arab": "اللَّهُمَّ أَصْلِحْ لِي دِينِيَ الَّذِي هُوَ عِصْمَةُ أَمْرِي وَأَصْلِحْ لِي دُنْيَاىَ الَّتِي فِيهَا مَعَاشِي وَأَصْلِحْ لِي آخِرَتِي الَّتِي فِيهَا مَعَادِي وَاجْعَلِ الْحَيَاةَ زِيَادَةً لِي فِي كُلِّ خَيْرٍ وَاجْعَلِ الْمَوْتَ رَاحَةً لِي مِنْ كُلِّ شَرٍّ",
+   "arti": "Ya Allah, perbaikilah agamaku yang merupakan penjaga urusanku, perbaikilah duniaku yang menjadi tempat hidupku, perbaikilah akhiratku yang menjadi tempat kembaliku. Jadikanlah hidup ini tambahan bagiku dalam setiap kebaikan, dan jadikanlah kematian sebagai istirahat bagiku dari setiap keburukan.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 2720",
+   "derajat": "Shahih"
+  },
+  "b1413": {
+   "judul": "Lindungi diri dari neraka walau dengan separuh kurma",
+   "arab": "فَلْيَتَّقِيَنَّ أَحَدُكُمُ النَّارَ وَلَوْ بِشِقِّ تَمْرَةٍ، فَإِنْ لَمْ يَجِدْ فَبِكَلِمَةٍ طَيِّبَةٍ",
+   "arti": "Hendaklah salah seorang dari kalian melindungi diri dari neraka walaupun dengan (bersedekah) separuh kurma. Jika tidak mendapatkannya, maka dengan kata-kata yang baik.",
+   "perawi": "'Adi bin Hatim",
+   "rujukan": "Shahih Al-Bukhari 1413",
+   "derajat": "Shahih"
+  },
+  "b1410": {
+   "judul": "Sedekah sebutir kurma dari harta halal dibesarkan seperti gunung",
+   "arab": "مَنْ تَصَدَّقَ بِعَدْلِ تَمْرَةٍ مِنْ كَسْبٍ طَيِّبٍ ـ وَلاَ يَقْبَلُ اللَّهُ إِلاَّ الطَّيِّبَ ـ وَإِنَّ اللَّهَ يَتَقَبَّلُهَا بِيَمِينِهِ، ثُمَّ يُرَبِّيهَا لِصَاحِبِهِ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ حَتَّى تَكُونَ مِثْلَ الْجَبَلِ",
+   "arti": "Siapa yang bersedekah senilai sebutir kurma dari penghasilan yang baik (halal) — dan Allah tidak menerima kecuali yang baik — maka Allah menerimanya dengan tangan kanan-Nya, kemudian memeliharanya untuk pemiliknya sebagaimana salah seorang dari kalian memelihara anak kudanya, hingga menjadi seperti gunung.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1410",
+   "derajat": "Shahih"
+  },
+  "b1142": {
+   "judul": "Tiga ikatan setan saat tidur",
+   "arab": "يَعْقِدُ الشَّيْطَانُ عَلَى قَافِيَةِ رَأْسِ أَحَدِكُمْ إِذَا هُوَ نَامَ ثَلاَثَ عُقَدٍ، يَضْرِبُ كُلَّ عُقْدَةٍ عَلَيْكَ لَيْلٌ طَوِيلٌ فَارْقُدْ، فَإِنِ اسْتَيْقَظَ فَذَكَرَ اللَّهَ انْحَلَّتْ عُقْدَةٌ، فَإِنْ تَوَضَّأَ انْحَلَّتْ عُقْدَةٌ، فَإِنْ صَلَّى انْحَلَّتْ عُقْدَةٌ فَأَصْبَحَ نَشِيطًا طَيِّبَ النَّفْسِ، وَإِلاَّ أَصْبَحَ خَبِيثَ النَّفْسِ كَسْلاَنَ",
+   "arti": "Setan mengikat tengkuk salah seorang dari kalian ketika tidur dengan tiga ikatan, pada setiap ikatan ia membisikkan: 'Malammu masih panjang, tidurlah.' Jika ia bangun lalu berdzikir kepada Allah, lepaslah satu ikatan. Jika berwudhu, lepaslah ikatan kedua. Jika shalat, lepaslah ikatan ketiga, sehingga ia memasuki pagi dengan semangat dan jiwa yang baik. Jika tidak, ia memasuki pagi dengan jiwa yang buruk dan malas.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1142",
+   "derajat": "Shahih"
+  },
+  "m1631": {
+   "judul": "Amal yang terus mengalir setelah wafat",
+   "arab": "إِذَا مَاتَ الإِنْسَانُ انْقَطَعَ عَنْهُ عَمَلُهُ إِلاَّ مِنْ ثَلاَثَةٍ إِلاَّ مِنْ صَدَقَةٍ جَارِيَةٍ أَوْ عِلْمٍ يُنْتَفَعُ بِهِ أَوْ وَلَدٍ صَالِحٍ يَدْعُو لَهُ",
+   "arti": "Apabila manusia meninggal dunia, terputuslah amalnya kecuali dari tiga hal: sedekah jariyah, ilmu yang dimanfaatkan, atau anak saleh yang mendoakannya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1631",
+   "derajat": "Shahih"
+  },
+  "b1145": {
+   "judul": "Allah turun ke langit dunia di sepertiga malam terakhir",
+   "arab": "يَنْزِلُ رَبُّنَا تَبَارَكَ وَتَعَالَى كُلَّ لَيْلَةٍ إِلَى السَّمَاءِ الدُّنْيَا حِينَ يَبْقَى ثُلُثُ اللَّيْلِ الآخِرُ يَقُولُ مَنْ يَدْعُونِي فَأَسْتَجِيبَ لَهُ مَنْ يَسْأَلُنِي فَأُعْطِيَهُ مَنْ يَسْتَغْفِرُنِي فَأَغْفِرَ لَهُ",
+   "arti": "Rabb kita Tabaraka wa Ta'ala turun setiap malam ke langit dunia ketika tersisa sepertiga malam terakhir, lalu berfirman: Siapa yang berdoa kepada-Ku, akan Aku kabulkan. Siapa yang meminta kepada-Ku, akan Aku beri. Siapa yang memohon ampun kepada-Ku, akan Aku ampuni.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1145",
+   "derajat": "Shahih"
+  },
+  "b6464": {
+   "judul": "Amal yang paling dicintai Allah: yang kontinu walau sedikit",
+   "arab": "سَدِّدُوا وَقَارِبُوا، وَاعْلَمُوا أَنْ لَنْ يُدْخِلَ أَحَدَكُمْ عَمَلُهُ الْجَنَّةَ، وَأَنَّ أَحَبَّ الأَعْمَالِ أَدْوَمُهَا إِلَى اللَّهِ، وَإِنْ قَلَّ",
+   "arti": "Beramallah dengan benar dan mendekati (kesempurnaan). Ketahuilah, amal seseorang tidak akan memasukkannya ke surga (tanpa rahmat Allah), dan amal yang paling dicintai Allah adalah yang paling kontinu walaupun sedikit.",
+   "perawi": "Aisyah",
+   "rujukan": "Shahih Al-Bukhari 6464",
+   "derajat": "Shahih"
+  },
+  "b2008": {
+   "judul": "Qiyam Ramadhan karena iman dan mengharap pahala",
+   "arab": "مَنْ قَامَهُ إِيمَانًا وَاحْتِسَابًا غُفِرَ لَهُ مَا تَقَدَّمَ مِنْ ذَنْبِهِ",
+   "arti": "(Tentang Ramadhan:) Siapa yang menegakkannya (shalat malam) karena iman dan mengharap pahala, diampuni dosanya yang telah lalu.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 2008",
+   "derajat": "Shahih"
+  }
+ },
+ "keutamaan": {
+  "judul": "Keutamaan Puasa",
+  "ringkasan": "Puasa adalah ibadah yang Allah sandarkan kepada diri-Nya, perisai dari api neraka dan maksiat, sebab ampunan dosa, dan jalan masuk surga melalui pintu Ar-Rayyan.",
+  "dalil": [
+   "b1904",
+   "m1151e",
+   "b1897",
+   "b1891",
+   "b1894",
+   "b1901",
+   "m233c",
+   "b1899",
+   "t682",
+   "b1896",
+   "b2840",
+   "t1624",
+   "n2220",
+   "b1895",
+   "b5066",
+   "t3598",
+   "i1753",
+   "b1782",
+   "t807",
+   "b1903",
+   "i1690"
+  ],
+  "poin": [
+   "Ibadah yang Allah sandarkan kepada diri-Nya dan Dia sendiri yang membalasnya.",
+   "Perisai dari maksiat dan dari api neraka.",
+   "Menghapus dosa yang telah lalu bila dilakukan karena iman dan mengharap pahala; Ramadhan ke Ramadhan penghapus dosa kecil selama dosa besar dijauhi.",
+   "Bau mulut orang berpuasa lebih harum di sisi Allah daripada kesturi.",
+   "Dua kegembiraan: saat berbuka dan saat berjumpa Allah.",
+   "Pintu khusus Ar-Rayyan di surga bagi orang-orang yang berpuasa.",
+   "Sehari puasa di jalan Allah menjauhkan wajah dari neraka sejauh 70 tahun.",
+   "Doa orang berpuasa tidak ditolak, terutama ketika berbuka.",
+   "Tidak ada amalan yang semisal dengannya.",
+   "Penghapus fitnah pada keluarga, harta, dan tetangga.",
+   "Benteng syahwat bagi pemuda yang belum mampu menikah.",
+   "Puasa dan Al-Qur'an memberi syafaat pada hari kiamat (HR. Ahmad; dihasankan Al-Albani, Tamamul Minnah 394 — belum bisa dicek di sunnah.com).",
+   "Di bulan Ramadhan: pintu surga dibuka, pintu neraka ditutup, setan dibelenggu, dan setiap malam ada hamba yang dibebaskan dari neraka."
+  ]
+ },
+ "ramadhan": [
+  {
+   "id": "hilal",
+   "judul": "Awal dan akhir Ramadhan",
+   "poin": [
+    "Awal Ramadhan ditetapkan dengan melihat hilal; bila tidak terlihat, Sya'ban digenapkan 30 hari (ijma').",
+    "Penentuan awal dan akhir Ramadhan dikembalikan kepada ulil amri agar kaum muslimin bersatu.",
+    "Ulama berbeda pendapat apakah rukyat satu negeri berlaku untuk negeri lain. Jumhur: berlaku; Syafi'iyah dan Ibnu Al-'Utsaimin: tiap negeri mengikuti rukyatnya.",
+    "Hadits Kuraib (Muslim 1087): Ibnu Abbas tidak mengikuti rukyat Syam. Dari sini sebagian ulama berpendapat tiap negeri punya rukyat sendiri; jumhur berpendapat rukyat satu negeri berlaku bagi yang lain. Di Indonesia, ikuti penetapan pemerintah.",
+    "Puasa dimulai saat terbit fajar shadiq (masuk waktu Subuh) dan berakhir saat matahari terbenam (QS Al-Baqarah: 187).",
+    "Persaksian satu orang muslim yang adil cukup untuk menetapkan awal Ramadhan (HR. Abu Dawud 2342)."
+   ],
+   "dalil": [
+    "b1909",
+    "b1906",
+    "d2342",
+    "t697",
+    "b1914",
+    "b1913",
+    "m1087",
+    "b1916"
+   ]
+  },
+  {
+   "id": "syarat",
+   "judul": "Rukun dan syarat sah",
+   "poin": [
+    "Rukun: menahan diri dari pembatal puasa, dan menepati waktunya (fajar sampai terbenam matahari).",
+    "Syarat: Islam, baligh, berakal, muqim (tidak safar), suci dari haid dan nifas, mampu, dan berniat.",
+    "Niat puasa wajib dilakukan di malam hari sebelum fajar; cukup dalam hati, tidak perlu dilafalkan.",
+    "Niat puasa sunnah boleh di siang hari selama belum makan, minum, atau melakukan pembatal."
+   ],
+   "dalil": [
+    "d2454",
+    "m1154a"
+   ]
+  },
+  {
+   "id": "sunnah-puasa",
+   "judul": "Sunnah-sunnah ketika berpuasa",
+   "poin": [
+    "Makan sahur (sunnah muakkadah, ijma'), walau hanya seteguk air; sahur adalah pembeda puasa kita dengan Ahli Kitab, dan kurma adalah sebaik-baik sahur.",
+    "Mengakhirkan sahur mendekati fajar; jarak sahur Nabi dengan adzan sekitar bacaan 50 ayat.",
+    "Boleh makan dan minum sampai adzan fajar shadiq. Jika adzan terdengar sementara gelas masih di tangan, selesaikan minumnya (HR. Abu Dawud 2350).",
+    "Menyegerakan berbuka begitu matahari terbenam; agama tetap jaya selama kaum muslimin menyegerakannya.",
+    "Berbuka dengan ruthab, lalu tamr, lalu air.",
+    "Memperbanyak doa saat berpuasa dan ketika berbuka, serta membaca doa berbuka yang shahih.",
+    "Memperbanyak membaca Al-Qur'an, sedekah, dan memberi makan orang berbuka; menjauhi dusta, ghibah, dan maksiat."
+   ],
+   "dalil": [
+    "b1923",
+    "m1096",
+    "d2345",
+    "b1921",
+    "b1918",
+    "d2350",
+    "b1954",
+    "b1957",
+    "d2353",
+    "d2356",
+    "d2357",
+    "t3598",
+    "b1903",
+    "i1690",
+    "b1902"
+   ]
+  },
+  {
+   "id": "pembatal",
+   "judul": "Pembatal puasa",
+   "poin": [
+    "Makan dan minum dengan sengaja.",
+    "Keluar mani dengan sengaja.",
+    "Muntah dengan sengaja.",
+    "Keluarnya darah haid atau nifas.",
+    "Gila atau pingsan (seharian).",
+    "Murtad.",
+    "Berniat membatalkan puasa.",
+    "Merokok.",
+    "Jima' (berhubungan intim) di siang hari: wajib qadha dan kafarat (memerdekakan budak; jika tidak mampu, puasa dua bulan berturut-turut; jika tidak mampu, memberi makan 60 orang miskin).",
+    "Diperselisihkan: bekam dan donor darah. Pendapat pertama membatalkan (HR. Abu Dawud 2367: 'batal orang yang membekam dan yang dibekam'; Hanabilah, Ibnu Taimiyah, Ibnu Baz, Al-'Utsaimin). Pendapat kedua tidak membatalkan (HR. Bukhari 1938: Nabi berbekam saat berpuasa; jumhur). Yang paling hati-hati: menunda bekam/donor sampai malam. Inhaler juga diperselisihkan (jumhur: membatalkan)."
+   ],
+   "dalil": [
+    "d2380",
+    "b1936",
+    "m335c",
+    "d2367",
+    "b1938",
+    "b1940"
+   ]
+  },
+  {
+   "id": "bukan-pembatal",
+   "judul": "Yang tidak membatalkan puasa",
+   "poin": [
+    "Makan atau minum karena lupa.",
+    "Mengakhirkan mandi junub atau mandi setelah haid sampai terbit fajar.",
+    "Berkumur dan istinsyaq (tanpa berlebihan).",
+    "Mandi atau mendinginkan badan dengan air.",
+    "Mencicipi makanan bila perlu, selama tidak tertelan.",
+    "Mencium istri bagi yang mampu menahan diri.",
+    "Memakai wewangian, siwak atau sikat gigi, celak, tetes mata, tetes telinga.",
+    "Makan sahur sampai sebelum adzan Subuh (waktu imsak hanyalah kehati-hatian).",
+    "Berbuka karena mengira matahari sudah terbenam lalu ternyata belum: jumhur mewajibkan qadha (riwayat Asma', Bukhari 1959); sebagian ulama (Ibnu Taimiyah, Al-'Utsaimin) berpendapat tidak wajib qadha karena tidak sengaja. Yang hati-hati: mengqadha."
+   ],
+   "dalil": [
+    "b1933",
+    "b1925",
+    "b1927",
+    "b1959"
+   ]
+  },
+  {
+   "id": "makruh",
+   "judul": "Yang dimakruhkan",
+   "poin": [
+    "Berlebihan saat berkumur dan istinsyaq.",
+    "Puasa wishal (menyambung dua hari tanpa berbuka) dilarang; bila ingin menyambung, paling jauh sampai waktu sahur (HR. Bukhari 1963).",
+    "Mencicipi makanan tanpa keperluan.",
+    "Bercumbu bagi yang tidak mampu menahan birahi.",
+    "Bermalas-malasan dan terlalu banyak tidur tanpa kebutuhan.",
+    "Menghabiskan waktu pada hal mubah yang tidak bermanfaat."
+   ],
+   "dalil": [
+    "d2366",
+    "b1961",
+    "b1963"
+   ]
+  },
+  {
+   "id": "amalan",
+   "judul": "Amalan di bulan Ramadhan",
+   "poin": [
+    "Shalat malam (tarawih) karena iman dan mengharap pahala; shalat malam Nabi tidak lebih dari 11 rakaat. Shalat bersama imam sampai selesai dicatat shalat semalam suntuk.",
+    "Nabi shalat malam berjamaah beberapa malam lalu meninggalkannya karena khawatir diwajibkan; Umar kemudian mengumpulkan jamaah pada satu imam.",
+    "Sepuluh malam terakhir: mengencangkan sarung, menghidupkan malam, membangunkan keluarga, dan beri'tikaf.",
+    "Mencari Lailatul Qadar di malam-malam ganjil; tandanya pagi hari matahari terbit putih tanpa sinar menyilaukan. Doanya: Allahumma innaka 'afuwwun kariim tuhibbul 'afwa fa'fu 'anni.",
+    "Memperbanyak sedekah, membaca Al-Qur'an, memberi makan orang berbuka, dan umrah di bulan Ramadhan (senilai haji)."
+   ],
+   "dalil": [
+    "b2009",
+    "b1147",
+    "t806",
+    "b2012",
+    "b2010",
+    "b2024",
+    "m1175",
+    "b1901",
+    "b2020",
+    "b2017",
+    "m762a",
+    "t3513",
+    "b2026",
+    "b2029",
+    "b1902",
+    "t807",
+    "b1782"
+   ]
+  },
+  {
+   "id": "zakat-fitri",
+   "judul": "Zakat fitri dan Idul Fitri",
+   "poin": [
+    "Wajib atas setiap muslim yang memiliki kelebihan makanan pada malam dan hari Id, untuk dirinya dan orang yang ditanggungnya.",
+    "Ukurannya satu sha' makanan pokok (±2,5–3 kg beras).",
+    "Menurut jumhur dibayar dengan makanan, bukan uang (Hanafiyah membolehkan uang).",
+    "Waktunya sebelum shalat Id; boleh dimajukan sehari atau dua hari sebelumnya. Setelah shalat Id hanya terhitung sedekah biasa.",
+    "Diberikan kepada orang miskin.",
+    "Sunnah makan beberapa butir kurma (ganjil) sebelum berangkat shalat Idul Fitri."
+   ],
+   "dalil": [
+    "b1503",
+    "b1510",
+    "b1511",
+    "d1609",
+    "b953"
+   ]
+  },
+  {
+   "id": "safar",
+   "judul": "Puasa bagi musafir",
+   "poin": [
+    "Musafir boleh memilih berpuasa atau berbuka; para sahabat tidak saling mencela.",
+    "Haram berpuasa bila membahayakan; makruh bila memberatkan; bila ringan, berpuasa lebih utama menurut jumhur karena Nabi tetap berpuasa dalam safar dan lebih cepat menggugurkan kewajiban (Sofyan Chalid Ruray).",
+    "Bila pemimpin memerintahkan berbuka karena kebutuhan (misalnya menghadapi musuh), yang tetap berpuasa dicela.",
+    "Keringanan dimulai setelah benar-benar berangkat safar; jarak safar menurut jumhur ±80 km, sebagian ulama mengembalikannya ke 'urf.",
+    "Sopir, pilot, dan yang selalu bepergian boleh berbuka lalu mengqadha di hari lain."
+   ],
+   "dalil": [
+    "b1943",
+    "b1947",
+    "b1945",
+    "b1946",
+    "m1114a",
+    "t715",
+    "b1944",
+    "m1119a"
+   ]
+  },
+  {
+   "id": "anak",
+   "judul": "Melatih anak berpuasa",
+   "poin": [
+    "Puasa belum wajib bagi anak sebelum baligh, tetapi para sahabat melatih anak-anak mereka berpuasa dan menghibur mereka dengan mainan sampai waktu berbuka."
+   ],
+   "dalil": [
+    "b1960"
+   ]
+  }
+ ],
+ "sunnah": [
+  {
+   "id": "senin",
+   "nama": "Puasa Senin",
+   "kapan": {
+    "hari": [
+     1
+    ]
+   },
+   "ikon": "🌙",
+   "ringkas": "Hari lahir Nabi, hari turunnya wahyu, dan hari amal diperlihatkan kepada Allah.",
+   "dalil": [
+    "m1162b",
+    "t747",
+    "d2436",
+    "t745"
+   ],
+   "fikih": [
+    "Tidak wajib dipasangkan dengan Kamis; boleh Senin saja.",
+    "Tidak berdosa bila ditinggalkan dan tidak perlu diqadha.",
+    "Niat puasa sunnah tidak boleh digabung dengan qadha Ramadhan (status hukumnya berbeda)."
+   ],
+   "notif": "Besok Senin. \"Amal diperlihatkan kepada Allah pada hari Senin dan Kamis, maka aku suka amalku diperlihatkan saat aku berpuasa.\" (HR. Tirmidzi 747, hasan)"
+  },
+  {
+   "id": "kamis",
+   "nama": "Puasa Kamis",
+   "kapan": {
+    "hari": [
+     4
+    ]
+   },
+   "ikon": "🌙",
+   "ringkas": "Hari amal diperlihatkan kepada Allah.",
+   "dalil": [
+    "t747",
+    "d2436",
+    "t745"
+   ],
+   "fikih": [
+    "Boleh Kamis saja tanpa Senin."
+   ],
+   "notif": "Besok Kamis. \"Amal diperlihatkan kepada Allah pada hari Senin dan Kamis, maka aku suka amalku diperlihatkan saat aku berpuasa.\" (HR. Tirmidzi 747, hasan)"
+  },
+  {
+   "id": "ayyamul-bidh",
+   "nama": "Ayyamul Bidh (13, 14, 15 Hijriah)",
+   "kapan": {
+    "tanggal": [
+     13,
+     14,
+     15
+    ]
+   },
+   "ikon": "🌕",
+   "ringkas": "Puasa tiga hari setiap bulan, pahalanya seperti puasa sepanjang masa. Yang paling utama tanggal 13, 14, 15.",
+   "dalil": [
+    "t761",
+    "n2420",
+    "b1976",
+    "b1981",
+    "m1160"
+   ],
+   "fikih": [
+    "Nabi kadang berpuasa tiga hari di tanggal mana saja (HR. Muslim 1160).",
+    "Boleh di hari apa saja dalam sebulan; tanggal 13–15 paling utama.",
+    "13 Dzulhijjah termasuk hari tasyriq dan terlarang; bisa diganti 14–16 Dzulhijjah (Konsultasi Syariah)."
+   ],
+   "notif": "Besok ayyamul bidh. \"Puasa tiga hari setiap bulan adalah puasa sepanjang masa.\" (HR. An-Nasa'i 2420, shahih)"
+  },
+  {
+   "id": "arafah",
+   "nama": "Puasa Arafah (9 Dzulhijjah)",
+   "kapan": {
+    "bulan": 12,
+    "tanggal": [
+     9
+    ]
+   },
+   "ikon": "⛰️",
+   "ringkas": "Menghapus dosa setahun sebelumnya dan setahun sesudahnya, bagi yang tidak sedang berhaji.",
+   "dalil": [
+    "m1162a",
+    "b1988"
+   ],
+   "fikih": [
+    "Tidak dianjurkan bagi jamaah haji yang sedang wukuf; Nabi meminum susu di Arafah."
+   ],
+   "notif": "Besok hari Arafah. \"Puasa hari Arafah, aku berharap Allah menghapus dosa setahun sebelumnya dan setahun sesudahnya.\" (HR. Muslim 1162)"
+  },
+  {
+   "id": "dzulhijjah",
+   "nama": "Puasa awal Dzulhijjah (1–8)",
+   "kapan": {
+    "bulan": 12,
+    "tanggal": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8
+    ]
+   },
+   "ikon": "🐑",
+   "ringkas": "Amal saleh di sepuluh hari pertama Dzulhijjah lebih utama daripada hari lain; puasa termasuk di dalamnya.",
+   "dalil": [
+    "b969",
+    "d2437",
+    "m1176a"
+   ],
+   "fikih": [
+    "Ada dua riwayat: Hafshah/istri Nabi menyebut beliau berpuasa sembilan hari Dzulhijjah (Abu Dawud 2437, shahih menurut Al-Albani), sedangkan Aisyah tidak pernah melihat beliau berpuasa di sepuluh hari itu (Muslim 1176a).",
+    "Kompromi para ulama (An-Nawawi, Ibnu Rajab, Ibnu Baz, Al-'Utsaimin): yang menetapkan didahulukan atas yang tidak melihat; atau Nabi kadang meninggalkannya; dan puasa tetap masuk keumuman 'amal saleh' di hari-hari ini (Bukhari 969). Karena itu berpuasa 1–9 Dzulhijjah dianjurkan.",
+    "Tanggal 10 adalah Idul Adha: haram berpuasa."
+   ],
+   "notif": "Besok termasuk sepuluh hari pertama Dzulhijjah. \"Tidak ada amal di hari lain yang lebih utama dari amal di hari-hari ini.\" (HR. Bukhari 969)"
+  },
+  {
+   "id": "tasua",
+   "nama": "Puasa Tasu'a (9 Muharram)",
+   "kapan": {
+    "bulan": 1,
+    "tanggal": [
+     9
+    ]
+   },
+   "ikon": "📅",
+   "ringkas": "Nabi bertekad berpuasa tanggal 9 untuk menyelisihi Ahli Kitab, digabung dengan Asyura.",
+   "dalil": [
+    "m1134b",
+    "m1134a"
+   ],
+   "fikih": [
+    "Tingkatan paling sempurna: puasa 9 dan 10 Muharram; berikutnya 10 saja."
+   ],
+   "notif": "Besok Tasu'a (9 Muharram). Nabi ﷺ bersabda: \"Jika aku masih hidup tahun depan, sungguh aku akan berpuasa pada hari kesembilan.\" (HR. Muslim 1134)"
+  },
+  {
+   "id": "asyura",
+   "nama": "Puasa Asyura (10 Muharram)",
+   "kapan": {
+    "bulan": 1,
+    "tanggal": [
+     10
+    ]
+   },
+   "ikon": "📅",
+   "ringkas": "Menghapus dosa setahun sebelumnya.",
+   "dalil": [
+    "m1162a",
+    "b2004",
+    "m1134a",
+    "b1960",
+    "b2001",
+    "b2006"
+   ],
+   "fikih": [
+    "Tingkatan: (1) tanggal 9 dan 10 — paling dianjurkan; (2) tanggal 10 saja. Tambahan tanggal 11 bersandar pada riwayat yang lemah (Ahmad 2191), sehingga boleh tetapi tidak diyakini sebagai anjuran khusus (Bimbingan Islam, Abu Ubaidah).",
+    "Penghapusan dosa menurut jumhur adalah dosa kecil; dosa besar butuh taubat.",
+    "Puasa Asyura yang jatuh pada Jumat atau Sabtu boleh, karena tidak mengkhususkan hari itu (Ibnu Taimiyah)."
+   ],
+   "notif": "Besok Asyura (10 Muharram). \"Puasa hari Asyura, aku berharap Allah menghapus dosa setahun sebelumnya.\" (HR. Muslim 1162)"
+  },
+  {
+   "id": "muharram",
+   "nama": "Puasa di bulan Muharram",
+   "kapan": {
+    "bulan": 1
+   },
+   "ikon": "🗓️",
+   "ringkas": "Puasa paling utama setelah Ramadhan adalah di bulan Allah, Muharram.",
+   "dalil": [
+    "m1163a"
+   ],
+   "fikih": [
+    "Memperbanyak puasa di bulan ini, terutama Tasu'a dan Asyura."
+   ],
+   "notif": null
+  },
+  {
+   "id": "syawal",
+   "nama": "Enam hari di bulan Syawal",
+   "kapan": {
+    "bulan": 10,
+    "dari": 2
+   },
+   "ikon": "🎉",
+   "ringkas": "Puasa Ramadhan diikuti enam hari Syawal seperti puasa setahun penuh.",
+   "dalil": [
+    "m1164a"
+   ],
+   "fikih": [
+    "Mulai 2 Syawal; 1 Syawal haram berpuasa.",
+    "Boleh berturut-turut atau terpisah; lebih cepat lebih baik.",
+    "Yang punya utang Ramadhan dianjurkan mengqadha lebih dulu (Muslim.or.id).",
+    "Hadits 'enam hari setelah Idul Fitri berturut-turut' (Thabarani) lemah; yang shahih tanpa syarat berturut-turut (Konsultasi Syariah)."
+   ],
+   "notif": "Mulai besok bisa puasa Syawal. \"Barangsiapa berpuasa Ramadhan lalu mengikutinya dengan enam hari Syawal, seperti berpuasa setahun penuh.\" (HR. Muslim 1164)"
+  },
+  {
+   "id": "syaban",
+   "nama": "Memperbanyak puasa Sya'ban",
+   "kapan": {
+    "bulan": 8
+   },
+   "ikon": "🌱",
+   "ringkas": "Nabi paling banyak berpuasa sunnah di bulan Sya'ban.",
+   "dalil": [
+    "b1969",
+    "b1970",
+    "m1156",
+    "n2357",
+    "b1950"
+   ],
+   "fikih": [
+    "Bukan sebulan penuh; yang dimaksud sebagian besar hari.",
+    "Jangan mendahului Ramadhan sehari atau dua hari kecuali yang biasa berpuasa.",
+    "Waktu terakhir yang baik untuk menuntaskan qadha Ramadhan.",
+    "Puasa khusus nisfu Sya'ban (15 Sya'ban) tidak memiliki dalil shahih; hadits Ali (Ibnu Majah 1388) palsu menurut Al-Albani (Abu Ubaidah)."
+   ],
+   "notif": null
+  },
+  {
+   "id": "daud",
+   "nama": "Puasa Daud",
+   "kapan": {
+    "selang": true
+   },
+   "ikon": "⚖️",
+   "ringkas": "Sehari puasa, sehari berbuka: puasa yang paling dicintai Allah.",
+   "dalil": [
+    "b1131",
+    "b1975",
+    "b1977"
+   ],
+   "fikih": [
+    "Hanya bagi yang mampu dan tidak menelantarkan kewajiban lain (Al-'Utsaimin)."
+   ],
+   "notif": null
+  },
+  {
+   "id": "tiga-hari",
+   "nama": "Tiga hari setiap bulan",
+   "kapan": {
+    "bebas": true
+   },
+   "ikon": "3️⃣",
+   "ringkas": "Wasiat Nabi kepada Abu Hurairah; boleh di hari apa saja, lebih utama ayyamul bidh.",
+   "dalil": [
+    "b1981",
+    "b1976",
+    "m1160"
+   ],
+   "fikih": [
+    "Boleh digabung dengan Senin-Kamis."
+   ],
+   "notif": null
+  },
+  {
+   "id": "sabilillah",
+   "nama": "Puasa di jalan Allah (puasa sunnah mutlak)",
+   "kapan": {
+    "bebas": true
+   },
+   "ikon": "🛡️",
+   "ringkas": "Sehari puasa di jalan Allah menjauhkan wajah dari neraka 70 tahun. Puasa sunnah mutlak boleh di hari apa saja selain hari terlarang.",
+   "dalil": [
+    "b2840",
+    "t1624",
+    "n2220",
+    "m1156"
+   ],
+   "fikih": [
+    "Sebagian ulama memaknai 'fi sabilillah' sebagai ikhlas karena Allah, sebagian lain sebagai saat berjihad.",
+    "Nabi berpuasa sebagian hari di hampir setiap bulan tanpa tanggal tertentu (Muslim 1156)."
+   ],
+   "notif": null
+  }
+ ],
+ "larangan": [
+  {
+   "id": "id",
+   "nama": "Idul Fitri dan Idul Adha",
+   "hukum": "Haram (ijma')",
+   "ket": "Termasuk puasa nazar, sunnah, dan kafarat (An-Nawawi).",
+   "dalil": [
+    "b1990",
+    "b1993"
+   ]
+  },
+  {
+   "id": "tasyriq",
+   "nama": "Hari tasyriq (11, 12, 13 Dzulhijjah)",
+   "hukum": "Haram",
+   "ket": "Dikecualikan bagi jamaah haji tamattu' atau qiran yang tidak mendapatkan hadyu.",
+   "dalil": [
+    "m1141a",
+    "b1997"
+   ]
+  },
+  {
+   "id": "jumat",
+   "nama": "Hari Jumat saja",
+   "hukum": "Makruh",
+   "ket": "Boleh bila disertai sehari sebelum atau sesudahnya, atau bertepatan dengan puasa yang biasa dilakukan (misalnya Arafah, ayyamul bidh).",
+   "dalil": [
+    "b1985",
+    "m1144a",
+    "b1986",
+    "m1144b"
+   ]
+  },
+  {
+   "id": "mendahului",
+   "nama": "Mendahului Ramadhan sehari atau dua hari",
+   "hukum": "Haram menurut pendapat yang benar dalam mazhab Syafi'i (An-Nawawi), kecuali yang biasa berpuasa",
+   "ket": "Termasuk hari syak (30 Sya'ban yang meragukan); atsar 'Ammar bin Yasir yang disebut Al-Bukhari secara mu'allaq menyatakan yang berpuasa di hari syak telah bermaksiat.",
+   "dalil": [
+    "b1914"
+   ]
+  },
+  {
+   "id": "wishal",
+   "nama": "Puasa wishal (menyambung tanpa berbuka)",
+   "hukum": "Dilarang (haram atau makruh menurut perbedaan ulama)",
+   "ket": "Bila ingin menyambung, paling jauh sampai waktu sahur.",
+   "dalil": [
+    "b1961",
+    "b1963"
+   ]
+  },
+  {
+   "id": "dahr",
+   "nama": "Puasa terus-menerus sepanjang tahun",
+   "hukum": "Haram menurut Ibnu Hajar",
+   "ket": "Nabi menganjurkan puasa Daud sebagai batas paling banyak.",
+   "dalil": [
+    "m1162b-dahr",
+    "b1977",
+    "b1975",
+    "b1131"
+   ]
+  },
+  {
+   "id": "istri",
+   "nama": "Puasa sunnah istri tanpa izin suami yang ada di rumah",
+   "hukum": "Tidak boleh",
+   "ket": "Bila suami sedang bepergian, istri boleh berpuasa sunnah.",
+   "dalil": [
+    "b5192"
+   ]
+  },
+  {
+   "id": "haid",
+   "nama": "Puasa saat haid dan nifas",
+   "hukum": "Haram dan tidak sah",
+   "ket": "Wajib mengqadha puasa Ramadhan yang ditinggalkan.",
+   "dalil": [
+    "m335c"
+   ]
+  },
+  {
+   "id": "sabtu",
+   "nama": "Hari Sabtu saja",
+   "hukum": "Diperselisihkan",
+   "ket": "Hadits Ash-Shamma' dinilai hasan/shahih oleh sebagian ulama (Tirmidzi 744, Abu Dawud 2421), tetapi Abu Dawud menyebutnya mansukh dan ulama lain melemahkannya. Yang dimakruhkan oleh pendapat pertama adalah mengkhususkan hari Sabtu saja; bila digabung dengan Jumat atau Ahad, atau bertepatan dengan puasa yang biasa (Arafah, Asyura, ayyamul bidh), tidak mengapa.",
+   "dalil": [
+    "t744"
+   ]
+  },
+  {
+   "id": "nisfu",
+   "nama": "Mulai berpuasa setelah pertengahan Sya'ban",
+   "hukum": "Diperselisihkan",
+   "ket": "Hadits Tirmidzi 738 dishahihkan sebagian ulama dan dilemahkan Imam Ahmad. Menurut yang menerimanya, larangan berlaku bagi yang tidak punya kebiasaan puasa dan sengaja memulai setelah 15 Sya'ban; yang biasa berpuasa (Senin-Kamis, Daud) atau mengqadha tidak termasuk. Puasa khusus nisfu Sya'ban tidak ada dalil shahihnya.",
+   "dalil": [
+    "t738"
+   ]
+  },
+  {
+   "id": "rajab",
+   "nama": "Mengkhususkan puasa bulan Rajab",
+   "hukum": "Tidak disyariatkan (bid'ah menurut banyak ulama)",
+   "ket": "Ibnu Hajar menyebut 11 hadits dhaif dan 21 hadits palsu tentang Rajab; Ibnul Qayyim: semua hadits puasa Rajab dusta. Umar dan Ibnu Umar tidak menyukai puasa Rajab sebulan penuh. Berpuasa sunnah biasa (Senin-Kamis, ayyamul bidh) di bulan Rajab tetap boleh (Abu Ubaidah, Ensiklopedi Amalan Setiap Bulan).",
+   "dalil": [
+    "m1157c"
+   ]
+  }
+ ],
+ "udzur": {
+  "catatan": "Tabel ini menampilkan semua pendapat. Kolom 'Paling hati-hati' adalah pilihan yang keluar dari perselisihan, sesuai keputusan proyek. Untuk kasus pribadi, tanyakan kepada ustadz.",
+  "baris": [
+   {
+    "id": "haid",
+    "kondisi": "Haid",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Ijma': wajib qadha puasa, tidak qadha shalat."
+    ],
+    "dalil": [
+     "m335c"
+    ]
+   },
+   {
+    "id": "nifas",
+    "kondisi": "Nifas (setelah melahirkan)",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Sama seperti haid: haram puasa dan wajib qadha."
+    ],
+    "dalil": [
+     "m335c"
+    ]
+   },
+   {
+    "id": "sakit",
+    "kondisi": "Sakit yang diharapkan sembuh",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Ijma': qadha setelah mampu. Sakit ringan (pilek, sakit kepala ringan) tetap wajib puasa menurut ulama empat mazhab."
+    ],
+    "dalil": []
+   },
+   {
+    "id": "sakit-menahun",
+    "kondisi": "Sakit yang tidak diharapkan sembuh",
+    "wajib": "Fidyah",
+    "hatiHati": "Fidyah",
+    "pendapat": [
+     "Disepakati empat mazhab: fidyah satu orang miskin per hari, diqiyaskan dengan orang tua renta."
+    ],
+    "dalil": [
+     "b4505"
+    ]
+   },
+   {
+    "id": "tua",
+    "kondisi": "Tua renta, tidak mampu puasa",
+    "wajib": "Fidyah",
+    "hatiHati": "Fidyah",
+    "pendapat": [
+     "Ijma': boleh tidak berpuasa dan membayar fidyah (tafsir Ibnu Abbas)."
+    ],
+    "dalil": [
+     "b4505",
+     "b4507",
+     "b1949"
+    ]
+   },
+   {
+    "id": "musafir",
+    "kondisi": "Musafir (dalam perjalanan)",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Boleh tidak berpuasa; jumhur: bila perjalanan ringan, tetap berpuasa lebih utama.",
+     "Bila berniat menetap lebih dari 4 hari di tujuan, wajib berpuasa sejak tiba (e-book Muslim.or.id).",
+     "Yang hampir selalu bepergian (sopir, pilot) boleh tidak berpuasa selama safar (Ibnu Taimiyah, Al-'Utsaimin)."
+    ],
+    "dalil": [
+     "t715",
+     "b1946"
+    ]
+   },
+   {
+    "id": "hamil-diri",
+    "kondisi": "Hamil, khawatir pada diri sendiri",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Qadha saja, seperti orang sakit (Ibnu Qudamah menyebut tidak ada perbedaan ulama)."
+    ],
+    "dalil": [
+     "t715"
+    ]
+   },
+   {
+    "id": "hamil-anak",
+    "kondisi": "Hamil, khawatir pada janin",
+    "wajib": "Diperselisihkan",
+    "hatiHati": "Qadha + fidyah",
+    "pendapat": [
+     "Qadha saja: Abu Hanifah, Al-Auza'i; dikuatkan Ibnu Baz, Al-'Utsaimin, Al-Fauzan, Lajnah Daimah. Dipilih Rumaysho dan e-book Muslim.or.id.",
+     "Qadha + fidyah: Asy-Syafi'i, Ahmad, Mujahid.",
+     "Fidyah saja: Ibnu Umar, Ibnu Abbas, Sa'id bin Jubair; dikuatkan Al-Albani.",
+     "Malik: wanita hamil cukup qadha."
+    ],
+    "dalil": [
+     "t715",
+     "d2318"
+    ]
+   },
+   {
+    "id": "menyusui-diri",
+    "kondisi": "Menyusui, khawatir pada diri sendiri",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Qadha saja, seperti orang sakit."
+    ],
+    "dalil": [
+     "t715"
+    ]
+   },
+   {
+    "id": "menyusui-anak",
+    "kondisi": "Menyusui, khawatir pada bayi",
+    "wajib": "Diperselisihkan",
+    "hatiHati": "Qadha + fidyah",
+    "pendapat": [
+     "Qadha saja: dikuatkan Ibnu Baz, Al-'Utsaimin, Al-Fauzan, Lajnah Daimah; dipilih Rumaysho.",
+     "Qadha + fidyah: Asy-Syafi'i, Ahmad; juga Malik khusus untuk wanita menyusui.",
+     "Fidyah saja: Ibnu Umar, Ibnu Abbas; dikuatkan Al-Albani."
+    ],
+    "dalil": [
+     "t715",
+     "d2318"
+    ]
+   },
+   {
+    "id": "menyusui-nifas",
+    "kondisi": "Menyusui sekaligus masih nifas atau sudah haid",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Hari-hari nifas dan haid tetap diqadha karena sebabnya haid/nifas, bukan menyusui (fatwa ulama, Muslimah.or.id 32723)."
+    ],
+    "dalil": [
+     "m335c"
+    ]
+   },
+   {
+    "id": "pingsan",
+    "kondisi": "Pingsan",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Qadha saja (Safinatun Najah, mazhab Syafi'i)."
+    ],
+    "dalil": []
+   },
+   {
+    "id": "berat-kerja",
+    "kondisi": "Pekerjaan berat, sangat lapar/haus sampai membahayakan",
+    "wajib": "Qadha",
+    "hatiHati": "Qadha",
+    "pendapat": [
+     "Tetap berniat dan berpuasa; boleh membatalkan bila dikhawatirkan membahayakan, lalu qadha di luar Ramadhan."
+    ],
+    "dalil": []
+   },
+   {
+    "id": "tunda",
+    "kondisi": "Menunda qadha tanpa uzur sampai Ramadhan berikutnya",
+    "wajib": "Diperselisihkan",
+    "hatiHati": "Taubat + qadha + fidyah",
+    "pendapat": [
+     "Jumhur (Malik, Asy-Syafi'i, Ahmad): qadha + fidyah per hari; Ibnu Baz: taubat, segera qadha, dan fidyah ½ sha' (±1,5 kg).",
+     "Hanafiyah, Al-Hasan, An-Nakha'i: qadha saja, tetapi berdosa karena menunda.",
+     "Bila menunda karena uzur yang terus berlanjut (sakit, hamil, menyusui): qadha saja."
+    ],
+    "dalil": [
+     "b1950"
+    ]
+   },
+   {
+    "id": "wafat",
+    "kondisi": "Meninggal dunia masih punya utang puasa",
+    "wajib": "Diperselisihkan",
+    "hatiHati": "Wali berpuasa; bila tidak, fidyah dari harta mayit",
+    "pendapat": [
+     "Bila wafat sebelum sempat mengqadha karena uzur yang terus berlanjut: tidak ada kewajiban apa pun (kesepakatan ulama).",
+     "Bila sempat mengqadha tetapi lalai: walinya disunnahkan berpuasa untuknya (Bukhari 1952; Asy-Syafi'i dalam qaul qadim, ahli hadits, dirajihkan An-Nawawi).",
+     "Imam Ahmad: wali berpuasa khusus untuk puasa nazar; untuk utang Ramadhan dibayarkan fidyah dari harta mayit.",
+     "Jumhur (Abu Hanifah, Malik, qaul jadid Asy-Syafi'i): dibayarkan fidyah, tidak dipuasakan."
+    ],
+    "dalil": [
+     "b1952",
+     "b1953",
+     "m1149a"
+    ]
+   },
+   {
+    "id": "jima",
+    "kondisi": "Berhubungan intim di siang Ramadhan",
+    "wajib": "Qadha + kafarat",
+    "hatiHati": "Qadha + kafarat + taubat",
+    "pendapat": [
+     "Kafarat berurutan: memerdekakan budak; jika tidak mampu, puasa dua bulan berturut-turut; jika tidak mampu, memberi makan 60 orang miskin."
+    ],
+    "dalil": [
+     "b1936"
+    ]
+   },
+   {
+    "id": "sengaja",
+    "kondisi": "Sengaja makan/minum tanpa uzur",
+    "wajib": "Taubat + qadha",
+    "hatiHati": "Taubat + qadha",
+    "pendapat": [
+     "Dosa besar; wajib bertaubat dan mengganti harinya."
+    ],
+    "dalil": []
+   },
+   {
+    "id": "lupa",
+    "kondisi": "Makan atau minum karena lupa",
+    "wajib": "Tidak ada",
+    "hatiHati": "Lanjutkan puasa",
+    "pendapat": [
+     "Puasanya sah, lanjutkan sampai maghrib."
+    ],
+    "dalil": [
+     "b1933"
+    ]
+   }
+  ]
+ },
+ "fidyah": {
+  "poin": [
+   "Ukuran: 1 mud makanan pokok per hari (jumhur). Almanhaj: 1 mud = ¼ sha' ≈ 625 gram beras; sumber lain ±675 gram.",
+   "Ibnu Baz menyebut ½ sha' (±1,5 kg) per hari; ini pilihan yang lebih hati-hati.",
+   "Boleh berupa makanan pokok mentah atau makanan matang yang mengenyangkan; Anas bin Malik di masa tuanya memberi makan 30 orang miskin dengan roti dan daging (Ad-Daraquthni 2390, dishahihkan Al-Albani menurut Almanhaj).",
+   "Menurut Almanhaj tidak boleh dibayar dengan uang, karena dalil menyebut 'memberi makan'. Mazhab Hanafi membolehkan uang.",
+   "Penerima: orang miskin. Fidyah beberapa hari boleh diberikan kepada satu orang atau beberapa orang.",
+   "Waktu: boleh pada hari ia tidak berpuasa atau dikumpulkan di akhir Ramadhan."
+  ],
+  "mudGram": 625,
+  "setengahShaGram": 1500
+ },
+ "kesalahpahaman": [
+  "Niat puasa tidak perlu dilafalkan; Nabi tidak mengajarkan lafal niat. Bertekad dalam hati untuk berpuasa esok hari sudah sah.",
+  "Berpuasa tetapi meninggalkan shalat fardhu adalah kesalahan fatal.",
+  "Berbohong tidak membatalkan puasa, tetapi bisa menghapus atau mengurangi pahalanya (HR. Bukhari 1903).",
+  "\"Tidurnya orang berpuasa adalah ibadah\" adalah hadits dhaif (Al-Albani, Adh-Dha'ifah 4696).",
+  "\"Berbukalah dengan yang manis\" bukan hadits. Sunnahnya berbuka dengan kurma; bila tidak ada, dengan air.",
+  "Doa \"Allahumma laka shumtu...\" didhaifkan sebagian ulama; doa yang shahih adalah \"Dzahabazh zhoma-u...\" (HR. Abu Dawud 2357, hasan).",
+  "Waktu imsak bukan batas akhir makan; batasnya adalah terbit fajar (adzan Subuh).",
+  "Puasa Ramadhan sengaja ditinggalkan tidak bisa diganti walau puasa setahun: haditsnya dhaif (Tirmidzi 723). Yang benar: bertaubat dan mengqadha.",
+  "\"Awal Ramadhan rahmat, tengahnya ampunan, akhirnya pembebasan dari neraka\": hadits munkar (Al-Albani, Adh-Dha'ifah 871).",
+  "\"Berpuasalah niscaya kalian sehat\": dhaif (Adh-Dha'ifah 253); maknanya benar menurut sebagian ulama, tetapi tidak boleh disandarkan kepada Nabi.",
+  "Puasa wishal, puasa sebulan penuh Rajab, puasa khusus nisfu Sya'ban, dan puasa awal-akhir tahun hijriah tidak berdasar dalil shahih.",
+  "Junub sampai Subuh tidak membatalkan puasa; mandi setelah fajar tetap sah (HR. Bukhari 1925).",
+  "Puasa sunnah tidak harus disempurnakan; boleh dibatalkan tanpa dosa (HR. Muslim 1154b)."
+ ],
+ "sumber": [
+  {
+   "nama": "Rumaysho — 8 Macam Puasa Sunnah",
+   "url": "https://rumaysho.com/1127-8-macam-puasa-sunnah.html"
+  },
+  {
+   "nama": "Rumaysho — Puasa Wanita Hamil dan Menyusui, Apakah Wajib Qadha?",
+   "url": "https://rumaysho.com/7700-puasa-wanita-hamil-dan-menyusui-apakah-wajib-qadha.html"
+  },
+  {
+   "nama": "Rumaysho — Siapa Saja yang Harus Membayar Qadha dan Fidyah?",
+   "url": "https://rumaysho.com/24648-siapa-saja-yang-harus-membayar-qadha-dan-fidyah.html"
+  },
+  {
+   "nama": "Almanhaj — Puasa Sunnah (Al-Wajiz)",
+   "url": "https://almanhaj.or.id/1626-puasa-sunnah.html"
+  },
+  {
+   "nama": "Almanhaj — Tidak Kuat Puasa dan Teknis Pembayaran Fidyah",
+   "url": "https://almanhaj.or.id/11609-tidak-kuat-puasa-dan-teknis-pembayaran-fidyah-2.html"
+  },
+  {
+   "nama": "Muslimah.or.id — Qadha & Fidyah bagi Wanita Hamil dan Menyusui",
+   "url": "https://muslimah.or.id/5979-qadha-fidyah-bagi-wanita-hamil-dan-menyusui-1.html"
+  },
+  {
+   "nama": "Muslim.or.id — Puasa Sunnah",
+   "url": "https://muslim.or.id/294-puasa-sunnah.html"
+  },
+  {
+   "nama": "Muslim.or.id — Ringkasan Fikih Puasa (e-book, Yulian Purnama)",
+   "url": "https://muslim.or.id/wp-content/uploads/ebooks/Ringkasan-Fikih-Puasa.pdf"
+  },
+  {
+   "nama": "Konsultasi Syariah — 6 Puasa Terlarang",
+   "url": "https://konsultasisyariah.com/19897-6-puasa-terlarang.html"
+  },
+  {
+   "nama": "Sunnah.com — verifikasi semua nomor hadits",
+   "url": "https://sunnah.com"
+  },
+  {
+   "nama": "Dzulqarnain.net — Dalil-dalil Kewajiban dan Keutamaan Puasa Ramadhan",
+   "url": "https://dzulqarnain.net/dalil-dalil-tentang-kewajiban-dan-keutamaan-puasa-ramadhan.html"
+  },
+  {
+   "nama": "Dzulqarnain.net — Bagaimana Kita Bersepakat Menentukan 1 Ramadhan",
+   "url": "https://dzulqarnain.net/bagaimana-kita-bersepakat-menentukan-1-ramadhan.html"
+  },
+  {
+   "nama": "Sofyan Chalid Ruray — Makna, Hukum, Keutamaan, Hikmah dan Manfaat Puasa Ramadhan",
+   "url": "https://sofyanruray.info/makna-hukum-keutamaan-hikmah-dan-manfaat-puasa-ramadhan/"
+  },
+  {
+   "nama": "Sofyan Chalid Ruray — Hukum-hukum Puasa bagi Musafir",
+   "url": "https://sofyanruray.info/hukum-hukum-puasa-bagi-musafir/"
+  },
+  {
+   "nama": "Sofyan Chalid Ruray — Kewajiban Memulai Puasa dan Berhari Raya bersama Pemerintah",
+   "url": "https://sofyanruray.info/kewajiban-memulai-puasa-dan-berhari-raya-bersama-pemerintah/"
+  },
+  {
+   "nama": "Konsultasi Syariah — Amalan dan Hukum Seputar Ramadhan",
+   "url": "https://konsultasisyariah.com/44648-amalan-dan-hukum-seputar-ramadhan.html"
+  },
+  {
+   "nama": "Konsultasi Syariah — Macam-macam Puasa Sunnah (bagian 1)",
+   "url": "https://konsultasisyariah.com/macam-macam-puasa-sunnah/"
+  },
+  {
+   "nama": "Konsultasi Syariah — Puasa Sunah dalam Setahun (bagian 2)",
+   "url": "https://konsultasisyariah.com/puasa-sunah-dalam-setahun-bagian-02/"
+  },
+  {
+   "nama": "Konsultasi Syariah — Puasa Sunah dalam Setahun (bagian 3)",
+   "url": "https://konsultasisyariah.com/20239-puasa-sunah-dalam-setahun-bagian-03.html"
+  },
+  {
+   "nama": "Bimbingan Islam — Keutamaan Puasa Asyura",
+   "url": "https://bimbinganislam.com/keutamaan-puasa-asyura/"
+  },
+  {
+   "nama": "Abu Ubaidah As-Sidawi — Ensiklopedi Amalan Setiap Bulan",
+   "url": "https://abiubaidah.com/ensiklopedi-amalan-setiap-bulan/"
+  },
+  {
+   "nama": "Abu Ubaidah As-Sidawi — Hadits Lemah dan Palsu yang Populer di Bulan Puasa",
+   "url": "https://abiubaidah.com/hadits-hadits-lemah-dan-palsu-yang-populer-di-bulan-puasa/"
+  },
+  {
+   "nama": "Fawaid Kang Aswad — 12 Hadits Lemah dan Palsu Seputar Ramadhan",
+   "url": "https://fawaidkangaswad.id/2009/09/12/12-hadits-lemah-dan-palsu-seputar-ramadhan/"
+  },
+  {
+   "nama": "Fawaid Kang Aswad — Ringkasan Fikih Puasa bagi Wanita Hamil",
+   "url": "https://fawaidkangaswad.id/2025/03/01/ringkasan-fikih-puasa-bagi-wanita-hamil/"
+  },
+  {
+   "nama": "Fawaid Kang Aswad — E-book 10 Salah Kaprah Ramadhan (PDF)",
+   "url": "https://fawaidkangaswad.id/2023/02/20/pdf-beberapa-salah-kaprah-seputar-puasa-ramadhan/"
+  },
+  {
+   "nama": "Firanda Andirja — Hikmah Puasa Ramadhan",
+   "url": "https://bekalislam.firanda.com/3687-hikmah-puasa-ramadhan.html"
+  },
+  {
+   "nama": "Firanda Andirja — Keutamaan 10 Dzulhijjah",
+   "url": "https://firanda.com/keutamaan-10-dzulhijjah/"
+  },
+  {
+   "nama": "Firanda Andirja — Puasa Syawal sebelum Mengqadha Ramadhan",
+   "url": "https://firanda.com/833-puasa-syawaal-sebelum-mengqodo-puasa-ramadhan.html"
+  },
+  {
+   "nama": "Abul Jauzaa — Puasa Enam Hari di Bulan Syawal",
+   "url": "https://abul-jauzaa.blogspot.com/2009/09/puasa-enam-hari-di-bulan-syawal.html"
+  },
+  {
+   "nama": "Abul Jauzaa — 'Berpuasalah, Maka Engkau akan Sehat': Lemah Sanadnya",
+   "url": "https://abul-jauzaa.blogspot.com/2015/06/berpuasalah-maka-engkau-akan-sehat.html"
+  },
+  {
+   "nama": "Asy-Syariah — Orang-orang yang Tidak Wajib Berpuasa",
+   "url": "https://asysyariah.com/orang-orang-yang-tidak-wajib-berpuasa/"
+  },
+  {
+   "nama": "Asy-Syariah — Haid dan Ibadah Puasa",
+   "url": "https://asysyariah.com/haid-dan-ibadah-puasa/amp/"
+  },
+  {
+   "nama": "Pengusaha Muslim — Keutamaan Puasa Arafah",
+   "url": "https://pengusahamuslim.com/2003-keutamaan-puasa-arafah.html"
+  },
+  {
+   "nama": "Pengusaha Muslim — Meneropong Hikmah Puasa Ramadhan",
+   "url": "https://pengusahamuslim.com/1858-meneropong-hikmah-puasa-ramadhan.html"
+  }
+ ],
+ "hikmah": [
+  "Sarana meraih takwa (QS. Al-Baqarah: 183).",
+  "Wujud syukur atas nikmat Allah.",
+  "Melatih pengendalian diri dan melembutkan hati.",
+  "Memfokuskan hati pada dzikir dan tafakur.",
+  "Menyadarkan orang berkecukupan akan nikmat Allah dan menumbuhkan kasih sayang kepada fakir miskin.",
+  "Mempersempit jalan setan.",
+  "Melatih tiga kesabaran: sabar dalam ketaatan, sabar menjauhi larangan, dan sabar menghadapi kesulitan.",
+  "Manfaat kesehatan adalah efek samping, bukan tujuan utama; hadits 'berpuasalah niscaya sehat' lemah.",
+  "Hikmah terbesar: penghambaan kepada Allah dan meneladani Rasulullah ﷺ."
+ ],
+ "hikmahSumber": "Ringkasan dari Sofyan Chalid Ruray, 'Makna, Hukum, Keutamaan, Hikmah dan Manfaat Puasa Ramadhan'.",
+ "sunnahUmum": [
+  {
+   "judul": "Niat puasa sunnah boleh di siang hari",
+   "poin": [
+    "Selama belum makan, minum, atau melakukan pembatal sejak fajar."
+   ],
+   "dalil": [
+    "m1154a"
+   ]
+  },
+  {
+   "judul": "Boleh membatalkan puasa sunnah",
+   "poin": [
+    "Tidak wajib mengqadha, tetapi boleh bila ingin (pendapat Ats-Tsauri, Ahmad, Ishaq, Asy-Syafi'i)."
+   ],
+   "dalil": [
+    "m1154b",
+    "t732",
+    "b1968"
+   ]
+  },
+  {
+   "judul": "Bila diundang makan",
+   "poin": [
+    "Katakan 'aku sedang berpuasa'; boleh juga berbuka untuk menyenangkan tuan rumah bila puasa sunnah."
+   ],
+   "dalil": [
+    "m1150",
+    "b1982"
+   ]
+  },
+  {
+   "judul": "Dahulukan qadha Ramadhan",
+   "poin": [
+    "Utang Ramadhan lebih utama ditunaikan lebih dulu; niat qadha tidak digabung dengan niat puasa sunnah."
+   ],
+   "dalil": [
+    "b1950"
+   ]
+  },
+  {
+   "judul": "Istri dengan izin suami",
+   "poin": [
+    "Istri berpuasa sunnah dengan izin suami yang sedang di rumah."
+   ],
+   "dalil": [
+    "b5192"
+   ]
+  },
+  {
+   "judul": "Amal yang kontinu walau sedikit",
+   "poin": [
+    "Pilih puasa sunnah yang sanggup dijaga, jangan memberatkan diri."
+   ],
+   "dalil": [
+    "b1970",
+    "b1975",
+    "b1987",
+    "b6464"
+   ]
+  }
+ ],
+ "haditsLemah": [
+  {
+   "teks": "Seandainya para hamba mengetahui keutamaan Ramadhan, niscaya mereka berharap sepanjang tahun Ramadhan.",
+   "derajat": "Palsu",
+   "rujukan": "Ibnul Jauzi, Al-Maudhu'at 2/88; perawinya Jarir bin Ayyub pemalsu hadits (Abu Nu'aim)"
+  },
+  {
+   "teks": "Wahai manusia, bulan agung telah menaungi kalian... awalnya rahmat, tengahnya ampunan, akhirnya pembebasan dari neraka.",
+   "derajat": "Munkar/dhaif",
+   "rujukan": "Ibnu Khuzaimah 1887; Adh-Dha'ifah 871"
+  },
+  {
+   "teks": "Berpuasalah, niscaya kalian sehat.",
+   "derajat": "Dhaif sekali",
+   "rujukan": "Ibnu 'Adi, Al-Kamil 7/2521; Adh-Dha'ifah 253"
+  },
+  {
+   "teks": "Allahumma laka shumtu wa 'ala rizqika afthartu (dengan tambahan 'wa bika amantu').",
+   "derajat": "Dhaif; tambahan 'wa bika amantu' tidak ada asalnya",
+   "rujukan": "Abu Dawud 2358 (Dhaif, Al-Albani); Irwa'ul Ghalil 919"
+  },
+  {
+   "teks": "Barangsiapa berbuka sehari Ramadhan tanpa uzur, tidak tergantikan dengan puasa setahun.",
+   "derajat": "Dhaif",
+   "rujukan": "Tirmidzi 723 (Dhaif, Darussalam); Abu Dawud 2396"
+  },
+  {
+   "teks": "Diamnya orang berpuasa adalah tasbih, tidurnya ibadah, doanya mustajab.",
+   "derajat": "Dhaif sekali",
+   "rujukan": "Adh-Dha'ifah 4696"
+  },
+  {
+   "teks": "Ramadhan tergantung antara langit dan bumi, tidak diangkat kecuali dengan zakat fitri.",
+   "derajat": "Dhaif",
+   "rujukan": "Adh-Dha'ifah 43; Dhaif At-Targhib 664"
+  },
+  {
+   "teks": "Jangan katakan 'Ramadhan' karena Ramadhan adalah nama Allah.",
+   "derajat": "Palsu/dhaif",
+   "rujukan": "Al-Baihaqi 4/201; Adh-Dha'ifah 6768"
+  },
+  {
+   "teks": "Rajab bulan Allah, Sya'ban bulanku, Ramadhan bulan umatku.",
+   "derajat": "Palsu",
+   "rujukan": "Adz-Dzahabi, Ibnul Qayyim, Ibnu Hajar; Adh-Dha'ifah 4400"
+  },
+  {
+   "teks": "Malaikat bershalawat kepada orang yang memberi hidangan berbuka dari harta halal sepanjang Ramadhan.",
+   "derajat": "Dhaif",
+   "rujukan": "Dhaif At-Targhib 654"
+  },
+  {
+   "teks": "Kita kembali dari jihad kecil menuju jihad besar (melawan hawa nafsu).",
+   "derajat": "Munkar/palsu",
+   "rujukan": "Ibnu Taimiyah, Majmu' Fatawa 11/197; Adh-Dha'ifah 2460"
+  },
+  {
+   "teks": "Ucapan 'Taqabbalallahu minna wa minkum' sebagai sabda Nabi.",
+   "derajat": "Dhaif sebagai hadits; shahih sebagai atsar sahabat (boleh diucapkan)",
+   "rujukan": "Adh-Dha'ifah 5666; Tamamul Minnah 354"
+  },
+  {
+   "teks": "Lima hal membatalkan puasa dan wudhu: dusta, ghibah, namimah, memandang dengan syahwat, sumpah palsu.",
+   "derajat": "Palsu",
+   "rujukan": "Ibnul Jauzi, Al-Maudhu'at 1131; Adh-Dha'ifah 1708"
+  },
+  {
+   "teks": "Puasa di musim dingin adalah ghanimah yang mudah.",
+   "derajat": "Diperselisihkan: mursal/dhaif (Darussalam), hasan menurut Al-Albani",
+   "rujukan": "Tirmidzi 797; Ash-Shahihah 1922"
+  },
+  {
+   "teks": "Puasa hari terakhir Dzulhijjah dan awal Muharram menghapus dosa 50 tahun.",
+   "derajat": "Palsu",
+   "rujukan": "Abu Ubaidah, Ensiklopedi Amalan Setiap Bulan"
+  },
+  {
+   "teks": "Bila malam nisfu Sya'ban, shalatlah di malamnya dan berpuasalah di siangnya.",
+   "derajat": "Palsu",
+   "rujukan": "Ibnu Majah 1388; Al-Albani"
+  },
+  {
+   "teks": "Di surga ada sungai bernama Rajab bagi yang berpuasa Rajab.",
+   "derajat": "Dhaif",
+   "rujukan": "Abu Ubaidah, Ensiklopedi Amalan Setiap Bulan"
+  },
+  {
+   "teks": "Sedekah yang paling utama adalah sedekah di bulan Ramadhan; puasa paling utama setelah Ramadhan adalah Sya'ban.",
+   "derajat": "Dhaif",
+   "rujukan": "Tirmidzi 663 (Da'if, Darussalam); perawi Shadaqah bin Musa lemah"
+  },
+  {
+   "teks": "Bulan ini telah datang… siapa terhalang darinya terhalang dari seluruh kebaikan (riwayat Anas).",
+   "derajat": "Diperselisihkan: Da'if (Darussalam), hasan shahih menurut Al-Albani",
+   "rujukan": "Ibnu Majah 1644. Maknanya shahih lewat An-Nasa'i 2106."
+  },
+  {
+   "teks": "Siapa memberi buka orang berpuasa diampuni dosanya dan dibebaskan dari neraka… (hadits Salman).",
+   "derajat": "Munkar",
+   "rujukan": "Adh-Dha'ifah 871. Yang shahih: pahalanya seperti orang yang berpuasa (Tirmidzi 807)."
+  },
+  {
+   "teks": "Allah menghiasi surga setiap hari Ramadhan dan berfirman: hampir tiba hamba-hamba-Ku…",
+   "derajat": "Dhaif jiddan",
+   "rujukan": "Dha'if At-Targhib 586 (catatan penerjemah Kiat Menghidupkan Bulan Ramadan)"
+  },
+  {
+   "teks": "Mukmin yang memberi makan mukmin lapar diberi buah surga, yang memberi minum diberi Rahiqul Makhtum.",
+   "derajat": "Dhaif",
+   "rujukan": "Al-Albani, tahqiq Tirmidzi 2449"
+  }
+ ],
+ "haditsLemahSumber": "Fawaid Kang Aswad '12 Hadits Lemah dan Palsu Seputar Ramadhan'; Yusuf Abu Ubaidah As-Sidawi 'Hadits-hadits Lemah dan Palsu yang Populer di Bulan Puasa'; sunnah.com.",
+ "ustadz": [
+  {
+   "nama": "Khalid Basalamah",
+   "url": "https://khbofficial.com"
+  },
+  {
+   "nama": "Firanda Andirja (Wikipedia)",
+   "url": "https://id.wikipedia.org/wiki/Firanda_Andirja"
+  },
+  {
+   "nama": "Erwandi Tarmizi (Wikipedia)",
+   "url": "https://id.wikipedia.org/wiki/Erwandi_Tarmizi"
+  },
+  {
+   "nama": "Erwandi Tarmizi (situs)",
+   "url": "https://erwanditarmizi.com"
+  },
+  {
+   "nama": "Muhammad Nuzul Dzikri (profil JatimTimes)",
+   "url": "https://jatimtimes.com/baca/317314/20240728/190300/privacy"
+  },
+  {
+   "nama": "Yusuf Abu Ubaidah As-Sidawi",
+   "url": "https://abiubaidah.com"
+  },
+  {
+   "nama": "Fawaid Kang Aswad (Yulian Purnama)",
+   "url": "https://fawaidkangaswad.id"
+  },
+  {
+   "nama": "Sofyan Chalid Ruray",
+   "url": "https://sofyanruray.info"
+  },
+  {
+   "nama": "Dzulqarnain M. Sunusi",
+   "url": "https://dzulqarnain.net"
+  },
+  {
+   "nama": "Abul Jauzaa",
+   "url": "https://abul-jauzaa.blogspot.com"
+  },
+  {
+   "nama": "Majalah Asy-Syariah",
+   "url": "https://asysyariah.com"
+  },
+  {
+   "nama": "Bimbingan Islam",
+   "url": "https://bimbinganislam.com"
+  },
+  {
+   "nama": "Pengusaha Muslim",
+   "url": "https://pengusahamuslim.com"
+  },
+  {
+   "nama": "Konsultasi Syariah",
+   "url": "https://konsultasisyariah.com"
+  }
+ ],
+ "ebook": [
+  {
+   "judul": "Panduan Lengkap Puasa Ramadhan Menurut Al-Qur'an dan Sunnah",
+   "penulis": "Abu Abdillah Syahrul Fatwa bin Luqman & Abu Ubaidah Yusuf bin Mukhtar As-Sidawi",
+   "penerbit": "Pustaka Al Furqon, 1431 H"
+  },
+  {
+   "judul": "24 Jam di Bulan Ramadhan",
+   "penulis": "Muhammad Abduh Tuasikal",
+   "penerbit": "Rumaysho, 1440 H"
+  },
+  {
+   "judul": "Kiat Menghidupkan Bulan Ramadan",
+   "penulis": "Abdullah as-Shalih, terj. M. Sulhan Jauhari",
+   "penerbit": "—"
+  },
+  {
+   "judul": "Serial Mutiara Ramadhan (1: Gembira Menyambut Ramadhan; 5: Keutamaan Infaq; 17: Tarawih & Tahajud)",
+   "penulis": "Shalih Al-Fauzan (Majalis Syahri Ramadhan), terj. & ta'liq Aris Munandar",
+   "penerbit": "ustadzaris.com Publishing"
+  },
+  {
+   "judul": "Serial 6: Ramadhan yang Kunanti",
+   "penulis": "Aris Munandar",
+   "penerbit": "ustadzaris.com Publishing"
+  },
+  {
+   "judul": "Ada Apa Setelah Ramadhan Berakhir?",
+   "penulis": "Abdurrazzaq bin Abdul Muhsin Al-Badr, terj. Tim ShahihFiqih",
+   "penerbit": "al-badr.net"
+  },
+  {
+   "judul": "Kiat Semangat di Bulan Ramadan",
+   "penulis": "Shalih bin Abdullah Al-'Ushaimi, terj. M. Sulhan Jauhari",
+   "penerbit": "Khutbah Jumat, 1442 H"
+  },
+  {
+   "judul": "Menjadikan Bulan Ramadhan Lebih Bermakna",
+   "penulis": "Abu Yusuf Akhmad Ja'far, Lc",
+   "penerbit": "Dar Al-Furqon, 2021"
+  },
+  {
+   "judul": "Sifat Puasa Nabi & 20 Amalan Ringkas di Bulan Ramadhan",
+   "penulis": "Indonesia Bertauhid",
+   "penerbit": "—"
+  },
+  {
+   "judul": "Kumpulan Materi Ramadhan dan Khutbah Jum'at",
+   "penulis": "Dr. Abu Zakariya Sutrisno",
+   "penerbit": "—"
+  },
+  {
+   "judul": "Salafus Shalih di Bulan Ramadhan; Fiqih Ramadhan; Agenda Ramadhan di Musim Corona; Faidah-faidah Puasa Syawal (Al-Munajjid)",
+   "penulis": "Beragam",
+   "penerbit": "—"
+  }
+ ]
+}

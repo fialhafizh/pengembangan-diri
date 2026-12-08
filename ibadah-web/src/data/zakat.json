@@ -1,0 +1,1391 @@
+{
+ "versi": 1,
+ "catatanVerifikasi": "Teks Arab hadits dan derajatnya diambil dari sunnah.com (18 Okt 2026); ayat dari API equran.id (terjemah Kemenag). Terjemah hadits disusun sendiri. Hadits lemah diberi label.",
+ "dalil": {
+  "b1395": {
+   "judul": "Zakat diambil dari orang kaya, dikembalikan kepada orang fakir",
+   "arab": "ادْعُهُمْ إِلَى شَهَادَةِ أَنْ لاَ إِلَهَ إِلاَّ اللَّهُ، وَأَنِّي رَسُولُ اللَّهِ، فَإِنْ هُمْ أَطَاعُوا لِذَلِكَ فَأَعْلِمْهُمْ أَنَّ اللَّهَ قَدِ افْتَرَضَ عَلَيْهِمْ خَمْسَ صَلَوَاتٍ فِي كُلِّ يَوْمٍ وَلَيْلَةٍ، فَإِنْ هُمْ أَطَاعُوا لِذَلِكَ فَأَعْلِمْهُمْ أَنَّ اللَّهَ افْتَرَضَ عَلَيْهِمْ صَدَقَةً فِي أَمْوَالِهِمْ، تُؤْخَذُ مِنْ أَغْنِيَائِهِمْ وَتُرَدُّ عَلَى فُقَرَائِهِمْ",
+   "arti": "(Ketika mengutus Mu'adz ke Yaman, beliau bersabda:) Ajaklah mereka bersaksi bahwa tidak ada sesembahan yang benar selain Allah dan bahwa aku adalah utusan Allah. Jika mereka menaatinya, beritahukan bahwa Allah mewajibkan atas mereka lima shalat sehari semalam. Jika mereka menaatinya, beritahukan bahwa Allah mewajibkan atas mereka sedekah (zakat) pada harta mereka, diambil dari orang-orang kaya mereka dan dikembalikan kepada orang-orang fakir mereka.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1395; Muslim 19",
+   "derajat": "Shahih"
+  },
+  "b1458": {
+   "judul": "Jauhi harta terbaik milik orang",
+   "arab": "فَإِذَا فَعَلُوا، فَأَخْبِرْهُمْ أَنَّ اللَّهَ فَرَضَ عَلَيْهُمْ زَكَاةً تُؤْخَذُ مِنْ أَمْوَالِهِمْ وَتُرَدُّ عَلَى فُقَرَائِهِمْ، فَإِذَا أَطَاعُوا بِهَا فَخُذْ مِنْهُمْ، وَتَوَقَّ كَرَائِمَ أَمْوَالِ النَّاسِ",
+   "arti": "...Jika mereka telah melakukannya (shalat), beritahukan bahwa Allah mewajibkan zakat atas mereka, diambil dari harta mereka dan dikembalikan kepada orang-orang fakir mereka. Jika mereka menaatinya, ambillah dari mereka, dan jauhilah harta-harta terbaik milik manusia.",
+   "perawi": "Ibnu 'Abbas",
+   "rujukan": "Shahih Al-Bukhari 1458",
+   "derajat": "Shahih"
+  },
+  "b1399": {
+   "judul": "Abu Bakar memerangi orang yang memisahkan shalat dan zakat",
+   "arab": "وَاللَّهِ لأُقَاتِلَنَّ مَنْ فَرَّقَ بَيْنَ الصَّلاَةِ وَالزَّكَاةِ، فَإِنَّ الزَّكَاةَ حَقُّ الْمَالِ، وَاللَّهِ لَوْ مَنَعُونِي عَنَاقًا كَانُوا يُؤَدُّونَهَا إِلَى رَسُولِ اللَّهِ صلى الله عليه وسلم لَقَاتَلْتُهُمْ عَلَى مَنْعِهَا",
+   "arti": "(Abu Bakar berkata:) Demi Allah, sungguh aku akan memerangi siapa saja yang memisahkan antara shalat dan zakat, karena zakat adalah hak harta. Demi Allah, seandainya mereka menahan dariku seekor anak kambing yang dahulu mereka tunaikan kepada Rasulullah ﷺ, niscaya aku perangi mereka karena penolakan itu. (Umar berkata: Demi Allah, ternyata Allah telah melapangkan dada Abu Bakar, maka aku tahu itulah yang benar.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1399; Muslim 20",
+   "derajat": "Shahih"
+  },
+  "b1401": {
+   "judul": "Baiat untuk menegakkan shalat dan menunaikan zakat",
+   "arab": "بَايَعْتُ النَّبِيَّ صلى الله عليه وسلم عَلَى إِقَامِ الصَّلاَةِ، وَإِيتَاءِ الزَّكَاةِ، وَالنُّصْحِ لِكُلِّ مُسْلِمٍ",
+   "arti": "Aku berbaiat kepada Nabi ﷺ untuk menegakkan shalat, menunaikan zakat, dan menasihati setiap muslim.",
+   "perawi": "Jarir bin 'Abdillah",
+   "rujukan": "Shahih Al-Bukhari 1401",
+   "derajat": "Shahih"
+  },
+  "b1397": {
+   "judul": "Amalan yang memasukkan ke surga",
+   "arab": "تَعْبُدُ اللَّهَ لاَ تُشْرِكُ بِهِ شَيْئًا، وَتُقِيمُ الصَّلاَةَ الْمَكْتُوبَةَ، وَتُؤَدِّي الزَّكَاةَ الْمَفْرُوضَةَ، وَتَصُومُ رَمَضَانَ",
+   "arti": "(Seorang Arab badui meminta ditunjukkan amalan yang memasukkannya ke surga. Beliau bersabda:) Engkau menyembah Allah tanpa menyekutukan-Nya dengan sesuatu pun, menegakkan shalat wajib, menunaikan zakat yang diwajibkan, dan berpuasa Ramadhan. (Setelah ia pergi, beliau bersabda: Siapa yang ingin melihat seorang penghuni surga, lihatlah orang ini.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1397",
+   "derajat": "Shahih"
+  },
+  "b1403": {
+   "judul": "Harta yang tidak dizakati menjadi ular botak",
+   "arab": "مَنْ آتَاهُ اللَّهُ مَالاً، فَلَمْ يُؤَدِّ زَكَاتَهُ مُثِّلَ لَهُ يَوْمَ الْقِيَامَةِ شُجَاعًا أَقْرَعَ، لَهُ زَبِيبَتَانِ، يُطَوَّقُهُ يَوْمَ الْقِيَامَةِ، ثُمَّ يَأْخُذُ بِلِهْزِمَتَيْهِ ـ يَعْنِي شِدْقَيْهِ ـ ثُمَّ يَقُولُ أَنَا مَالُكَ، أَنَا كَنْزُكَ",
+   "arti": "Siapa yang diberi harta oleh Allah lalu tidak menunaikan zakatnya, pada hari kiamat hartanya dijelmakan menjadi ular jantan botak (karena banyak bisanya) yang memiliki dua bintik hitam di atas matanya. Ular itu melilitnya pada hari kiamat, lalu menggigit kedua rahangnya sambil berkata: Akulah hartamu, akulah simpananmu. (Lalu beliau membaca QS Ali 'Imran: 180.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1403",
+   "derajat": "Shahih"
+  },
+  "b1402": {
+   "judul": "Unta dan kambing menginjak pemiliknya yang tidak menunaikan haknya",
+   "arab": "تَأْتِي الإِبِلُ عَلَى صَاحِبِهَا، عَلَى خَيْرِ مَا كَانَتْ، إِذَا هُوَ لَمْ يُعْطِ فِيهَا حَقَّهَا، تَطَؤُهُ بِأَخْفَافِهَا، وَتَأْتِي الْغَنَمُ عَلَى صَاحِبِهَا عَلَى خَيْرِ مَا كَانَتْ، إِذَا لَمْ يُعْطِ فِيهَا حَقَّهَا، تَطَؤُهُ بِأَظْلاَفِهَا، وَتَنْطَحُهُ بِقُرُونِهَا",
+   "arti": "Unta akan mendatangi pemiliknya (pada hari kiamat) dalam keadaan terbaiknya, jika ia tidak menunaikan haknya, lalu menginjaknya dengan kaki-kakinya. Kambing pun akan mendatangi pemiliknya dalam keadaan terbaiknya, jika ia tidak menunaikan haknya, lalu menginjaknya dengan kuku-kukunya dan menanduknya dengan tanduk-tanduknya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1402",
+   "derajat": "Shahih"
+  },
+  "m987a": {
+   "judul": "Lempengan api bagi pemilik emas dan perak yang tidak berzakat",
+   "arab": "مَا مِنْ صَاحِبِ ذَهَبٍ وَلاَ فِضَّةٍ لاَ يُؤَدِّي مِنْهَا حَقَّهَا إِلاَّ إِذَا كَانَ يَوْمُ الْقِيَامَةِ صُفِّحَتْ لَهُ صَفَائِحَ مِنْ نَارٍ فَأُحْمِيَ عَلَيْهَا فِي نَارِ جَهَنَّمَ فَيُكْوَى بِهَا جَنْبُهُ وَجَبِينُهُ وَظَهْرُهُ كُلَّمَا بَرَدَتْ أُعِيدَتْ لَهُ فِي يَوْمٍ كَانَ مِقْدَارُهُ خَمْسِينَ أَلْفَ سَنَةٍ حَتَّى يُقْضَى بَيْنَ الْعِبَادِ فَيُرَى سَبِيلُهُ إِمَّا إِلَى الْجَنَّةِ وَإِمَّا إِلَى النَّارِ",
+   "arti": "Tidaklah pemilik emas dan perak yang tidak menunaikan haknya (zakatnya), melainkan pada hari kiamat dibuatkan untuknya lempengan-lempengan dari api, lalu dipanaskan di neraka Jahannam, kemudian disetrikakan ke lambung, dahi, dan punggungnya. Setiap kali dingin, diulangi lagi, pada suatu hari yang lamanya lima puluh ribu tahun, sampai diputuskan perkara di antara para hamba, lalu ia melihat jalannya: ke surga atau ke neraka.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 987a",
+   "derajat": "Shahih"
+  },
+  "b1447": {
+   "judul": "Nishab: 5 ekor unta, 5 uqiyah perak, 5 wasaq",
+   "arab": "لَيْسَ فِيمَا دُونَ خَمْسِ ذَوْدٍ صَدَقَةٌ مِنَ الإِبِلِ، وَلَيْسَ فِيمَا دُونَ خَمْسِ أَوَاقٍ صَدَقَةٌ، وَلَيْسَ فِيمَا دُونَ خَمْسَةِ أَوْسُقٍ صَدَقَةٌ",
+   "arti": "Tidak ada zakat pada unta yang kurang dari lima ekor, tidak ada zakat pada (perak) yang kurang dari lima uqiyah (= 200 dirham ≈ 595 g), dan tidak ada zakat pada (hasil bumi) yang kurang dari lima wasaq.",
+   "perawi": "Abu Sa'id Al-Khudri",
+   "rujukan": "Shahih Al-Bukhari 1447; Muslim 979",
+   "derajat": "Shahih"
+  },
+  "b1483": {
+   "judul": "Sepersepuluh dan seperdua puluh pada hasil bumi",
+   "arab": "فِيمَا سَقَتِ السَّمَاءُ وَالْعُيُونُ أَوْ كَانَ عَثَرِيًّا الْعُشْرُ، وَمَا سُقِيَ بِالنَّضْحِ نِصْفُ الْعُشْرِ",
+   "arti": "Pada tanaman yang diairi oleh hujan dan mata air, atau yang menyerap air sendiri (dari tanah), zakatnya sepersepuluh (10%). Adapun yang diairi dengan alat/tenaga pengangkut air, zakatnya setengah dari sepersepuluh (5%).",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1483",
+   "derajat": "Shahih"
+  },
+  "b1463": {
+   "judul": "Tidak ada zakat pada kuda tunggangan dan budak (milik pribadi)",
+   "arab": "لَيْسَ عَلَى الْمُسْلِمِ فِي فَرَسِهِ وَغُلاَمِهِ صَدَقَةٌ",
+   "arti": "Tidak ada kewajiban zakat atas seorang muslim pada kudanya dan budaknya. (Dalil bahwa barang pakai pribadi — rumah, kendaraan, perabot — tidak dizakati.)",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1463; Muslim 982",
+   "derajat": "Shahih"
+  },
+  "b1450": {
+   "judul": "Tidak boleh menggabung atau memisah harta karena takut zakat",
+   "arab": "وَلاَ يُجْمَعُ بَيْنَ مُتَفَرِّقٍ، وَلاَ يُفَرَّقُ بَيْنَ مُجْتَمِعٍ، خَشْيَةَ الصَّدَقَةِ",
+   "arti": "(Dalam surat Abu Bakar tentang ketentuan zakat dari Rasulullah ﷺ:) Tidak boleh dikumpulkan harta yang terpisah dan tidak boleh dipisahkan harta yang terkumpul karena khawatir (terkena atau bertambahnya) zakat.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1450",
+   "derajat": "Shahih"
+  },
+  "b1499": {
+   "judul": "Pada rikaz (harta terpendam) zakatnya seperlima",
+   "arab": "الْعَجْمَاءُ جُبَارٌ، وَالْبِئْرُ جُبَارٌ، وَالْمَعْدِنُ جُبَارٌ، وَفِي الرِّكَازِ الْخُمُسُ",
+   "arti": "Luka akibat hewan ternak tidak ada gantinya, (celaka di) sumur tidak ada gantinya, (celaka di) tambang tidak ada gantinya, dan pada rikaz (harta terpendam jahiliyah) zakatnya seperlima (20%).",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1499; Muslim 1710",
+   "derajat": "Shahih"
+  },
+  "b1497": {
+   "judul": "Mendoakan orang yang menyerahkan zakat",
+   "arab": "كَانَ النَّبِيُّ صلى الله عليه وسلم إِذَا أَتَاهُ قَوْمٌ بِصَدَقَتِهِمْ قَالَ \"اللَّهُمَّ صَلِّ عَلَى آلِ فُلاَنٍ\". فَأَتَاهُ أَبِي بِصَدَقَتِهِ، فَقَالَ \"اللَّهُمَّ صَلِّ عَلَى آلِ أَبِي أَوْفَى\"",
+   "arti": "Apabila suatu kaum datang kepada Nabi ﷺ membawa zakat mereka, beliau berdoa: Ya Allah, limpahkanlah rahmat kepada keluarga si fulan. Lalu ayahku datang membawa zakatnya, maka beliau berdoa: Ya Allah, limpahkanlah rahmat kepada keluarga Abu Aufa. (Pengamalan QS At-Taubah: 103.)",
+   "perawi": "'Abdullah bin Abi Aufa",
+   "rujukan": "Shahih Al-Bukhari 1497; Muslim 1078",
+   "derajat": "Shahih"
+  },
+  "b1500": {
+   "judul": "Amil zakat diperiksa (diaudit) oleh pemimpin",
+   "arab": "اسْتَعْمَلَ رَسُولُ اللَّهِ صلى الله عليه وسلم رَجُلاً مِنَ الأَسْدِ عَلَى صَدَقَاتِ بَنِي سُلَيْمٍ يُدْعَى ابْنَ اللُّتْبِيَّةِ، فَلَمَّا جَاءَ حَاسَبَهُ",
+   "arti": "Rasulullah ﷺ mengangkat seorang laki-laki dari suku Al-Asd bernama Ibnul Lutbiyyah sebagai petugas zakat Bani Sulaim. Ketika ia datang, beliau memeriksa perhitungannya.",
+   "perawi": "Abu Humaid As-Sa'idi",
+   "rujukan": "Shahih Al-Bukhari 1500",
+   "derajat": "Shahih"
+  },
+  "b1466": {
+   "judul": "Istri memberi zakat kepada suami: dua pahala",
+   "arab": "نَعَمْ لَهَا أَجْرَانِ أَجْرُ الْقَرَابَةِ وَأَجْرُ الصَّدَقَةِ",
+   "arti": "(Zainab, istri Ibnu Mas'ud, bertanya apakah sah ia memberikan sedekahnya kepada suaminya dan anak-anak yatim dalam asuhannya. Beliau menjawab:) Ya, ia mendapat dua pahala: pahala (menyambung) kekerabatan dan pahala sedekah.",
+   "perawi": "Zainab istri 'Abdullah bin Mas'ud",
+   "rujukan": "Shahih Al-Bukhari 1466; Muslim 1000",
+   "derajat": "Shahih"
+  },
+  "b1461": {
+   "judul": "Abu Thalhah menyedekahkan harta yang paling dicintainya",
+   "arab": "بَخْ، ذَلِكَ مَالٌ رَابِحٌ، ذَلِكَ مَالٌ رَابِحٌ، وَقَدْ سَمِعْتُ مَا قُلْتَ وَإِنِّي أَرَى أَنْ تَجْعَلَهَا فِي الأَقْرَبِينَ",
+   "arti": "(Ketika turun ayat 'Kalian tidak akan meraih kebajikan sampai menginfakkan apa yang kalian cintai', Abu Thalhah menyedekahkan kebun Bairuha'. Beliau bersabda:) Bagus! Itu harta yang menguntungkan, itu harta yang menguntungkan. Aku telah mendengar ucapanmu, dan aku berpendapat agar engkau memberikannya kepada kerabat terdekat.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Shahih Al-Bukhari 1461; Muslim 998",
+   "derajat": "Shahih"
+  },
+  "b1491": {
+   "judul": "Keluarga Nabi tidak memakan sedekah",
+   "arab": "كِخٍ كِخٍ ... أَمَا شَعَرْتَ أَنَّا لاَ نَأْكُلُ الصَّدَقَةَ",
+   "arti": "(Al-Hasan bin 'Ali mengambil sebutir kurma sedekah dan memasukkannya ke mulut. Nabi ﷺ bersabda:) Kikh, kikh (buang!). Tidakkah engkau tahu bahwa kita tidak memakan sedekah?",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1491; Muslim 1069",
+   "derajat": "Shahih"
+  },
+  "m1072a": {
+   "judul": "Zakat tidak layak bagi keluarga Muhammad",
+   "arab": "إِنَّ الصَّدَقَةَ لاَ تَنْبَغِي لآلِ مُحَمَّدٍ ‏.‏ إِنَّمَا هِيَ أَوْسَاخُ النَّاسِ",
+   "arti": "Sesungguhnya zakat tidak layak bagi keluarga Muhammad; ia hanyalah kotoran (pembersih harta) manusia. (Keluarga Nabi = Bani Hasyim dan Bani Al-Muththalib.)",
+   "perawi": "'Abdul Muththalib bin Rabi'ah",
+   "rujukan": "Shahih Muslim 1072a",
+   "derajat": "Shahih"
+  },
+  "b1479": {
+   "judul": "Siapakah orang miskin yang sebenarnya",
+   "arab": "لَيْسَ الْمِسْكِينُ الَّذِي يَطُوفُ عَلَى النَّاسِ تَرُدُّهُ اللُّقْمَةُ وَاللُّقْمَتَانِ وَالتَّمْرَةُ وَالتَّمْرَتَانِ، وَلَكِنِ الْمِسْكِينُ الَّذِي لاَ يَجِدُ غِنًى يُغْنِيهِ، وَلاَ يُفْطَنُ بِهِ فَيُتَصَدَّقُ عَلَيْهِ، وَلاَ يَقُومُ فَيَسْأَلُ النَّاسَ",
+   "arti": "Orang miskin bukanlah orang yang berkeliling meminta-minta kepada manusia lalu ia pulang dengan sesuap dua suap atau sebutir dua butir kurma. Akan tetapi orang miskin adalah orang yang tidak mendapatkan kecukupan, keadaannya tidak diketahui sehingga orang bersedekah kepadanya, dan ia tidak berdiri meminta-minta kepada manusia.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1479; Muslim 1039",
+   "derajat": "Shahih"
+  },
+  "b1474": {
+   "judul": "Peminta-minta datang tanpa daging di wajahnya",
+   "arab": "مَا يَزَالُ الرَّجُلُ يَسْأَلُ النَّاسَ حَتَّى يَأْتِيَ يَوْمَ الْقِيَامَةِ لَيْسَ فِي وَجْهِهِ مُزْعَةُ لَحْمٍ",
+   "arti": "Seseorang terus-menerus meminta-minta kepada manusia sampai ia datang pada hari kiamat tanpa ada sepotong daging pun di wajahnya.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Shahih Al-Bukhari 1474; Muslim 1040",
+   "derajat": "Shahih"
+  },
+  "b1427": {
+   "judul": "Tangan di atas lebih baik dari tangan di bawah",
+   "arab": "الْيَدُ الْعُلْيَا خَيْرٌ مِنَ الْيَدِ السُّفْلَى، وَابْدَأْ بِمَنْ تَعُولُ، وَخَيْرُ الصَّدَقَةِ عَنْ ظَهْرِ غِنًى، وَمَنْ يَسْتَعْفِفْ يُعِفَّهُ اللَّهُ، وَمَنْ يَسْتَغْنِ يُغْنِهِ اللَّهُ",
+   "arti": "Tangan di atas lebih baik daripada tangan di bawah. Mulailah dari orang yang menjadi tanggunganmu. Sebaik-baik sedekah adalah yang dikeluarkan dari kelebihan (setelah kebutuhan tercukupi). Siapa yang menjaga diri (dari meminta-minta), Allah akan menjaganya; dan siapa yang merasa cukup, Allah akan mencukupkannya.",
+   "perawi": "Hakim bin Hizam",
+   "rujukan": "Shahih Al-Bukhari 1427; Muslim 1034",
+   "derajat": "Shahih"
+  },
+  "b1419": {
+   "judul": "Sedekah terbaik: saat sehat dan masih berat melepasnya",
+   "arab": "أَنْ تَصَدَّقَ وَأَنْتَ صَحِيحٌ شَحِيحٌ، تَخْشَى الْفَقْرَ وَتَأْمُلُ الْغِنَى، وَلاَ تُمْهِلُ حَتَّى إِذَا بَلَغَتِ الْحُلْقُومَ قُلْتَ لِفُلاَنٍ كَذَا، وَلِفُلاَنٍ كَذَا، وَقَدْ كَانَ لِفُلاَنٍ",
+   "arti": "(Sedekah yang paling besar pahalanya adalah) engkau bersedekah ketika sehat dan masih kikir, takut miskin dan berangan-angan kaya. Jangan menundanya hingga ketika nyawa sampai di kerongkongan engkau berkata: untuk si fulan sekian, untuk si fulan sekian — padahal (harta itu) memang sudah menjadi milik si fulan (ahli waris).",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1419; Muslim 1032",
+   "derajat": "Shahih"
+  },
+  "b1423": {
+   "judul": "Bersedekah sembunyi-sembunyi mendapat naungan Allah",
+   "arab": "سَبْعَةٌ يُظِلُّهُمُ اللَّهُ تَعَالَى فِي ظِلِّهِ يَوْمَ لاَ ظِلَّ إِلاَّ ظِلُّهُ ... وَرَجُلٌ تَصَدَّقَ بِصَدَقَةٍ فَأَخْفَاهَا حَتَّى لاَ تَعْلَمَ شِمَالُهُ مَا تُنْفِقُ يَمِينُهُ",
+   "arti": "Tujuh golongan yang Allah naungi dalam naungan-Nya pada hari tidak ada naungan selain naungan-Nya... (di antaranya) seseorang yang bersedekah lalu menyembunyikannya sampai tangan kirinya tidak mengetahui apa yang diinfakkan tangan kanannya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1423; Muslim 1031",
+   "derajat": "Shahih"
+  },
+  "b1442": {
+   "judul": "Dua malaikat mendoakan orang yang berinfak",
+   "arab": "مَا مِنْ يَوْمٍ يُصْبِحُ الْعِبَادُ فِيهِ إِلاَّ مَلَكَانِ يَنْزِلاَنِ فَيَقُولُ أَحَدُهُمَا اللَّهُمَّ أَعْطِ مُنْفِقًا خَلَفًا، وَيَقُولُ الآخَرُ اللَّهُمَّ أَعْطِ مُمْسِكًا تَلَفًا",
+   "arti": "Tidak ada satu hari pun para hamba memasuki waktu pagi melainkan dua malaikat turun. Salah satunya berdoa: Ya Allah, berilah ganti kepada orang yang berinfak. Yang lain berdoa: Ya Allah, berilah kebinasaan kepada orang yang menahan (hartanya).",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Al-Bukhari 1442; Muslim 1010",
+   "derajat": "Shahih"
+  },
+  "b1484": {
+   "judul": "Tidak ada zakat pada hasil bumi kurang dari 5 wasaq",
+   "arab": "لَيْسَ فِيمَا أَقَلُّ مِنْ خَمْسَةِ أَوْسُقٍ صَدَقَةٌ، وَلاَ فِي أَقَلَّ مِنْ خَمْسَةٍ مِنَ الإِبِلِ الذَّوْدِ صَدَقَةٌ، وَلاَ فِي أَقَلَّ مِنْ خَمْسِ أَوَاقٍ مِنَ الْوَرِقِ صَدَقَةٌ",
+   "arti": "Tidak ada zakat pada (kurma/biji-bijian) yang kurang dari lima wasaq, tidak ada zakat pada unta yang kurang dari lima ekor, dan tidak ada zakat pada perak yang kurang dari lima uqiyah.",
+   "perawi": "Abu Sa'id Al-Khudri",
+   "rujukan": "Shahih Al-Bukhari 1484",
+   "derajat": "Shahih"
+  },
+  "m1014a": {
+   "judul": "Allah menerima sedekah dari harta yang baik dan menumbuhkannya",
+   "arab": "مَا تَصَدَّقَ أَحَدٌ بِصَدَقَةٍ مِنْ طَيِّبٍ - وَلاَ يَقْبَلُ اللَّهُ إِلاَّ الطَّيِّبَ - إِلاَّ أَخَذَهَا الرَّحْمَنُ بِيَمِينِهِ وَإِنْ كَانَتْ تَمْرَةً فَتَرْبُو فِي كَفِّ الرَّحْمَنِ حَتَّى تَكُونَ أَعْظَمَ مِنَ الْجَبَلِ كَمَا يُرَبِّي أَحَدُكُمْ فَلُوَّهُ أَوْ فَصِيلَهُ",
+   "arti": "Tidaklah seseorang bersedekah dari harta yang baik (halal) — dan Allah tidak menerima kecuali yang baik — melainkan Ar-Rahman menerimanya dengan tangan kanan-Nya, walaupun hanya sebutir kurma. Lalu sedekah itu tumbuh di telapak tangan Ar-Rahman hingga menjadi lebih besar dari gunung, sebagaimana salah seorang dari kalian memelihara anak kuda atau anak untanya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 1014a; Al-Bukhari 1410",
+   "derajat": "Shahih"
+  },
+  "m2588": {
+   "judul": "Sedekah tidak mengurangi harta",
+   "arab": "مَا نَقَصَتْ صَدَقَةٌ مِنْ مَالٍ وَمَا زَادَ اللَّهُ عَبْدًا بِعَفْوٍ إِلاَّ عِزًّا وَمَا تَوَاضَعَ أَحَدٌ لِلَّهِ إِلاَّ رَفَعَهُ اللَّهُ",
+   "arti": "Sedekah tidak akan mengurangi harta. Tidaklah Allah menambah seorang hamba yang suka memaafkan melainkan kemuliaan. Dan tidaklah seseorang merendahkan diri karena Allah melainkan Allah akan mengangkat (derajat)nya.",
+   "perawi": "Abu Hurairah",
+   "rujukan": "Shahih Muslim 2588",
+   "derajat": "Shahih"
+  },
+  "m1016a": {
+   "judul": "Lindungi diri dari neraka walau dengan separuh kurma",
+   "arab": "مَنِ اسْتَطَاعَ مِنْكُمْ أَنْ يَسْتَتِرَ مِنَ النَّارِ وَلَوْ بِشِقِّ تَمْرَةٍ فَلْيَفْعَلْ",
+   "arti": "Siapa di antara kalian yang mampu melindungi diri dari neraka walaupun dengan (bersedekah) separuh butir kurma, hendaklah ia lakukan.",
+   "perawi": "'Adi bin Hatim",
+   "rujukan": "Shahih Muslim 1016a; Al-Bukhari 1417",
+   "derajat": "Shahih"
+  },
+  "m1044": {
+   "judul": "Tiga orang yang boleh meminta-minta (dasar asnaf gharim)",
+   "arab": "يَا قَبِيصَةُ إِنَّ الْمَسْأَلَةَ لاَ تَحِلُّ إِلاَّ لأَحَدِ ثَلاَثَةٍ رَجُلٍ تَحَمَّلَ حَمَالَةً فَحَلَّتْ لَهُ الْمَسْأَلَةُ حَتَّى يُصِيبَهَا ثُمَّ يُمْسِكُ وَرَجُلٍ أَصَابَتْهُ جَائِحَةٌ اجْتَاحَتْ مَالَهُ فَحَلَّتْ لَهُ الْمَسْأَلَةُ حَتَّى يُصِيبَ قِوَامًا مِنْ عَيْشٍ وَرَجُلٍ أَصَابَتْهُ فَاقَةٌ حَتَّى يَقُومَ ثَلاَثَةٌ مِنْ ذَوِي الْحِجَا مِنْ قَوْمِهِ لَقَدْ أَصَابَتْ فُلاَنًا فَاقَةٌ فَحَلَّتْ لَهُ الْمَسْأَلَةُ حَتَّى يُصِيبَ قِوَامًا مِنْ عَيْشٍ فَمَا سِوَاهُنَّ مِنَ الْمَسْأَلَةِ يَا قَبِيصَةُ سُحْتًا يَأْكُلُهَا صَاحِبُهَا سُحْتًا",
+   "arti": "(Qabishah menanggung utang lalu meminta kepada Nabi ﷺ. Beliau bersabda: Tunggulah sampai zakat datang, nanti kami perintahkan untuk diberikan kepadamu. Lalu bersabda:) Wahai Qabishah, meminta-minta tidak halal kecuali bagi salah satu dari tiga orang: (1) orang yang menanggung utang (untuk mendamaikan orang lain), halal baginya meminta sampai ia melunasinya lalu berhenti; (2) orang yang tertimpa musibah yang menghabiskan hartanya, halal baginya meminta sampai ia mendapat penopang hidup; (3) orang yang ditimpa kemiskinan hingga tiga orang berakal dari kaumnya bersaksi: si fulan benar-benar miskin — halal baginya meminta sampai ia mendapat penopang hidup. Selain itu, wahai Qabishah, meminta-minta adalah harta haram yang dimakan pelakunya.",
+   "perawi": "Qabishah bin Mukhariq",
+   "rujukan": "Shahih Muslim 1044",
+   "derajat": "Shahih"
+  },
+  "b1454": {
+   "judul": "Surat Abu Bakar: ketentuan zakat unta dan kambing",
+   "arab": "فِي أَرْبَعٍ وَعِشْرِينَ مِنَ الإِبِلِ فَمَا دُونَهَا مِنَ الْغَنَمِ مِنْ كُلِّ خَمْسٍ شَاةٌ، إِذَا بَلَغَتْ خَمْسًا وَعِشْرِينَ إِلَى خَمْسٍ وَثَلاَثِينَ فَفِيهَا بِنْتُ مَخَاضٍ أُنْثَى، فَإِذَا بَلَغَتْ سِتًّا وَثَلاَثِينَ إِلَى خَمْسٍ وَأَرْبَعِينَ فَفِيهَا بِنْتُ لَبُونٍ أُنْثَى، فَإِذَا بَلَغَتْ سِتًّا وَأَرْبَعِينَ إِلَى سِتِّينَ فَفِيهَا حِقَّةٌ طَرُوقَةُ الْجَمَلِ، فَإِذَا بَلَغَتْ وَاحِدَةً وَسِتِّينَ إِلَى خَمْسٍ وَسَبْعِينَ فَفِيهَا جَذَعَةٌ، فَإِذَا بَلَغَتْ سِتًّا وَسَبْعِينَ إِلَى تِسْعِينَ فَفِيهَا بِنْتَا لَبُونٍ، فَإِذَا بَلَغَتْ إِحْدَى وَتِسْعِينَ إِلَى عِشْرِينَ وَمِائَةٍ فَفِيهَا حِقَّتَانِ طَرُوقَتَا الْجَمَلِ",
+   "arti": "(Ini adalah ketentuan zakat yang diwajibkan Rasulullah ﷺ atas kaum muslimin...) Pada 24 ekor unta atau kurang: setiap 5 ekor zakatnya 1 kambing. Jika mencapai 25–35: 1 bintu makhadh (unta betina umur 1 tahun). 36–45: 1 bintu labun (betina umur 2 tahun). 46–60: 1 hiqqah (betina umur 3 tahun). 61–75: 1 jadza'ah (umur 4 tahun). 76–90: 2 bintu labun. 91–120: 2 hiqqah. (Dalam riwayat yang sama: lebih dari 120, setiap 40 ekor 1 bintu labun dan setiap 50 ekor 1 hiqqah; kambing yang digembalakan 40–120 ekor: 1 kambing, 121–200: 2, 201–300: 3, selebihnya setiap 100 ekor 1 kambing.)",
+   "perawi": "Anas bin Malik (surat Abu Bakar Ash-Shiddiq)",
+   "rujukan": "Shahih Al-Bukhari 1454",
+   "derajat": "Shahih"
+  },
+  "d1573": {
+   "judul": "Nishab perak 200 dirham, emas 20 dinar, dan syarat haul",
+   "arab": "فَإِذَا كَانَتْ لَكَ مِائَتَا دِرْهَمٍ وَحَالَ عَلَيْهَا الْحَوْلُ فَفِيهَا خَمْسَةُ دَرَاهِمَ وَلَيْسَ عَلَيْكَ شَىْءٌ - يَعْنِي فِي الذَّهَبِ - حَتَّى يَكُونَ لَكَ عِشْرُونَ دِينَارًا فَإِذَا كَانَ لَكَ عِشْرُونَ دِينَارًا وَحَالَ عَلَيْهَا الْحَوْلُ فَفِيهَا نِصْفُ دِينَارٍ فَمَا زَادَ فَبِحِسَابِ ذَلِكَ ... لَيْسَ فِي مَالٍ زَكَاةٌ حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ",
+   "arti": "Jika engkau memiliki 200 dirham (perak) dan telah berlalu satu tahun (haul), zakatnya 5 dirham. Tidak ada kewajiban apa pun atasmu pada emas sampai engkau memiliki 20 dinar; jika engkau memiliki 20 dinar dan telah berlalu satu tahun, zakatnya setengah dinar, dan yang lebih dari itu dihitung sesuai kadarnya (2,5%)... Tidak ada zakat pada harta sampai berlalu satu haul atasnya.",
+   "perawi": "'Ali bin Abi Thalib",
+   "rujukan": "Sunan Abi Dawud 1573",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "d1572": {
+   "judul": "Zakat uang: seperempat dari sepersepuluh (2,5%)",
+   "arab": "هَاتُوا رُبْعَ الْعُشُورِ مِنْ كُلِّ أَرْبَعِينَ دِرْهَمًا دِرْهَمٌ وَلَيْسَ عَلَيْكُمْ شَىْءٌ حَتَّى تَتِمَّ مِائَتَىْ دِرْهَمٍ فَإِذَا كَانَتْ مِائَتَىْ دِرْهَمٍ فَفِيهَا خَمْسَةُ دَرَاهِمَ فَمَا زَادَ فَعَلَى حِسَابِ ذَلِكَ وَفِي الْغَنَمِ فِي كُلِّ أَرْبَعِينَ شَاةً شَاةٌ ... وَفِي الْبَقَرِ فِي كُلِّ ثَلاَثِينَ تَبِيعٌ وَفِي الأَرْبَعِينَ مُسِنَّةٌ وَلَيْسَ عَلَى الْعَوَامِلِ شَىْءٌ",
+   "arti": "Keluarkanlah seperempat dari sepersepuluh: setiap 40 dirham, 1 dirham. Tidak ada kewajiban atas kalian sampai genap 200 dirham; jika mencapai 200 dirham zakatnya 5 dirham, dan selebihnya sesuai hitungannya. Pada kambing: setiap 40 ekor, 1 kambing... Pada sapi: setiap 30 ekor 1 tabi' (umur 1 tahun) dan setiap 40 ekor 1 musinnah (umur 2 tahun). Tidak ada zakat pada hewan pekerja.",
+   "perawi": "'Ali bin Abi Thalib",
+   "rujukan": "Sunan Abi Dawud 1572",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "d1574": {
+   "judul": "Kuda dan budak dibebaskan dari zakat; perak 190 dirham belum wajib",
+   "arab": "قَدْ عَفَوْتُ عَنِ الْخَيْلِ وَالرَّقِيقِ فَهَاتُوا صَدَقَةَ الرِّقَةِ مِنْ كُلِّ أَرْبَعِينَ دِرْهَمًا دِرْهَمٌ وَلَيْسَ فِي تِسْعِينَ وَمِائَةٍ شَىْءٌ فَإِذَا بَلَغَتْ مِائَتَيْنِ فَفِيهَا خَمْسَةُ دَرَاهِمَ",
+   "arti": "Aku telah membebaskan (zakat) kuda dan budak. Maka keluarkanlah zakat perak: setiap 40 dirham, 1 dirham. Pada 190 dirham tidak ada zakat; jika mencapai 200, zakatnya 5 dirham.",
+   "perawi": "'Ali bin Abi Thalib",
+   "rujukan": "Sunan Abi Dawud 1574",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "t623": {
+   "judul": "Zakat sapi: tabi' setiap 30, musinnah setiap 40",
+   "arab": "بَعَثَنِي النَّبِيُّ صلى الله عليه وسلم إِلَى الْيَمَنِ فَأَمَرَنِي أَنْ آخُذَ مِنْ كُلِّ ثَلاَثِينَ بَقَرَةً تَبِيعًا أَوْ تَبِيعَةً وَمِنْ كُلِّ أَرْبَعِينَ مُسِنَّةً",
+   "arti": "Nabi ﷺ mengutusku ke Yaman dan memerintahkanku mengambil dari setiap 30 ekor sapi seekor tabi' atau tabi'ah (jantan/betina umur 1 tahun), dan dari setiap 40 ekor seekor musinnah (umur 2 tahun).",
+   "perawi": "Mu'adz bin Jabal",
+   "rujukan": "Jami' At-Tirmidzi 623",
+   "derajat": "Diperselisihkan: At-Tirmidzi menilainya hasan; Al-Albani shahih; Darussalam (sunnah.com) da'if karena sanadnya mursal. Isinya dikuatkan oleh Abu Dawud 1572 (shahih)."
+  },
+  "d1575": {
+   "judul": "Penolak zakat: diambil paksa beserta separuh hartanya",
+   "arab": "فِي كُلِّ سَائِمَةِ إِبِلٍ فِي أَرْبَعِينَ بِنْتُ لَبُونٍ وَلاَ يُفَرَّقُ إِبِلٌ عَنْ حِسَابِهَا مَنْ أَعْطَاهَا مُؤْتَجِرًا فَلَهُ أَجْرُهَا وَمَنْ مَنَعَهَا فَإِنَّا آخِذُوهَا وَشَطْرَ مَالِهِ عَزْمَةً مِنْ عَزَمَاتِ رَبِّنَا عَزَّ وَجَلَّ لَيْسَ لآلِ مُحَمَّدٍ مِنْهَا شَىْءٌ",
+   "arti": "Pada setiap unta yang digembalakan, setiap 40 ekor zakatnya 1 bintu labun; unta tidak boleh dipisahkan dari hitungannya. Siapa yang menunaikannya karena mengharap pahala, ia mendapat pahalanya. Siapa yang menolaknya, kami akan mengambilnya beserta separuh hartanya, sebagai salah satu ketetapan tegas dari Rabb kami 'Azza wa Jalla. Keluarga Muhammad tidak berhak sedikit pun darinya.",
+   "perawi": "Bahz bin Hakim dari ayahnya dari kakeknya",
+   "rujukan": "Sunan Abi Dawud 1575",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "i4019": {
+   "judul": "Menahan zakat, hujan pun ditahan",
+   "arab": "وَلَمْ يَمْنَعُوا زَكَاةَ أَمْوَالِهِمْ إِلاَّ مُنِعُوا الْقَطْرَ مِنَ السَّمَاءِ وَلَوْلاَ الْبَهَائِمُ لَمْ يُمْطَرُوا",
+   "arti": "(Wahai kaum Muhajirin, ada lima perkara yang aku berlindung kepada Allah agar kalian tidak mendapatinya...) Tidaklah mereka menahan zakat harta mereka melainkan akan ditahan dari mereka hujan dari langit. Seandainya bukan karena hewan-hewan ternak, niscaya mereka tidak diberi hujan.",
+   "perawi": "'Abdullah bin 'Umar",
+   "rujukan": "Sunan Ibnu Majah 4019",
+   "derajat": "Shahih (Darussalam); Hasan (Al-Albani)"
+  },
+  "t614": {
+   "judul": "Sedekah memadamkan kesalahan seperti air memadamkan api",
+   "arab": "الصَّلاَةُ بُرْهَانٌ وَالصَّوْمُ جُنَّةٌ حَصِينَةٌ وَالصَّدَقَةُ تُطْفِئُ الْخَطِيئَةَ كَمَا يُطْفِئُ الْمَاءُ النَّارَ",
+   "arti": "Shalat adalah bukti (keimanan), puasa adalah perisai yang kokoh, dan sedekah memadamkan kesalahan sebagaimana air memadamkan api.",
+   "perawi": "Ka'b bin 'Ujrah",
+   "rujukan": "Jami' At-Tirmidzi 614",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "t664": {
+   "judul": "Sedekah memadamkan murka Rabb (hadits lemah)",
+   "arab": "إِنَّ الصَّدَقَةَ لَتُطْفِئُ غَضَبَ الرَّبِّ وَتَدْفَعُ مِيتَةَ السُّوءِ",
+   "arti": "Sesungguhnya sedekah memadamkan murka Rabb dan menolak kematian yang buruk.",
+   "perawi": "Anas bin Malik",
+   "rujukan": "Jami' At-Tirmidzi 664",
+   "derajat": "Da'if (Darussalam, sunnah.com); At-Tirmidzi: hasan gharib. Sering dikutip, tetapi sanadnya lemah — cukup berdalil dengan hadits-hadits shahih tentang keutamaan sedekah."
+  },
+  "t1984": {
+   "judul": "Kamar-kamar surga bagi yang memberi makan",
+   "arab": "إِنَّ فِي الْجَنَّةِ غُرَفًا تُرَى ظُهُورُهَا مِنْ بُطُونِهَا وَبُطُونُهَا مِنْ ظُهُورِهَا ... لِمَنْ أَطَابَ الْكَلاَمَ وَأَطْعَمَ الطَّعَامَ وَأَدَامَ الصِّيَامَ وَصَلَّى لِلَّهِ بِاللَّيْلِ وَالنَّاسُ نِيَامٌ",
+   "arti": "Sesungguhnya di surga ada kamar-kamar yang bagian luarnya terlihat dari dalam dan bagian dalamnya terlihat dari luar... (Untuk siapa, wahai Rasulullah?) Untuk orang yang baik tutur katanya, memberi makan, rutin berpuasa, dan shalat malam karena Allah ketika manusia tidur.",
+   "perawi": "'Ali bin Abi Thalib",
+   "rujukan": "Jami' At-Tirmidzi 1984",
+   "derajat": "Hasan (Darussalam)"
+  },
+  "n2582": {
+   "judul": "Sedekah kepada kerabat: dua pahala",
+   "arab": "إِنَّ الصَّدَقَةَ عَلَى الْمِسْكِينِ صَدَقَةٌ وَعَلَى ذِي الرَّحِمِ اثْنَتَانِ صَدَقَةٌ وَصِلَةٌ",
+   "arti": "Sedekah kepada orang miskin adalah (satu pahala) sedekah, sedangkan kepada kerabat ada dua: sedekah dan menyambung silaturahim.",
+   "perawi": "Salman bin 'Amir",
+   "rujukan": "Sunan An-Nasa'i 2582; At-Tirmidzi 658",
+   "derajat": "Shahih (Darussalam)"
+  },
+  "d1563": {
+   "judul": "Gelang emas yang tidak dizakati (dalil wajib zakat perhiasan)",
+   "arab": "أَتُعْطِينَ زَكَاةَ هَذَا ... أَيَسُرُّكِ أَنْ يُسَوِّرَكِ اللَّهُ بِهِمَا يَوْمَ الْقِيَامَةِ سِوَارَيْنِ مِنْ نَارٍ",
+   "arti": "(Seorang wanita datang bersama putrinya yang memakai dua gelang emas tebal. Beliau bertanya:) Apakah engkau menunaikan zakat ini? (Ia menjawab: Tidak.) Beliau bersabda: Apakah engkau senang Allah memakaikan kepadamu dua gelang dari api pada hari kiamat karena keduanya? (Lalu ia melepaskan keduanya dan menyerahkannya kepada Nabi ﷺ.)",
+   "perawi": "'Amr bin Syu'aib dari ayahnya dari kakeknya",
+   "rujukan": "Sunan Abi Dawud 1563",
+   "derajat": "Hasan (Al-Albani)"
+  },
+  "d1564": {
+   "judul": "Harta yang dizakati bukan kanz (simpanan tercela)",
+   "arab": "مَا بَلَغَ أَنْ تُؤَدَّى زَكَاتُهُ فَزُكِّيَ فَلَيْسَ بِكَنْزٍ",
+   "arti": "(Ummu Salamah memakai perhiasan emas dan bertanya: Apakah ini termasuk kanz?) Beliau bersabda: Apa yang telah mencapai (nishab) wajib zakat lalu dizakati, maka itu bukan kanz.",
+   "perawi": "Ummu Salamah",
+   "rujukan": "Sunan Abi Dawud 1564",
+   "derajat": "Hasan pada bagian marfu'-nya saja (Al-Albani)"
+  },
+  "d1562": {
+   "judul": "Zakat barang dagangan (hadits Samurah — lemah)",
+   "arab": "كَانَ يَأْمُرُنَا أَنْ نُخْرِجَ الصَّدَقَةَ مِنَ الَّذِي نُعِدُّ لِلْبَيْعِ",
+   "arti": "Rasulullah ﷺ dahulu memerintahkan kami mengeluarkan zakat dari barang yang kami siapkan untuk dijual.",
+   "perawi": "Samurah bin Jundub",
+   "rujukan": "Sunan Abi Dawud 1562",
+   "derajat": "Da'if (Al-Albani). Jumhur tetap mewajibkan zakat perdagangan berdasarkan keumuman ayat (QS Al-Baqarah 267, At-Taubah 103) dan atsar shahih dari Umar dan Ibnu Umar."
+  },
+  "t631": {
+   "judul": "Tidak ada zakat pada harta yang baru diperoleh sampai haul (marfu' — lemah)",
+   "arab": "مَنِ اسْتَفَادَ مَالاً فَلاَ زَكَاةَ عَلَيْهِ حَتَّى يَحُولَ عَلَيْهِ الْحَوْلُ عِنْدَ رَبِّهِ",
+   "arti": "Siapa yang memperoleh harta, tidak ada zakat atasnya sampai berlalu satu haul di tangan pemiliknya.",
+   "perawi": "Ibnu 'Umar",
+   "rujukan": "Jami' At-Tirmidzi 631",
+   "derajat": "Da'if secara marfu' (Darussalam); At-Tirmidzi 632: shahih sebagai perkataan Ibnu 'Umar (mauquf). Syarat haul tetap kuat dengan Abu Dawud 1573."
+  },
+  "d1633": {
+   "judul": "Zakat bukan untuk orang kaya dan yang kuat bekerja",
+   "arab": "إِنْ شِئْتُمَا أَعْطَيْتُكُمَا وَلاَ حَظَّ فِيهَا لِغَنِيٍّ وَلاَ لِقَوِيٍّ مُكْتَسِبٍ",
+   "arti": "(Dua orang meminta bagian zakat saat haji wada'. Beliau melihat keduanya kuat, lalu bersabda:) Jika kalian mau, aku beri. Akan tetapi tidak ada bagian di dalamnya bagi orang kaya dan orang kuat yang mampu bekerja.",
+   "perawi": "'Ubaidullah bin 'Adi bin Al-Khiyar",
+   "rujukan": "Sunan Abi Dawud 1633",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "d1639": {
+   "judul": "Meminta-minta mencakar wajah sendiri",
+   "arab": "الْمَسَائِلُ كُدُوحٌ يَكْدَحُ بِهَا الرَّجُلُ وَجْهَهُ فَمَنْ شَاءَ أَبْقَى عَلَى وَجْهِهِ وَمَنْ شَاءَ تَرَكَ إِلاَّ أَنْ يَسْأَلَ الرَّجُلُ ذَا سُلْطَانٍ أَوْ فِي أَمْرٍ لاَ يَجِدُ مِنْهُ بُدًّا",
+   "arti": "Meminta-minta adalah cakaran yang dengannya seseorang mencakar wajahnya sendiri. Siapa yang mau, ia menjaga (kehormatan) wajahnya; siapa yang mau, ia meninggalkannya. Kecuali meminta kepada penguasa (hak dari baitul mal) atau dalam perkara yang tidak bisa dihindari.",
+   "perawi": "Samurah bin Jundub",
+   "rujukan": "Sunan Abi Dawud 1639",
+   "derajat": "Shahih (Al-Albani)"
+  },
+  "q2_43": {
+   "judul": "Perintah menegakkan shalat dan menunaikan zakat",
+   "arab": "وَاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ وَارْكَعُوْا مَعَ الرّٰكِعِيْنَ",
+   "arti": "Tegakkanlah salat, tunaikanlah zakat, dan rukuklah beserta orang-orang yang rukuk.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 43",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_110": {
+   "judul": "Kebaikan yang dikerjakan akan didapati di sisi Allah",
+   "arab": " وَاَقِيْمُوا الصَّلٰوةَ وَاٰتُوا الزَّكٰوةَ ۗ وَمَا تُقَدِّمُوْا لِاَنْفُسِكُمْ مِّنْ خَيْرٍ تَجِدُوْهُ عِنْدَ اللّٰهِ ۗ اِنَّ اللّٰهَ بِمَا تَعْمَلُوْنَ بَصِيْرٌ",
+   "arti": "Dirikanlah salat dan tunaikanlah zakat. Segala kebaikan yang kamu kerjakan untuk dirimu akan kamu dapatkan (pahalanya) di sisi Allah. Sesungguhnya Allah Maha Melihat apa yang kamu kerjakan.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 110",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_177": {
+   "judul": "Kebajikan: iman, memberi harta yang dicintai, dan menunaikan zakat",
+   "arab": "۞ لَيْسَ الْبِرَّاَنْ تُوَلُّوْا وُجُوْهَكُمْ قِبَلَ الْمَشْرِقِ وَالْمَغْرِبِ وَلٰكِنَّ الْبِرَّ مَنْ اٰمَنَ بِاللّٰهِ وَالْيَوْمِ الْاٰخِرِ وَالْمَلٰۤىِٕكَةِ وَالْكِتٰبِ وَالنَّبِيّٖنَ ۚ وَاٰتَى الْمَالَ عَلٰى حُبِّهٖ ذَوِى الْقُرْبٰى وَالْيَتٰمٰى وَالْمَسٰكِيْنَ وَابْنَ السَّبِيْلِۙ وَالسَّاۤىِٕلِيْنَ وَفىِ الرِّقَابِۚ وَاَقَامَ الصَّلٰوةَ وَاٰتَى الزَّكٰوةَ ۚ وَالْمُوْفُوْنَ بِعَهْدِهِمْ اِذَا عَاهَدُوْا ۚ وَالصّٰبِرِيْنَ فِى الْبَأْسَاۤءِ وَالضَّرَّاۤءِ وَحِيْنَ الْبَأْسِۗ اُولٰۤىِٕكَ الَّذِيْنَ صَدَقُوْا ۗوَاُولٰۤىِٕكَ هُمُ الْمُتَّقُوْنَ ",
+   "arti": "Kebajikan itu bukanlah menghadapkan wajahmu ke arah timur dan barat, melainkan kebajikan itu ialah (kebajikan) orang yang beriman kepada Allah, hari Akhir, malaikat-malaikat, kitab suci, dan nabi-nabi; memberikan harta yang dicintainya kepada kerabat, anak yatim, orang miskin, musafir, peminta-minta, dan (memerdekakan) hamba sahaya; melaksanakan salat; menunaikan zakat; menepati janji apabila berjanji; sabar dalam kemelaratan, penderitaan, dan pada masa peperangan. Mereka itulah orang-orang yang benar dan mereka itulah orang-orang yang bertakwa.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 177",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_261": {
+   "judul": "Infak di jalan Allah dilipatgandakan 700 kali",
+   "arab": "مَثَلُ الَّذِيْنَ يُنْفِقُوْنَ اَمْوَالَهُمْ فِيْ سَبِيْلِ اللّٰهِ كَمَثَلِ حَبَّةٍ اَنْۢبَتَتْ سَبْعَ سَنَابِلَ فِيْ كُلِّ سُنْۢبُلَةٍ مِّائَةُ حَبَّةٍ ۗ وَاللّٰهُ يُضٰعِفُ لِمَنْ يَّشَاۤءُ ۗوَاللّٰهُ وَاسِعٌ عَلِيْمٌ (261) اَلَّذِيْنَ يُنْفِقُوْنَ اَمْوَالَهُمْ فِيْ سَبِيْلِ اللّٰهِ ثُمَّ لَا يُتْبِعُوْنَ مَآ اَنْفَقُوْا مَنًّا وَّلَآ اَذًىۙ  لَّهُمْ اَجْرُهُمْ عِنْدَ رَبِّهِمْۚ وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ (262)",
+   "arti": "(261) Perumpamaan orang-orang yang menginfakkan hartanya di jalan Allah adalah seperti (orang-orang yang menabur) sebutir biji (benih) yang menumbuhkan tujuh tangkai, pada setiap tangkai ada seratus biji. Allah melipatgandakan (pahala) bagi siapa yang Dia kehendaki. Allah Maha Luas lagi Maha Mengetahui. (262) Orang-orang yang menginfakkan harta mereka di jalan Allah, kemudian tidak mengiringi apa yang mereka infakkan itu dengan menyebut-nyebutnya dan menyakiti (perasaan penerima), bagi mereka pahala di sisi Tuhan mereka. Tidak ada rasa takut pada mereka dan mereka tidak bersedih.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 261–262",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_267": {
+   "judul": "Infakkan yang baik dari hasil usaha dan hasil bumi",
+   "arab": "يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اَنْفِقُوْا مِنْ طَيِّبٰتِ مَا كَسَبْتُمْ وَمِمَّآ اَخْرَجْنَا لَكُمْ مِّنَ الْاَرْضِ ۗ وَلَا تَيَمَّمُوا الْخَبِيْثَ مِنْهُ تُنْفِقُوْنَ وَلَسْتُمْ بِاٰخِذِيْهِ اِلَّآ اَنْ تُغْمِضُوْا فِيْهِ ۗ وَاعْلَمُوْٓا اَنَّ اللّٰهَ غَنِيٌّ حَمِيْدٌ",
+   "arti": "Wahai orang-orang yang beriman, infakkanlah sebagian dari hasil usahamu yang baik-baik dan sebagian dari apa yang Kami keluarkan dari bumi untukmu. Janganlah kamu memilih yang buruk untuk kamu infakkan, padahal kamu tidak mau mengambilnya, kecuali dengan memicingkan mata (enggan) terhadapnya. Ketahuilah bahwa Allah Maha Kaya lagi Maha Terpuji.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 267",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_271": {
+   "judul": "Sedekah terang-terangan dan sembunyi-sembunyi",
+   "arab": "اِنْ تُبْدُوا الصَّدَقٰتِ فَنِعِمَّا هِيَۚ وَاِنْ تُخْفُوْهَا وَتُؤْتُوْهَا الْفُقَرَاۤءَ فَهُوَ خَيْرٌ لَّكُمْ ۗ وَيُكَفِّرُ عَنْكُمْ مِّنْ سَيِّاٰتِكُمْ ۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ",
+   "arti": "Jika kamu menampakkan sedekahmu, itu baik. (Akan tetapi,) jika kamu menyembunyikannya dan memberikannya kepada orang-orang fakir, itu lebih baik bagimu. Allah akan menghapus sebagian kesalahanmu. Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 271",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_273": {
+   "judul": "Orang fakir yang menjaga diri dari meminta-minta",
+   "arab": "لِلْفُقَرَاۤءِ الَّذِيْنَ اُحْصِرُوْا فِيْ سَبِيْلِ اللّٰهِ لَا يَسْتَطِيْعُوْنَ ضَرْبًا فِى الْاَرْضِۖ يَحْسَبُهُمُ الْجَاهِلُ اَغْنِيَاۤءَ مِنَ التَّعَفُّفِۚ  تَعْرِفُهُمْ بِسِيْمٰهُمْۚ  لَا يَسْـَٔلُوْنَ النَّاسَ اِلْحَافًا ۗوَمَا تُنْفِقُوْا مِنْ خَيْرٍ فَاِنَّ اللّٰهَ بِهٖ عَلِيْمٌ ࣖ",
+   "arti": "(Apa pun yang kamu infakkan) diperuntukkan bagi orang-orang fakir yang terhalang (usahanya karena jihad) di jalan Allah dan mereka tidak dapat berusaha di bumi. Orang yang tidak mengetahuinya mengira bahwa mereka adalah orang-orang kaya karena mereka memelihara diri dari mengemis. Engkau (Nabi Muhammad) mengenal mereka dari ciri-cirinya (karena) mereka tidak meminta secara paksa kepada orang lain. Kebaikan apa pun yang kamu infakkan, sesungguhnya Allah Maha Tahu tentang itu.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 273",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_274": {
+   "judul": "Berinfak malam dan siang, tidak ada rasa takut bagi mereka",
+   "arab": "اَلَّذِيْنَ يُنْفِقُوْنَ اَمْوَالَهُمْ بِالَّيْلِ وَالنَّهَارِ سِرًّا وَّعَلَانِيَةً فَلَهُمْ اَجْرُهُمْ عِنْدَ رَبِّهِمْۚ  وَلَا خَوْفٌ عَلَيْهِمْ وَلَا هُمْ يَحْزَنُوْنَ",
+   "arti": "Orang-orang yang menginfakkan hartanya pada malam dan siang hari, baik secara rahasia maupun terang-terangan, mereka mendapat pahala di sisi Tuhannya. Tidak ada rasa takut pada mereka dan tidak (pula) mereka bersedih.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 274",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q2_276": {
+   "judul": "Allah memusnahkan riba dan menyuburkan sedekah",
+   "arab": "يَمْحَقُ اللّٰهُ الرِّبٰوا وَيُرْبِى الصَّدَقٰتِ ۗ وَاللّٰهُ لَا يُحِبُّ كُلَّ كَفَّارٍ اَثِيْمٍ",
+   "arti": "Allah menghilangkan (keberkahan dari) riba dan menyuburkan sedekah. Allah tidak menyukai setiap orang yang sangat kufur lagi bergelimang dosa.",
+   "perawi": "",
+   "rujukan": "QS Al-Baqarah [2]: 276",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_92": {
+   "judul": "Tidak meraih kebajikan sampai menginfakkan yang dicintai",
+   "arab": "لَنْ تَنَالُوا الْبِرَّ حَتّٰى تُنْفِقُوْا مِمَّا تُحِبُّوْنَ ۗوَمَا تُنْفِقُوْا مِنْ شَيْءٍ فَاِنَّ اللّٰهَ بِهٖ عَلِيْمٌ ",
+   "arti": "Kamu sekali-kali tidak akan memperoleh kebajikan (yang sempurna) sebelum kamu menginfakkan sebagian harta yang kamu cintai. Apa pun yang kamu infakkan, sesungguhnya Allah Maha Mengetahui tentangnya.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 92",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q3_180": {
+   "judul": "Harta yang dibakhilkan dikalungkan pada hari kiamat",
+   "arab": "وَلَا يَحْسَبَنَّ الَّذِيْنَ يَبْخَلُوْنَ بِمَآ اٰتٰىهُمُ اللّٰهُ مِنْ فَضْلِهٖ هُوَ خَيْرًا لَّهُمْ ۗ بَلْ هُوَ شَرٌّ لَّهُمْ ۗ سَيُطَوَّقُوْنَ مَا بَخِلُوْا بِهٖ يَوْمَ الْقِيٰمَةِ ۗ وَلِلّٰهِ مِيْرَاثُ السَّمٰوٰتِ وَالْاَرْضِۗ وَاللّٰهُ بِمَا تَعْمَلُوْنَ خَبِيْرٌ ࣖ ",
+   "arti": "Jangan sekali-kali orang-orang yang kikir dengan karunia yang Allah anugerahkan kepadanya mengira bahwa (kekikiran) itu baik bagi mereka. Sebaliknya, (kekikiran) itu buruk bagi mereka. Pada hari Kiamat, mereka akan dikalungi dengan sesuatu yang dengannya mereka berbuat kikir. Milik Allahlah warisan (yang ada di) langit dan di bumi. Allah Maha Teliti terhadap apa yang kamu kerjakan.",
+   "perawi": "",
+   "rujukan": "QS Ali 'Imran [3]: 180",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q9_34": {
+   "judul": "Ancaman bagi penimbun emas dan perak",
+   "arab": "۞ يٰٓاَيُّهَا الَّذِيْنَ اٰمَنُوْٓا اِنَّ كَثِيْرًا مِّنَ الْاَحْبَارِ وَالرُّهْبَانِ لَيَأْكُلُوْنَ اَمْوَالَ النَّاسِ بِالْبَاطِلِ وَيَصُدُّوْنَ عَنْ سَبِيْلِ اللّٰهِ ۗوَالَّذِيْنَ يَكْنِزُوْنَ الذَّهَبَ وَالْفِضَّةَ وَلَا يُنْفِقُوْنَهَا فِيْ سَبِيْلِ اللّٰهِ ۙفَبَشِّرْهُمْ بِعَذَابٍ اَلِيْمٍۙ (34) يَّوْمَ يُحْمٰى عَلَيْهَا فِيْ نَارِ جَهَنَّمَ فَتُكْوٰى بِهَا جِبَاهُهُمْ وَجُنُوْبُهُمْ وَظُهُوْرُهُمْۗ هٰذَا مَا كَنَزْتُمْ لِاَنْفُسِكُمْ فَذُوْقُوْا مَا كُنْتُمْ تَكْنِزُوْنَ  (35)",
+   "arti": "(34) Wahai orang-orang yang beriman, sesungguhnya banyak dari para rabi dan rahib benar-benar memakan harta manusia dengan batil serta memalingkan (manusia) dari jalan Allah. Orang-orang yang menyimpan emas dan perak, tetapi tidak menginfakkannya di jalan Allah, berikanlah kabar ‘gembira’ kepada mereka (bahwa mereka akan mendapat) azab yang pedih (35) pada hari ketika (emas dan perak) itu dipanaskan dalam neraka Jahanam lalu disetrikakan (pada) dahi, lambung, dan punggung mereka (seraya dikatakan), “Inilah apa (harta) yang dahulu kamu simpan untuk dirimu sendiri (tidak diinfakkan). Maka, rasakanlah (akibat dari) apa yang selama ini kamu simpan.”",
+   "perawi": "",
+   "rujukan": "QS At-Taubah [9]: 34–35",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q9_60": {
+   "judul": "Delapan golongan penerima zakat",
+   "arab": "۞ اِنَّمَا الصَّدَقٰتُ لِلْفُقَرَاۤءِ وَالْمَسٰكِيْنِ وَالْعٰمِلِيْنَ عَلَيْهَا وَالْمُؤَلَّفَةِ قُلُوْبُهُمْ وَفِى الرِّقَابِ وَالْغٰرِمِيْنَ وَفِيْ سَبِيْلِ اللّٰهِ وَابْنِ السَّبِيْلِۗ فَرِيْضَةً مِّنَ اللّٰهِ ۗوَاللّٰهُ عَلِيْمٌ حَكِيْمٌ ",
+   "arti": "Sesungguhnya zakat itu hanyalah untuk orang-orang fakir, orang-orang miskin, para amil zakat, orang-orang yang dilunakkan hatinya (mualaf), untuk (memerdekakan) para hamba sahaya, untuk (membebaskan) orang-orang yang berutang, untuk jalan Allah dan untuk orang-orang yang sedang dalam perjalanan (yang memerlukan pertolongan), sebagai kewajiban dari Allah. Allah Maha Mengetahui lagi Maha Bijaksana.",
+   "perawi": "",
+   "rujukan": "QS At-Taubah [9]: 60",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q9_71": {
+   "judul": "Sifat orang beriman: menegakkan shalat dan menunaikan zakat",
+   "arab": "وَالْمُؤْمِنُوْنَ وَالْمُؤْمِنٰتُ بَعْضُهُمْ اَوْلِيَاۤءُ بَعْضٍۘ يَأْمُرُوْنَ بِالْمَعْرُوْفِ وَيَنْهَوْنَ عَنِ الْمُنْكَرِ وَيُقِيْمُوْنَ الصَّلٰوةَ وَيُؤْتُوْنَ الزَّكٰوةَ وَيُطِيْعُوْنَ اللّٰهَ وَرَسُوْلَهٗ ۗاُولٰۤىِٕكَ سَيَرْحَمُهُمُ اللّٰهُ ۗاِنَّ اللّٰهَ عَزِيْزٌ حَكِيْمٌ ",
+   "arti": "Orang-orang mukmin, laki-laki dan perempuan, sebagian mereka menjadi penolong bagi sebagian yang lain. Mereka menyuruh (berbuat) makruf dan mencegah (berbuat) mungkar, menegakkan salat, menunaikan zakat, dan taat kepada Allah dan Rasul-Nya. Mereka akan diberi rahmat oleh Allah. Sesungguhnya Allah Maha Perkasa lagi Maha Bijaksana.",
+   "perawi": "",
+   "rujukan": "QS At-Taubah [9]: 71",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q9_103": {
+   "judul": "Zakat membersihkan dan menyucikan; doakan pemberinya",
+   "arab": "خُذْ مِنْ اَمْوَالِهِمْ صَدَقَةً تُطَهِّرُهُمْ وَتُزَكِّيْهِمْ بِهَا وَصَلِّ عَلَيْهِمْۗ اِنَّ صَلٰوتَكَ سَكَنٌ لَّهُمْۗ وَاللّٰهُ سَمِيْعٌ عَلِيْمٌ ",
+   "arti": "Ambillah zakat dari harta mereka (guna) menyucikan dan membersihkan mereka, dan doakanlah mereka karena sesungguhnya doamu adalah ketenteraman bagi mereka. Allah Maha Mendengar lagi Maha Mengetahui.",
+   "perawi": "",
+   "rujukan": "QS At-Taubah [9]: 103",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q51_19": {
+   "judul": "Pada harta mereka ada hak orang yang meminta dan yang tidak meminta",
+   "arab": "وَفِيْٓ اَمْوَالِهِمْ حَقٌّ لِّلسَّاۤىِٕلِ وَالْمَحْرُوْمِ ",
+   "arti": "Pada harta benda mereka ada hak bagi orang miskin yang meminta dan yang tidak meminta.",
+   "perawi": "",
+   "rujukan": "QS Az-Zariyat [51]: 19",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q70_24": {
+   "judul": "Hak yang tertentu dalam harta",
+   "arab": "وَالَّذِيْنَ فِيْٓ اَمْوَالِهِمْ حَقٌّ مَّعْلُوْمٌۖ (24) لِّلسَّاۤىِٕلِ وَالْمَحْرُوْمِۖ (25)",
+   "arti": "(24) yang di dalam hartanya ada bagian tertentu (25) untuk orang (miskin) yang meminta-minta dan orang (miskin) yang menahan diri dari meminta-minta,",
+   "perawi": "",
+   "rujukan": "QS Al-Ma'arij [70]: 24–25",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q6_141": {
+   "judul": "Tunaikan haknya di hari memetik hasilnya",
+   "arab": "۞ وَهُوَ الَّذِيْٓ اَنْشَاَ جَنّٰتٍ مَّعْرُوْشٰتٍ وَّغَيْرَ مَعْرُوْشٰتٍ وَّالنَّخْلَ وَالزَّرْعَ مُخْتَلِفًا اُكُلُهٗ وَالزَّيْتُوْنَ وَالرُّمَّانَ مُتَشَابِهًا وَّغَيْرَ مُتَشَابِهٍۗ  كُلُوْا مِنْ ثَمَرِهٖٓ اِذَآ اَثْمَرَ وَاٰتُوْا حَقَّهٗ يَوْمَ حَصَادِهٖۖ وَلَا تُسْرِفُوْا ۗاِنَّهٗ لَا يُحِبُّ الْمُسْرِفِيْنَۙ",
+   "arti": "Dialah yang menumbuhkan tanaman-tanaman yang merambat dan yang tidak merambat, pohon kurma, tanaman yang beraneka ragam rasanya, serta zaitun dan delima yang serupa (bentuk dan warnanya) dan tidak serupa (rasanya). Makanlah buahnya apabila ia berbuah dan berikanlah haknya (zakatnya) pada waktu memetik hasilnya. Akan tetapi, janganlah berlebih-lebihan. Sesungguhnya Allah tidak menyukai orang-orang yang berlebih-lebihan.",
+   "perawi": "",
+   "rujukan": "QS Al-An'am [6]: 141",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q30_39": {
+   "judul": "Riba tidak bertambah di sisi Allah, zakat melipatgandakan",
+   "arab": "وَمَآ اٰتَيْتُمْ مِّنْ رِّبًا لِّيَرْبُوَا۟ فِيْٓ اَمْوَالِ النَّاسِ فَلَا يَرْبُوْا عِنْدَ اللّٰهِ ۚوَمَآ اٰتَيْتُمْ مِّنْ زَكٰوةٍ تُرِيْدُوْنَ وَجْهَ اللّٰهِ فَاُولٰۤىِٕكَ هُمُ الْمُضْعِفُوْنَ",
+   "arti": "Riba yang kamu berikan agar berkembang pada harta orang lain, tidaklah berkembang dalam pandangan Allah. Adapun zakat yang kamu berikan dengan maksud memperoleh keridaan Allah, (berarti) merekalah orang-orang yang melipatgandakan (pahalanya).",
+   "perawi": "",
+   "rujukan": "QS Ar-Rum [30]: 39",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q98_5": {
+   "judul": "Zakat bagian dari agama yang lurus",
+   "arab": "وَمَآ اُمِرُوْٓا اِلَّا لِيَعْبُدُوا اللّٰهَ مُخْلِصِيْنَ لَهُ الدِّيْنَ ەۙ حُنَفَاۤءَ وَيُقِيْمُوا الصَّلٰوةَ وَيُؤْتُوا الزَّكٰوةَ وَذٰلِكَ دِيْنُ الْقَيِّمَةِۗ",
+   "arti": "Mereka tidak diperintah, kecuali untuk menyembah Allah dengan mengikhlaskan ketaatan kepada-Nya lagi hanif (istikamah), melaksanakan salat, dan menunaikan zakat. Itulah agama yang lurus (benar).",
+   "perawi": "",
+   "rujukan": "QS Al-Bayyinah [98]: 5",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q23_4": {
+   "judul": "Orang beriman yang beruntung menunaikan zakat",
+   "arab": "وَالَّذِيْنَ هُمْ لِلزَّكٰوةِ فٰعِلُوْنَ ۙ",
+   "arti": "orang-orang yang menunaikan zakat,",
+   "perawi": "",
+   "rujukan": "QS Al-Mu'minun [23]: 4",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q41_6": {
+   "judul": "Celaka orang musyrik yang tidak menunaikan zakat",
+   "arab": "قُلْ اِنَّمَآ اَنَا۟ بَشَرٌ مِّثْلُكُمْ يُوْحٰىٓ اِلَيَّ اَنَّمَآ اِلٰهُكُمْ اِلٰهٌ وَّاحِدٌ فَاسْتَقِيْمُوْٓا اِلَيْهِ وَاسْتَغْفِرُوْهُ ۗوَوَيْلٌ لِّلْمُشْرِكِيْنَۙ  (6) الَّذِيْنَ لَا يُؤْتُوْنَ الزَّكٰوةَ وَهُمْ بِالْاٰخِرَةِ هُمْ كٰفِرُوْنَ (7)",
+   "arti": "(6) Katakanlah (Nabi Muhammad), “Sesungguhnya aku hanyalah seorang manusia seperti kamu yang diwahyukan kepadaku bahwa Tuhan kamu adalah Tuhan Yang Maha Esa. Oleh sebab itu, tetaplah (dalam beribadah) dan mohonlah ampunan kepada-Nya. Celakalah orang-orang yang mempersekutukan(-Nya), (7) (yaitu) orang-orang yang tidak menunaikan zakat dan mereka ingkar terhadap kehidupan akhirat.",
+   "perawi": "",
+   "rujukan": "QS Fussilat [41]: 6–7",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q34_39": {
+   "judul": "Apa saja yang kalian infakkan, Allah menggantinya",
+   "arab": "قُلْ اِنَّ رَبِّيْ يَبْسُطُ الرِّزْقَ لِمَنْ يَّشَاۤءُ مِنْ عِبَادِهٖ وَيَقْدِرُ لَهٗ  ۗوَمَآ اَنْفَقْتُمْ مِّنْ شَيْءٍ فَهُوَ يُخْلِفُهٗ ۚوَهُوَ خَيْرُ الرّٰزِقِيْنَ ",
+   "arti": "Katakanlah (Nabi Muhammad), “Sesungguhnya Tuhanku melapangkan rezeki kepada siapa yang Dia kehendaki di antara hamba-hamba-Nya dan menyempitkannya.” Suatu apa pun yang kamu infakkan pasti Dia akan menggantinya. Dialah sebaik-baik pemberi rezeki.",
+   "perawi": "",
+   "rujukan": "QS Saba' [34]: 39",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q57_7": {
+   "judul": "Infakkan harta yang Allah jadikan kalian menguasainya",
+   "arab": "اٰمِنُوْا بِاللّٰهِ وَرَسُوْلِهٖ وَاَنْفِقُوْا مِمَّا جَعَلَكُمْ مُّسْتَخْلَفِيْنَ فِيْهِۗ فَالَّذِيْنَ اٰمَنُوْا مِنْكُمْ وَاَنْفَقُوْا لَهُمْ اَجْرٌ كَبِيْرٌۚ",
+   "arti": "Berimanlah kepada Allah dan Rasul-Nya serta infakkanlah (di jalan Allah) sebagian dari apa yang Dia (titipkan kepadamu dan) telah menjadikanmu berwenang dalam (penggunaan)-nya. Lalu, orang-orang yang beriman di antaramu dan menginfakkan (hartanya di jalan Allah) memperoleh pahala yang sangat besar.",
+   "perawi": "",
+   "rujukan": "QS Al-Hadid [57]: 7",
+   "derajat": "Ayat Al-Qur'an"
+  },
+  "q64_16": {
+   "judul": "Siapa yang dijaga dari kekikiran dirinya, mereka beruntung",
+   "arab": "فَاتَّقُوا اللّٰهَ مَا اسْتَطَعْتُمْ وَاسْمَعُوْا وَاَطِيْعُوْا وَاَنْفِقُوْا خَيْرًا لِّاَنْفُسِكُمْۗ وَمَنْ يُّوْقَ شُحَّ نَفْسِهٖ فَاُولٰۤىِٕكَ هُمُ الْمُفْلِحُوْنَ ",
+   "arti": "Bertakwalah kamu kepada Allah sekuat kemampuanmu! Dengarkanlah, taatlah, dan infakkanlah harta yang baik untuk dirimu! Siapa yang dijaga dirinya dari kekikiran, mereka itulah orang-orang yang beruntung.",
+   "perawi": "",
+   "rujukan": "QS At-Tagabun [64]: 16",
+   "derajat": "Ayat Al-Qur'an"
+  }
+ },
+ "bab": [
+  {
+   "id": "kedudukan",
+   "ikon": "⭐",
+   "judul": "Kedudukan & Keutamaan Zakat",
+   "ringkas": "Rukun Islam ketiga (urutan dalam hadits Jibril setelah shalat), disebut berdampingan dengan shalat di puluhan ayat. Zakat membersihkan harta dan jiwa, menumbuhkan berkah, dan menjadi sebab masuk surga.",
+   "poin": [
+    "Secara bahasa zakat berarti tumbuh, berkah, dan suci. Secara istilah: hak wajib pada harta tertentu, untuk golongan tertentu, pada waktu tertentu.",
+    "Diwajibkan di Madinah pada tahun ke-2 Hijriyah (pendapat masyhur); rincian nishab dan kadarnya dijelaskan oleh Sunnah.",
+    "Kewajibannya ditetapkan oleh Al-Qur'an, Sunnah, dan ijma'. Siapa yang mengingkari kewajibannya padahal tahu — kafir; yang enggan karena kikir — berdosa besar dan diambil paksa.",
+    "Zakat menyucikan pemiliknya dari sifat kikir (QS At-Taubah 103), menyempurnakan Islam dan iman, serta membuktikan kejujuran iman (Al-'Utsaimin, Syarhul Mumthi').",
+    "Sedekah tidak mengurangi harta (Muslim 2588); Allah menumbuhkan sedekah dari harta halal hingga sebesar gunung (Muslim 1014).",
+    "Dua malaikat setiap pagi mendoakan pengganti bagi yang berinfak dan kebinasaan bagi yang menahan (Bukhari 1442).",
+    "Zakat menumbuhkan persaudaraan, meredam iri orang miskin, dan mengurangi kejahatan terhadap harta."
+   ],
+   "dalil": [
+    "q98_5",
+    "q9_103",
+    "q9_71",
+    "q23_4",
+    "q2_43",
+    "b1395",
+    "b1397",
+    "b1401",
+    "q30_39",
+    "q2_276",
+    "m2588",
+    "m1014a",
+    "b1442",
+    "t614",
+    "t1984",
+    "q34_39"
+   ]
+  },
+  {
+   "id": "ancaman",
+   "ikon": "⚠️",
+   "judul": "Ancaman bagi yang Tidak Berzakat",
+   "ringkas": "Harta yang tidak dizakati menjadi ular yang melilit, lempengan api yang disetrikakan, dan ternak yang menginjak pemiliknya pada hari yang lamanya 50.000 tahun.",
+   "poin": [
+    "Emas dan perak yang tidak dizakati dipanaskan di neraka lalu disetrikakan ke dahi, lambung, dan punggung (QS At-Taubah 34–35; Muslim 987).",
+    "Harta dijelmakan menjadi ular botak berbisa yang melilit leher dan berkata: Akulah hartamu (Bukhari 1403; QS Ali 'Imran 180).",
+    "Unta, sapi, dan kambing yang tidak dizakati datang dalam keadaan paling gemuk lalu menginjak dan menanduk pemiliknya (Bukhari 1402).",
+    "Abu Bakar Ash-Shiddiq memerangi kabilah yang menolak membayar zakat, dan para sahabat sepakat (Bukhari 1399).",
+    "Penguasa berhak mengambil zakat secara paksa beserta separuh harta penolaknya sebagai hukuman (Abu Dawud 1575, hasan).",
+    "Kaum yang menahan zakat akan ditahan hujan dari langit (Ibnu Majah 4019)."
+   ],
+   "dalil": [
+    "q9_34",
+    "q3_180",
+    "b1403",
+    "m987a",
+    "b1402",
+    "b1399",
+    "d1575",
+    "i4019",
+    "q41_6"
+   ]
+  },
+  {
+   "id": "syarat",
+   "ikon": "✅",
+   "judul": "Syarat Wajib Zakat",
+   "ringkas": "Islam dan merdeka pada pemilik; milik sempurna, mencapai nishab, dan berlalu haul pada harta (kecuali hasil bumi dan rikaz).",
+   "poin": [
+    "Islam: orang kafir tidak dituntut zakat di dunia (tetapi tetap dihisab di akhirat — QS Fushshilat 6–7).",
+    "Merdeka (bukan budak).",
+    "Milik sempurna: harta berada di tangan dan bebas dikelola. Piutang yang diharapkan kembali dizakati; piutang macet dizakati sekali saat diterima (pendapat yang dipilih banyak ulama).",
+    "Mencapai nishab: ukuran minimal yang ditetapkan syariat (Bukhari 1447).",
+    "Berlalu haul (satu tahun hijriyah) selama harta di atas nishab (Abu Dawud 1573). Tidak disyaratkan haul untuk hasil bumi (dikeluarkan saat panen — QS Al-An'am 141) dan rikaz.",
+    "Keuntungan dagang dan anak ternak mengikuti haul induknya.",
+    "Baligh dan berakal tidak disyaratkan menurut jumhur: harta anak kecil dan orang gila dizakati oleh walinya (atsar Umar, 'Aisyah, Ibnu 'Umar).",
+    "Harta pakai pribadi (rumah tinggal, kendaraan, perabot, pakaian) tidak dizakati (Bukhari 1463).",
+    "Pakai kalender hijriyah untuk haul. Jika memakai tahun masehi, sebagian ulama menyarankan kadar 2,577% sebagai penyesuaian (Pengusaha Muslim) — ini ijtihad, yang utama memakai hijriyah."
+   ],
+   "dalil": [
+    "b1447",
+    "d1573",
+    "t631",
+    "b1463",
+    "d1574",
+    "q6_141"
+   ]
+  },
+  {
+   "id": "emas-perak-uang",
+   "ikon": "💰",
+   "judul": "Emas, Perak & Uang",
+   "ringkas": "Nishab emas 20 dinar (±85 g emas murni), perak 200 dirham (±595 g). Kadarnya 2,5% setelah berlalu haul. Uang kertas mengikuti emas/perak.",
+   "poin": [
+    "Emas: nishab 20 dinar ≈ 85 gram emas murni (24 karat). Emas campuran dihitung kadar emas murninya.",
+    "Perak: nishab 200 dirham (5 uqiyah) ≈ 595 gram perak murni.",
+    "Kadar: 2,5% (seperempat dari sepersepuluh — Abu Dawud 1572), dan kelebihan di atas nishab dihitung sesuai kadarnya.",
+    "Uang kertas, tabungan, deposito, dan saldo e-wallet: dizakati seperti emas/perak (fatwa Hai'ah Kibar Ulama dan ulama kontemporer).",
+    "Nishab uang: khilaf — (1) mengikuti nishab perak, lebih hati-hati dan lebih bermanfaat bagi fakir (Lajnah Daimah, Ibnu Baz, Rumaysho); (2) mengikuti emas, karena nilai perak sudah jauh turun (sebagian ulama kontemporer, BAZNAS). Aplikasi menyediakan keduanya.",
+    "Emas, perak, uang, dan barang dagangan digabung untuk menyempurnakan nishab (pendapat jumhur, karena semuanya alat tukar/nilai).",
+    "Cara mudah: setiap tanggal haul, jumlahkan uang + emas (nilai jual hari itu) + piutang lancar − utang jatuh tempo. Jika ≥ nishab, keluarkan 2,5%."
+   ],
+   "dalil": [
+    "d1573",
+    "d1572",
+    "b1447",
+    "q9_34",
+    "d1564"
+   ]
+  },
+  {
+   "id": "perhiasan",
+   "ikon": "💍",
+   "judul": "Perhiasan Emas yang Dipakai (Khilaf)",
+   "ringkas": "Perhiasan wanita yang dipakai wajar: jumhur tidak mewajibkan; Hanafiyah, Ibnu Baz, dan Al-'Utsaimin mewajibkan bila mencapai nishab dan haul. Yang paling hati-hati: dizakati.",
+   "poin": [
+    "Pendapat 1 (Malik, Asy-Syafi'i, Ahmad — jumhur): tidak wajib, karena perhiasan pakai seperti pakaian; ini juga perbuatan 'Aisyah, Ibnu 'Umar, dan Jabir.",
+    "Pendapat 2 (Abu Hanifah, Ibnu Baz, Al-'Utsaimin, dipilih Almanhaj & Rumaysho): wajib bila mencapai nishab dan haul, berdasarkan keumuman dalil dan hadits gelang emas (Abu Dawud 1563, hasan) serta hadits Ummu Salamah (Abu Dawud 1564).",
+    "Sepakat wajib: perhiasan yang disimpan/investasi, disiapkan untuk dijual, dipakai berlebihan, atau perhiasan haram (emas untuk laki-laki).",
+    "Permata, mutiara, dan berlian tidak dizakati kecuali sebagai barang dagangan.",
+    "Paling hati-hati: menzakati perhiasan yang mencapai nishab setiap haul, keluar dari khilaf."
+   ],
+   "dalil": [
+    "d1563",
+    "d1564",
+    "b1466"
+   ]
+  },
+  {
+   "id": "perdagangan",
+   "ikon": "🏪",
+   "judul": "Zakat Perdagangan",
+   "ringkas": "Barang yang disiapkan untuk dijual dinilai dengan harga jual saat haul, digabung dengan kas dan piutang lancar, dikurangi utang jatuh tempo, lalu dikeluarkan 2,5%.",
+   "poin": [
+    "Hukum: wajib menurut jumhur (dinukil ijma' sahabat), berdasarkan QS Al-Baqarah 267 dan atsar shahih dari Umar dan Ibnu 'Umar: Tidak ada zakat pada barang kecuali yang disiapkan untuk diperdagangkan.",
+    "Sebagian ulama (Zhahiriyah, Asy-Syaukani, Al-Albani) tidak mewajibkannya karena hadits Samurah lemah. Pendapat jumhur lebih kuat dan lebih hati-hati.",
+    "Syarat: diniatkan untuk dijual, mencapai nishab (dengan nilai emas/perak), dan berlalu haul. Haul barang dagangan mengikuti haul modal awalnya.",
+    "Yang dihitung: nilai stok barang (harga jual saat itu) + uang kas/bank + piutang lancar.",
+    "Dikurangi: utang dagang yang jatuh tempo (khilaf; banyak ulama kontemporer membolehkan).",
+    "Tidak dihitung: aset tetap seperti gedung, kendaraan operasional, etalase, mesin.",
+    "Rumus: (stok + kas + piutang lancar − utang jatuh tempo) × 2,5%. Contoh Almanhaj: barang 250 jt + kas 50 jt + piutang 27 jt − utang 17 jt = 310 jt → zakat 7,75 jt.",
+    "Dibayar dengan uang (jumhur); Ibnu Taimiyyah membolehkan dengan barang bila lebih maslahat bagi penerima.",
+    "Tanah/rumah yang dibeli untuk dijual kembali termasuk barang dagangan; yang disewakan, zakatnya pada hasil sewa yang tersimpan."
+   ],
+   "dalil": [
+    "q2_267",
+    "d1562",
+    "b1395"
+   ]
+  },
+  {
+   "id": "pertanian",
+   "ikon": "🌾",
+   "judul": "Hasil Pertanian & Buah",
+   "ringkas": "Nishab 5 wasaq (±653 kg gabah bersih; ada yang memperkirakan 612–720 kg). Zakat 10% bila diairi hujan/sungai, 5% bila berbiaya. Dikeluarkan setiap panen tanpa haul.",
+   "poin": [
+    "Jenis: biji-bijian dan buah yang ditakar dan disimpan (gandum, padi, jagung, kurma, kismis). Sayur dan buah yang cepat busuk tidak dizakati menurut jumhur (khilaf; Abu Hanifah mewajibkan semua hasil bumi).",
+    "Nishab: 5 wasaq = 300 sha'. Konversi ke kilogram berbeda-beda (612 kg, 653 kg, ±720 kg) karena perbedaan takaran sha'. Aplikasi memakai 653 kg sebagai default dan bisa diubah.",
+    "Kadar: 10% jika diairi tanpa biaya (hujan, mata air, sungai); 5% jika diairi dengan biaya/alat (pompa, irigasi berbayar) (Bukhari 1483).",
+    "Waktu: saat panen (QS Al-An'am 141), tanpa menunggu haul.",
+    "Biaya pupuk dan perawatan tidak mengurangi zakat menurut pendapat yang kuat, karena syariat sudah memperhitungkan biaya lewat perbedaan 10% dan 5%.",
+    "Untuk lahan sewa: zakat atas penyewa yang memiliki hasil panen (jumhur)."
+   ],
+   "dalil": [
+    "b1483",
+    "b1484",
+    "b1447",
+    "q6_141",
+    "q2_267"
+   ]
+  },
+  {
+   "id": "ternak",
+   "ikon": "🐐",
+   "judul": "Hewan Ternak",
+   "ringkas": "Unta (nishab 5), sapi/kerbau (30), kambing/domba (40) yang digembalakan di padang rumput umum sebagian besar tahun, bukan hewan pekerja, dan telah berlalu haul.",
+   "poin": [
+    "Syarat: sa'imah (digembalakan di rumput liar lebih dari separuh tahun), tidak dipakai bekerja, mencapai nishab, berlalu haul.",
+    "Ternak yang diberi pakan (dikandangkan) tidak dizakati sebagai ternak; jika untuk dijual (peternakan komersial), dizakati sebagai barang dagangan.",
+    "Tidak boleh mengambil yang tua, cacat, atau pejantan (kecuali dikehendaki pemilik), dan petugas tidak mengambil harta terbaik (Bukhari 1458).",
+    "Harta campuran (khulthah) dalam satu kandang/gembala dihitung bersama; tidak boleh digabung atau dipisah untuk menghindari zakat (Bukhari 1450).",
+    "Lihat tabel lengkap di bawah, bersumber dari surat Abu Bakar (Bukhari 1454) dan hadits Mu'adz/'Ali (Abu Dawud 1572)."
+   ],
+   "dalil": [
+    "b1454",
+    "d1572",
+    "t623",
+    "b1450",
+    "b1458",
+    "d1575"
+   ]
+  },
+  {
+   "id": "rikaz",
+   "ikon": "⛏️",
+   "judul": "Rikaz & Barang Tambang",
+   "ringkas": "Rikaz (harta terpendam peninggalan jahiliyah) zakatnya 20% saat ditemukan, tanpa nishab dan haul. Barang tambang: khilaf — jumhur 2,5% dengan nishab emas.",
+   "poin": [
+    "Rikaz: harta karun dari masa sebelum Islam yang ditemukan, wajib dikeluarkan seperlima (20%) seketika (Bukhari 1499).",
+    "Jika ada tanda kepemilikan muslim, ia barang temuan (luqathah) yang wajib diumumkan, bukan rikaz.",
+    "Barang tambang (ma'din): jumhur — 2,5% bila mencapai nishab; Hanafiyah — 20% seperti rikaz.",
+    "Hasil laut (mutiara, ikan): jumhur tidak ada zakat khusus kecuali sebagai barang dagangan."
+   ],
+   "dalil": [
+    "b1499"
+   ]
+  },
+  {
+   "id": "penghasilan",
+   "ikon": "💼",
+   "judul": "Gaji & Penghasilan (Zakat Profesi)",
+   "ringkas": "Khilaf kontemporer. Sebagian (Al-Qaradhawi, BAZNAS) mewajibkan 2,5% setiap menerima gaji di atas nishab; mayoritas ulama sunnah (Lajnah Daimah, Ibnu Baz, Al-'Utsaimin, Rumaysho, Erwandi Tarmizi, Ammi Nur Baits) berpendapat gaji dizakati sebagai tabungan bila mencapai nishab dan haul.",
+   "poin": [
+    "Pendapat 1 (zakat profesi): gaji dikiaskan dengan hasil panen, dikeluarkan saat diterima, 2,5% dari penghasilan bruto/neto bila setara nishab 85 g emas per tahun.",
+    "Pendapat 2 (mayoritas ulama sunnah): tidak ada zakat khusus pada gaji. Gaji yang ditabung digabung dengan uang lain; bila total mencapai nishab dan berlalu haul, dikeluarkan 2,5% (Abu Dawud 1573).",
+    "Kritik pendapat 1: kias kepada hasil bumi tidak tepat (nishab & kadarnya berbeda), menyelisihi syarat haul, dan para sahabat yang menerima gaji ('atha') dari Baitul Mal tidak mengeluarkan zakat saat menerimanya.",
+    "Praktik yang dianjurkan (Rumaysho): pakai gaji untuk kebutuhan; sisanya ditabung; tetapkan satu tanggal hijriyah sebagai tanggal haul; setiap tanggal itu, jika total simpanan ≥ nishab, keluarkan 2,5% dari seluruhnya.",
+    "Yang paling hati-hati: menzakati seluruh simpanan setiap tahun tanpa menghitung haul per lembar uang — lebih mudah dan tidak ada yang terlewat.",
+    "Bersedekah setiap gajian tetap sangat dianjurkan, tetapi niatnya sedekah sunnah, bukan menggugurkan zakat mal."
+   ],
+   "dalil": [
+    "d1573",
+    "t631",
+    "q2_267"
+   ]
+  },
+  {
+   "id": "penerima",
+   "ikon": "🤲",
+   "judul": "Delapan Golongan Penerima (Asnaf)",
+   "ringkas": "Zakat hanya untuk delapan golongan dalam QS At-Taubah 60 — kata innama membatasi. Boleh diberikan kepada satu golongan saja (jumhur).",
+   "poin": [
+    "Fakir: tidak punya apa-apa atau penghasilannya kurang dari separuh kebutuhan.",
+    "Miskin: punya penghasilan tetapi belum mencukupi kebutuhan pokok — termasuk yang tidak meminta-minta dan tidak diketahui keadaannya (Bukhari 1479).",
+    "Amil: petugas yang ditunjuk penguasa untuk mengumpulkan & membagikan zakat; mendapat bagian walau kaya. Panitia yang tidak ditunjuk penguasa diperselisihkan statusnya sebagai amil.",
+    "Mu'allaf: yang dilunakkan hatinya agar masuk Islam, dikokohkan imannya, atau dicegah keburukannya.",
+    "Riqab: memerdekakan budak, termasuk tebusan tawanan muslim.",
+    "Gharim: yang berutang untuk kebutuhan mubah dan tidak mampu membayar, atau yang berutang untuk mendamaikan pihak lain (Muslim 1044). Utang maksiat tidak, kecuali telah bertaubat.",
+    "Fi sabilillah: jumhur — para mujahid yang tidak digaji; sebagian ulama memasukkan penuntut ilmu syar'i dan dakwah. Pembangunan masjid tidak termasuk menurut jumhur.",
+    "Ibnu sabil: musafir yang kehabisan bekal di perjalanan, walau di negerinya kaya.",
+    "Disunnahkan mendahulukan kerabat yang berhak — sedekah kepada kerabat bernilai dua: sedekah dan silaturahim (An-Nasa'i 2582).",
+    "Zakat disalurkan di negeri tempat harta berada; boleh dipindah bila ada kebutuhan atau maslahat yang lebih besar (khilaf)."
+   ],
+   "dalil": [
+    "q9_60",
+    "b1479",
+    "m1044",
+    "q2_273",
+    "b1395",
+    "n2582",
+    "b1461",
+    "b1466"
+   ]
+  },
+  {
+   "id": "tidak-berhak",
+   "ikon": "🚫",
+   "judul": "Yang Tidak Boleh Menerima Zakat",
+   "ringkas": "Orang kaya, orang kuat yang mampu bekerja, keluarga Nabi ﷺ, orang yang wajib dinafkahi oleh pembayar zakat, dan orang kafir (kecuali mu'allaf).",
+   "poin": [
+    "Orang kaya dan orang kuat yang mampu bekerja (Abu Dawud 1633).",
+    "Keluarga Nabi ﷺ: Bani Hasyim dan Bani Al-Muththalib (Muslim 1072, Bukhari 1491).",
+    "Orang yang nafkahnya wajib atas pemberi zakat: orang tua ke atas, anak ke bawah, dan istri. Istri boleh memberi zakat kepada suaminya yang miskin (Bukhari 1466).",
+    "Orang kafir, kecuali dari golongan mu'allaf.",
+    "Tidak boleh memakai zakat untuk menggugurkan utang orang lain kepada kita (menganggap lunas) menurut jumhur, karena zakat harus diberikan (tamlik).",
+    "Jika telah berusaha mencari penerima yang berhak lalu ternyata keliru (penerima kaya), zakat tetap sah (Bukhari 1421, kisah sedekah kepada orang kaya)."
+   ],
+   "dalil": [
+    "d1633",
+    "m1072a",
+    "b1491",
+    "b1466",
+    "d1639",
+    "b1474"
+   ]
+  },
+  {
+   "id": "adab",
+   "ikon": "💚",
+   "judul": "Adab & Tata Cara Menunaikan",
+   "ringkas": "Niat karena Allah, segera dikeluarkan saat jatuh tempo, dari harta yang baik, tanpa mengungkit, dan boleh disalurkan sendiri atau lewat amil terpercaya.",
+   "poin": [
+    "Niat: zakat adalah ibadah; niat di hati saat mengeluarkan atau saat menyerahkan kepada wakil. Tidak perlu memberitahu penerima bahwa itu zakat bila ia diketahui berhak.",
+    "Segera ditunaikan saat haul tiba; menunda tanpa uzur berdosa. Boleh mempercepat (ta'jil) zakat sebelum haul untuk satu–dua tahun (atsar Al-'Abbas, dinukil jumhur).",
+    "Keluarkan dari harta yang baik, bukan yang terburuk (QS Al-Baqarah 267).",
+    "Jangan merusak sedekah dengan mengungkit dan menyakiti (QS Al-Baqarah 262–264).",
+    "Menyembunyikan lebih utama, kecuali untuk memberi teladan (QS Al-Baqarah 271; Bukhari 1423).",
+    "Amil/penerima disunnahkan mendoakan pemberi zakat, misalnya: Allahumma shalli 'ala ali fulan (Bukhari 1497) atau Ajarakallahu fima a'thaita wa baraka laka fima abqaita.",
+    "Zakat atas nama orang yang wafat dan sudah wajib sebelum wafat: dibayar dari hartanya sebelum dibagi waris (utang kepada Allah).",
+    "Pembayar boleh menyalurkan sendiri atau lewat lembaga amil yang amanah; Erwandi Tarmizi mengingatkan pastikan lembaga menyalurkan kepada 8 asnaf."
+   ],
+   "dalil": [
+    "q2_267",
+    "q2_261",
+    "q2_271",
+    "b1423",
+    "b1497",
+    "q9_103",
+    "b1419",
+    "b1427",
+    "q3_92"
+   ]
+  },
+  {
+   "id": "fitri",
+   "ikon": "🌙",
+   "judul": "Zakat Fitri (Ringkas)",
+   "ringkas": "1 sha' makanan pokok (±2,5–3 kg beras) per jiwa, wajib bagi muslim yang punya kelebihan makanan di malam dan hari raya; ditunaikan sebelum shalat Id. Rincian lengkap ada di menu Puasa & Ramadhan.",
+   "poin": [
+    "Diwajibkan atas setiap muslim — kecil, besar, laki-laki, perempuan, merdeka, budak (Bukhari 1503, Muslim 984).",
+    "Waktu wajib: terbenam matahari malam Idul Fitri. Waktu utama: pagi hari raya sebelum shalat Id; boleh 1–2 hari sebelumnya (Ibnu 'Umar).",
+    "Bentuknya makanan pokok (jumhur); dengan uang diperselisihkan — Hanafiyah membolehkan, jumhur tidak.",
+    "Penerima: fakir miskin (Abu Dawud 1609: makanan bagi orang miskin)."
+   ],
+   "dalil": []
+  },
+  {
+   "id": "sedekah",
+   "ikon": "🎁",
+   "judul": "Sedekah Sunnah & Infak",
+   "ringkas": "Di luar zakat wajib, sedekah sunnah dilipatgandakan hingga 700 kali, melindungi dari neraka walau separuh kurma, dan menjadi naungan di hari kiamat.",
+   "poin": [
+    "Infak di jalan Allah seperti sebutir benih yang menumbuhkan tujuh bulir, tiap bulir seratus biji (QS Al-Baqarah 261).",
+    "Lindungi diri dari neraka walau dengan separuh kurma (Muslim 1016).",
+    "Sedekah terbaik: saat sehat dan masih kikir, bukan menjelang wafat (Bukhari 1419).",
+    "Mulailah dari tanggungan sendiri; sedekah terbaik dari kelebihan kebutuhan (Bukhari 1427).",
+    "Sedekah kepada kerabat bernilai ganda (An-Nasa'i 2582).",
+    "Hadits 'sedekah memadamkan murka Rabb' (Tirmidzi 664) lemah sanadnya; cukup dengan hadits shahih tentang keutamaan sedekah."
+   ],
+   "dalil": [
+    "q2_261",
+    "q2_274",
+    "q3_92",
+    "m1016a",
+    "b1419",
+    "b1427",
+    "b1442",
+    "q57_7",
+    "q64_16",
+    "q51_19",
+    "q70_24",
+    "q2_177",
+    "q2_110",
+    "t664"
+   ]
+  }
+ ],
+ "nishab": {
+  "emasGram": 85,
+  "perakGram": 595,
+  "kadar": 0.025,
+  "wasaqKg": 653,
+  "wasaqPilihan": [
+   612,
+   653,
+   720
+  ],
+  "fitrahKg": 2.5,
+  "fitrahPilihan": [
+   2.5,
+   2.7,
+   3.0
+  ],
+  "catatan": "Nishab emas 20 dinar × 4,25 g; perak 200 dirham × 2,975 g. Harga emas/perak berubah setiap hari — perbarui harga sebelum menghitung."
+ },
+ "ternak": {
+  "unta": [
+   [
+    5,
+    9,
+    "1 kambing"
+   ],
+   [
+    10,
+    14,
+    "2 kambing"
+   ],
+   [
+    15,
+    19,
+    "3 kambing"
+   ],
+   [
+    20,
+    24,
+    "4 kambing"
+   ],
+   [
+    25,
+    35,
+    "1 bintu makhadh (unta betina 1 tahun)"
+   ],
+   [
+    36,
+    45,
+    "1 bintu labun (unta betina 2 tahun)"
+   ],
+   [
+    46,
+    60,
+    "1 hiqqah (unta betina 3 tahun)"
+   ],
+   [
+    61,
+    75,
+    "1 jadza'ah (unta betina 4 tahun)"
+   ],
+   [
+    76,
+    90,
+    "2 bintu labun"
+   ],
+   [
+    91,
+    120,
+    "2 hiqqah"
+   ]
+  ],
+  "untaLebih": "Lebih dari 120 ekor: setiap 40 ekor 1 bintu labun, setiap 50 ekor 1 hiqqah.",
+  "sapi": [
+   [
+    30,
+    39,
+    "1 tabi'/tabi'ah (sapi umur 1 tahun)"
+   ],
+   [
+    40,
+    59,
+    "1 musinnah (sapi betina 2 tahun)"
+   ],
+   [
+    60,
+    69,
+    "2 tabi'"
+   ],
+   [
+    70,
+    79,
+    "1 musinnah + 1 tabi'"
+   ],
+   [
+    80,
+    89,
+    "2 musinnah"
+   ],
+   [
+    90,
+    99,
+    "3 tabi'"
+   ],
+   [
+    100,
+    109,
+    "1 musinnah + 2 tabi'"
+   ],
+   [
+    110,
+    119,
+    "2 musinnah + 1 tabi'"
+   ]
+  ],
+  "sapiLebih": "120 ekor ke atas: setiap 30 ekor 1 tabi', setiap 40 ekor 1 musinnah. Kerbau sama dengan sapi.",
+  "kambing": [
+   [
+    40,
+    120,
+    "1 kambing"
+   ],
+   [
+    121,
+    200,
+    "2 kambing"
+   ],
+   [
+    201,
+    300,
+    "3 kambing"
+   ]
+  ],
+  "kambingLebih": "Lebih dari 300 ekor: setiap 100 ekor 1 kambing (400 = 4, 500 = 5, dst).",
+  "sumber": "Shahih Al-Bukhari 1454 (surat Abu Bakar); Abu Dawud 1572; Tirmidzi 623. Tabel sapi 60 ke atas mengikuti kaidah hadits Mu'adz: setiap 30 tabi', setiap 40 musinnah (Rumaysho 2462)."
+ },
+ "asnaf": [
+  {
+   "nama": "Fakir",
+   "arab": "الْفُقَرَاء",
+   "isi": "Tidak memiliki harta/penghasilan, atau penghasilannya kurang dari separuh kebutuhan pokok."
+  },
+  {
+   "nama": "Miskin",
+   "arab": "الْمَسَاكِين",
+   "isi": "Punya penghasilan, tetapi belum mencukupi kebutuhan pokoknya dan tanggungannya."
+  },
+  {
+   "nama": "Amil",
+   "arab": "الْعَامِلِينَ عَلَيْهَا",
+   "isi": "Petugas resmi pengumpul dan pembagi zakat; boleh menerima walau kaya, sebagai upah kerja."
+  },
+  {
+   "nama": "Mu'allaf",
+   "arab": "الْمُؤَلَّفَةِ قُلُوبُهُمْ",
+   "isi": "Orang yang dilunakkan hatinya: baru masuk Islam, diharapkan masuk Islam, atau dicegah keburukannya."
+  },
+  {
+   "nama": "Riqab",
+   "arab": "فِي الرِّقَاب",
+   "isi": "Memerdekakan budak (termasuk budak mukatab) dan menebus tawanan muslim."
+  },
+  {
+   "nama": "Gharim",
+   "arab": "الْغَارِمِين",
+   "isi": "Orang berutang untuk keperluan mubah yang tidak mampu melunasi, atau berutang demi mendamaikan pihak yang berselisih."
+  },
+  {
+   "nama": "Fi Sabilillah",
+   "arab": "فِي سَبِيلِ اللَّه",
+   "isi": "Jumhur: mujahid yang tidak digaji negara. Sebagian ulama memasukkan penuntut ilmu syar'i dan dakwah."
+  },
+  {
+   "nama": "Ibnu Sabil",
+   "arab": "ابْنِ السَّبِيل",
+   "isi": "Musafir (bukan safar maksiat) yang kehabisan bekal, diberi sekadar untuk sampai tujuan/pulang."
+  }
+ ],
+ "kesalahpahaman": [
+  {
+   "salah": "Zakat hanya zakat fitrah di bulan Ramadhan.",
+   "benar": "Zakat mal (harta) wajib setiap tahun bila harta mencapai nishab dan haul — justru ini yang paling sering terlupa."
+  },
+  {
+   "salah": "Ramadhan adalah waktu wajib membayar zakat mal.",
+   "benar": "Waktu zakat mal mengikuti haul masing-masing harta. Boleh dipercepat agar bertepatan dengan Ramadhan, tetapi tidak boleh ditunda melewati haul."
+  },
+  {
+   "salah": "Membangun masjid boleh dari dana zakat.",
+   "benar": "Masjid bukan termasuk delapan asnaf menurut jumhur; pembangunan masjid dari infak/sedekah umum."
+  },
+  {
+   "salah": "Zakat boleh diberikan kepada orang tua atau anak sendiri yang miskin.",
+   "benar": "Tidak boleh — mereka wajib dinafkahi. Saudara, paman, dan kerabat lain yang berhak justru lebih utama."
+  },
+  {
+   "salah": "Harta yang sudah dizakati tahun lalu tidak perlu dizakati lagi.",
+   "benar": "Zakat emas, perak, uang, dan dagangan berulang setiap haul selama masih mencapai nishab."
+  },
+  {
+   "salah": "Utang konsumtif jangka panjang (KPR, cicilan) mengurangi seluruh harta yang dizakati.",
+   "benar": "Yang dikurangkan hanya cicilan yang jatuh tempo pada tahun itu (pendapat banyak ulama kontemporer), bukan seluruh sisa utang."
+  },
+  {
+   "salah": "Sedekah memadamkan murka Allah (hadits Tirmidzi 664) adalah hadits shahih.",
+   "benar": "Sanadnya lemah. Gunakan hadits shahih: sedekah tidak mengurangi harta, memadamkan kesalahan seperti air memadamkan api (Tirmidzi 614, hasan)."
+  }
+ ],
+ "sumber": [
+  {
+   "judul": "Panduan Singkat Zakat Maal dan Zakat Fitrah",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/15929-panduan-singkat-zakat-maal-dan-zakat-fitrah.html"
+  },
+  {
+   "judul": "13 Keutamaan Menunaikan Zakat",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/1811-13-keutamaan-menunaikan-zakat.html"
+  },
+  {
+   "judul": "Kritikan pada Zakat Profesi",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/38155-kritikan-pada-zakat-profesi-zakat-penghasilan-yang-dikeluarkan-per-bulan.html"
+  },
+  {
+   "judul": "Panduan Zakat Hewan Ternak",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/2462-panduan-zakat-hewan-ternak.html"
+  },
+  {
+   "judul": "Kerabat yang Boleh dan Tidak Boleh Menerima Zakat",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/33295-siapa-saja-kerabat-yang-boleh-disalurkan-zakat-dan-manakah-yang-tidak-boleh.html"
+  },
+  {
+   "judul": "Penerima Zakat Fii Sabilillah",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/38317-penerima-zakat-untuk-fii-sabilillah-apakah-terbatas-hanya-pada-jihad.html"
+  },
+  {
+   "judul": "Adakah Zakat pada Perhiasan?",
+   "situs": "Rumaysho.com",
+   "url": "https://rumaysho.com/2448-adakah-zakat-pada-perhiasan.html"
+  },
+  {
+   "judul": "Panduan Praktis Zakat Barang Perdagangan",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/3683-panduan-praktis-zakat-barang-perdagangan.html"
+  },
+  {
+   "judul": "Panduan Praktis Menghitung Zakat Perhiasan",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/3684-panduan-praktis-menghitung-dan-mengeluarkan-zakat-perhiasan.html"
+  },
+  {
+   "judul": "Golongan yang Berhak Menerima Zakat",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/914-golongan-yang-berhak-menerima-zakat.html"
+  },
+  {
+   "judul": "Ancaman Meninggalkan Zakat",
+   "situs": "Almanhaj.or.id",
+   "url": "https://almanhaj.or.id/2653-ancaman-meninggalkan-zakat.html"
+  },
+  {
+   "judul": "Panduan Zakat (9): Zakat Hewan Ternak",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/9536-panduan-zakat-9-zakat-hewan-ternak.html"
+  },
+  {
+   "judul": "Ancaman Bagi yang Enggan Membayar Zakat",
+   "situs": "Muslim.or.id",
+   "url": "https://muslim.or.id/25952-ancaman-bagi-yang-enggan-membayar-zakat.html"
+  },
+  {
+   "judul": "Zakat Perhiasan Emas atau Perak yang Digunakan",
+   "situs": "KonsultasiSyariah.com",
+   "url": "https://konsultasisyariah.com/40295-zakat-perhiasan-emas-atau-perak-yang-digunakan.html"
+  },
+  {
+   "judul": "Tidak Boleh Menyalurkan Zakat untuk Masjid",
+   "situs": "KonsultasiSyariah.com",
+   "url": "https://konsultasisyariah.com/19730-tidak-boleh-menyalurkan-zakat-untuk-masjid.html"
+  }
+ ],
+ "ebook": [
+  {
+   "judul": "Al-Wajiz fi Fiqhis Sunnah wal Kitabil 'Aziz",
+   "penulis": "Syaikh 'Abdul 'Azhim Badawi",
+   "penerbit": "Diterjemahkan Pustaka As-Sunnah (Al-Wajiz)"
+  },
+  {
+   "judul": "Shahih Fiqhis Sunnah",
+   "penulis": "Abu Malik Kamal bin As-Sayyid Salim",
+   "penerbit": "Diterjemahkan Pustaka Azzam"
+  },
+  {
+   "judul": "Minhajus Salikin",
+   "penulis": "Syaikh 'Abdurrahman As-Sa'di",
+   "penerbit": "Kitab matan fikih ringkas (direkomendasikan Rumaysho)"
+  },
+  {
+   "judul": "Al-Mulakhkhash Al-Fiqhi",
+   "penulis": "Syaikh Shalih Al-Fauzan",
+   "penerbit": "Diterjemahkan Ringkasan Fikih Lengkap"
+  },
+  {
+   "judul": "Asy-Syarhul Mumti' 'ala Zadil Mustaqni'",
+   "penulis": "Syaikh Muhammad bin Shalih Al-'Utsaimin",
+   "penerbit": "Bab Az-Zakah (jilid 6)"
+  },
+  {
+   "judul": "Majalis Syahri Ramadhan & Risalah fi Az-Zakah",
+   "penulis": "Syaikh Muhammad bin Shalih Al-'Utsaimin",
+   "penerbit": "Bab zakat dan zakat fitri"
+  },
+  {
+   "judul": "Al-Mausu'ah Al-Fiqhiyyah Al-Muyassarah",
+   "penulis": "Syaikh Husain Al-'Awaisyah",
+   "penerbit": "Diterjemahkan Pustaka Imam Asy-Syafi'i"
+  },
+  {
+   "judul": "Bulughul Maram — Kitab Az-Zakah (dengan syarah Minhatul 'Allam)",
+   "penulis": "Ibnu Hajar Al-'Asqalani; syarah 'Abdullah Al-Fauzan",
+   "penerbit": "Kajian Bulughul Maram Rumaysho TV"
+  },
+  {
+   "judul": "Harta Haram Muamalat Kontemporer & kajian zakat",
+   "penulis": "Dr. Erwandi Tarmizi",
+   "penerbit": "Berkat Mulia Insani"
+  },
+  {
+   "judul": "Matan Abi Syuja' — Kitab Az-Zakah",
+   "penulis": "Abu Syuja' Al-Ashfahani (mazhab Syafi'i)",
+   "penerbit": "Kajian Ustadz Ammi Nur Baits (Yufid EDU) & Rumaysho TV"
+  }
+ ],
+ "video": [
+  {
+   "judul": "Seputar Fikih Zakat - Ustadz Dr.Erwandi Tarmidzi, M,A.",
+   "ustadz": "Dr. Erwandi Tarmizi",
+   "kanal": "RodjaTV",
+   "url": "https://www.youtube.com/watch?v=uT3xqTk0Igc",
+   "bab": "Fikih Zakat Umum",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Ceramah Agama Islam: Zakat Uang(Ustadz Erwandi Tarmizi,M.A)",
+   "ustadz": "Dr. Erwandi Tarmizi",
+   "kanal": "RodjaTV",
+   "url": "https://www.youtube.com/watch?v=t4zMRFxNh_E",
+   "bab": "Emas, Perak & Uang",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Patokan dalam Zakat Mal, Nishab Emas atau Perak? - Ustadz Dr. Erwandi Tarmidzi",
+   "ustadz": "Dr. Erwandi Tarmizi",
+   "kanal": "RodjaTV",
+   "url": "https://www.youtube.com/watch?v=x9aTSuGjrOs",
+   "bab": "Emas, Perak & Uang",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Kesalahan Dasar Dalam Menghitung Zakat Mal - Ustadz DR. Erwandi Tarmizi, MA",
+   "ustadz": "Dr. Erwandi Tarmizi",
+   "kanal": "Masjid Nurul Iman Blok M Square",
+   "url": "https://www.youtube.com/watch?v=3w1dss-mPb0",
+   "bab": "Emas, Perak & Uang",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Bayar Zakat Langsung Atau Amil l Ustadz Dr. Erwandi Tarmidizi, M.A.",
+   "ustadz": "Dr. Erwandi Tarmizi",
+   "kanal": "RodjaTV",
+   "url": "https://www.youtube.com/watch?v=FzVU78O4p48",
+   "bab": "Adab & Tata Cara",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Zakat Maal : Kewajiban yang Sering Terlupakan | Ustadz Ammi Nur Baits",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "anb channel",
+   "url": "https://www.youtube.com/watch?v=BPoSLR2nMU0",
+   "bab": "Fikih Zakat Umum",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Cara Menghitung Zakat Mal | Ustadz Ammi Nur Baits",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "anb channel",
+   "url": "https://www.youtube.com/watch?v=bC2m01nCRG8",
+   "bab": "Emas, Perak & Uang",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Cara Menghitung Zakat Mal yang Benar - Yufid TV",
+   "ustadz": "Yufid TV",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=yEsGb9VUFrg",
+   "bab": "Emas, Perak & Uang",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Zakat Emas dan Zakat Perak: Cara Menghitung Zakat Emas dan Perak - Ustadz Ammi Nur Baits, B.A.",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=rvaNTEbAKqo",
+   "bab": "Perhiasan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Zakat Mal: Zakat Perdagangan dan Ketentuannya - Ustadz Ammi Nur Baits - 5 Menit yang Menginspirasi",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=IrvfE4WoBW4",
+   "bab": "Perdagangan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Cara Menghitung Zakat Perdagangan | Ustadz Ammi Nur Baits",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "anb channel",
+   "url": "https://www.youtube.com/watch?v=gskRlNmm-UQ",
+   "bab": "Perdagangan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Fiqih Syafii #32: Serba-Serbi Zakat Perdagangan - Ustadz Dr. Firanda Andirja M.A",
+   "ustadz": "Dr. Firanda Andirja",
+   "kanal": "Firanda Andirja",
+   "url": "https://www.youtube.com/watch?v=d82YNJbs5tU",
+   "bab": "Perdagangan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Zakat Mal: Zakat Profesi yang SALAH - Ustadz Ammi Nur Baits - 5 Menit yang Menginspirasi",
+   "ustadz": "Ammi Nur Baits",
+   "kanal": "Yufid.TV",
+   "url": "https://www.youtube.com/watch?v=64i0YKE4e5A",
+   "bab": "Penghasilan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Hukum Zakat Penghasilan, Zakat Profesi, dan Zakat Pendapatan",
+   "ustadz": "Dzulqarnain M. Sunusi",
+   "kanal": "DzulqarnainMS",
+   "url": "https://www.youtube.com/watch?v=_ofeqVAMuM4",
+   "bab": "Penghasilan",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "MATAN ABU SYUJA 05. TUNTAS BAHAS ZAKAT HINGGA ZAKAT FITRAH",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=ew3b_xNx5kI",
+   "bab": "Fikih Zakat Umum",
+   "status": "judul_terverifikasi"
+  },
+  {
+   "judul": "Tata Cara Bayar Zakat Fitrah, Lengkap & Mudah Dipahami - Ustadz M Abduh Tuasikal",
+   "ustadz": "M. Abduh Tuasikal",
+   "kanal": "Rumaysho TV",
+   "url": "https://www.youtube.com/watch?v=2I5drayBdf0",
+   "bab": "Zakat Fitri",
+   "status": "judul_terverifikasi"
+  }
+ ]
+}

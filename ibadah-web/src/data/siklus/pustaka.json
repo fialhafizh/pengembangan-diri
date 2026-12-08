@@ -1,0 +1,1191 @@
+{
+  "versi": 1,
+  "catatan": "Pustaka ilmiah menu Siklus. S = riset/siklus/01, P = riset/siklus/03. jenis: MA meta-analisis/tinjauan sistematis, RCT uji acak, K kohort/observasional, P pedoman/konsensus, T tinjauan naratif, I informasi kesehatan resmi. R = tambahan 19 Okt 2026, diverifikasi lewat PubMed.",
+  "sumber": [
+    {
+      "id": "umum",
+      "singkat": "Pengetahuan dasar",
+      "judul": "Fisiologi reproduksi dasar (buku ajar)",
+      "terbitan": "-",
+      "jenis": "T",
+      "topik": "Dasar",
+      "temuan": "Fakta anatomi dan hormon yang tercantum di buku ajar fisiologi standar."
+    },
+    {
+      "id": "S1",
+      "singkat": "Munro dkk. 2018 (FIGO)",
+      "judul": "The two FIGO systems for normal and abnormal uterine bleeding symptoms: 2018 revisions",
+      "terbitan": "Int J Gynecol Obstet 143:393–408",
+      "jenis": "P",
+      "topik": "Batas normal",
+      "temuan": "Siklus normal 24–38 hari, haid ≤ 8 hari, selisih antarsiklus ≤ 7–9 hari menurut usia.",
+      "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/ijgo.12666"
+    },
+    {
+      "id": "S2",
+      "singkat": "ACOG CO 651 (2015)",
+      "judul": "Menstruation in Girls and Adolescents: Using the Menstrual Cycle as a Vital Sign",
+      "terbitan": "Obstet Gynecol 126(6):e143",
+      "jenis": "P",
+      "topik": "Remaja",
+      "temuan": "Siklus remaja 21–45 hari wajar; periksa bila belum haid di usia 15 atau jeda > 90 hari.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26595586/"
+    },
+    {
+      "id": "S3",
+      "singkat": "Bull dkk. 2019",
+      "judul": "Real-world menstrual cycle characteristics of more than 600,000 menstrual cycles",
+      "terbitan": "npj Digital Medicine 2:83",
+      "jenis": "K",
+      "topik": "Data populasi",
+      "temuan": "Rata-rata siklus 29,3 hari; folikular 16,9; luteal 12,4; hanya ±13% siklus tepat 28 hari.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6710244/"
+    },
+    {
+      "id": "S4",
+      "singkat": "Li, Gibson, Jukic 2023",
+      "judul": "Menstrual cycle length variation by demographic characteristics from the Apple Women's Health Study",
+      "terbitan": "npj Digital Medicine 6:100",
+      "jenis": "K",
+      "topik": "Data populasi",
+      "temuan": "Variasi terendah usia 35–39; peserta Asia +1,6 hari; IMT ≥ 40 +1,5 hari.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37248288/"
+    },
+    {
+      "id": "S6",
+      "singkat": "Fehring dkk. 2006",
+      "judul": "Variability in the phases of the menstrual cycle",
+      "terbitan": "J Obstet Gynecol Neonatal Nurs 35(3):376",
+      "jenis": "K",
+      "topik": "Data populasi",
+      "temuan": "Fase folikular paling bervariasi; 42,5% wanita sehat punya selisih siklus > 7 hari.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16700687/"
+    },
+    {
+      "id": "S7",
+      "singkat": "Henry dkk. 2024",
+      "judul": "Within-woman variability of follicular and luteal phase lengths",
+      "terbitan": "Human Reproduction 39(11):2565",
+      "jenis": "K",
+      "topik": "Data populasi",
+      "temuan": "55% wanita setidaknya sekali setahun mengalami fase luteal < 10 hari walau siklusnya normal.",
+      "url": "https://academic.oup.com/humrep/article/39/11/2565/7775370"
+    },
+    {
+      "id": "S8",
+      "singkat": "NHS — Periods",
+      "judul": "Periods",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Dasar",
+      "temuan": "Haid 2–7 hari, darah 20–90 ml, menopause rata-rata 51 tahun.",
+      "url": "https://www.nhs.uk/conditions/periods/"
+    },
+    {
+      "id": "S9",
+      "singkat": "NHS — Heavy periods",
+      "judul": "Heavy periods",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Haid berat",
+      "temuan": "Ganti pembalut tiap 1–2 jam, gumpalan > 2,5 cm, haid > 7 hari = tanda haid berat.",
+      "url": "https://www.nhs.uk/conditions/heavy-periods/"
+    },
+    {
+      "id": "S10",
+      "singkat": "Flo Help Center",
+      "judul": "Analyzing your cycles and symptoms",
+      "terbitan": "Flo Health",
+      "jenis": "I",
+      "topik": "Aplikasi",
+      "temuan": "Flo menilai siklus memakai batas ACOG 21–35 / 2–7 / ≤ 7 hari.",
+      "url": "https://help.flo.health/hc/en-us/articles/4407228784276"
+    },
+    {
+      "id": "S10b",
+      "singkat": "NHS — Irregular periods",
+      "judul": "Irregular periods",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Tidak teratur",
+      "temuan": "Tidak teratur bila jarak < 21 atau > 35 hari; penyebab umum: stres, berat badan, PMOS, tiroid.",
+      "url": "https://www.nhs.uk/conditions/irregular-periods/"
+    },
+    {
+      "id": "S10c",
+      "singkat": "NHS — Stopped or missed periods",
+      "judul": "Stopped or missed periods",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Tidak haid",
+      "temuan": "Ke dokter bila 3 kali berturut-turut tidak haid dan tes kehamilan negatif.",
+      "url": "https://www.nhs.uk/conditions/stopped-or-missed-periods/"
+    },
+    {
+      "id": "S11",
+      "singkat": "NHS — Period pain",
+      "judul": "Period pain",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Nyeri",
+      "temuan": "Kompres hangat, olahraga ringan, pereda nyeri; periksakan bila berat atau berubah.",
+      "url": "https://www.nhs.uk/conditions/period-pain/"
+    },
+    {
+      "id": "S12",
+      "singkat": "Wilcox dkk. 1995",
+      "judul": "Timing of sexual intercourse in relation to ovulation",
+      "terbitan": "N Engl J Med 333:1517",
+      "jenis": "K",
+      "topik": "Kesuburan",
+      "temuan": "Masa subur 6 hari berakhir di hari ovulasi; peluang 10–33% per hari.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7477165/"
+    },
+    {
+      "id": "S13",
+      "singkat": "Wilcox dkk. 2000",
+      "judul": "The timing of the fertile window in the menstrual cycle",
+      "terbitan": "BMJ 321:1259",
+      "jenis": "K",
+      "topik": "Kesuburan",
+      "temuan": "Hanya ±30% wanita masa suburnya di hari 10–17; waktunya sulit ditebak.",
+      "url": "https://www.bmj.com/content/321/7271/1259"
+    },
+    {
+      "id": "S14",
+      "singkat": "Li dkk. 2021",
+      "judul": "A predictive model for next cycle start date that accounts for adherence in menstrual self-tracking",
+      "terbitan": "JAMIA 29(1):3",
+      "jenis": "K",
+      "topik": "Aplikasi",
+      "temuan": "Model yang memperhitungkan haid lupa dicatat memberi prediksi lebih baik.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8714275"
+    },
+    {
+      "id": "S15",
+      "singkat": "ACOG CPG No. 7 (2023)",
+      "judul": "Management of Premenstrual Disorders",
+      "terbitan": "Obstet Gynecol 2023",
+      "jenis": "P",
+      "topik": "PMS/PMDD",
+      "temuan": "PMS 20–30%, PMDD 2–5%; diagnosis eksklusi dengan catatan gejala prospektif.",
+      "url": "https://www.acog.org/clinical/clinical-guidance/clinical-practice-guideline/articles/2023/12/management-of-premenstrual-disorders"
+    },
+    {
+      "id": "S16",
+      "singkat": "NHS — PMS",
+      "judul": "Premenstrual syndrome",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "PMS/PMDD",
+      "temuan": "Gejala, langkah mandiri, buku harian 2 siklus, dan kapan ke dokter.",
+      "url": "https://www.nhs.uk/conditions/pre-menstrual-syndrome/"
+    },
+    {
+      "id": "S17",
+      "singkat": "DSM-5",
+      "judul": "Kriteria diagnosis PMDD",
+      "terbitan": "American Psychiatric Association",
+      "jenis": "P",
+      "topik": "PMS/PMDD",
+      "temuan": "≥ 5 dari 11 gejala, ≥ 1 gejala suasana hati, dikonfirmasi catatan harian ≥ 2 siklus."
+    },
+    {
+      "id": "S18",
+      "singkat": "Reilly dkk. 2024",
+      "judul": "The prevalence of premenstrual dysphoric disorder: systematic review and meta-analysis",
+      "terbitan": "J Affect Disord 349",
+      "jenis": "MA",
+      "topik": "PMS/PMDD",
+      "temuan": "PMDD 3,2% (1,6% dengan kriteria ketat), dari 50.659 peserta.",
+      "url": "https://www.ox.ac.uk/news/2024-01-29-new-data-shows-prevalence-premenstrual-dysphoric-disorder-pmdd"
+    },
+    {
+      "id": "S19",
+      "singkat": "Tinjauan dismenore 2025–2026",
+      "judul": "Heat therapy vs NSAIDs for primary dysmenorrhea (57 RCT)",
+      "terbitan": "Frontiers in Medicine",
+      "jenis": "MA",
+      "topik": "Nyeri",
+      "temuan": "Kompres panas setara NSAID dengan efek samping lebih sedikit; prevalensi dismenore 45–93%."
+    },
+    {
+      "id": "S20",
+      "singkat": "Tanda ovulasi (umum)",
+      "judul": "Suhu basal dan lendir serviks",
+      "terbitan": "Sumber umum",
+      "jenis": "T",
+      "topik": "Kesuburan",
+      "temuan": "Suhu basal naik setelah ovulasi; lendir licin elastis menjelang ovulasi."
+    },
+    {
+      "id": "S21",
+      "singkat": "Pattanittum dkk. 2016 (Cochrane)",
+      "judul": "Dietary supplements for dysmenorrhoea",
+      "terbitan": "Cochrane Database Syst Rev CD002124",
+      "jenis": "MA",
+      "topik": "Nyeri",
+      "temuan": "27 RCT: tidak ada bukti berkualitas tinggi bahwa suplemen apa pun efektif.",
+      "url": "https://www.cochrane.org/CD002124"
+    },
+    {
+      "id": "S22",
+      "singkat": "NICE NG88",
+      "judul": "Heavy menstrual bleeding: assessment and management",
+      "terbitan": "NICE (UK)",
+      "jenis": "P",
+      "topik": "Haid berat",
+      "temuan": "Haid berat didefinisikan dari dampaknya terhadap kualitas hidup.",
+      "url": "https://www.nice.org.uk/guidance/ng88"
+    },
+    {
+      "id": "S23",
+      "singkat": "WHO — Endometriosis",
+      "judul": "Endometriosis fact sheet",
+      "terbitan": "World Health Organization",
+      "jenis": "I",
+      "topik": "Kondisi",
+      "temuan": "±10% wanita; diagnosis terlambat 4–12 tahun; 25–50% wanita infertil.",
+      "url": "https://www.who.int/news-room/fact-sheets/detail/endometriosis"
+    },
+    {
+      "id": "S24",
+      "singkat": "Teede dkk. 2026 (Lancet)",
+      "judul": "Konsensus global penggantian nama PCOS menjadi PMOS",
+      "terbitan": "The Lancet 2026",
+      "jenis": "P",
+      "topik": "Kondisi",
+      "temuan": "PCOS menjadi Polyendocrine Metabolic Ovarian Syndrome; > 1 dari 8 wanita.",
+      "url": "https://www.ajmc.com/view/pcos-renamed-pmos-in-landmark-shift-reflecting-metabolic-and-endocrine-features"
+    },
+    {
+      "id": "S25",
+      "singkat": "Gordon dkk. 2017 (Endocrine Society)",
+      "judul": "Functional Hypothalamic Amenorrhea: Clinical Practice Guideline",
+      "terbitan": "J Clin Endocrinol Metab 102(5):1413",
+      "jenis": "P",
+      "topik": "Tidak haid",
+      "temuan": "Haid berhenti karena stres, berat turun, olahraga berlebih; risiko tulang.",
+      "url": "https://academic.oup.com/jcem/article/102/5/1413/3090207"
+    },
+    {
+      "id": "S26",
+      "singkat": "NHS — Pregnancy test",
+      "judul": "Doing a pregnancy test",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Kehamilan",
+      "temuan": "Tes sejak hari pertama telat haid atau ≥ 21 hari setelah hubungan.",
+      "url": "https://www.nhs.uk/pregnancy/trying-for-a-baby/doing-a-pregnancy-test/"
+    },
+    {
+      "id": "S27",
+      "singkat": "Harlow dkk. 2012 (STRAW+10)",
+      "judul": "Executive summary of the Stages of Reproductive Aging Workshop +10",
+      "terbitan": "Menopause 19:387",
+      "jenis": "P",
+      "topik": "Menopause",
+      "temuan": "Transisi awal: variasi ≥ 7 hari; transisi akhir: jeda ≥ 60 hari."
+    },
+    {
+      "id": "S28",
+      "singkat": "Analisis Riskesdas 2010",
+      "judul": "Usia menarche remaja putri Indonesia",
+      "terbitan": "Jurnal Kesehatan Reproduksi 2013; Penelitian Gizi dan Makanan",
+      "jenis": "K",
+      "topik": "Indonesia",
+      "temuan": "Rata-rata usia haid pertama 12,4–12,7 tahun."
+    },
+    {
+      "id": "S29",
+      "singkat": "SKI 2023 & program TTD",
+      "judul": "Survei Kesehatan Indonesia 2023; Tablet Tambah Darah remaja putri",
+      "terbitan": "Kementerian Kesehatan RI",
+      "jenis": "K",
+      "topik": "Indonesia",
+      "temuan": "Anemia perempuan 15–24 tahun 18%; TTD 1 tablet/minggu untuk remaja putri."
+    },
+    {
+      "id": "S30",
+      "singkat": "Umur sperma & sel telur",
+      "judul": "Daya hidup sperma dan sel telur",
+      "terbitan": "Sumber umum",
+      "jenis": "T",
+      "topik": "Kesuburan",
+      "temuan": "Sperma hingga ±5 hari; sel telur 12–24 jam."
+    },
+    {
+      "id": "S31",
+      "singkat": "Baird 2003; AAFP 2022",
+      "judul": "High cumulative incidence of uterine leiomyoma; Adenomyosis: Diagnosis and Management",
+      "terbitan": "AJOG 188:100; Am Fam Physician 105:33",
+      "jenis": "K",
+      "topik": "Kondisi",
+      "temuan": "Mioma hingga usia 50: ±70–80% (USG); adenomiosis: haid berat dan nyeri, sering usia 40–50.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12548202/"
+    },
+    {
+      "id": "S32",
+      "singkat": "NHS — Vaginal discharge",
+      "judul": "Vaginal discharge",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Keputihan",
+      "temuan": "Keputihan normal bening/putih; perubahan bau/warna/tekstur perlu diperiksa; hindari douching.",
+      "url": "https://www.nhs.uk/symptoms/vaginal-discharge/"
+    },
+    {
+      "id": "S33",
+      "singkat": "NHS — Toxic shock syndrome",
+      "judul": "Toxic shock syndrome",
+      "terbitan": "National Health Service (UK)",
+      "jenis": "I",
+      "topik": "Kebersihan",
+      "temuan": "Risiko tampon/cawan; gejala darurat; jangan dipakai lebih lama dari anjuran.",
+      "url": "https://www.nhs.uk/conditions/toxic-shock-syndrome/"
+    },
+    {
+      "id": "S34",
+      "singkat": "van Eijk dkk. 2019",
+      "judul": "Menstrual cup use, leakage, acceptability, safety, and availability",
+      "terbitan": "Lancet Public Health 4(8):e376",
+      "jenis": "MA",
+      "topik": "Kebersihan",
+      "temuan": "43 studi, 3.319 peserta: cawan menstruasi aman, kebocoran setara atau lebih sedikit.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31324419/"
+    },
+    {
+      "id": "S35",
+      "singkat": "Tinjauan migrain menstruasi",
+      "judul": "Menstrual migraine reviews",
+      "terbitan": "J Headache Pain 2020; Syst Rev 2021",
+      "jenis": "T",
+      "topik": "Gejala",
+      "temuan": "Migrain 18% wanita vs 6% pria; > 50% terkait haid; pemicu turunnya estrogen."
+    },
+    {
+      "id": "S36",
+      "singkat": "Baker & Lee 2018",
+      "judul": "Menstrual Cycle Effects on Sleep",
+      "terbitan": "Sleep Med Clin 13(3):283",
+      "jenis": "T",
+      "topik": "Tidur",
+      "temuan": "Keluhan tidur sering di fase luteal, lebih berat pada PMDD; REM berkurang di fase luteal."
+    },
+    {
+      "id": "S37",
+      "singkat": "Stoll 2001; Geller 2014",
+      "judul": "Premenstrual acne flare studies",
+      "terbitan": "Arch Dermatol; J Clin Aesthet Dermatol",
+      "jenis": "K",
+      "topik": "Kulit",
+      "temuan": "Jerawat kambuh pramenstruasi 44–65% wanita."
+    },
+    {
+      "id": "S38",
+      "singkat": "Benton dkk. 2020",
+      "judul": "Effect of menstrual cycle on resting metabolism: systematic review and meta-analysis",
+      "terbitan": "PLoS One 15(7):e0236025",
+      "jenis": "MA",
+      "topik": "Makan",
+      "temuan": "Metabolisme istirahat sedikit lebih tinggi di fase luteal; efek kecil.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32658929/"
+    },
+    {
+      "id": "S39",
+      "singkat": "McNulty dkk. 2020",
+      "judul": "The Effects of Menstrual Cycle Phase on Exercise Performance in Eumenorrheic Women",
+      "terbitan": "Sports Med 50:1813",
+      "jenis": "MA",
+      "topik": "Olahraga",
+      "temuan": "78 studi: performa mungkin sedikit sekali lebih rendah di awal fase folikular."
+    },
+    {
+      "id": "S40",
+      "singkat": "Roney & Simmons 2013",
+      "judul": "Hormonal predictors of sexual motivation in natural menstrual cycles",
+      "terbitan": "Horm Behav 63:636",
+      "jenis": "K",
+      "topik": "Keintiman",
+      "temuan": "Estrogen berkaitan positif, progesteron negatif dengan gairah."
+    },
+    {
+      "id": "S41",
+      "singkat": "Mitchell dkk. 2017 (Natsal-3)",
+      "judul": "Painful sex (dyspareunia) in women: prevalence and associated factors",
+      "terbitan": "BJOG 124(11):1689",
+      "jenis": "K",
+      "topik": "Keintiman",
+      "temuan": "Hampir 1 dari 10 wanita mengalami nyeri saat berhubungan ≥ 3 bulan.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5638059/"
+    },
+    {
+      "id": "S42",
+      "singkat": "Bull dkk. 2020 (WHO)",
+      "judul": "WHO 2020 guidelines on physical activity and sedentary behaviour",
+      "terbitan": "Br J Sports Med 54:1451",
+      "jenis": "P",
+      "topik": "Olahraga",
+      "temuan": "Dewasa: 150–300 menit aktivitas sedang/minggu + penguatan otot.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7719906/"
+    },
+    {
+      "id": "S43",
+      "singkat": "Yang & Schank 2006; Helfrich-Förster 2021",
+      "judul": "Women do not synchronize their menstrual cycles; Women temporarily synchronize with lunar cycles",
+      "terbitan": "Human Nature 17:433; Sci Adv 7:eabe1358",
+      "jenis": "K",
+      "topik": "Mitos",
+      "temuan": "Tidak ada sinkronisasi haid antarwanita; kaitan dengan bulan lemah."
+    },
+    {
+      "id": "S44",
+      "singkat": "Kategori IMT Kemenkes",
+      "judul": "Klasifikasi Indeks Massa Tubuh",
+      "terbitan": "Permenkes 41/2014; P2PTM Kemenkes",
+      "jenis": "P",
+      "topik": "Indonesia",
+      "temuan": "Normal 18,5–25,0; gemuk > 25,0–27,0; obesitas > 27,0."
+    },
+    {
+      "id": "S45",
+      "singkat": "Kemenkes & Globocan 2022",
+      "judul": "Skrining kanker leher rahim (IVA & HPV DNA)",
+      "terbitan": "Kementerian Kesehatan RI",
+      "jenis": "I",
+      "topik": "Indonesia",
+      "temuan": "IVA & HPV DNA di puskesmas; kanker serviks termasuk terbanyak pada perempuan."
+    },
+    {
+      "id": "P01",
+      "singkat": "Najmabadi dkk. 2020",
+      "judul": "Menstrual bleeding, cycle length, and follicular and luteal phase lengths in women without known subfertility: a pooled analysis of three cohorts",
+      "terbitan": "Paediatr Perinat Epidemiol 34(3):318",
+      "jenis": "K",
+      "topik": "Data populasi",
+      "temuan": "581 wanita, 3.324 siklus: haid 6,2 hari, siklus 30,3, folikular 18,5, luteal 11,7; ±43% selisih siklus > 7 hari."
+    },
+    {
+      "id": "P02",
+      "singkat": "Grieger & Norman 2020",
+      "judul": "Menstrual Cycle Length and Patterns in a Global Cohort of Women Using a Mobile Phone App",
+      "terbitan": "J Med Internet Res 22(6):e17109",
+      "jenis": "K",
+      "topik": "Data populasi",
+      "temuan": "1,58 juta pengguna Flo: hanya 16,3% bermedian 28 hari; wanita muda lebih sering fase luteal pendek.",
+      "url": "https://www.jmir.org/2020/6/e17109/"
+    },
+    {
+      "id": "P03",
+      "singkat": "Setton dkk. 2016",
+      "judul": "Accuracy of web sites and cellular telephone applications in predicting the fertile window",
+      "terbitan": "Obstet Gynecol 128(1):58",
+      "jenis": "K",
+      "topik": "Aplikasi",
+      "temuan": "Dari 20 situs dan 33 aplikasi, hanya 1 situs dan 3 aplikasi yang tepat menebak masa subur."
+    },
+    {
+      "id": "P04",
+      "singkat": "Johnson dkk. 2018",
+      "judul": "Can apps and calendar methods predict ovulation with accuracy?",
+      "terbitan": "Curr Med Res Opin 34(9):1587",
+      "jenis": "K",
+      "topik": "Aplikasi",
+      "temuan": "Prediksi ovulasi dari panjang siklus saja hanya tepat pada ±1 dari 5 wanita (didanai produsen alat tes)."
+    },
+    {
+      "id": "P05",
+      "singkat": "Su dkk. 2017",
+      "judul": "Detection of ovulation, a review of currently available methods",
+      "terbitan": "Bioeng Transl Med 2(3):238",
+      "jenis": "T",
+      "topik": "Kesuburan",
+      "temuan": "USG, LH urine, progesteron, suhu basal, lendir serviks: masing-masing punya kelebihan dan batasan; standar rujukan belum seragam.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5689497/"
+    },
+    {
+      "id": "P06",
+      "singkat": "Li dkk. 2021",
+      "judul": "Prediksi siklus dengan memperhitungkan kepatuhan mencatat",
+      "terbitan": "JAMIA 29(1):3",
+      "jenis": "K",
+      "topik": "Aplikasi",
+      "temuan": "186.000 pengguna, > 2 juta siklus: model kepatuhan mengungguli rata-rata dan median.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8714275"
+    },
+    {
+      "id": "P07",
+      "singkat": "Berglund Scherwitzl dkk. 2017",
+      "judul": "Perfect-use and typical-use Pearl Index of a contraceptive mobile app",
+      "terbitan": "Contraception 96(6):420",
+      "jenis": "K",
+      "topik": "Kesuburan",
+      "temuan": "Aplikasi berbasis suhu: Pearl Index 6,9 (biasa) dan 1,0 (sempurna); 54% berhenti dalam 12 bulan.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28882680/"
+    },
+    {
+      "id": "P08",
+      "singkat": "Baker, Siboza, Fuller 2020",
+      "judul": "Temperature regulation in women: effects of the menstrual cycle",
+      "terbitan": "Temperature 7(3):226",
+      "jenis": "T",
+      "topik": "Tubuh",
+      "temuan": "Suhu inti 0,3–0,7 °C lebih tinggi di fase luteal; paling jelas saat tidur/bangun.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7575238/"
+    },
+    {
+      "id": "P09",
+      "singkat": "Zhu dkk. 2021",
+      "judul": "The Accuracy of Wrist Skin Temperature in Detecting Ovulation Compared to Basal Body Temperature",
+      "terbitan": "J Med Internet Res 23(6):e20710",
+      "jenis": "K",
+      "topik": "Tubuh",
+      "temuan": "Suhu pergelangan lebih sensitif (0,62 vs 0,23) tetapi kurang spesifik (0,26 vs 0,70) dibanding suhu basal.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8238491/"
+    },
+    {
+      "id": "P10",
+      "singkat": "Goodale dkk. 2019",
+      "judul": "Wearable Sensors Reveal Menses-Driven Changes in Physiology and Enable Prediction of the Fertile Window",
+      "terbitan": "J Med Internet Res 21(4):e13404",
+      "jenis": "K",
+      "topik": "Tubuh",
+      "temuan": "237 wanita: suhu kulit, detak jantung, dan laju napas bergeser antarfase.",
+      "url": "https://jmir.org/2019/4/e13404/"
+    },
+    {
+      "id": "P11",
+      "singkat": "Alzueta dkk. 2022",
+      "judul": "Tracking sleep, temperature, heart rate, and daily symptoms across the menstrual cycle with the Oura ring",
+      "terbitan": "Int J Womens Health 14:491",
+      "jenis": "K",
+      "topik": "Tidur",
+      "temuan": "Struktur tidur objektif tidak berubah antarfase; detak jantung & suhu kulit lebih tinggi di fase luteal.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9005074/"
+    },
+    {
+      "id": "P12",
+      "singkat": "Stricker dkk. 2006",
+      "judul": "Establishment of detailed reference values for LH, FSH, estradiol, and progesterone during different phases of the menstrual cycle",
+      "terbitan": "Clin Chem Lab Med 44(7):883",
+      "jenis": "K",
+      "topik": "Hormon",
+      "temuan": "Nilai rujukan hormon harian dari 20 wanita, disejajarkan dengan puncak LH."
+    },
+    {
+      "id": "P13",
+      "singkat": "Schmidt dkk. 1998",
+      "judul": "Differential behavioral effects of gonadal steroids in women with and in those without premenstrual syndrome",
+      "terbitan": "N Engl J Med 338:209",
+      "jenis": "RCT",
+      "topik": "PMS/PMDD",
+      "temuan": "PMS = respons tidak biasa terhadap perubahan hormon normal; hormon memicu gejala hanya pada wanita PMS."
+    },
+    {
+      "id": "P14",
+      "singkat": "Romans dkk. 2012",
+      "judul": "Mood and the menstrual cycle: a review of prospective data studies",
+      "terbitan": "Gender Medicine 9(5):361",
+      "jenis": "MA",
+      "topik": "Mental",
+      "temuan": "47 studi: hanya 14,9% menemukan mood negatif khas pramenstruasi; bukti pada populasi umum lemah."
+    },
+    {
+      "id": "P15",
+      "singkat": "Sundström Poromaa & Gingnell 2014",
+      "judul": "Menstrual cycle influence on cognitive function and emotion processing",
+      "terbitan": "Front Neurosci 8:380",
+      "jenis": "T",
+      "topik": "Mental",
+      "temuan": "Bukti tidak cukup bahwa kemampuan kognitif bergeser mengikuti hormon siklus.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4241821/"
+    },
+    {
+      "id": "P16",
+      "singkat": "Meta-analisis kognisi 2025",
+      "judul": "Menstrual cycle effects on cognitive performance: a meta-analysis",
+      "terbitan": "PMC11913300",
+      "jenis": "MA",
+      "topik": "Mental",
+      "temuan": "102 artikel: tidak ada bukti sistematis pergeseran performa kognitif antarfase.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC11913300/"
+    },
+    {
+      "id": "P17",
+      "singkat": "Cochrane SSRI (2013; Jespersen 2024)",
+      "judul": "Selective serotonin reuptake inhibitors for premenstrual syndrome and premenstrual dysphoric disorder",
+      "terbitan": "Cochrane Database Syst Rev CD001396",
+      "jenis": "MA",
+      "topik": "PMS/PMDD",
+      "temuan": "SSRI lebih efektif dari plasebo; bisa diminum di fase luteal saja atau terus-menerus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39140320/"
+    },
+    {
+      "id": "P18",
+      "singkat": "Iacovides dkk. 2015",
+      "judul": "What we know about primary dysmenorrhea today: a critical review",
+      "terbitan": "Hum Reprod Update 21(6):762",
+      "jenis": "T",
+      "topik": "Nyeri",
+      "temuan": "Dismenore menurunkan kualitas hidup, mood, dan tidur; penderitanya lebih peka nyeri sepanjang siklus.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26346058/"
+    },
+    {
+      "id": "P19",
+      "singkat": "Armour dkk. 2019 (Cochrane)",
+      "judul": "Exercise for dysmenorrhoea",
+      "terbitan": "Cochrane Database Syst Rev CD004142",
+      "jenis": "MA",
+      "topik": "Nyeri",
+      "temuan": "12 RCT, 854 wanita: olahraga bisa dipertimbangkan sendiri atau bersama NSAID; kualitas bukti rendah.",
+      "url": "https://www.cochrane.org/CD004142"
+    },
+    {
+      "id": "P20",
+      "singkat": "Schoep dkk. 2019",
+      "judul": "Productivity loss due to menstruation-related symptoms: a nationwide cross-sectional survey among 32 748 women",
+      "terbitan": "BMJ Open 9:e026186",
+      "jenis": "K",
+      "topik": "Kehidupan",
+      "temuan": "Rata-rata ±8,9 hari produktivitas hilang per tahun, terutama karena tetap masuk dalam kondisi kurang fit.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31248919/"
+    },
+    {
+      "id": "P21",
+      "singkat": "Davis dkk. 2018",
+      "judul": "Menstrual hygiene management and school absenteeism among adolescent students in Indonesia",
+      "terbitan": "Trop Med Int Health 23(12):1350",
+      "jenis": "K",
+      "topik": "Indonesia",
+      "temuan": "Survei UNICEF–Burnet di 4 provinsi: perlu edukasi dini, atasi rasa malu, fasilitas sanitasi, dan penanganan nyeri.",
+      "url": "https://burnet.edu.au/research/projects/menstrual-hygiene-management-in-indonesia"
+    },
+    {
+      "id": "P22",
+      "singkat": "Higham dkk. 1990",
+      "judul": "Assessment of menstrual blood loss using a pictorial chart",
+      "terbitan": "BJOG 97(8):734",
+      "jenis": "K",
+      "topik": "Haid berat",
+      "temuan": "Skor PBAC ≥ 100 mendeteksi haid > 80 ml dengan sensitivitas & spesifisitas > 80%."
+    },
+    {
+      "id": "P23",
+      "singkat": "Fraser dkk. 2015",
+      "judul": "Prevalence of heavy menstrual bleeding and experiences of affected women in a European patient survey",
+      "terbitan": "Int J Gynaecol Obstet 128(3):196",
+      "jenis": "K",
+      "topik": "Haid berat",
+      "temuan": "27,2% mengalami gejala haid berat; 63% dari yang terkonfirmasi pernah kurang zat besi."
+    },
+    {
+      "id": "P24",
+      "singkat": "Munro dkk. 2023",
+      "judul": "The relationship between heavy menstrual bleeding, iron deficiency, and iron deficiency anemia",
+      "terbitan": "Am J Obstet Gynecol 229(1):1",
+      "jenis": "T",
+      "topik": "Haid berat",
+      "temuan": "Haid berat adalah penyumbang utama kurang zat besi pada wanita usia reproduktif."
+    },
+    {
+      "id": "P25",
+      "singkat": "Weyand dkk. 2023",
+      "judul": "Prevalence of Iron Deficiency and Iron-Deficiency Anemia in US Females Aged 12-21 Years",
+      "terbitan": "JAMA 329(24):2191",
+      "jenis": "K",
+      "topik": "Haid berat",
+      "temuan": "38,6% kekurangan zat besi (ferritin < 25 µg/L) tetapi anemia hanya 6,3%.",
+      "url": "https://jamanetwork.com/journals/jama/fullarticle/2806540"
+    },
+    {
+      "id": "P26",
+      "singkat": "ESHRE 2022 (Becker dkk.)",
+      "judul": "ESHRE guideline: endometriosis",
+      "terbitan": "Hum Reprod Open 2022(2):hoac009",
+      "jenis": "P",
+      "topik": "Kondisi",
+      "temuan": "109 rekomendasi; USG dan MRI sebagai pemeriksaan lini pertama.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35350465/"
+    },
+    {
+      "id": "P27",
+      "singkat": "Bozdag dkk. 2016",
+      "judul": "The prevalence and phenotypic features of polycystic ovary syndrome",
+      "terbitan": "Hum Reprod 31(12):2841",
+      "jenis": "MA",
+      "topik": "Kondisi",
+      "temuan": "Prevalensi 6% (NIH), 10% (Rotterdam), 10% (AE-PCOS).",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27664216/"
+    },
+    {
+      "id": "P28",
+      "singkat": "Teede dkk. 2023",
+      "judul": "Recommendations from the 2023 international evidence-based guideline for PCOS",
+      "terbitan": "Hum Reprod / Fertil Steril / JCEM 2023",
+      "jenis": "P",
+      "topik": "Kondisi",
+      "temuan": "Diagnosis disederhanakan; remaja butuh siklus tidak teratur menurut tahun sejak menarche + hiperandrogenisme."
+    },
+    {
+      "id": "P29",
+      "singkat": "Krassas dkk. 2010",
+      "judul": "Thyroid Function and Human Reproductive Health",
+      "terbitan": "Endocr Rev 31(5):702",
+      "jenis": "T",
+      "topik": "Kondisi",
+      "temuan": "Hipertiroid → haid sedikit/sering; hipotiroid → haid jarang; keduanya menurunkan kesuburan."
+    },
+    {
+      "id": "P30",
+      "singkat": "Bernstein dkk. 2014",
+      "judul": "Gastrointestinal symptoms before and during menses in healthy women",
+      "terbitan": "BMC Womens Health 14:14",
+      "jenis": "K",
+      "topik": "Gejala",
+      "temuan": "73% mengalami gejala pencernaan; diare 24% sebelum dan 28% saat haid.",
+      "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3901893/"
+    },
+    {
+      "id": "P31",
+      "singkat": "Tinjauan mastalgia siklik",
+      "judul": "Update on clinical and research issues in cyclical mastalgia",
+      "terbitan": "Breast J 1998; survei 1.171 wanita",
+      "jenis": "T",
+      "topik": "Gejala",
+      "temuan": "> 60% wanita merasakan payudara tidak nyaman menjelang haid; 10–15% cukup berat."
+    },
+    {
+      "id": "P32",
+      "singkat": "Gajer dkk. 2012",
+      "judul": "Temporal dynamics of the human vaginal microbiota",
+      "terbitan": "Sci Transl Med 4(132):132ra52",
+      "jenis": "K",
+      "topik": "Keputihan",
+      "temuan": "Bakteri vagina berubah mengikuti siklus; saat haid Lactobacillus berkurang; keragaman tinggi tidak selalu infeksi.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3722878/"
+    },
+    {
+      "id": "P33",
+      "singkat": "Colenso-Semple dkk. 2023",
+      "judul": "Current evidence shows no influence of menstrual cycle phase on acute strength performance or adaptations to resistance exercise training",
+      "terbitan": "Front Sports Act Living 5:1054542",
+      "jenis": "MA",
+      "topik": "Olahraga",
+      "temuan": "Tinjauan payung: program latihan berdasarkan fase belum berbasis bukti."
+    },
+    {
+      "id": "P34",
+      "singkat": "Arslan dkk. 2018",
+      "judul": "Using 26,000 diary entries to show ovulatory changes in sexual desire and behavior",
+      "terbitan": "J Pers Soc Psychol 121(2):410",
+      "jenis": "K",
+      "topik": "Keintiman",
+      "temuan": "Studi pra-registrasi: gairah naik sekitar ovulasi; klaim perubahan perilaku lain tidak terbukti."
+    },
+    {
+      "id": "P35",
+      "singkat": "Wilcox dkk. 1999",
+      "judul": "Time of implantation of the conceptus and loss of pregnancy",
+      "terbitan": "N Engl J Med 340:1796",
+      "jenis": "K",
+      "topik": "Kehamilan",
+      "temuan": "84% implantasi terjadi hari 8–10 setelah ovulasi; implantasi lebih lambat berisiko keguguran lebih tinggi."
+    },
+    {
+      "id": "P36",
+      "singkat": "Meta-analisis menarche Indonesia (UGM)",
+      "judul": "Declining age at menarche in Indonesia: a systematic review and meta-analysis",
+      "terbitan": "Universitas Gadjah Mada",
+      "jenis": "MA",
+      "topik": "Indonesia",
+      "temuan": "Usia haid pertama turun dari 14,43 menjadi 13,63 tahun dalam 40 tahun.",
+      "url": "https://ir.lib.ugm.ac.id/id/eprint/23172"
+    },
+    {
+      "id": "P37",
+      "singkat": "Avis dkk. 2015 (SWAN)",
+      "judul": "Duration of Menopausal Vasomotor Symptoms Over the Menopause Transition",
+      "terbitan": "JAMA Intern Med 175(4):531",
+      "jenis": "K",
+      "topik": "Menopause",
+      "temuan": "Hot flashes berlangsung median 7,4 tahun; 4,5 tahun setelah haid terakhir."
+    },
+    {
+      "id": "P38",
+      "singkat": "Whitcomb dkk. 2010 (BioCycle)",
+      "judul": "Cigarette smoking and menstrual cycle hormones",
+      "terbitan": "BioCycle Study, PMC2945213",
+      "jenis": "K",
+      "topik": "Gaya hidup",
+      "temuan": "Perokok: FSH dan LH lebih tinggi; jalur yang mungkin menurunkan kesuburan.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2945213"
+    },
+    {
+      "id": "P39",
+      "singkat": "Schliep dkk. 2016 (BioCycle)",
+      "judul": "Serum caffeine and paraxanthine concentrations and menstrual cycle function",
+      "terbitan": "Am J Clin Nutr 104(1):155",
+      "jenis": "K",
+      "topik": "Gaya hidup",
+      "temuan": "Kafein berkaitan dengan testosteron lebih rendah dan risiko anovulasi lebih rendah (observasional)."
+    },
+    {
+      "id": "P40",
+      "singkat": "Schliep dkk. 2015 (BioCycle)",
+      "judul": "Alcohol intake, reproductive hormones, and menstrual cycle function",
+      "terbitan": "Am J Clin Nutr 102(4):933",
+      "jenis": "K",
+      "topik": "Gaya hidup",
+      "temuan": "Alkohol sedang tidak tampak mengganggu siklus jangka pendek; efek jangka panjang belum jelas."
+    },
+    {
+      "id": "P41",
+      "singkat": "Hennegan dkk. 2021",
+      "judul": "Menstrual health: a definition for policy, practice, and research",
+      "terbitan": "Sex Reprod Health Matters 29(1):31",
+      "jenis": "P",
+      "topik": "Kehidupan",
+      "temuan": "Kesehatan menstruasi = kesejahteraan fisik, mental, sosial; akses informasi, perawatan, bebas stigma, partisipasi penuh."
+    },
+    {
+      "id": "R01",
+      "singkat": "Fernández-Gaxiola & De-Regil 2019",
+      "judul": "Intermittent iron supplementation for reducing anaemia and its associated impairments in adolescent and adult menstruating women",
+      "terbitan": "Cochrane Database Syst Rev 2019;1:CD009218",
+      "jenis": "MA",
+      "topik": "Haid berat",
+      "temuan": "25 studi (10.996 wanita): zat besi 1–3× per minggu menurunkan risiko anemia (RR 0,65) dan menaikkan hemoglobin (+5,19 g/L) dibanding plasebo; kualitas bukti rendah–sedang.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30699468/"
+    },
+    {
+      "id": "R02",
+      "singkat": "Moshfeghinia dkk. 2024",
+      "judul": "Ginger for Pain Management in Primary Dysmenorrhea: A Systematic Review and Meta-Analysis",
+      "terbitan": "J Integr Complement Med 30(11):1016",
+      "jenis": "MA",
+      "topik": "Nyeri",
+      "temuan": "12 uji dalam meta-analisis: jahe lebih baik dari plasebo menurunkan intensitas (SMD −1,13) dan lama nyeri; tidak berbeda dengan obat antinyeri NSAID. Risiko bias studi masih tinggi.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38770631/"
+    },
+    {
+      "id": "R03",
+      "singkat": "Hussain dkk. 2026",
+      "judul": "Exploring the impact of Ramadan fasting on women's reproductive health: A narrative review",
+      "terbitan": "Womens Health (Lond) 22:17455057261435746",
+      "jenis": "T",
+      "topik": "Ramadhan",
+      "temuan": "Puasa Ramadhan tampaknya menyebabkan gangguan haid ringan dan sementara tanpa perubahan hormon besar; hormon kesuburan umumnya stabil.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41925301/"
+    },
+    {
+      "id": "R04",
+      "singkat": "Glazier dkk. 2018",
+      "judul": "The effect of Ramadan fasting during pregnancy on perinatal outcomes: a systematic review and meta-analysis",
+      "terbitan": "BMC Pregnancy Childbirth 18(1):421",
+      "jenis": "MA",
+      "topik": "Ramadhan",
+      "temuan": "22 studi (31.374 kehamilan): puasa Ramadhan tidak memengaruhi berat lahir dan kelahiran prematur; data luaran lain belum cukup.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30359228/"
+    },
+    {
+      "id": "R05",
+      "singkat": "Al-Taiar dkk. 2025",
+      "judul": "Impacts of Ramadan fasting during pregnancy on pregnancy and birth outcomes: An umbrella review",
+      "terbitan": "Int J Gynaecol Obstet 169(3):968",
+      "jenis": "MA",
+      "topik": "Ramadhan",
+      "temuan": "Tinjauan payung 13 tinjauan: bukti dampak negatif terhadap prematur, berat lahir, sesar, diabetes gestasional, dan preeklamsia sedikit; studi primer banyak keterbatasan metode.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39785103/"
+    },
+    {
+      "id": "R06",
+      "singkat": "Oosterwijk dkk. 2021",
+      "judul": "Ramadan Fasting during Pregnancy and Health Outcomes in Offspring: A Systematic Review",
+      "terbitan": "Nutrients 13(10):3450",
+      "jenis": "MA",
+      "topik": "Ramadhan",
+      "temuan": "43 artikel, mutu rata-rata sedang; kaitan puasa Ramadhan dengan kesehatan anak tidak didukung bukti kuat. Satu dari tiga studi bermutu tinggi menemukan berat lahir lebih rendah.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34684451/"
+    },
+    {
+      "id": "R07",
+      "singkat": "Sadeghirad dkk. 2014",
+      "judul": "Islamic fasting and weight loss: a systematic review and meta-analysis",
+      "terbitan": "Public Health Nutr 17(2):396",
+      "jenis": "MA",
+      "topik": "Ramadhan",
+      "temuan": "35 studi: berat turun rata-rata 1,24 kg selama Ramadhan (wanita 0,92 kg), tetapi sebagian besar kembali dalam beberapa minggu setelahnya.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23182306/"
+    }
+  ],
+  "wawasan": [
+    {
+      "id": "w-28",
+      "ikon": "📏",
+      "judul": "Siklus 28 hari itu mitos",
+      "ringkas": "Tiga kohort besar menunjukkan rata-rata 29–30 hari, dan variasi > 7 hari dialami ±40% wanita sehat.",
+      "isi": [
+        "Data 612 ribu siklus (Bull 2019) menunjukkan rata-rata 29,3 hari dan hanya ±13% yang tepat 28 hari. Data 1,58 juta pengguna Flo (Grieger & Norman 2020) menemukan hanya 16,3% bermedian 28 hari.",
+        "Kohort yang memantau lendir serviks setiap hari (Najmabadi 2020) mendapati rata-rata 30,3 hari, dan pada ±43% wanita selisih siklus terpanjang–terpendek lebih dari 7 hari. Fehring (2006) menemukan angka serupa: 42,5%.",
+        "Karena itu aplikasi ini memakai siklusmu sendiri, bukan angka 28, dan menampilkan perkiraan sebagai rentang tanggal."
+      ],
+      "sumber": [
+        "S3",
+        "P02",
+        "P01",
+        "S6",
+        "S4"
+      ]
+    },
+    {
+      "id": "w-ovulasi",
+      "ikon": "🥚",
+      "judul": "Ovulasi jarang tepat di hari ke-14",
+      "ringkas": "Fase luteal rata-rata hanya 11,7–12,4 hari, dan fase folikular sangat bervariasi.",
+      "isi": [
+        "Buku pelajaran menyebut fase luteal 14 hari. Data nyata menunjukkan rata-rata 12,4 hari (Bull 2019) dan 11,7 hari (Najmabadi 2020). Lebih dari separuh wanita sehat setidaknya sekali setahun mengalami fase luteal < 10 hari (Henry 2024).",
+        "Penentu utama kapan ovulasi terjadi adalah fase folikular yang panjangnya bisa 10–30 hari. Inilah sebabnya hanya ±30% wanita yang masa suburnya pas di hari 10–17 (Wilcox 2000).",
+        "Aplikasi ini memperkirakan ovulasi 12 hari sebelum haid berikutnya, sesuai rata-rata data tersebut."
+      ],
+      "sumber": [
+        "S3",
+        "P01",
+        "S7",
+        "S13",
+        "S6"
+      ]
+    },
+    {
+      "id": "w-aplikasi",
+      "ikon": "📱",
+      "judul": "Seberapa akurat aplikasi pelacak haid?",
+      "ringkas": "Prediksi kalender bagus untuk tanggal haid, tetapi lemah untuk menentukan masa subur.",
+      "isi": [
+        "Setton (2016) menguji 33 aplikasi dan 20 situs: hanya 3 aplikasi dan 1 situs yang tepat menebak masa subur, dan 26 aplikasi keliru memasukkan hari setelah ovulasi.",
+        "Johnson (2018) menemukan prediksi ovulasi dari panjang siklus saja hanya tepat pada ±1 dari 5 wanita. Metode yang memakai data tubuh (tes LH, suhu basal) lebih andal (Su 2017), dan aplikasi berbasis suhu pun efektivitasnya sangat bergantung pada kedisiplinan (Berglund Scherwitzl 2017).",
+        "Prediksi tanggal haid membaik bila haid dicatat konsisten; lupa mencatat membuat siklus tampak dua kali lipat (Li 2021). Aplikasi ini otomatis mengabaikan siklus yang mencurigakan seperti itu."
+      ],
+      "sumber": [
+        "P03",
+        "P04",
+        "P05",
+        "P07",
+        "P06"
+      ]
+    },
+    {
+      "id": "w-suhu",
+      "ikon": "🌡️",
+      "judul": "Tubuh yang berubah tiap fase",
+      "ringkas": "Setelah ovulasi, suhu tubuh naik 0,3–0,7 °C dan detak jantung istirahat ikut naik.",
+      "isi": [
+        "Progesteron setelah ovulasi menaikkan suhu inti 0,3–0,7 °C, paling jelas saat tidur atau begitu bangun (Baker 2020). Kenaikan ini memastikan ovulasi sudah terjadi, bukan meramalkannya.",
+        "Perangkat wearable menunjukkan detak jantung dan laju napas juga naik di fase luteal (Goodale 2019; Alzueta 2022). Suhu pergelangan lebih peka daripada suhu basal, tetapi lebih sering salah alarm (Zhu 2021).",
+        "Catat suhu basal di catatan harian bila ingin melihat pola dua fase pada tubuhmu."
+      ],
+      "sumber": [
+        "P08",
+        "P10",
+        "P11",
+        "P09"
+      ]
+    },
+    {
+      "id": "w-mood",
+      "ikon": "🧠",
+      "judul": "PMS, mood, dan otak: yang sebenarnya diketahui",
+      "ringkas": "PMDD nyata dan bisa diobati; tetapi tidak semua wanita pasti moody menjelang haid, dan kemampuan berpikir tidak terbukti berubah.",
+      "isi": [
+        "Eksperimen NEJM (Schmidt 1998) menunjukkan gejala PMS muncul karena otak sebagian wanita peka terhadap perubahan hormon yang sebenarnya normal. Bukan karena hormonnya tidak normal.",
+        "Tinjauan 47 studi harian (Romans 2012) menemukan pola mood negatif khas pramenstruasi hanya pada 14,9% studi. Artinya pola itu tidak universal; pola pribadimu yang perlu dilihat.",
+        "Kemampuan kognitif tidak terbukti bergeser antarfase (Sundström Poromaa 2014; meta-analisis 102 artikel 2025). PMDD dialami ±3% wanita (Reilly 2024) dan SSRI terbukti efektif (Cochrane).",
+        "Aplikasi baru menandai pola setelah terlihat berulang dalam catatanmu minimal dua siklus."
+      ],
+      "sumber": [
+        "P13",
+        "P14",
+        "P15",
+        "P16",
+        "S18",
+        "P17",
+        "S17"
+      ]
+    },
+    {
+      "id": "w-nyeri",
+      "ikon": "🌀",
+      "judul": "Nyeri haid bukan hal sepele",
+      "ringkas": "Dialami 45–95% wanita, menurunkan kualitas tidur dan hidup, dan ada cara meredakannya yang terbukti.",
+      "isi": [
+        "Wanita dengan nyeri haid lebih peka terhadap rasa sakit bahkan di luar hari haid, dan kualitas tidur serta suasana hatinya lebih buruk saat haid (Iacovides 2015).",
+        "Yang terbukti membantu: NSAID sebagai lini pertama, kompres panas yang setara NSAID dengan efek samping lebih sedikit, dan olahraga teratur (Cochrane 2019). Suplemen belum terbukti (Cochrane 2016).",
+        "Di Belanda, gejala haid menghilangkan ±8,9 hari produktivitas per tahun (Schoep 2019). Di Indonesia, survei sekolah menekankan penanganan nyeri dan menghapus rasa malu (Davis 2018)."
+      ],
+      "sumber": [
+        "P18",
+        "S19",
+        "P19",
+        "S21",
+        "P20",
+        "P21"
+      ]
+    },
+    {
+      "id": "w-besi",
+      "ikon": "🩸",
+      "judul": "Tidak anemia belum tentu cukup zat besi",
+      "ringkas": "38,6% remaja putri & wanita muda kekurangan zat besi, padahal yang anemia hanya 6,3%.",
+      "isi": [
+        "Data JAMA (Weyand 2023) dari 3.490 wanita 12–21 tahun: kekurangan zat besi (ferritin < 25 µg/L) 38,6%, anemia defisiensi besi hanya 6,3%. Banyak yang lelah karena cadangan besi rendah walau hemoglobin normal.",
+        "Haid berat adalah penyebab utama (Munro 2023). Dari wanita dengan haid berat terkonfirmasi, 63% pernah kekurangan zat besi (Fraser 2015). Grafik bergambar PBAC dengan skor ≥ 100 membantu mengenali haid berat (Higham 1990).",
+        "Di Indonesia anemia perempuan 15–24 tahun 18% (SKI 2023). Bila haid deras dan sering lelah, tanyakan pemeriksaan ferritin, bukan hanya Hb."
+      ],
+      "sumber": [
+        "P25",
+        "P24",
+        "P23",
+        "P22",
+        "S29"
+      ]
+    },
+    {
+      "id": "w-tidur",
+      "ikon": "😴",
+      "judul": "Siklus dan tidur",
+      "ringkas": "Keluhan tidur sering di fase luteal, tetapi struktur tidur objektif wanita sehat bisa tetap stabil.",
+      "isi": [
+        "Tinjauan Baker & Lee (2018): keluhan tidur sering muncul setelah ovulasi dan lebih berat pada PMDD; tidur REM sedikit berkurang di fase luteal.",
+        "Pengukuran cincin Oura (Alzueta 2022) tidak menemukan perubahan kontinuitas dan tahapan tidur antarfase. Yang berubah: detak jantung dan suhu malam lebih tinggi.",
+        "Nyeri haid juga menurunkan kualitas tidur saat haid (Iacovides 2015). Catat tidurmu: apakah keluhannya memang mengikuti siklus atau ada penyebab lain."
+      ],
+      "sumber": [
+        "S36",
+        "P11",
+        "P18"
+      ]
+    },
+    {
+      "id": "w-olahraga",
+      "ikon": "🏋️‍♀️",
+      "judul": "Perlukah latihan mengikuti fase?",
+      "ringkas": "Belum ada bukti kuat. Dengarkan gejala pribadimu, bukan aturan umum.",
+      "isi": [
+        "Meta-analisis 78 studi (McNulty 2020): performa mungkin sedikit sekali lebih rendah saat awal fase folikular, efeknya sangat kecil.",
+        "Tinjauan payung 2023 (Colenso-Semple) menyimpulkan program latihan beban berdasarkan fase belum berbasis bukti.",
+        "WHO menganjurkan 150–300 menit aktivitas sedang per minggu. Olahraga juga membantu nyeri haid (Cochrane 2019). Bila sedang kram atau sangat lelah, sesuaikan saja intensitasnya."
+      ],
+      "sumber": [
+        "S39",
+        "P33",
+        "S42",
+        "P19"
+      ]
+    },
+    {
+      "id": "w-tubuh",
+      "ikon": "🫄",
+      "judul": "Perut, payudara, dan keputihan sepanjang siklus",
+      "ringkas": "Gejala pencernaan dialami 73% wanita sekitar haid; nyeri payudara pramenstruasi > 60%.",
+      "isi": [
+        "73% wanita sehat mengalami gejala pencernaan sebelum atau saat haid; diare 24–28% (Bernstein 2014). Prostaglandin yang membuat rahim berkontraksi juga memengaruhi usus.",
+        "Lebih dari 60% wanita merasakan payudara tidak nyaman menjelang haid, dan 10–15% cukup berat (tinjauan mastalgia siklik).",
+        "Bakteri baik di vagina (Lactobacillus) berkurang sementara saat haid (Gajer 2012). Keputihan berubah sepanjang siklus; yang perlu diperiksa adalah perubahan bau, warna, atau gatal (NHS)."
+      ],
+      "sumber": [
+        "P30",
+        "P31",
+        "P32",
+        "S32"
+      ]
+    },
+    {
+      "id": "w-kondisi",
+      "ikon": "🔬",
+      "judul": "Endometriosis, PMOS, tiroid: kenali tandanya",
+      "ringkas": "Endometriosis kini bisa didiagnosis dengan USG/MRI; PMOS dialami 6–13% wanita; tiroid mengubah pola haid.",
+      "isi": [
+        "ESHRE 2022: USG dan MRI menjadi pemeriksaan lini pertama endometriosis, sehingga diagnosis tidak selalu harus operasi. WHO: keterlambatan diagnosis 4–12 tahun.",
+        "Prevalensi PCOS/PMOS 6–10% tergantung kriteria (Bozdag 2016). Pedoman 2023 menyederhanakan diagnosis; tahun pertama setelah haid pertama tidak boleh dianggap tidak normal (Teede 2023). Namanya resmi menjadi PMOS sejak 2026.",
+        "Tiroid terlalu aktif cenderung membuat haid sedikit atau sering; tiroid kurang aktif membuat haid jarang (Krassas 2010)."
+      ],
+      "sumber": [
+        "P26",
+        "S23",
+        "P27",
+        "P28",
+        "S24",
+        "P29"
+      ]
+    },
+    {
+      "id": "w-usia",
+      "ikon": "🌱",
+      "judul": "Dari haid pertama sampai menopause",
+      "ringkas": "Usia haid pertama di Indonesia makin dini; gejala menopause bisa bertahan lebih dari 7 tahun.",
+      "isi": [
+        "Meta-analisis Indonesia (UGM): usia haid pertama turun dari 14,4 ke 13,6 tahun dalam 40 tahun. Analisis Riskesdas 2010 mencatat rata-rata 12,4–12,7 tahun.",
+        "Variasi siklus tertinggi di bawah 20 tahun dan di atas 45 tahun (Apple Women's Health Study).",
+        "Studi SWAN (Avis 2015): rasa panas tiba-tiba dan keringat malam berlangsung median 7,4 tahun, jauh lebih lama dari anggapan lama 6 bulan–2 tahun."
+      ],
+      "sumber": [
+        "P36",
+        "S28",
+        "S4",
+        "P37",
+        "S27"
+      ]
+    },
+    {
+      "id": "w-sehat",
+      "ikon": "🌸",
+      "judul": "Apa itu kesehatan menstruasi?",
+      "ringkas": "Bukan sekadar tidak sakit: informasi akurat, perawatan, bebas stigma, dan tetap bisa beraktivitas penuh.",
+      "isi": [
+        "Global Menstrual Collective (Hennegan 2021) mendefinisikan kesehatan menstruasi sebagai kesejahteraan fisik, mental, dan sosial sepanjang siklus.",
+        "Termasuk akses informasi yang akurat, produk dan fasilitas yang layak, diagnosis dan pengobatan gangguan, lingkungan tanpa stigma, dan partisipasi penuh dalam sekolah, kerja, dan ibadah.",
+        "Menu Siklus dibangun dengan prinsip ini: data milikmu sendiri, informasi berbasis riset, dan tahu kapan perlu bantuan."
+      ],
+      "sumber": [
+        "P41",
+        "P21",
+        "S2"
+      ]
+    },
+    {
+      "id": "w-ramadhan",
+      "ikon": "🌙",
+      "judul": "Puasa Ramadhan, haid, dan kehamilan",
+      "ringkas": "Puasa Ramadhan umumnya hanya menimbulkan gangguan haid ringan; data kehamilan belum menunjukkan bahaya besar, tetapi buktinya belum kuat.",
+      "isi": [
+        "Tinjauan 2026 (Hussain dkk.) merangkum: puasa Ramadhan dapat membuat haid sedikit bergeser atau tidak teratur sementara, tanpa perubahan hormon yang besar.",
+        "Meta-analisis 22 studi (Glazier 2018) dan tinjauan payung 13 tinjauan (Al-Taiar 2025) tidak menemukan bukti kuat bahwa puasa saat hamil menurunkan berat lahir atau menambah kelahiran prematur. Namun mutu studinya terbatas, dan tinjauan Oosterwijk (2021) mencatat satu studi bermutu tinggi dengan berat lahir lebih rendah.",
+        "Secara fikih, wanita hamil dan menyusui yang khawatir terhadap dirinya atau bayinya boleh tidak berpuasa (lihat menu Puasa › Uzur, Qadha & Fidyah). Keputusan sebaiknya bersama dokter atau bidan, terutama bila ada diabetes, anemia, atau kehamilan berisiko.",
+        "Berat badan yang turun selama Ramadhan rata-rata hanya sekitar 1 kg dan kebanyakan kembali dalam beberapa minggu (Sadeghirad 2014), sehingga perubahan pola makan setelah Ramadhan tetap penting."
+      ],
+      "sumber": [
+        "R03",
+        "R04",
+        "R05",
+        "R06",
+        "R07"
+      ]
+    },
+    {
+      "id": "w-anemia-zatbesi",
+      "ikon": "🩸",
+      "judul": "Zat besi seminggu sekali juga efektif",
+      "ringkas": "Bagi wanita yang haid, suplemen zat besi berkala (1–3× seminggu) terbukti menurunkan anemia dengan efek samping lebih ringan.",
+      "isi": [
+        "Tinjauan Cochrane (25 studi, hampir 11 ribu wanita) menemukan zat besi berkala menurunkan risiko anemia sekitar 35% dan menaikkan hemoglobin dibanding plasebo.",
+        "Ini sejalan dengan program Tablet Tambah Darah remaja putri di Indonesia (satu tablet per minggu).",
+        "Haid yang sangat deras adalah penyebab utama kurang zat besi; periksakan bila mengganti pembalut tiap 1–2 jam atau ada gumpalan besar.",
+        "Untuk nyeri haid, meta-analisis 2024 menunjukkan jahe lebih baik dari plasebo dan setara obat antinyeri, walau kualitas studinya masih terbatas."
+      ],
+      "sumber": [
+        "R01",
+        "S29",
+        "R02"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,483 @@
+{
+ "sumber": "Sifat Shalat Nabi, Syaikh Muhammad bin Shalih Al-'Utsaimin, ringkasan oleh Yusuf Abu Ubaidah As-Sidawi (cetakan pertama, Desember 2024). Nomor hadits berasal dari catatan kaki buku dan belum dicocokkan dengan kitab asli. Status 'dari_buku' berarti nomor tercantum di buku, tetapi belum diverifikasi.",
+ "disclaimer": "Materi ini disusun dari ringkasan kitab. Teks Arab berharakat dan nomor hadits akan dicocokkan sebelum rilis. Pendapat yang berbeda ditampilkan apa adanya.",
+ "langkah": [
+  {
+   "no": 1,
+   "judul": "Bersuci dan berjalan ke masjid",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Shalat dimulai dengan bersuci dari hadats dan najis. Ke masjid dilakukan dengan tenang, tidak tergesa-gesa, dan setiap langkah menjadi pahala.",
+   "variasi": [],
+   "dalil": [
+    {
+     "rujukan": "HR. Bukhari no. 636 dan Muslim no. 602 (Abu Hurairah): jika mendengar iqamah, berjalanlah dengan tenang, ikuti gerakan imam",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "HR. Muslim no. 666 (Abu Hurairah): langkah menuju masjid menghapus dosa dan meninggikan derajat",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "Doa masuk masjid, HR. Ibnu Majah no. 771 dan Tirmidzi no. 314. Dinilai shahih oleh Al-Albani.",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b636",
+    "m251",
+    "b1"
+   ]
+  },
+  {
+   "no": 2,
+   "judul": "Takbiratul ihram",
+   "ilustrasi": "takbir",
+   "ringkasan": "Takbiratul ihram adalah rukun shalat. Lafadznya Allahu Akbar. Ia mengharamkan hal-hal yang sebelumnya boleh, seperti makan, minum, dan bicara, hingga salam.",
+   "variasi": [],
+   "dalil": [
+    {
+     "rujukan": "HR. Tirmidzi no. 238 (Abu Sa'id, kunci shalat) dinilai da'if menurut Darussalam di sunnah.com. HR. Ibnu Majah no. 276 dinilai hasan.",
+     "status": "perlu_cek"
+    },
+    {
+     "rujukan": "Rasulullah memerintahkan orang yang jelek shalatnya untuk takbiratul ihram (Bukhari dan Muslim, muttafaqun 'alaih). Dari sini takbiratul ihram hukumnya wajib.",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b757",
+    "b735"
+   ]
+  },
+  {
+   "no": 3,
+   "judul": "Mengangkat tangan",
+   "ilustrasi": "takbir",
+   "ringkasan": "Mengangkat tangan disunnahkan saat takbiratul ihram, ruku', bangkit dari ruku', dan bangkit dari tasyahud awal. Ada beberapa cara dan batas yang dibolehkan.",
+   "variasi": [
+    {
+     "judul": "Waktu mengangkat tangan saat takbir",
+     "isi": "Bersamaan dengan takbir; atau tangan dulu baru takbir; atau takbir dulu baru tangan."
+    },
+    {
+     "judul": "Batas tinggi tangan",
+     "isi": "Sejajar bahu, atau sejajar telinga."
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "HR. Bukhari dan Muslim (Ibnu Umar): mengangkat tangan sejajar bahu",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "HR. Muslim (Ibnu Umar): mengangkat tangan lalu takbir",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "HR. Muslim (Malik bin Al-Huwairits): takbir dulu lalu mengangkat tangan, sejajar telinga",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b735",
+    "b739"
+   ]
+  },
+  {
+   "no": 4,
+   "judul": "Meletakkan tangan kanan di atas tangan kiri",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Saat berdiri, tangan kanan diletakkan di atas tangan kiri. Posisinya di dada menurut hadits yang paling shahih, dan pandangan ke tempat sujud.",
+   "variasi": [
+    {
+     "judul": "Cara meletakkan",
+     "isi": "Telapak tangan di atas punggung tangan; atau di siku; atau di pergelangan."
+    },
+    {
+     "judul": "Posisi",
+     "isi": "Di dada (HR. Ibnu Khuzaimah, disebut paling shahih oleh buku); atau di pusar (HR. Ahmad dan Abu Dawud dari Ali)."
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "HR. Nasa'i dari Wail bin Hujr (cara meletakkan)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "HR. Ibnu Khuzaimah (di dada)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "HR. Ahmad dan Abu Dawud dari Ali bin Abi Thalib (di pusar)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b740"
+   ]
+  },
+  {
+   "no": 5,
+   "judul": "Doa istiftah",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Doa pembuka shalat disunnahkan menurut jumhur ulama. Ada beberapa versi yang shahih. Pada rakaat kedua tidak dibaca lagi.",
+   "variasi": [
+    {
+     "judul": "Versi pertama: menjauhkan kesalahan seperti timur dan barat",
+     "isi": "Ya Allah, jauhkanlah antara aku dan kesalahanku sebagaimana Engkau jauhkan antara timur dan barat. Sucikan aku dari kesalahan seperti pakaian putih disucikan dari kotoran. Cucilah aku dari kesalahan dengan air, salju, dan air dingin.",
+     "dalil": "HR. Bukhari dan Muslim (muttafaqun 'alaih)"
+    },
+    {
+     "judul": "Versi kedua: tasbih dan tahmid",
+     "isi": "Maha suci Engkau ya Allah, dengan memuji-Mu. Nama-Mu penuh berkah, Maha tinggi Engkau, tidak ada sesembahan selain Engkau.",
+     "dalil": "HR. Abu Dawud, Nasa'i, Tirmidzi, Darimi, Ibnu Majah (dari Abu Sa'id Al-Khudri). Dihasankan oleh Al-Albani."
+    },
+    {
+     "judul": "Versi ketiga: Rabb Jibril, Mikail, dan Israfil",
+     "isi": "Ya Allah, Rabb Jibril, Mikail, dan Israfil, Pencipta langit dan bumi, Yang Mengetahui yang gaib dan yang nyata. Engkau yang memutuskan di antara hamba-hamba-Mu dalam perselisihan mereka. Tunjukkanlah kepadaku kebenaran dengan izin-Mu.",
+     "dalil": "HR. Muslim (sebagian nomor belum dipastikan)"
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "Doa istiftah versi pertama: HR. Bukhari no. 2 dan Muslim no. 2 (catatan buku, nomor perlu dicek)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b744",
+    "m771"
+   ]
+  },
+  {
+   "no": 6,
+   "judul": "Membaca ta'awudz",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Memohon perlindungan kepada Allah dari setan. Sebagian ulama mewajibkan, jumhur menganggap sunnah.",
+   "variasi": [
+    {
+     "judul": "Tiga lafadz",
+     "isi": "A'uudzu billaahi minasy syaithaanir rajiim. | A'uudzu billaahis samii'il 'aliim minasy syaithaanir rajiim. | A'uudzu billaahis samii'il 'aliim minasy syaithaanir rajiim min hamzihii wa nafkhihi wa nafsih."
+    }
+   ],
+   "dalil": [],
+   "kunci": []
+  },
+  {
+   "no": 7,
+   "judul": "Membaca basmalah",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Membaca Bismillaahirrahmaanirrahiim sebelum Al-Fatihah, untuk memohon rahmat Allah.",
+   "variasi": [],
+   "dalil": [],
+   "kunci": [
+    "m399"
+   ]
+  },
+  {
+   "no": 8,
+   "judul": "Membaca surat Al-Fatihah",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Al-Fatihah adalah rukun shalat dan wajib dibaca. Tidak sah shalat tanpanya, baik wajib maupun sunnah, termasuk shalat jenazah.",
+   "variasi": [],
+   "dalil": [
+    {
+     "rujukan": "HR. Bukhari no. 756 dan Muslim no. 394: tidak ada shalat bagi yang tidak membaca Fatihatul Kitab",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "HR. Bukhari dan Muslim (Abu Bakrah): ketika mendapati imam sedang ruku', ia ikut ruku' dan tidak perlu mengulang shalat",
+     "status": "dari_buku",
+     "catatan": "Keringanan bagi makmum masbuk."
+    }
+   ],
+   "kunci": [
+    "b756",
+    "m395"
+   ]
+  },
+  {
+   "no": 9,
+   "judul": "Membaca aamiin",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Aamiin dibaca setelah Al-Fatihah. Dipelankan pada shalat sirriyah (Dzuhur dan Ashar), dikeraskan pada shalat jahriyah (Subuh, Maghrib, dan Isya). Ini berlaku untuk imam dan makmum menurut pendapat yang lebih kuat.",
+   "variasi": [],
+   "dalil": [
+    {
+     "rujukan": "Riwayat Atha' bin Abi Rabah tentang dua ratus sahabat yang mengeraskan aamiin (dikutip dari Ibnul Qayyim, I'lamul Muwaqqi'in)",
+     "status": "dari_buku",
+     "catatan": "Riwayat ini dari tabi'in. Perlu dicek kesahihannya."
+    }
+   ],
+   "kunci": [
+    "b780"
+   ]
+  },
+  {
+   "no": 10,
+   "judul": "Diam sejenak",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Diam sejenak setelah Al-Fatihah sebelum membaca surat lain. Membedakan yang wajib dari yang sunnah, dan memberi waktu untuk memilih surat.",
+   "variasi": [],
+   "dalil": [
+    {
+     "rujukan": "Hadits Samurah bin Jundub, Ubai bin Ka'ab, dan Imran bin Hushain, disebut shahih oleh Ibnul Qayyim (Zadul Ma'ad) dan Ibnu Hajar (Fathul Bari)",
+     "status": "dari_buku",
+     "catatan": "Nomor belum dipastikan."
+    }
+   ],
+   "kunci": []
+  },
+  {
+   "no": 11,
+   "judul": "Membaca surat lain setelah Al-Fatihah",
+   "ilustrasi": "berdiri",
+   "ringkasan": "Hukumnya sunnah. Imam dianjurkan memilih surat yang beragam. Shalat Subuh biasanya panjang (Al-Mufashshal), Dzuhur, Ashar, dan Isya (Ausath Al-Mufashshal), dan Maghrib (Qishar Al-Mufashshal). Pada rakaat ketiga dan keempat cukup Al-Fatihah.",
+   "variasi": [],
+   "dalil": [],
+   "kunci": [
+    "b757",
+    "m498"
+   ]
+  },
+  {
+   "no": 12,
+   "judul": "Ruku'",
+   "ilustrasi": "rukuk",
+   "ringkasan": "Ruku' adalah rukun dan wajib. Punggung lurus, kepala sejajar punggung, tangan menggenggam lutut, kaki sejajar bahu. Dibaca tasbih dan dianjurkan tumaninah.",
+   "variasi": [
+    {
+     "judul": "Bacaan ruku'",
+     "isi": "Subhaana rabbiyal 'azhiim (3 kali; imam boleh sampai 10 kali; yang shalat sendiri sebanyak mungkin).",
+     "dalil": "HR. Muslim no. 772"
+    },
+    {
+     "judul": "Doa ruku' versi Aisyah",
+     "isi": "Subhaanakallaahumma rabbanaa wa bihamdika, Allaahummaghfir lii. Nabi menafsirkan ayat Al-Qur'an dengan bacaan ini.",
+     "dalil": "HR. Bukhari no. 817 dan Muslim no. 484"
+    },
+    {
+     "judul": "Doa ruku' versi Jibril",
+     "isi": "Subbuhun quddusun rabbul malaa-ikati war ruuh.",
+     "dalil": "HR. Muslim no. 487"
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "Ruku' wajib dan dianjurkan tumaninah (HR. Bukhari)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "Larangan membaca Al-Qur'an saat ruku' dan sujud (HR. Muslim no. 479, Ibnu Abbas)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "m498",
+    "m772",
+    "b757"
+   ]
+  },
+  {
+   "no": 13,
+   "judul": "I'tidal (bangkit dari ruku')",
+   "ilustrasi": "itidal",
+   "ringkasan": "Bangkit dari ruku' sambil mengucapkan sami'allahu liman hamidah bagi imam dan yang shalat sendiri. Setelah berdiri tegak, dibaca salah satu bacaan berikut. Makmum cukup membaca Rabbanaa wa lakal hamd menurut pendapat yang dikuatkan buku.",
+   "variasi": [
+    {
+     "judul": "Empat pilihan bacaan",
+     "isi": "Rabbanaa lakal hamd | Rabbanaa wa lakal hamd | Allaahumma rabbanaa lakal hamd | Allaahumma rabbanaa wa lakal hamd"
+    },
+    {
+     "judul": "Bacaan panjang",
+     "isi": "Rabbanaa lakal hamdu mil'as samaawaati wa mil'al ardhi wa mil'a maa syi'ta min syai-in ba'd. Ahlats tsanaa-i wal majd. Laa maani'a limaa a'thaita wa laa mu'thiya limaa mana'ta wa laa yanfa'u dzal jaddi minkal jaddu.",
+     "dalil": "HR. Muslim no. 471"
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "Sami'allahu liman hamidah dan Rabbanaa wa lakal hamd (HR. Bukhari no. 689 dan 734, Muslim no. 411, Abu Hurairah dan Anas)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b796",
+    "b735"
+   ]
+  },
+  {
+   "no": 14,
+   "judul": "Sujud",
+   "ilustrasi": "sujud",
+   "ringkasan": "Sujud adalah rukun. Sujud dilakukan dengan tujuh anggota badan: dahi dan hidung, dua telapak tangan, dua lutut, dan ujung jari kaki. Tangan tidak menempel siku ke lantai, jari menghadap kiblat, dan dibaca tasbih.",
+   "variasi": [
+    {
+     "judul": "Cara turun ke sujud",
+     "isi": "Dua pendapat: mendahulukan lutut (dikuatkan buku, berdasarkan Wail bin Hujr) atau mendahulukan tangan (dikuatkan Al-Albani, berdasarkan Abu Hurairah).",
+     "dalil": "HR. Abu Dawud dan lainnya (hadits shahih, Abu Hurairah); HR. Al-Baihaqi (Wail bin Hujr)"
+    },
+    {
+     "judul": "Letak telapak tangan",
+     "isi": "Sejajar dengan dahi dan hidung (Wail bin Hujr), atau sejajar pundak (Abu Humaid Al-Anshari)."
+    },
+    {
+     "judul": "Bacaan sujud",
+     "isi": "Subhaana rabbiyal a'laa (3 kali atau lebih; imam tidak lebih dari 10 kali). Doa dalam sujud dianjurkan.",
+     "dalil": "HR. Muslim no. 772 dan Abu Dawud no. 871"
+    },
+    {
+     "judul": "Doa sujud",
+     "isi": "Allaahummaghfir lii dzanbii kullahu, dikecilkan dan dibesarkannya, awal dan akhirnya, terang dan tersembunyinya.",
+     "dalil": "HR. Muslim no. 483 (Abu Hurairah)"
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "Tujuh anggota sujud (HR. Bukhari no. 812 dan Muslim no. 490, Ibnu Abbas)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "Tidak menderum seperti unta, letakkan tangan sebelum lutut (HR. Abu Dawud, hadits shahih, Abu Hurairah)",
+     "status": "dari_buku",
+     "catatan": "Nomor di catatan kaki buku tidak lengkap. Perlu dicek."
+    },
+    {
+     "rujukan": "Siku diangkat, tidak menempel ke lantai (HR. Muslim no. 494, Al-Bara' bin Azib)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "Lengan direnggangkan hingga terlihat ketiak (HR. Bukhari no. 390 dan Muslim no. 495, Ibnu Buhainah)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "Jari kaki dihadapkan ke kiblat dan tumit ditempelkan (HR. Ibnu Khuzaimah dan lainnya, Aisyah)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "Hamba paling dekat dengan Rabbnya saat sujud, maka perbanyaklah doa (HR. Muslim no. 482, Abu Hurairah)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b812",
+    "m482",
+    "d840",
+    "d838"
+   ]
+  },
+  {
+   "no": 15,
+   "judul": "Duduk di antara dua sujud",
+   "ilustrasi": "duduk",
+   "ringkasan": "Duduk di antara dua sujud adalah rukun. Hukum asal duduk dalam shalat adalah iftirasy. Iqa juga dibolehkan. Lama duduk ini hendaknya sama dengan lama i'tidal dan ruku'.",
+   "variasi": [
+    {
+     "judul": "Iftirasy",
+     "isi": "Membentangkan kaki kiri dan duduk di atas telapak kaki kiri. Ini hukum asal duduk dalam shalat."
+    },
+    {
+     "judul": "Iqa",
+     "isi": "Duduk di atas dua tumit dan telapak kaki. Dibolehkan, berdasarkan riwayat Ibnu Abbas."
+    },
+    {
+     "judul": "Doa di antara dua sujud",
+     "isi": "Rabbighfir lii, Rabbighfir lii. | Allaahummaghfir lii warhamnii wajburnii warfa'nii warzuqnii wahdinii wa'aafinii.",
+     "dalil": "HR. Ibnu Majah no. 1 (pertama) dan HR. Tirmidzi no. 284 (kedua), dinilai shahih oleh Al-Albani"
+    },
+    {
+     "judul": "Posisi tangan",
+     "isi": "Di atas paha, atau di atas lutut sambil menggenggam."
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "Malik bin Al-Huwairits: Nabi duduk istirahat ketika bangkit di rakaat ganjil (HR. Bukhari no. 823)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "d850",
+    "m498"
+   ]
+  },
+  {
+   "no": 16,
+   "judul": "Tasyahud awal",
+   "ilustrasi": "tasyahud",
+   "ringkasan": "Duduk tasyahud awal dengan iftirasy pada shalat yang memiliki dua tasyahud. Telunjuk kanan diisyaratkan, dengan atau tanpa menggerakkannya. Dibaca tasyahud Ibnu Mas'ud.",
+   "variasi": [
+    {
+     "judul": "Shalat satu tasyahud",
+     "isi": "Pada shalat Subuh, Jumat, dan Id, pendapat yang dikuatkan buku adalah iftirasy. Pendapat lain tawarruk."
+    },
+    {
+     "judul": "Telunjuk",
+     "isi": "Diisyaratkan tanpa menggerakkan, atau digerakkan. Keduanya ada riwayatnya."
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "Tasyahud Ibnu Mas'ud (HR. Bukhari no. 6265)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "b831",
+    "m580",
+    "b828"
+   ]
+  },
+  {
+   "no": 17,
+   "judul": "Tasyahud akhir",
+   "ilustrasi": "tasyahud",
+   "ringkasan": "Tasyahud akhir seperti tasyahud awal, ditambah shalawat Ibrahimiyah dan permohonan perlindungan dari empat hal, lalu doa bebas sebelum salam.",
+   "variasi": [
+    {
+     "judul": "Shalawat Ibrahimiyah",
+     "isi": "Allaahumma shalli 'alaa Muhammad wa 'alaa aali Muhammad kamaa shallaita 'alaa Ibraahiim wa 'alaa aali Ibraahiim, innaka hamiidum majiid. Allaahumma baarik 'alaa Muhammad wa 'alaa aali Muhammad kamaa baarakta 'alaa Ibraahiim wa 'alaa aali Ibraahiim, innaka hamiidum majiid.",
+     "dalil": "HR. Bukhari no. 4797 dan Muslim no. 406 (Ka'ab bin Ujrah)"
+    },
+    {
+     "judul": "Perlindungan dari empat hal",
+     "isi": "Siksa neraka Jahannam, siksa kubur, fitnah hidup dan mati, dan fitnah Al-Masih Ad-Dajjal.",
+     "dalil": "HR. Muslim no. 588 (Abu Hurairah)"
+    }
+   ],
+   "dalil": [],
+   "kunci": [
+    "b3370",
+    "m588",
+    "b834",
+    "b832",
+    "b828"
+   ]
+  },
+  {
+   "no": 18,
+   "judul": "Salam",
+   "ilustrasi": "salam",
+   "ringkasan": "Salam ke kanan dan ke kiri, menutup shalat. Dengan salam, hal-hal yang diharamkan saat shalat menjadi halal kembali.",
+   "variasi": [
+    {
+     "judul": "Bacaan salam",
+     "isi": "Ke kanan: Assalaamu 'alaikum wa rahmatullaahi wa barakaatuh. Ke kiri: Assalaamu 'alaikum wa rahmatullaah."
+    }
+   ],
+   "dalil": [
+    {
+     "rujukan": "Wail bin Hujr: salam ke kanan dan kiri (HR. Abu Dawud no. 997, dinilai sanadnya shahih)",
+     "status": "dari_buku"
+    },
+    {
+     "rujukan": "Kunci shalat adalah bersuci, yang mengharamkan adalah takbir, yang menghalalkan adalah salam (HR. Tirmidzi no. 238 dan Ibnu Majah no. 276)",
+     "status": "dari_buku"
+    }
+   ],
+   "kunci": [
+    "d996",
+    "m591"
+   ]
+  }
+ ]
+}

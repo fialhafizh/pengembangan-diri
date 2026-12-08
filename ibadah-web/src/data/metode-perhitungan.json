@@ -1,0 +1,81 @@
+{
+  "default": "sihat-indonesia",
+  "catatan": "Parameter Kemenag RI (dipakai SIHAT) diambil dari sumber sekunder yang mengutip kriteria Kemenag. Dokumen resmi keputusan belum ditemukan. Nilai null belum diverifikasi dan tidak boleh dipakai.",
+  "kriteria_kemenag": {
+    "imsak": "10 menit sebelum Subuh, tanpa ihtiyat",
+    "subuh": "Matahari -20 derajat di bawah horizon timur, ditambah ihtiyat 2 menit",
+    "terbit": "Waktu terbit dikurangi ihtiyat 2 menit, dan dikoreksi ketinggian tempat",
+    "dhuha": "Matahari setinggi 4,5 derajat di atas horizon setelah terbit, ditambah ihtiyat 2 menit",
+    "zuhur": "Matahari melintasi meridian, ditambah ihtiyat 2 menit",
+    "ashar": "Panjang bayangan sama dengan panjang benda ditambah bayangan saat Zuhur, ditambah ihtiyat 2 menit. Mazhab Syafi'i (sumber sekunder)",
+    "maghrib": "Matahari terbenam, ditambah ihtiyat 2 menit dan koreksi ketinggian tempat",
+    "isya": "Matahari -18 derajat di bawah horizon barat, ditambah ihtiyat 2 menit",
+    "koreksi_ketinggian_dpl": {
+      "0_250_m": 0,
+      "250_700_m": 1,
+      "700_1000_m": 2,
+      "1000_1300_m": 3,
+      "1300_1700_m": 4,
+      "1700_2000_m": 5,
+      "2000_2500_m": 6,
+      "berlaku_untuk": "Maghrib (ditambah) dan terbit (dikurangi)"
+    },
+    "sumber": [
+      "https://sihat.kemenag.dev/jadwal-salat (menyebut 'metode baku Kementerian Agama')",
+      "http://rukyatulhilal.org/imsakiyah/kriteria.html (mengutip kriteria Kemenag, LP2IF RHI)",
+      "https://kemenag.go.id/nasional/kriteria-waktu-subuh-20-derajat-benar-secara-fikih-dan-sains-qq3pfh (judul dan berita, isi lengkap tidak terbaca)"
+    ]
+  },
+  "metode": [
+    {
+      "id": "sihat-indonesia",
+      "nama": "SIHAT Indonesia (Kemenag RI)",
+      "sudut_subuh": 20,
+      "sudut_isya": 18,
+      "ihtiyat_menit": 2,
+      "status": "terverifikasi_sumber_sekunder",
+      "catatan": "Pilihan default. Sesuai kriteria di atas. Dokumen keputusan resmi belum ditemukan, jadi nomor dan tanggal keputusannya perlu dicari langsung."
+    },
+    {
+      "id": "kemenag-ri",
+      "nama": "Kemenag RI",
+      "sudut_subuh": 20,
+      "sudut_isya": 18,
+      "ihtiyat_menit": 2,
+      "status": "terverifikasi_sumber_sekunder",
+      "catatan": "Sama dengan SIHAT. Dipertahankan sebagai pilihan terpisah jika SIHAT berubah di kemudian hari."
+    },
+    {
+      "id": "jakim-malaysia",
+      "nama": "Jakim Malaysia",
+      "sudut_subuh": null,
+      "sudut_isya": null,
+      "status": "belum_diverifikasi",
+      "catatan": "Parameter belum dicek."
+    },
+    {
+      "id": "muis-singapura",
+      "nama": "MUIS Singapura",
+      "sudut_subuh": null,
+      "sudut_isya": null,
+      "status": "belum_diverifikasi",
+      "catatan": "Parameter belum dicek."
+    },
+    {
+      "id": "muslim-world-league",
+      "nama": "Muslim World League",
+      "sudut_subuh": 18,
+      "sudut_isya": 17,
+      "status": "terverifikasi_sumber_umum",
+      "catatan": "Sumber: prayertimesnearme.com."
+    },
+    {
+      "id": "ummul-qura",
+      "nama": "Ummul Qura",
+      "sudut_subuh": null,
+      "sudut_isya": "90 menit setelah Maghrib",
+      "status": "belum_diverifikasi",
+      "catatan": "Isya memakai interval 90 menit, bukan sudut. Sudut Subuh belum diverifikasi. Cocok untuk penggunaan di luar negeri, sesuai keterangan di screenshot."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "catatan": "Judul dan nama channel diambil dari halaman YouTube. Video lain menyusul setelah judulnya dicek.",
+  "video": [
+    {
+      "judul": "Sifat Sholat Sunnah Nabi #1 - Definisi dan Hukum Sholat Sunnah",
+      "ustadz": "Khalid Basalamah",
+      "url": "https://www.youtube.com/watch?v=UkCuXCofAek&list=PLlK0gGuioshC1vxoei8vwkZDSZDEgyuHe",
+      "bab": "Shalat-Shalat Sunnah",
+      "status": "judul_terverifikasi"
+    },
+    {
+      "judul": "Sifat Sholat Nabi",
+      "ustadz": "Ustadz Abdurrahman Zahier, BBA",
+      "url": "https://www.youtube.com/watch?v=eeK8082uSgM",
+      "bab": "Tata Cara Shalat",
+      "status": "judul_terverifikasi"
+    }
+  ]
+}

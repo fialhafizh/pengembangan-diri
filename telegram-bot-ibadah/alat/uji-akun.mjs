@@ -42,7 +42,7 @@ assert.equal((await api('/akun/masuk', { username: u, pra: pra('rahasia1') })).s
 assert.equal((await api('/akun/masuk', { username: u, pra: pra('rahasia1') }, null, null, '8.8.8.8')).status, 200); lihat('IP lain tetap bisa masuk');
 
 // Ganti sandi
-assert.equal((await api('/akun/ganti-sandi', { praLama: pra('salah'), praBaru: pra('baru123'), sandiBaru: 'baru123' }, token)).status, 401);
+assert.equal((await api('/akun/ganti-sandi', { praLama: pra('salah'), praBaru: pra('baru123'), sandiBaru: 'baru123' }, token)).status, 403);
 assert.equal((await api('/akun/ganti-sandi', { praLama: pra('rahasia1'), praBaru: pra('baru123'), sandiBaru: 'baru123' }, token)).status, 200);
 assert.equal((await api('/akun/masuk', { username: u, pra: pra('baru123') }, null, null, '7.7.7.7')).status, 200); lihat('ganti sandi');
 
@@ -75,7 +75,7 @@ assert.equal((await api('/akun/admin/kirim-otp', {}, t3)).status, 403); lihat('b
 let ad = await api('/akun/daftar', { username: 'dafsk', pra: pra('admin123'), sandi: 'admin123' });
 if (ad.status === 409) ad = await api('/akun/masuk', { username: 'dafsk', pra: pra('admin123') }, null, null, '5.5.5.5');
 const ta = ad.token;
-assert.equal((await api('/akun/admin/kirim-otp', {}, ta)).status, 400); lihat('admin tanpa telegram diminta tautkan');
+if (!(await api('/akun/saya', undefined, ta)).akun.telegram) { assert.equal((await api('/akun/admin/kirim-otp', {}, ta)).status, 400); lihat('admin tanpa telegram diminta tautkan'); }
 const ttok = (await api('/akun/telegram/tautan', {}, ta)).url.match(/akun_([a-f0-9]{24})/)[1];
 await fetch(B + '/tg', { method: 'POST', headers: { 'content-type': 'application/json', 'X-Telegram-Bot-Api-Secret-Token': RAHASIA }, body: JSON.stringify({ message: { message_id: 2, chat: { id: 777, type: 'private' }, text: `/start akun_${ttok}` } }) });
 assert.equal((await api('/akun/admin/daftar', undefined, ta)).status, 403); lihat('daftar tanpa X-Admin 403');

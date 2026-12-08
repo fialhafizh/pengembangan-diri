@@ -136,19 +136,19 @@ export const keluarSemua = (env, akunId, kecuali = '') => env.DB.prepare('DELETE
 
 export async function gantiSandi(env, { akun, hash }, { praLama, praBaru, sandiBaru }) {
   // Akun yang direset owner (wajib ganti) tetap harus menyebut kata sandi sementaranya.
-  if (!(await cocokSandi(env, akun, praLama))) throw galat(401, 'Kata sandi lama salah');
+  if (!(await cocokSandi(env, akun, praLama))) throw galat(403, 'Kata sandi lama salah');
   await pasangSandi(env, akun, praBaru, sandiBaru, false);
   await keluarSemua(env, akun.id, hash);
   await catat(env, 'ganti-sandi', akun.id);
 }
 
 export async function kodeBaru(env, akun, { pra }) {
-  if (!(await cocokSandi(env, akun, pra))) throw galat(401, 'Kata sandi salah');
+  if (!(await cocokSandi(env, akun, pra))) throw galat(403, 'Kata sandi salah');
   return { kode: await pasangKodeBaru(env, akun) };
 }
 
 export async function hapusAkun(env, akun, { pra }) {
-  if (!(await cocokSandi(env, akun, pra))) throw galat(401, 'Kata sandi salah');
+  if (!(await cocokSandi(env, akun, pra))) throw galat(403, 'Kata sandi salah');
   await hapusSemuaAkun(env, akun.id);
   await catat(env, 'hapus-akun', akun.id);
 }

@@ -19,7 +19,7 @@ http.createServer((req, res) => {
       if (a >= 0 && b > a) writeFileSync(berkas.replace('.jsonl', `-foto-${++foto}.png`), buf.subarray(a, b + 8));
       isi = { multipart: true, bytes: buf.length, png: a >= 0 };
     }
-    appendFileSync(berkas, JSON.stringify({ metode, isi }) + '\n');
+    appendFileSync(berkas, JSON.stringify({ metode, isi, auth: (req.headers.authorization ?? '').split(' ')[0], ttl: req.headers.ttl }) + '\n');
     res.setHeader('content-type', 'application/json');
     res.end(JSON.stringify({ ok: true, result: { message_id: ++id } }));
   });

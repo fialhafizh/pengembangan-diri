@@ -1,5 +1,6 @@
 // Akun: daftar, masuk, sesi, ganti kata sandi, kode pemulihan, hapus akun, dan pengaman tebak kata sandi.
 import { garamBaru } from '../inti/kripto.js';
+import { hapusPushAkun } from '../push/push.js';
 import { kodePemulihanBaru, kunciSandi, normalKode, sahPra, sahSandi, sahUsername, samaAman, sha256, tokenBaru, verifier } from './sandi.js';
 
 export class GalatAkun extends Error {
@@ -154,6 +155,7 @@ export async function hapusAkun(env, akun, { pra }) {
 }
 
 export async function hapusSemuaAkun(env, id) {
+  await hapusPushAkun(env, id);
   await env.DB.batch(['akun_data', 'akun_sesi', 'akun_kode'].map((t) => env.DB.prepare(`DELETE FROM ${t} WHERE akun = ?`).bind(id)).concat(env.DB.prepare('DELETE FROM akun WHERE id = ?').bind(id)));
 }
 

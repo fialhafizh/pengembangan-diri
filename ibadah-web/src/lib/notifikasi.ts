@@ -1,6 +1,9 @@
 import { kirimJadwal, type Pengingat } from '../web/telegram';
 import { ambilJamAir, ambilLokasi, ambilMetode } from './storage';
-import { METODE_DEFAULT, type Lokasi, type MethodId } from './prayer';
+import { jadwalHari, METODE_DEFAULT, type Lokasi, type MethodId } from './prayer';
+import { bacaPush, kirimJadwalPush } from '../web/push';
+import { rencanaPushTambahan } from '../web/push-rencana';
+import { pelitaHari } from './pelita';
 import { muatSiklus } from './siklus/store';
 import { rencanaPuasa } from './notifikasi-puasa';
 import { rencanaHadits } from './notifikasi-hadits';
@@ -184,6 +187,17 @@ async function jalankan(): Promise<void> {
   const rencana = await susunRencana();
   const daftar: Pengingat[] = rencana.map((r) => ({ w: r.waktu.getTime(), j: r.judul, i: r.isi, u: r.data?.url, k: r.kat, c: r.centang }));
   await kirimJadwal(daftar);
+  // Notifikasi web: rencana yang sama + waktu shalat, 15 menit sebelum, Jumat, dan Pelita (dihitung di perangkat).
+  const push = bacaPush();
+  if (push.id) {
+    const lokasi = await ambilLokasi();
+    const metode = (await ambilMetode()) ?? METODE_DEFAULT;
+    const tambahan = lokasi
+      ? rencanaPushTambahan((d) => jadwalHari(d, lokasi, metode), push, new Date(), HARI_KE_DEPAN, (d) => `🌱 ${pelitaHari(d).sunnah.judul}`)
+      : [];
+    const semua = [...tambahan, ...daftar.map((p) => ({ w: p.w, j: p.j, i: p.i, u: p.u, k: p.k }))].sort((a, b) => a.w - b.w);
+    await kirimJadwalPush(semua).catch(() => {});
+  }
 }
 
 // Panggilan beruntun (misalnya menekan +250 ml beberapa kali) dijalankan satu per satu,

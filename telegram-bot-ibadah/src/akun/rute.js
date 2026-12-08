@@ -3,6 +3,7 @@ import * as A from './akun.js';
 import * as Ad from './admin.js';
 import { sinkron } from './data.js';
 import { buatTautan, kirimOtpPulih, pulihKode, pulihOtp, putusTelegram } from './pulih.js';
+import * as Pu from '../push/push.js';
 
 const json = (isi, status = 200) => new Response(JSON.stringify(isi), { status, headers: { 'content-type': 'application/json' } });
 
@@ -12,6 +13,8 @@ const TANPA_SESI = {
   'POST /akun/pulih/kode': (env, b, ip) => pulihKode(env, ip, b),
   'POST /akun/pulih/kirim-otp': (env, b) => kirimOtpPulih(env, b),
   'POST /akun/pulih/otp': (env, b) => pulihOtp(env, b),
+  'GET /akun/push/kunci': (env) => Pu.kunciPublik(env),
+  'POST /akun/push/ambil': (env, b) => Pu.ambil(env, b),
 };
 
 const DENGAN_SESI = {
@@ -24,6 +27,9 @@ const DENGAN_SESI = {
   'POST /akun/telegram/tautan': (env, s) => buatTautan(env, s.akun),
   'POST /akun/telegram/putus': async (env, s) => (await putusTelegram(env, s.akun), { ok: true }),
   'POST /akun/sinkron': (env, s, b) => sinkron(env, s.akun, b),
+  'POST /akun/push/langganan': (env, s, b) => Pu.langganan(env, s.akun, b),
+  'POST /akun/push/jadwal': (env, s, b) => Pu.simpanJadwal(env, s.akun, b),
+  'POST /akun/push/henti': (env, s, b) => Pu.berhenti(env, s.akun, b),
   'POST /akun/admin/kirim-otp': (env, s) => (Ad.wajibAdmin(env, s.akun), Ad.kirimOtpAdmin(env, s.akun)),
   'POST /akun/admin/masuk': (env, s, b) => (Ad.wajibAdmin(env, s.akun), Ad.masukAdmin(env, s.akun, b)),
 };

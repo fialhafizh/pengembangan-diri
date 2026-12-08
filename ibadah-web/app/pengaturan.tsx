@@ -6,6 +6,7 @@ import Constants from 'expo-constants';
 import { KartuCadangan, KartuTelegram } from '../src/web/KartuWeb';
 import { KartuAkun } from '../src/web/akun/KartuAkun';
 import { KartuKontak } from '../src/web/akun/KartuKontak';
+import { KartuPush } from '../src/web/akun/KartuPush';
 
 import { ambilJamAir, simpanJamAir, uraiDaftarJam } from '../src/lib/storage';
 import { JAM_AIR_DEFAULT, jadwalkanPengingat } from '../src/lib/notifikasi';
@@ -115,6 +116,7 @@ export default function Pengaturan() {
       </View>
 
       <KartuAkun />
+      <KartuPush />
 
       <KartuTelegram />
       <Text style={[gaya.label, { marginLeft: 4 }]}>

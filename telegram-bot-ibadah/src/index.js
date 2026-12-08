@@ -3,6 +3,7 @@
 //  • API situs  /status /jadwal /selesai /putus /uji (kompatibel dengan situs lama) + /sinkron (dua arah)
 //  • cron       tiap menit: kirim pengingat jatuh tempo & siapkan jadwal pengguna
 import { muatPengguna, simpanProfil } from './inti/db.js';
+import { kirimPushJatuhTempo } from './push/push.js';
 import { kirim, tg } from './inti/tg.js';
 import { pesanMasuk, tombolDitekan } from './bot/router.js';
 import { buatJadwalBot, jalankanCron, simpanJadwalWeb } from './pengingat.js';
@@ -59,6 +60,15 @@ const PERINTAH = [
   ['stop', 'Matikan semua pengingat'],
   ['hapusdata', 'Hapus semua dataku'],
 ];
+
+/** Pasang daftar perintah bot sekali setiap kali isinya berubah (dicek tiap jam dari cron). */
+async function pasangPerintah(env) {
+  const versi = JSON.stringify(PERINTAH);
+  const lama = await env.DB.prepare("SELECT v FROM meta WHERE k = 'perintah'").first().catch(() => null);
+  if (lama?.v === versi) return;
+  const r = await tg(env, 'setMyCommands', { commands: PERINTAH.map(([command, description]) => ({ command, description })) });
+  if (r?.ok) await env.DB.prepare("INSERT INTO meta (k, v) VALUES ('perintah', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(versi).run();
+}
 
 async function api(req, env, url) {
   const p = url.pathname;
@@ -163,6 +173,7 @@ export default {
     // Hanya untuk uji lokal (TG_BASIS hanya diisi saat wrangler dev dengan server Telegram palsu).
     if (url.pathname === '/__uji_cron' && env.TG_BASIS) {
       await jalankanCron(env, Number(url.searchParams.get('w')));
+      await kirimPushJatuhTempo(env, Number(url.searchParams.get('w')));
       return json({ ok: true });
     }
 
@@ -184,6 +195,8 @@ export default {
     ctx.waitUntil(
       (async () => {
         await jalankanCron(env, menit);
+        await kirimPushJatuhTempo(env, menit);
+        if (new Date(menit).getUTCMinutes() === 23) await pasangPerintah(env);
         // Sekali sejam: buang catatan sinkron lebih dari 45 hari.
         if (new Date(menit).getUTCMinutes() === 7) await env.DB.prepare('DELETE FROM ops WHERE w < ?').bind(Date.now() - 45 * 86_400_000).run();
       })(),

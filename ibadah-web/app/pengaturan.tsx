@@ -4,6 +4,8 @@ import { Alert } from '../src/web/alert';
 import { useFocusEffect } from 'expo-router';
 import Constants from 'expo-constants';
 import { KartuCadangan, KartuTelegram } from '../src/web/KartuWeb';
+import { KartuAkun } from '../src/web/akun/KartuAkun';
+import { KartuKontak } from '../src/web/akun/KartuKontak';
 
 import { ambilJamAir, simpanJamAir, uraiDaftarJam } from '../src/lib/storage';
 import { JAM_AIR_DEFAULT, jadwalkanPengingat } from '../src/lib/notifikasi';
@@ -112,6 +114,8 @@ export default function Pengaturan() {
         </Text>
       </View>
 
+      <KartuAkun />
+
       <KartuTelegram />
       <Text style={[gaya.label, { marginLeft: 4 }]}>
         Jam pengingat item lain (baca buku, ngaji, olahraga, vitamin) diatur lewat Habit Tracker › Kelola › Edit.
@@ -119,6 +123,8 @@ export default function Pengaturan() {
 
       <Text style={[gaya.label, { marginLeft: 4, marginTop: 8 }]}>DATA</Text>
       <KartuCadangan />
+
+      <KartuKontak />
 
       <Text style={[gaya.label, { marginLeft: 4, marginTop: 8 }]}>TENTANG</Text>
 

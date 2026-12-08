@@ -10,6 +10,7 @@ import { ErrorState } from "../../ui/States";
 import { LjkSheet } from "./LjkSheet";
 import { history } from "../../lib/history";
 import { DailyGoal } from "../progress/DailyGoal";
+import { IklanIbadah } from "../common/IklanIbadah";
 
 const fmt = (n: number) => n.toLocaleString("id-ID");
 
@@ -30,7 +31,7 @@ export function Home() {
             Latihan tes potensi dan CPNS, langsung dari browser.
           </h1>
           <p className="mt-4 max-w-xl text-base leading-relaxed text-graphite-2 sm:text-lg">
-            Gratis, tanpa daftar. Soal yang sudah pernah kamu kerjakan dicatat di perangkat ini, jadi latihan berikutnya selalu memunculkan soal baru lebih dulu.
+            Gratis. Soal yang sudah pernah kamu kerjakan dicatat di akunmu, jadi latihan berikutnya selalu memunculkan soal baru lebih dulu, di perangkat mana pun.
           </p>
           {/* tinggi tetap supaya angka yang dimuat belakangan tidak menggeser tata letak */}
           <p className="mt-3 h-6 font-semibold text-ink" aria-live="polite">{total ? `${fmt(total)} soal, semuanya dengan pembahasan` : ""}</p>
@@ -110,6 +111,8 @@ export function Home() {
           ))}
         </div>
       </section>
+
+      <section aria-label="Aplikasi lain"><IklanIbadah /></section>
     </div>
   );
 }

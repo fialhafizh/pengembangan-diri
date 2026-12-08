@@ -44,6 +44,14 @@ export function muatKeuangan(): Promise<DataKeuangan> {
   return memuat;
 }
 
+/** Data keuangan berubah dari luar (sinkron akun): buang cache, muat ulang dari IndexedDB, umumkan ke layar. */
+export async function muatUlangKeuangan(): Promise<void> {
+  data = null;
+  memuat = null;
+  const d = await muatKeuangan();
+  for (const p of pendengar) p(d);
+}
+
 function umumkan(ubah: Partial<DataKeuangan>) {
   if (!data) return;
   data = { ...data, ...ubah, versi: data.versi + 1 };

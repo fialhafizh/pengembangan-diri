@@ -13,6 +13,7 @@ crons = ["* * * * *"]
 [vars]
 # Asal situs yang boleh memanggil layanan ini.
 ASAL_SITUS = "https://fialhafizh.github.io"
+ADMIN_USERNAME = "dafsk"
 ALAMAT_SITUS = "https://fialhafizh.github.io/pengembangan-diri/ibadah"
 
 # Penyimpanan lama (hanya dibaca untuk memindahkan sambungan lama ke D1).

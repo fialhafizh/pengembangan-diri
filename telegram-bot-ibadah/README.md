@@ -53,3 +53,37 @@ src/pengingat.js    jadwal pengingat & ringkasan malam
 src/sinkron.js      sinkron dua arah dengan situs
 migrasi/            skema D1
 ```
+
+## Akun (satu akun untuk Pengembangan Diri & Ibadah)
+
+Modul `src/akun/` di Worker yang sama. Halaman akun ada di situs Pengembangan Diri (`/pengembangan-diri/#/akun`); situs Ibadah memakai token yang sama (`localStorage` `akun.v1`, satu origin).
+
+- **Kata sandi:** browser mengirim PBKDF2 (150.000 putaran); server menyimpan HMAC-nya + salinan terenkripsi (AES-GCM, kunci turunan `KUNCI_UTAMA`) supaya owner bisa melihat. Tidak pernah polos.
+- **Data:** tabel `akun_data`, satu catatan per kunci (`pd`/`ibadah`), terenkripsi per akun, versi per akun untuk sinkron (ditolak bila versi dasar usang, klien menggabung ulang).
+- **Batas:** 5 salah sandi per IP+username → terkunci 15 menit; 30 per IP. Sesi 365 hari.
+- **Pemulihan:** kode pemulihan, kode Telegram (bila ditautkan, opsional), atau hubungi owner.
+- **Owner/admin:** `ADMIN_USERNAME` di `wrangler.toml` (`dafsk`). Daftar akun dengan username itu di situs, tautkan Telegram di halaman Akun, lalu buka `#/akun/admin` (kode 6 angka dikirim ke Telegram, berlaku 12 jam).
+
+Endpoint (semua `POST` kecuali disebut): `daftar`, `masuk`, `pulih/kode`, `pulih/kirim-otp`, `pulih/otp`; dengan `Authorization: Bearer`: `GET saya`, `keluar`, `keluar-semua`, `ganti-sandi`, `kode-baru`, `hapus`, `telegram/tautan`, `telegram/putus`, `sinkron`, `admin/kirim-otp`, `admin/masuk`; dengan tambahan header `X-Admin`: `GET admin/daftar`, `admin/sandi`, `admin/reset`, `admin/buka-kunci`, `admin/keluarkan`, `admin/hapus`. Semua di bawah `/akun/`.
+
+### Cadangan
+
+D1 punya Time Travel (pemulihan ke titik waktu: 7 hari terakhir di paket gratis, 30 hari di paket berbayar). Cadangan berkas tambahan:
+
+```bash
+npx wrangler d1 export ibadah-bot --remote --output cadangan.sql
+```
+
+`KUNCI_UTAMA` wajib ikut dicadangkan di tempat aman: tanpa itu isi data dan kata sandi tidak bisa dibuka.
+
+### Darurat admin
+
+Telegram owner hilang/berganti (kode admin tidak bisa diterima):
+
+```bash
+npx wrangler d1 execute ibadah-bot --remote --command "UPDATE akun SET tg_enc=NULL WHERE username='dafsk'"
+```
+
+lalu masuk sebagai `dafsk` dan tautkan Telegram yang baru dari halaman Akun.
+
+Uji ujung-ke-ujung API: jalankan `node alat/tg-palsu.mjs <log>` dan `wrangler dev --var BOT_TOKEN:palsu --var TG_BASIS:http://127.0.0.1:8790`, lalu `node alat/uji-akun.mjs <log>`.

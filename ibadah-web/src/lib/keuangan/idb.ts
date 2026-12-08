@@ -30,7 +30,11 @@ async function jalankan(mode: IDBTransactionMode, kerja: (s: IDBObjectStore) => 
   await new Promise<void>((ok, gagal) => {
     const tx = db.transaction(STORE, mode);
     kerja(tx.objectStore(STORE));
-    tx.oncomplete = () => ok();
+    tx.oncomplete = () => {
+      ok();
+      // Akun: perubahan keuangan dikirim ke server beberapa detik kemudian.
+      if (mode === 'readwrite' && typeof window !== 'undefined') window.dispatchEvent(new Event('keuangan-ditulis'));
+    };
     tx.onerror = () => gagal(tx.error);
     tx.onabort = () => gagal(tx.error);
   });
@@ -78,3 +82,15 @@ export function pulihkanBaris(rows: unknown[]): Promise<void> {
     for (const r of rows) if (r && typeof r === 'object' && 'kunci' in r) s.put(r);
   });
 }
+
+/** Untuk sinkron akun: tulis/hapus baris mentah per kunci "tabel:id". */
+export function tulisBarisMentah(rows: { kunci: string; baris: unknown | null }[]): Promise<void> {
+  return jalankan('readwrite', (s) => {
+    for (const r of rows) {
+      if (r.baris === null) s.delete(r.kunci);
+      else s.put(r.baris);
+    }
+  });
+}
+
+export const hapusKunci = (kunci: string) => jalankan('readwrite', (s) => s.delete(kunci));

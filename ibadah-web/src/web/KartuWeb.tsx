@@ -121,7 +121,7 @@ export function KartuCadangan() {
     <View style={[gaya.kartu, { gap: 8 }]}>
       <Text style={gaya.judul}>Cadangan data</Text>
       <Text style={gaya.subjudul}>
-        Semua data tersimpan di browser perangkat ini. Unduh cadangan secara berkala, karena data hilang bila riwayat/data situs browser dihapus. Cadangan juga dipakai untuk pindah ke HP atau laptop lain.
+        Data sudah tersimpan otomatis di akunmu. Cadangan berkas tetap bisa diunduh sebagai salinan tambahan yang kamu simpan sendiri.
       </Text>
       <TouchableOpacity style={gaya.tombolSekunder} onPress={unduh}>
         <Text style={gaya.tombolSekunderTeks}>💾 Unduh cadangan semua data</Text>

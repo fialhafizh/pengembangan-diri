@@ -9,12 +9,14 @@ import { buatJadwalBot, jalankanCron, simpanJadwalWeb } from './pengingat.js';
 import { gabungSnapshot, opsUntuk, terapkanOp } from './sinkron.js';
 import { bersihkanJadwal, kodeSah } from './logika.js';
 import { buka } from './inti/kripto.js';
+import { ruteAkun } from './akun/rute.js';
 
 function cors(env, r) {
   const h = new Headers(r.headers);
   h.set('Access-Control-Allow-Origin', env.ASAL_SITUS);
   h.set('Access-Control-Allow-Methods', 'GET, POST, OPTIONS');
-  h.set('Access-Control-Allow-Headers', 'content-type');
+  h.set('Access-Control-Allow-Headers', 'content-type, authorization, x-admin');
+  h.set('Access-Control-Max-Age', '86400');
   h.set('Vary', 'Origin');
   return new Response(r.body, { status: r.status, headers: h });
 }
@@ -161,6 +163,9 @@ export default {
       await jalankanCron(env, Number(url.searchParams.get('w')));
       return json({ ok: true });
     }
+
+    const akun = await ruteAkun(req, env, url);
+    if (akun) return cors(env, akun);
 
     let res;
     try {

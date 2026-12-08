@@ -25,6 +25,8 @@ export default function MenuAgama() {
   );
 
   const MENU: [string, string, string, string][] = [
+    ['🪔', 'Pelita & Sunnah Kecil', 'Ayat, hadits, dan sunnah kecil harian + pustaka 100+ sunnah yang sering terlewat', '/pelita'],
+    ['🕌', 'Sunnah Hari Jumat', 'Checklist Jumat, dalil, dan bacaan Al-Kahfi', '/jumat'],
     ['📖', "Juz 'Amma", 'Hafalan, murajaah, dan bacaan dengan audio per ayat', '/quran'],
     ['🌙', 'Puasa & Ramadhan', 'Ramadhan, fikih, puasa sunnah, qadha & fidyah, utang puasa, pengingat', '/puasa'],
     ['🗓️', 'Kalender Hijriah', 'Tanggal hijriah, hari puasa sunnah, dan hari terlarang', '/hijriah'],

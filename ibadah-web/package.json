@@ -36,7 +36,8 @@
     "start": "expo start --web",
     "build": "expo export --platform web --clear",
     "typecheck": "tsc --noEmit",
-    "lint": "expo lint"
+    "lint": "expo lint",
+    "test": "node --test tests/*.test.ts"
   },
   "private": true
 }

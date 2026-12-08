@@ -15,7 +15,7 @@ const ambil = (id) => {
 const KAHFI = {
   id: 'kahfi-jumat',
   judul: 'Keutamaan membaca Al-Kahfi pada hari Jumat',
-  arab: 'مَنْ قَرَأَ سُورَةَ الْكَهْفِ فِي يَوْمِ الْجُمُعَةِ أَضَاءَ لَهُ النُّورُ مَا بَيْنَ الْجُمُعَتَيْنِ',
+  arab: 'من قَرَأَ سُورَة الْكَهْف فِي يَوْم الْجُمُعَة أَضَاء لَهُ النُّور مَا بَيْنَ الْجُمْعَتَيْنِ',
   arti: 'Siapa yang membaca surat Al-Kahfi pada hari Jumat, cahaya akan meneranginya di antara dua Jumat.',
   perawi: "Abu Sa'id Al-Khudri",
   rujukan: "Al-Baihaqi dalam Ad-Da'awat Al-Kabir; Misykatul Mashabih 2175",

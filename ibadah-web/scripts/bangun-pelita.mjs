@@ -25,8 +25,11 @@ const unik = (xs) => [...new Map(xs.map((d) => [d.rujukan + d.arti.slice(0, 40),
 const sahih = (d) => /^(shahih|sahih|hasan)/i.test(d.derajat ?? '') && !/dha.?if|lemah|palsu/i.test(d.derajat);
 const rapi = ({ judul, arab, latin, arti, perawi, rujukan, derajat, tautan }) => Object.fromEntries(Object.entries({ judul, arab, latin, arti, perawi, rujukan, derajat, tautan }).filter(([, v]) => v));
 
-const ayat = unik(semua.filter((d) => /^QS/.test(d.rujukan) && d.arti.length <= 420)).map(rapi);
-const hadits = unik(semua.filter((d) => !/^QS/.test(d.rujukan) && sahih(d) && d.arti.length >= 50 && d.arti.length <= 300)).map(rapi);
+// Pelita harus menenangkan & berdiri sendiri: buang teks hukum teknis, ancaman, dan konteks yang butuh penjelasan.
+const SURAM = /laknat|melaknat|kufur|kafir|musyrik|munafik|ancam|azab|siksa|neraka|jahannam|haram|larang|jangan|najis|haid|nifas|istihadhah|darah|kencing|mani|junub|jima|bersetubuh|kubur|jenazah|mayat|meratap|bunuh|perang|qishash|had|zina|riba|dam|denda|fidyah|kaffarat|budak|talak|cerai|bangkai|anjing|babi|khamr|potong tangan|rajam|cambuk|murtad|celaka|binasa|dusta|bid'ah|batal|tidak sah|tidak diterima|qullah|khuf|tayammum|qashar|jamak|nishab|wasaq|sepersepuluh|seperdua puluh|ihram|bekam|setan perempuan/i;
+const cerah = (d) => !SURAM.test(`${d.judul ?? ''} ${d.arti}`);
+const ayat = unik(semua.filter((d) => /^QS/.test(d.rujukan) && d.arti.length <= 420 && cerah(d))).map(rapi);
+const hadits = unik(semua.filter((d) => !/^QS/.test(d.rujukan) && sahih(d) && d.arti.length >= 50 && d.arti.length <= 300 && cerah(d))).map(rapi);
 
 // Sunnah kecil: hubungkan ke dalil.
 const S = baca('shalat.json').dalil;

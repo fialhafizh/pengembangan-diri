@@ -13,6 +13,8 @@ const ATURAN: Record<string, Aturan> = {
   'zakat.v1': 'gabung',
   'syahadat.v1': 'gabung',
   'bookmark.v1': 'gabung',
+  'jumat.v1': 'gabung',
+  'kahfi.v1': 'gabung',
   'lokasi.v1': 'terbaru',
   'metode.v1': 'terbaru',
   'jam-air.v1': 'terbaru',

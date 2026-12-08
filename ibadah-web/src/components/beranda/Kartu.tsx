@@ -144,10 +144,14 @@ export function KartuHadits({ d }: { d: DataBeranda }) {
   const h = d.hadits;
   return (
     <Pressable onPress={() => router.push(`/hadits-lemah/${h.id}` as never)}>
-      <View style={{ borderRadius: 16, padding: 16, backgroundColor: '#FFF7ED', borderWidth: 1, borderColor: '#FED7AA', gap: 6 }}>
-        <Text style={{ fontSize: 12, fontWeight: '800', color: '#9A3412' }}>⚠️ WASPADA HADITS HARI INI · {h.derajat.toUpperCase()}</Text>
-        <Text style={{ fontSize: 16, fontWeight: '700', color: warna.teks, lineHeight: 22 }}>“{h.judul}”</Text>
-        <Text style={{ fontSize: 13, color: '#9A3412' }}>Sering beredar, tapi bukan hadits shahih. Ketuk untuk melihat penilaian ulama dan dalil shahih penggantinya ›</Text>
+      <View style={{ borderRadius: 16, overflow: 'hidden', backgroundColor: '#FEF2F2', borderWidth: 2, borderColor: '#DC2626', borderStyle: 'dashed' }}>
+        <View style={{ backgroundColor: '#B91C1C', paddingHorizontal: 14, paddingVertical: 8 }}>
+          <Text style={{ fontSize: 12, fontWeight: '900', color: '#FFFFFF', letterSpacing: 0.6 }}>⛔ WASPADA — BUKAN HADITS SHAHIH · {h.derajat.toUpperCase()}</Text>
+        </View>
+        <View style={{ padding: 14, gap: 6 }}>
+          <Text style={{ fontSize: 16, fontWeight: '700', color: '#7F1D1D', lineHeight: 22, textDecorationLine: 'line-through', textDecorationColor: '#DC2626' }}>“{h.judul}”</Text>
+          <Text style={{ fontSize: 13, color: '#991B1B', lineHeight: 19 }}>Sering terdengar, tapi tidak boleh disandarkan kepada Nabi ﷺ. Ketuk untuk penilaian ulama dan dalil shahih penggantinya ›</Text>
+        </View>
       </View>
     </Pressable>
   );

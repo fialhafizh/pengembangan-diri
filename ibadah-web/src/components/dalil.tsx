@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Text, TouchableOpacity, View } from 'react-native';
+import { Linking, Text, TouchableOpacity, View } from 'react-native';
 
 import { gaya, warna } from '../ui';
 import { TeksArab } from './quran';
@@ -58,6 +58,7 @@ export type DalilLengkap = {
   rujukan: string;
   derajat: string;
   catatan?: string;
+  tautan?: string;
 };
 
 export function KartuDalil({ d, skala = 1, terbukaAwal = false }: { d: DalilLengkap; skala?: number; terbukaAwal?: boolean }) {
@@ -83,9 +84,14 @@ export function KartuDalil({ d, skala = 1, terbukaAwal = false }: { d: DalilLeng
               <Text style={{ fontSize: 12 * skala, color: diperselisihkan ? warna.peringatan : warna.teksLemah, lineHeight: 18 * skala }}>{d.catatan}</Text>
             </View>
           ) : null}
+          {d.tautan ? (
+            <Text onPress={() => Linking.openURL(d.tautan!)} style={{ fontSize: 12 * skala, color: warna.utama, textDecorationLine: 'underline' }}>
+              Buka sumber ({d.tautan.includes('dorar') ? 'Dorar.net' : 'sunnah.com'}) ↗
+            </Text>
+          ) : null}
         </View>
       )}
-      <Text style={[gaya.label, { color: warna.utama, fontSize: 12 }]}>{buka ? 'Tutup ▴' : d.arab ? 'Lihat teks Arab & arti ▾' : 'Lihat catatan ▾'}</Text>
+      <Text style={[gaya.label, { color: warna.utama, fontSize: 12 }]}>{buka ? 'Tutup ▴' : d.arab ? 'Lihat teks Arab & arti ▾' : 'Lihat arti & sumber ▾'}</Text>
     </TouchableOpacity>
   );
 }

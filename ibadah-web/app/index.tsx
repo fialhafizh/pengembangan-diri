@@ -13,6 +13,8 @@ import { KartuHariIni, useDetik } from '../src/components/shalat/HariIni';
 import { KartuHabit, KartuHadits, KartuHafalan, KartuPuasa, KartuSedangBuka } from '../src/components/beranda/Kartu';
 import { useLebar } from '../src/components/viz/dasar';
 import { KartuIklanPD } from '../src/web/akun/KartuIklanPD';
+import { KartuPelita } from '../src/components/beranda/KartuPelita';
+import { KartuJumat } from '../src/components/beranda/KartuJumat';
 
 function sapaan(d: Date) {
   const h = d.getHours();
@@ -73,7 +75,6 @@ export default function Beranda() {
     <>
       {data && <KartuPuasa d={data} />}
       {data && <KartuHafalan d={data} />}
-      {data && <KartuHadits d={data} />}
     </>
   );
 
@@ -90,6 +91,9 @@ export default function Beranda() {
           </Text>
         </TouchableOpacity>
       </View>
+
+      <KartuJumat kini={sekarang} maghrib={jadwal?.hari.maghrib ?? null} />
+      <KartuPelita kini={sekarang} />
 
       {lebarDua ? (
         <View style={{ flexDirection: 'row', gap: 12, alignItems: 'flex-start' }}>
@@ -118,6 +122,14 @@ export default function Beranda() {
           </View>
         ))}
       </View>
+
+      {/* Sengaja jauh dari Pelita & berbeda gaya: ini peringatan, bukan dalil. */}
+      {data && (
+        <View style={{ marginTop: 12 }}>
+          <Text style={[gaya.label, { marginLeft: 4, marginBottom: 6, fontWeight: '700', color: '#B91C1C' }]}>WASPADA HADITS LEMAH & PALSU</Text>
+          <KartuHadits d={data} />
+        </View>
+      )}
 
       <KartuIklanPD />
     </ScrollView>

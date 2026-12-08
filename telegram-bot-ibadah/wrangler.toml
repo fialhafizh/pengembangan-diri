@@ -15,7 +15,7 @@ ALAMAT_SITUS = "https://fialhafizh.github.io/pengembangan-diri/ibadah"
 # Ganti "ISI_ID_KV" dengan id dari: npx wrangler kv namespace create DATA
 [[kv_namespaces]]
 binding = "DATA"
-id = "ISI_ID_KV"
+id = "233cb181698d4736a80cd9c4be22c08c"
 
 # Rahasia (JANGAN ditulis di sini), pasang dengan:
 #   npx wrangler secret put BOT_TOKEN       ← token dari @BotFather

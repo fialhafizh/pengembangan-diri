@@ -12,6 +12,7 @@ import { muatBeranda, type DataBeranda } from '../src/lib/beranda';
 import { KartuHariIni, useDetik } from '../src/components/shalat/HariIni';
 import { KartuHabit, KartuHadits, KartuHafalan, KartuPuasa, KartuSedangBuka } from '../src/components/beranda/Kartu';
 import { useLebar } from '../src/components/viz/dasar';
+import { KartuIklanPD } from '../src/web/akun/KartuIklanPD';
 
 function sapaan(d: Date) {
   const h = d.getHours();
@@ -117,6 +118,8 @@ export default function Beranda() {
           </View>
         ))}
       </View>
+
+      <KartuIklanPD />
     </ScrollView>
   );
 }

@@ -1,4 +1,4 @@
-import { useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { Stack } from 'expo-router';
 import { StatusBar } from 'expo-status-bar';
@@ -9,6 +9,7 @@ import { jadwalkanPengingat } from '../src/lib/notifikasi';
 import { PenampungAlert } from '../src/web/alert';
 import { daftarkanServiceWorker } from '../src/web/pwa';
 import { tarikSelesai } from '../src/web/telegram';
+import { pasangSinkronOtomatis, pastikanAkun } from '../src/web/akun/gerbang';
 
 // Lebar maksimum isi di laptop/tablet, supaya tampilan tetap nyaman seperti di HP.
 const LEBAR_MAKS = 820;
@@ -16,6 +17,10 @@ const LEBAR_MAKS = 820;
 export default function Layout() {
   // Font Al-Qur'an dimuat di latar. Layar tetap tampil; teks Arab memakai font sistem sampai font siap.
   useFonts({ AmiriQuran_400Regular });
+  // Wajib akun: tanpa sesi dialihkan ke halaman Masuk (situs Pengembangan Diri), lalu kembali ke sini.
+  const [masuk] = useState(pastikanAkun);
+  // Data perangkat ⇄ akun: saat dibuka, saat kembali dilihat, dan beberapa detik setelah data berubah.
+  useEffect(() => (masuk ? pasangSinkronOtomatis() : undefined), [masuk]);
 
   // Versi web: pasang mode offline, lalu setiap situs dibuka/kembali dilihat, sinkron dua arah dengan bot
   // Telegram (habit & keuangan) dan kirim jadwal pengingat terbaru.
@@ -43,6 +48,8 @@ export default function Layout() {
       window.removeEventListener('antrean-bot', kirimNanti);
     };
   }, []);
+
+  if (!masuk) return null;
 
   return (
     <View style={{ flex: 1, backgroundColor: '#E7EEEC' }}>

@@ -52,6 +52,14 @@ function pasangPantau() {
   };
 }
 
+// Token saat halaman dimuat. Bila berbeda dengan token sekarang, pengguna baru saja masuk di halaman ini:
+// alur masuk sudah menyinkron sebelum halaman tujuan dibuka, jadi tidak perlu muat ulang.
+const tokenSaatMuat = typeof localStorage === "undefined" ? null : bacaAkun().token;
+
+export function bolehMuatUlang(o: { berubah: number; sedangUjian: boolean; tokenSaatMuat: string | null; tokenSekarang: string | null; terakhirMuat: number; sekarang: number }) {
+  return o.berubah > 0 && !o.sedangUjian && !!o.tokenSekarang && o.tokenSaatMuat === o.tokenSekarang && o.sekarang - o.terakhirMuat > 30_000;
+}
+
 /**
  * Sinkron saat situs dibuka dan saat tab kembali dilihat. Bila data dari server mengubah perangkat,
  * halaman dimuat ulang sekali supaya layar membaca data terbaru (tidak saat sedang ujian/latihan).
@@ -64,7 +72,8 @@ export function useSinkronOtomatis(sedangUjian: boolean, token: string | null) {
       if (document.visibilityState !== "visible") return;
       const berubah = await sinkronSekarang();
       const terakhirMuat = Number(sessionStorage.getItem("akun.muatUlang") ?? 0);
-      if (berubah > 0 && !sedangUjian && Date.now() - terakhirMuat > 30_000 && !import.meta.env.TEST) {
+      const boleh = bolehMuatUlang({ berubah, sedangUjian, tokenSaatMuat, tokenSekarang: bacaAkun().token, terakhirMuat, sekarang: Date.now() });
+      if (boleh && !import.meta.env.TEST) {
         sessionStorage.setItem("akun.muatUlang", String(Date.now()));
         location.reload();
       }
